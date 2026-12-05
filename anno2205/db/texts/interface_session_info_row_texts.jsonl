@@ -1,0 +1,581 @@
+{"key": "100151", "en": "Produces", "ko": "생산", "status": "reviewed"}
+{"key": "100396", "en": "Generates", "ko": "생성", "status": "reviewed"}
+{"key": "100466", "en": "Workforce", "ko": "노동력", "status": "reviewed"}
+{"key": "100397", "en": "Provides", "ko": "제공", "status": "reviewed"}
+{"key": "100426", "en": "Traffic Connection", "ko": "교통 연결", "status": "reviewed"}
+{"key": "100152", "en": "Costs", "ko": "비용", "status": "reviewed"}
+{"key": "100736", "en": "Fertility required: [FERTILITY]", "ko": "필요 비옥도: [FERTILITY]", "status": "reviewed"}
+{"key": "102712", "en": "Production per minute", "ko": "분당 생산량", "status": "reviewed"}
+{"key": "102713", "en": "Consumption per minute", "ko": "분당 소비량", "status": "reviewed"}
+{"key": "100170", "en": "[GOODS_CONSUMPTION_AMOUNT] t", "ko": null, "status": "keep"}
+{"key": "105209", "en": "< 1", "ko": null, "status": "keep"}
+{"key": "105383", "en": "Construction Costs", "ko": "건설 비용", "status": "reviewed"}
+{"key": "105537", "en": "Unlock requirements", "ko": "잠금 해제 조건", "status": "reviewed"}
+{"key": "119912", "en": "Employees", "ko": "직원", "status": "reviewed"}
+{"key": "105628", "en": "Building Details", "ko": "건물 정보", "status": "reviewed"}
+{"key": "105629", "en": "Houses up to [CONSTRUCTION_RESIDENTS_CAPACITY] employees", "ko": "직원 최대 [CONSTRUCTION_RESIDENTS_CAPACITY]명 거주", "status": "reviewed"}
+{"key": "119877", "en": "Provide workforce", "ko": "노동력 제공", "status": "reviewed"}
+{"key": "119876", "en": "Generate revenue", "ko": "수익 창출", "status": "reviewed"}
+{"key": "108516", "en": "Requires coastal building site", "ko": "해안 건설 부지 필요", "status": "reviewed"}
+{"key": "108517", "en": "Requires mountain building site", "ko": "산악 건설 부지 필요", "status": "reviewed"}
+{"key": "108518", "en": "Requires special building site", "ko": "특수 건설 부지 필요", "status": "reviewed"}
+{"key": "115457", "en": "([KEYBINDING game.startBuild(100009)])", "ko": null, "status": "keep"}
+{"key": "116905", "en": "<font [GUI_COLOR Green]>The latest Council meeting decided on a price reduction</font>", "ko": "<font [GUI_COLOR Green]>최근 평의회 회의에서 가격 인하가 결정되었습니다</font>", "status": "reviewed"}
+{"key": "120416", "en": "[GUIDNAME 120589]", "ko": null, "status": "keep"}
+{"key": "121039", "en": "Satisifies", "ko": "충족", "status": "reviewed"}
+{"key": "121146", "en": "[GUIDCATEGORY]", "ko": null, "status": "keep"}
+{"key": "121237", "en": "Construction Permits left", "ko": "남은 건설 허가", "status": "reviewed"}
+{"key": "121663", "en": "Operated by", "ko": "운영 주체", "status": "reviewed"}
+{"key": "121664", "en": "Limitations", "ko": "제한", "status": "reviewed"}
+{"key": "102987", "en": "Uninhabited area", "ko": "무인 지역", "status": "reviewed"}
+{"key": "102988", "en": "Claim Costs", "ko": "확보 비용", "status": "reviewed"}
+{"key": "121311", "en": "Total Costs", "ko": "총비용", "status": "reviewed"}
+{"key": "121161", "en": "Expansion Fee", "ko": "확장 수수료", "status": "reviewed"}
+{"key": "102664", "en": "[COMMANDO_VEHICLE] is too far away to claim this construction area.", "ko": "[COMMANDO_VEHICLE]의 위치가 너무 멀어 이 건설 구역을 확보할 수 없습니다.", "status": "reviewed"}
+{"key": "102665", "en": "Next spaceport upgrade required", "ko": "다음 우주항 업그레이드 필요", "status": "reviewed"}
+{"key": "105759", "en": "You have to claim one of the adjacent Islands first", "ko": "인접한 섬 하나를 먼저 확보해야 합니다", "status": "reviewed"}
+{"key": "121140", "en": "You must gain access to the adjacent building ground first", "ko": "인접한 건설 부지를 먼저 확보해야 합니다", "status": "reviewed"}
+{"key": "121177", "en": "The expansion fee is based on your corporation level and islands already you possess.", "ko": "확장 수수료는 기업 등급과 이미 보유한 섬 수에 따라 정해집니다.", "status": "reviewed"}
+{"key": "122109", "en": "Island is occupied by the Orbital Watch", "ko": "궤도 감시단이 점령한 섬입니다", "status": "reviewed"}
+{"key": "102969", "en": "Construction Costs", "ko": "건설 비용", "status": "reviewed"}
+{"key": "102970", "en": "Construction Costs", "ko": "건설 비용", "status": "reviewed"}
+{"key": "102971", "en": "Finalization costs", "ko": "완공 비용", "status": "reviewed"}
+{"key": "102974", "en": "Upgrade", "ko": "업그레이드", "status": "reviewed"}
+{"key": "121152", "en": "Drainage Costs", "ko": "배수 비용", "status": "reviewed"}
+{"key": "103127", "en": "Spaceport Details", "ko": "우주항 정보", "status": "reviewed"}
+{"key": "103128", "en": "Transfer", "ko": "전송", "status": "reviewed"}
+{"key": "104993", "en": "Committed Workforce", "ko": "투입된 노동력", "status": "reviewed"}
+{"key": "103131", "en": "Incoming Transfer Routes", "ko": "들어오는 수송 경로", "status": "reviewed"}
+{"key": "103132", "en": "Outgoing Transfer Routes", "ko": "나가는 수송 경로", "status": "reviewed"}
+{"key": "103133", "en": "Supported Warehouses", "ko": "지원하는 창고", "status": "reviewed"}
+{"key": "103134", "en": "Storage Capacity", "ko": "저장 용량", "status": "reviewed"}
+{"key": "103140", "en": "Upgrade time left:", "ko": "업그레이드 남은 시간:", "status": "reviewed"}
+{"key": "117858", "en": "Upgrade duration", "ko": "업그레이드 소요 시간", "status": "reviewed"}
+{"key": "115459", "en": "([KEYBINDING session.upgradeSelected(0)])", "ko": null, "status": "keep"}
+{"key": "103142", "en": "Ready for finalization", "ko": "완공 준비 완료", "status": "reviewed"}
+{"key": "120017", "en": "State of the Process", "ko": "진행 상태", "status": "reviewed"}
+{"key": "120025", "en": "Completion", "ko": "완료", "status": "reviewed"}
+{"key": "120026", "en": "[UPGRADE_PROGRESS]%", "ko": null, "status": "keep"}
+{"key": "120028", "en": "There are not enough resources to initiate the upgrade", "ko": "업그레이드를 시작할 자원이 부족합니다", "status": "reviewed"}
+{"key": "120029", "en": "There are not enough resources to resume the upgrade", "ko": "업그레이드를 재개할 자원이 부족합니다", "status": "reviewed"}
+{"key": "120030", "en": "Not enough resources available! Construction process slowed down.", "ko": "자원이 부족합니다! 건설 속도가 느려졌습니다.", "status": "reviewed"}
+{"key": "120039", "en": "[UPGRADE_INPUT_MAX]", "ko": null, "status": "keep"}
+{"key": "120040", "en": "Optimal input", "ko": "최적 투입량", "status": "reviewed"}
+{"key": "121055", "en": "Upgrade manually interrupted", "ko": "업그레이드를 수동으로 중단함", "status": "reviewed"}
+{"key": "121056", "en": "Time remaining", "ko": "남은 시간", "status": "reviewed"}
+{"key": "121148", "en": "Not enough resources to initiate the construction process", "ko": "건설을 시작할 자원이 부족합니다", "status": "reviewed"}
+{"key": "121150", "en": "Complete the process using Rare Materials", "ko": "희귀 자원으로 작업을 마무리하십시오", "status": "reviewed"}
+{"key": "108879", "en": "Optimal input", "ko": "최적 투입량", "status": "reviewed"}
+{"key": "114449", "en": "Infinite", "ko": "무한", "status": "reviewed"}
+{"key": "120072", "en": "Additional input required", "ko": "추가 투입 필요", "status": "reviewed"}
+{"key": "121160", "en": "Unlock [GUIDNAME] in the [PRODUCT_REGION_NAME] Region.", "ko": "[PRODUCT_REGION_NAME] 지역에서 [GUIDNAME]의 잠금을 해제하십시오.", "status": "reviewed"}
+{"key": "121543", "en": "The island's natural resources are converted by the reactor. Their supply is infinite.", "ko": "섬의 천연자원을 반응로가 변환합니다. 공급량은 무한합니다.", "status": "reviewed"}
+{"key": "108880", "en": "Optimal output", "ko": "최적 생산량", "status": "reviewed"}
+{"key": "120428", "en": "Provides", "ko": "제공", "status": "reviewed"}
+{"key": "120433", "en": "Consumes", "ko": "소비", "status": "reviewed"}
+{"key": "120434", "en": "<font [GUI_COLOR BlueLight]>Produces [GUID_BUILDING_OUTPUT_TEXT]</font>", "ko": "<font [GUI_COLOR BlueLight]>[GUID_BUILDING_OUTPUT_TEXT] 생산</font>", "status": "reviewed"}
+{"key": "119997", "en": "Production rate", "ko": "생산 속도", "status": "reviewed"}
+{"key": "120071", "en": "Module effects", "ko": "모듈 효과", "status": "reviewed"}
+{"key": "121497", "en": "Standard Production", "ko": "기본 생산량", "status": "reviewed"}
+{"key": "121558", "en": "Production Issues", "ko": "생산 문제", "status": "reviewed"}
+{"key": "119998", "en": "Standard Maintenance", "ko": "기본 유지비", "status": "reviewed"}
+{"key": "119999", "en": "Module Effects", "ko": "모듈 효과", "status": "reviewed"}
+{"key": "120000", "en": "Distance cost", "ko": "거리 비용", "status": "reviewed"}
+{"key": "120697", "en": "[PRODUCTION_MAINTENANCE_INACTIVE_COSTS]/[PRODUCTION_MAINTENANCE_BASE_COSTS]", "ko": null, "status": "keep"}
+{"key": "120700", "en": "[PRODUCTION_MAINTENANCE_MODULE_EFFECTS]", "ko": null, "status": "keep"}
+{"key": "120702", "en": "0/[PRODUCTION_MAINTENANCE_LOGISTIC_DISTANCE_COSTS]", "ko": null, "status": "keep"}
+{"key": "105379", "en": "Module type limit reached", "ko": "모듈 종류 한도 도달", "status": "reviewed"}
+{"key": "109499", "en": "Module Effects", "ko": "모듈 효과", "status": "reviewed"}
+{"key": "109536", "en": "Construction Costs", "ko": "건설 비용", "status": "reviewed"}
+{"key": "119752", "en": "Module limit", "ko": "모듈 한도", "status": "reviewed"}
+{"key": "119753", "en": "Production modules", "ko": "생산 모듈", "status": "reviewed"}
+{"key": "119754", "en": "Maintenance modules", "ko": "정비 모듈", "status": "reviewed"}
+{"key": "120928", "en": "Tundra modules", "ko": "툰드라 모듈", "status": "reviewed"}
+{"key": "119755", "en": "[PRODUCTION_OBJECT_PRIMARY_MODULE_COUNT]/[PRODUCTION_OBJECT_PRIMARY_MODULE_MAX]", "ko": null, "status": "keep"}
+{"key": "119756", "en": "[PRODUCTION_OBJECT_SECONDARY_MODULE_COUNT]/[PRODUCTION_OBJECT_SECONDARY_MODULE_MAX]", "ko": null, "status": "keep"}
+{"key": "120929", "en": "[PRODUCTION_OBJECT_TUNDRA_MODULE_COUNT]/[PRODUCTION_OBJECT_TUNDRA_MODULE_MAX]", "ko": null, "status": "keep"}
+{"key": "120065", "en": "Maintenance Costs", "ko": "유지비", "status": "reviewed"}
+{"key": "120942", "en": "<font [GUI_COLOR GreyLight1]>Shift-click to construct regular modules</font>", "ko": "<font [GUI_COLOR GreyLight1]>Shift+클릭하면 일반 모듈을 건설합니다</font>", "status": "reviewed"}
+{"key": "121165", "en": "x2", "ko": null, "status": "keep"}
+{"key": "120607", "en": "<font [GUI_COLOR GreyLight1]>Click to resume production ([KEYBINDING session.getSelectedFactory().toggleStopProduction(0)])</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 생산을 재개합니다([KEYBINDING session.getSelectedFactory().toggleStopProduction(0)])</font>", "status": "reviewed"}
+{"key": "120606", "en": "<font [GUI_COLOR GreyLight1]>Click to pause production ([KEYBINDING session.getSelectedFactory().toggleStopProduction(0)])</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 생산을 일시 중지합니다([KEYBINDING session.getSelectedFactory().toggleStopProduction(0)])</font>", "status": "reviewed"}
+{"key": "117746", "en": "Resume production ([KEYBINDING session.getSelectedFactory().toggleStopProduction(0)])", "ko": "생산 재개([KEYBINDING session.getSelectedFactory().toggleStopProduction(0)])", "status": "reviewed"}
+{"key": "117745", "en": "Pause production ([KEYBINDING session.getSelectedFactory().toggleStopProduction(0)])", "ko": "생산 일시 중지([KEYBINDING session.getSelectedFactory().toggleStopProduction(0)])", "status": "reviewed"}
+{"key": "108881", "en": "Optimal Production", "ko": "최적 생산", "status": "reviewed"}
+{"key": "108882", "en": "Reduced Production", "ko": "생산 감소", "status": "reviewed"}
+{"key": "108978", "en": "Critical Production", "ko": "생산 위기", "status": "reviewed"}
+{"key": "108883", "en": "Production Paused", "ko": "생산 일시 중지됨", "status": "reviewed"}
+{"key": "108884", "en": "Production Stopped", "ko": "생산 중지됨", "status": "reviewed"}
+{"key": "116597", "en": "Building inoperative", "ko": "건물 가동 불가", "status": "reviewed"}
+{"key": "108886", "en": "Goods input insufficient", "ko": "물품 투입 부족", "status": "reviewed"}
+{"key": "114571", "en": "Workforce missing", "ko": "노동력 부족", "status": "reviewed"}
+{"key": "114573", "en": "Energy required", "ko": "에너지 필요", "status": "reviewed"}
+{"key": "114574", "en": "Logistic inadequate", "ko": "물류 부족", "status": "reviewed"}
+{"key": "120075", "en": "No production output", "ko": "생산량 없음", "status": "reviewed"}
+{"key": "120076", "en": "Lowered production output", "ko": "생산량 감소", "status": "reviewed"}
+{"key": "120418", "en": "HQ modules", "ko": "본사 모듈", "status": "reviewed"}
+{"key": "120544", "en": "Maintenance costs too high", "ko": "유지비 과다", "status": "reviewed"}
+{"key": "120639", "en": "Goods input too low", "ko": "물품 투입량 너무 적음", "status": "reviewed"}
+{"key": "120640", "en": "Energy missing", "ko": "에너지 부족", "status": "reviewed"}
+{"key": "120641", "en": "Workforce missing", "ko": "노동력 부족", "status": "reviewed"}
+{"key": "120642", "en": "Logistic missing", "ko": "물류 부족", "status": "reviewed"}
+{"key": "120777", "en": "[GUIDNAME] missing in this sector.", "ko": "이 섹터에 [GUIDNAME] 없음.", "status": "reviewed"}
+{"key": "120696", "en": "Production paused.", "ko": "생산 일시 중지됨.", "status": "reviewed"}
+{"key": "120704", "en": "No maintenance costs because production is paused.", "ko": "생산이 일시 중지되어 유지비가 들지 않습니다.", "status": "reviewed"}
+{"key": "121591", "en": "[GUIDNAME] missing in this area.", "ko": "이 지역에 [GUIDNAME] 없음.", "status": "reviewed"}
+{"key": "103214", "en": "Supply", "ko": "공급", "status": "reviewed"}
+{"key": "108885", "en": "Sector Balance", "ko": "섹터 수지", "status": "reviewed"}
+{"key": "120432", "en": "<font [GUI_COLOR BlueLight]>Provides Energy</font>", "ko": "<font [GUI_COLOR BlueLight]>에너지 제공</font>", "status": "reviewed"}
+{"key": "105104", "en": "Build a mountain facility here to access underground resource deposits.", "ko": "여기에 산악 시설을 지으면 지하 자원 매장지를 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "105921", "en": "Build a coast facility here to access underwater resources.", "ko": "여기에 해안 시설을 지으면 수중 자원을 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "102793", "en": "Build a bridge to claim an Island and gain access to new building ground", "ko": "다리를 지어 섬을 확보하고 새 건설 부지를 얻으십시오", "status": "reviewed"}
+{"key": "105922", "en": "Establish a Warehouse here to gain access to the Island.", "ko": "여기에 창고를 세우면 섬을 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "117874", "en": "Establish a Warehouse here to gain access to the area.", "ko": "여기에 창고를 세우면 이 구역을 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "105923", "en": "Establish a Lunar Warehouse here to gain full access to the crater.", "ko": "여기에 달 창고를 세우면 크레이터 전체를 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "105989", "en": "Finish this bridge and connect it to your traffic network to access a new construction area.", "ko": "이 다리를 완성하고 교통망에 연결하면 새 건설 구역을 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "105993", "en": "Finalize this bridge to claim a new construction area.", "ko": "이 다리를 완공하면 새 건설 구역을 확보합니다.", "status": "reviewed"}
+{"key": "106000", "en": "Pause bridge construction.", "ko": "다리 건설을 일시 중지합니다.", "status": "reviewed"}
+{"key": "113967", "en": "[LOGISTIC_TRANSPORTER_TYPE] available", "ko": "[LOGISTIC_TRANSPORTER_TYPE] 사용 가능", "status": "reviewed"}
+{"key": "113968", "en": "Business Details", "ko": "운영 정보", "status": "reviewed"}
+{"key": "116910", "en": "Transporter", "ko": "수송차", "status": "reviewed"}
+{"key": "115428", "en": "Broadcasting Drones", "ko": "방송 드론", "status": "reviewed"}
+{"key": "115429", "en": "Security Patrols", "ko": "치안 순찰대", "status": "reviewed"}
+{"key": "115430", "en": "Mobility Units", "ko": "교통 유닛", "status": "reviewed"}
+{"key": "115431", "en": "Entertainment Bots", "ko": "오락 로봇", "status": "reviewed"}
+{"key": "115432", "en": "Overhaul Units", "ko": "정비 유닛", "status": "reviewed"}
+{"key": "115433", "en": "MediBots", "ko": null, "status": "keep"}
+{"key": "115434", "en": "Snow Cabs", "ko": "설상차", "status": "reviewed"}
+{"key": "115435", "en": "Surveillance Drones", "ko": "감시 드론", "status": "reviewed"}
+{"key": "116858", "en": "Heat", "ko": "열", "status": "reviewed"}
+{"key": "114928", "en": "Rewards", "ko": "보상", "status": "reviewed"}
+{"key": "116436", "en": "Shield Generator Details", "ko": "보호막 발생기 정보", "status": "reviewed"}
+{"key": "116437", "en": "Shield Generators offer protection against cosmic radiation and meteor showers, which Residences cannot provide on their own", "ko": "보호막 발생기는 주택만으로는 막을 수 없는 우주 방사선과 유성우로부터 보호해 줍니다", "status": "reviewed"}
+{"key": "116600", "en": "<font [GUI_COLOR BlueLight]>Generating [GUID_BUILDING_OUTPUT_TEXT]</font>", "ko": "<font [GUI_COLOR BlueLight]>[GUID_BUILDING_OUTPUT_TEXT] 생성 중</font>", "status": "reviewed"}
+{"key": "116601", "en": "Storage full", "ko": "저장 공간 가득 참", "status": "reviewed"}
+{"key": "120595", "en": "Gradually produces small quantities of [GUID_BUILDING_OUTPUT_TEXT].", "ko": "조금씩 생산합니다: [GUID_BUILDING_OUTPUT_TEXT].", "status": "reviewed"}
+{"key": "120622", "en": "The material is stored locally, to be picked up and transfered to your stock.", "ko": "자재는 현장에 보관되었다가 수령하면 재고로 옮겨집니다.", "status": "reviewed"}
+{"key": "120625", "en": "<font [GUI_COLOR OrangeHighlight]>Awaiting completion of the next sector project phase</font>", "ko": "<font [GUI_COLOR OrangeHighlight]>다음 섹터 프로젝트 단계 완료 대기 중</font>", "status": "reviewed"}
+{"key": "120626", "en": "Expands on the amount of transporters that can be deployed on every island at the same time", "ko": "각 섬에 동시에 배치할 수 있는 수송차 수를 늘립니다", "status": "reviewed"}
+{"key": "120627", "en": "Supplies this sector with additional energy", "ko": "이 섹터에 에너지를 추가로 공급합니다", "status": "reviewed"}
+{"key": "120628", "en": "Grants extra workforce for operating your factories", "ko": "공장 가동에 쓸 노동력을 추가로 제공합니다", "status": "reviewed"}
+{"key": "121001", "en": "Supply capacity increased", "ko": "공급 용량 증가", "status": "reviewed"}
+{"key": "121002", "en": "HQ Maintenance", "ko": "본사 유지비", "status": "reviewed"}
+{"key": "120997", "en": "Increases supply capacity", "ko": "공급 용량을 늘립니다", "status": "reviewed"}
+{"key": "120998", "en": "Base Supply", "ko": "기본 공급량", "status": "reviewed"}
+{"key": "120999", "en": "Module Supply", "ko": "모듈 공급량", "status": "reviewed"}
+{"key": "121000", "en": "Total Supply", "ko": "총공급량", "status": "reviewed"}
+{"key": "121501", "en": "Employees in the Vicinity", "ko": "주변 직원", "status": "reviewed"}
+{"key": "121502", "en": "Surrounding residences determine the effectiveness of this building.", "ko": "주변 주택에 따라 이 건물의 효율이 정해집니다.", "status": "reviewed"}
+{"key": "121503", "en": "Current Use", "ko": "현재 이용", "status": "reviewed"}
+{"key": "121512", "en": "[GUIDNAME 121510] / [GUIDNAME 121511]", "ko": null, "status": "keep"}
+{"key": "121504", "en": "Effectiveness", "ko": "효율", "status": "reviewed"}
+{"key": "121505", "en": "Increase the buildings' effectiveness by attracting more employees to its vicinity.", "ko": "주변에 직원을 더 많이 끌어들여 건물의 효율을 높이십시오.", "status": "reviewed"}
+{"key": "121506", "en": "This building grants additional promotion rights for your employees.", "ko": "이 건물은 직원에게 추가 승격 권한을 줍니다.", "status": "reviewed"}
+{"key": "121507", "en": "Current Benefits", "ko": "현재 혜택", "status": "reviewed"}
+{"key": "121508", "en": "Additional Promotions", "ko": "추가 승격", "status": "reviewed"}
+{"key": "121679", "en": "[BONUS_ASCENSION_RIGHTS_SELECTED] / [MAX_BONUS_ASCENSION_RIGHTS_SELECTED]", "ko": null, "status": "keep"}
+{"key": "103317", "en": "Basic island supply", "ko": "기본 섬 공급량", "status": "reviewed"}
+{"key": "105064", "en": "Maintenance Costs", "ko": "유지비", "status": "reviewed"}
+{"key": "113979", "en": "Available Slots", "ko": "사용 가능한 슬롯", "status": "reviewed"}
+{"key": "102852", "en": "Fires a barrage of missiles at the target area.", "ko": "목표 지역에 미사일을 일제히 발사합니다.", "status": "reviewed"}
+{"key": "108302", "en": "Fires a devastating missile at the target area.", "ko": "목표 지역에 파괴적인 미사일을 발사합니다.", "status": "reviewed"}
+{"key": "102853", "en": "<font [GUI_COLOR GreyLight1]>Click to set target area</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 목표 지역 지정</font>", "status": "reviewed"}
+{"key": "102854", "en": "Repairs damaged ships in the target area.", "ko": "목표 지역에서 손상된 함선을 수리합니다.", "status": "reviewed"}
+{"key": "108303", "en": "Orders a buoy to repair damaged ships in the target area.", "ko": "부표를 보내 목표 지역에서 손상된 함선을 수리합니다.", "status": "reviewed"}
+{"key": "102855", "en": "<font [GUI_COLOR GreyLight1]>Click to set target area</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 목표 지역 지정</font>", "status": "reviewed"}
+{"key": "102856", "en": "Calls an allied submarine fleet to the target area.", "ko": "목표 지역에 아군 잠수함 함대를 부릅니다.", "status": "reviewed"}
+{"key": "108304", "en": "Calls an allied submarine to the target area.", "ko": "목표 지역에 아군 잠수함을 부릅니다.", "status": "reviewed"}
+{"key": "102857", "en": "<font [GUI_COLOR GreyLight1]>Click to set target area</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 목표 지역 지정</font>", "status": "reviewed"}
+{"key": "102859", "en": "Activates protective shields and boosters of all ships in the target area.", "ko": "목표 지역에 있는 모든 함선의 보호막과 부스터를 활성화합니다.", "status": "reviewed"}
+{"key": "108305", "en": "Activates protective shields and cannon boosters for all ships in the target area.", "ko": "목표 지역에 있는 모든 함선의 보호막과 포 부스터를 활성화합니다.", "status": "reviewed"}
+{"key": "102858", "en": "<font [GUI_COLOR GreyLight1]>Click to set target area</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 목표 지역 지정</font>", "status": "reviewed"}
+{"key": "105772", "en": "Prevents movement and slowly damages all ships in the target area.", "ko": "목표 지역에 있는 모든 함선을 움직이지 못하게 하고 서서히 피해를 줍니다.", "status": "reviewed"}
+{"key": "108306", "en": "Prevents movement and continuously damages all ships in the target area.", "ko": "목표 지역에 있는 모든 함선을 움직이지 못하게 하고 계속 피해를 줍니다.", "status": "reviewed"}
+{"key": "105773", "en": "<font [GUI_COLOR GreyLight1]>Click to set target area</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 목표 지역 지정</font>", "status": "reviewed"}
+{"key": "105774", "en": "Damages ships and pushes them away from the target area.", "ko": "함선에 피해를 주고 목표 지역 밖으로 밀어냅니다.", "status": "reviewed"}
+{"key": "108307", "en": "Damages ships and pulls them towards the target area.", "ko": "함선에 피해를 주고 목표 지역 쪽으로 끌어당깁니다.", "status": "reviewed"}
+{"key": "105775", "en": "<font [GUI_COLOR GreyLight1]>Click to set target area</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 목표 지역 지정</font>", "status": "reviewed"}
+{"key": "102834", "en": "[SPECIAL_ACTION_NAME]", "ko": null, "status": "keep"}
+{"key": "102835", "en": "([SPECIAL_ACTION_SHORTCUT])", "ko": null, "status": "keep"}
+{"key": "102838", "en": "[SPECIAL_ACTION_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "102839", "en": "[SPECIAL_ACTION_RESOURCE_COST_TEXT] [SPECIAL_ACTION_RESOURCE_COST]", "ko": null, "status": "keep"}
+{"key": "102958", "en": "[INLINE_ICON 1001567] [GUIDNAME 1001544] Cost:", "ko": "[INLINE_ICON 1001567] [GUIDNAME 1001544] 비용:", "status": "reviewed"}
+{"key": "102957", "en": "Remaining uses:", "ko": "남은 사용 횟수:", "status": "reviewed"}
+{"key": "102840", "en": "[SPECIAL_ACTION_USAGE]", "ko": null, "status": "keep"}
+{"key": "102841", "en": "[EVENT_VEHICLE_NAME]", "ko": null, "status": "keep"}
+{"key": "102843", "en": "[EVENT_VEHICLE_CLASS]", "ko": null, "status": "keep"}
+{"key": "102844", "en": "([EVENT_VEHICLE_SHORTCUT])", "ko": null, "status": "keep"}
+{"key": "102845", "en": "Hitpoints: [EVENT_VEHICLE_HITPOINTS]", "ko": "내구도: [EVENT_VEHICLE_HITPOINTS]", "status": "reviewed"}
+{"key": "102846", "en": "<font [GUI_COLOR GreyLight1]>Click to select</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 선택</font>", "status": "reviewed"}
+{"key": "102847", "en": "NO LOCA InfoTip EventVehicle Usage Text 2", "ko": "NO LOCA InfoTip EventVehicle Usage Text 2", "status": "reviewed"}
+{"key": "102934", "en": "[EVENT_OBJECT_DESCRIPTION1]", "ko": null, "status": "keep"}
+{"key": "102935", "en": "[EVENT_OBJECT_DESCRIPTION2]", "ko": null, "status": "keep"}
+{"key": "102936", "en": "[EVENT_OBJECT_DESCRIPTION3]", "ko": null, "status": "keep"}
+{"key": "102952", "en": "[INLINE_ICON 1001567] Fuel", "ko": "[INLINE_ICON 1001567] 연료", "status": "reviewed"}
+{"key": "102953", "en": "[MANA_RESOURCE_CURRENT]/[MANA_RESOURCE_MAX]", "ko": null, "status": "keep"}
+{"key": "102955", "en": "Select Vehicles", "ko": "유닛 선택", "status": "reviewed"}
+{"key": "102956", "en": "([KEYBINDING session.selectNextObject(False)])", "ko": null, "status": "keep"}
+{"key": "105967", "en": "End this mission at the current state. Already earned rewards remain in your possession.", "ko": "이 임무를 현재 상태로 끝냅니다. 이미 얻은 보상은 그대로 유지됩니다.", "status": "reviewed"}
+{"key": "108608", "en": "End Mission", "ko": "임무 종료", "status": "reviewed"}
+{"key": "121187", "en": "This ship was destroyed. You received a rankless replacement.", "ko": "이 함선은 파괴되었습니다. 등급 없는 대체 함선을 받았습니다.", "status": "reviewed"}
+{"key": "103435", "en": "Provides organic food needed by your employees.", "ko": "직원들에게 필요한 유기농 식품을 생산합니다.", "status": "reviewed"}
+{"key": "103438", "en": "Provides flax fibers for further processing.", "ko": "가공에 쓸 아마 섬유를 생산합니다.", "status": "reviewed"}
+{"key": "103439", "en": "Provides bioresin for further processing.", "ko": "가공에 쓸 바이오 수지를 생산합니다.", "status": "reviewed"}
+{"key": "103440", "en": "Provides fruit for further processing.", "ko": "가공에 쓸 과일을 생산합니다.", "status": "reviewed"}
+{"key": "103441", "en": "Provides algae for further processing.", "ko": "가공에 쓸 조류를 생산합니다.", "status": "reviewed"}
+{"key": "103442", "en": "Provides wine for further processing.", "ko": "가공에 쓸 와인을 생산합니다.", "status": "reviewed"}
+{"key": "103443", "en": "Uses soy beans to produce beef for further processing.", "ko": "대두로 가공에 쓸 소고기를 생산합니다.", "status": "reviewed"}
+{"key": "103444", "en": "Provides soy beans for further processing.", "ko": "가공에 쓸 대두를 생산합니다.", "status": "reviewed"}
+{"key": "103445", "en": "Uses algae to produce synthcells for further processing.", "ko": "조류로 가공에 쓸 합성 세포를 생산합니다.", "status": "reviewed"}
+{"key": "103446", "en": "Uses synthcells to produce rejuvenators demanded by your employees.", "ko": "합성 세포로 직원들이 원하는 회춘제를 생산합니다.", "status": "reviewed"}
+{"key": "103447", "en": "Uses bioresin and silicon to produce synaptic circuits for further processing.", "ko": "바이오 수지와 실리콘으로 가공에 쓸 시냅스 회로를 생산합니다.", "status": "reviewed"}
+{"key": "103448", "en": "Provides water needed by your employees.", "ko": "직원들에게 필요한 물을 생산합니다.", "status": "reviewed"}
+{"key": "103449", "en": "Uses silicon to produce microchips for further processing.", "ko": "실리콘으로 가공에 쓸 마이크로칩을 생산합니다.", "status": "reviewed"}
+{"key": "103450", "en": "Uses microchips and flax fibers to produce IntelliWear demanded by your employees.", "ko": "마이크로칩과 아마 섬유로 직원들이 원하는 인텔리웨어를 생산합니다.", "status": "reviewed"}
+{"key": "103451", "en": "Uses microchips and multispec prisms to produce replicators demanded by your employees.", "ko": "마이크로칩과 다중 분광 프리즘으로 직원들이 원하는 복제기를 생산합니다.", "status": "reviewed"}
+{"key": "103452", "en": "Uses synthcells and synaptic circuits to produce androids demanded by your employees.", "ko": "합성 세포와 시냅스 회로로 직원들이 원하는 안드로이드를 생산합니다.", "status": "reviewed"}
+{"key": "103453", "en": "Uses rice to produce organic food demanded by your employees.", "ko": "쌀로 직원들이 원하는 유기농 식품을 생산합니다.", "status": "reviewed"}
+{"key": "103454", "en": "Uses fruit to produce vitamin drinks demanded by your employees.", "ko": "과일로 직원들이 원하는 비타민 음료를 생산합니다.", "status": "reviewed"}
+{"key": "103455", "en": "Uses rice and fish to produce fine food demanded by your employees.", "ko": "쌀과 생선으로 직원들이 원하는 고급 식품을 생산합니다.", "status": "reviewed"}
+{"key": "103456", "en": "Uses beef and wine to produce luxury food demanded by your employees.", "ko": "소고기와 와인으로 직원들이 원하는 사치 식품을 생산합니다.", "status": "reviewed"}
+{"key": "105852", "en": "TO BE DELETED", "ko": "TO BE DELETED", "status": "reviewed"}
+{"key": "103457", "en": "Uses bioresin to produce biopolymers used for construction.", "ko": "바이오 수지로 건설에 쓰는 바이오폴리머를 생산합니다.", "status": "reviewed"}
+{"key": "103458", "en": "Uses molybdenum and aluminum to produce superalloys used for construction.", "ko": "몰리브덴과 알루미늄으로 건설에 쓰는 초합금을 생산합니다.", "status": "reviewed"}
+{"key": "103459", "en": "Uses diamonds to produce multispec prisms for further processing.", "ko": "다이아몬드로 가공에 쓸 다중 분광 프리즘을 생산합니다.", "status": "reviewed"}
+{"key": "103460", "en": "Provides nano ceramics for further processing.", "ko": "가공에 쓸 나노 세라믹을 생산합니다.", "status": "reviewed"}
+{"key": "103461", "en": "Provides diamonds for further processing.", "ko": "가공에 쓸 다이아몬드를 생산합니다.", "status": "reviewed"}
+{"key": "103462", "en": "Provides silicon for further processing.", "ko": "가공에 쓸 실리콘을 생산합니다.", "status": "reviewed"}
+{"key": "103463", "en": "Provides cobalt for further processing.", "ko": "가공에 쓸 코발트를 생산합니다.", "status": "reviewed"}
+{"key": "103464", "en": "Provides deuterium for further processing.", "ko": "가공에 쓸 중수소를 생산합니다.", "status": "reviewed"}
+{"key": "103465", "en": "Uses molybdenum to produce qubit processors for further processing.", "ko": "몰리브덴으로 가공에 쓸 큐비트 프로세서를 생산합니다.", "status": "reviewed"}
+{"key": "103466", "en": "Uses molybdenum to produce Neuro Implants needed by your employees.", "ko": "몰리브덴으로 직원들에게 필요한 신경 임플란트를 생산합니다.", "status": "reviewed"}
+{"key": "103467", "en": "Uses qubit processors and super coolants to produce quantum computers needed by your employees.", "ko": "큐비트 프로세서와 초냉각제로 직원들에게 필요한 양자 컴퓨터를 생산합니다.", "status": "reviewed"}
+{"key": "103468", "en": "Provides fish for further processing.", "ko": "가공에 쓸 생선을 생산합니다.", "status": "reviewed"}
+{"key": "103469", "en": "Provides deep-water corals for further processing.", "ko": "가공에 쓸 심해 산호를 생산합니다.", "status": "reviewed"}
+{"key": "103470", "en": "Uses deep-water corals to produce stimulants needed by your employees.", "ko": "심해 산호로 직원들에게 필요한 각성제를 생산합니다.", "status": "reviewed"}
+{"key": "103471", "en": "Uses fish to produce canned food needed by your employees.", "ko": "생선으로 직원들에게 필요한 통조림 식품을 생산합니다.", "status": "reviewed"}
+{"key": "103472", "en": "Uses aluminum to produce metal foam used for construction.", "ko": "알루미늄으로 건설에 쓰는 금속 폼을 생산합니다.", "status": "reviewed"}
+{"key": "103473", "en": "Uses methane ice and deuterium to produce super coolants for further processing.", "ko": "메탄 얼음과 중수소로 가공에 쓸 초냉각제를 생산합니다.", "status": "reviewed"}
+{"key": "103474", "en": "Uses flax fibers and fusion power cells to produce thermal shells needed by your employees.", "ko": "아마 섬유와 핵융합 동력 전지로 직원들에게 필요한 단열 외피를 생산합니다.", "status": "reviewed"}
+{"key": "103475", "en": "Provides methane ice for further processing.", "ko": "가공에 쓸 메탄 얼음을 생산합니다.", "status": "reviewed"}
+{"key": "103476", "en": "Provides molybdenum for further processing.", "ko": "가공에 쓸 몰리브덴을 생산합니다.", "status": "reviewed"}
+{"key": "103477", "en": "Provides aluminum for further processing.", "ko": "가공에 쓸 알루미늄을 생산합니다.", "status": "reviewed"}
+{"key": "103478", "en": "Uses rare earth elements to produce bioenhancers needed by your employees.", "ko": "희토류로 직원들에게 필요한 바이오 강화제를 생산합니다.", "status": "reviewed"}
+{"key": "103479", "en": "Uses moon ice to produce oxygen needed by your employees.", "ko": "달 얼음으로 직원들에게 필요한 산소를 생산합니다.", "status": "reviewed"}
+{"key": "103480", "en": "Uses helium-3 and deuterium to produce fusion power cells for further processing.", "ko": "헬륨-3과 중수소로 가공에 쓸 핵융합 동력 전지를 생산합니다.", "status": "reviewed"}
+{"key": "103481", "en": "Uses moon ice to produce moon crops for further processing.", "ko": "달 얼음으로 가공에 쓸 달 작물을 생산합니다.", "status": "reviewed"}
+{"key": "103482", "en": "Uses rice and moon ice to produce sustenance packs demanded by your employees.", "ko": "쌀과 달 얼음으로 직원들이 원하는 생존 식량 팩을 생산합니다.", "status": "reviewed"}
+{"key": "103483", "en": "Uses moon crops to produce lunar lunch needed by your employees.", "ko": "달 작물로 직원들에게 필요한 달 도시락을 생산합니다.", "status": "reviewed"}
+{"key": "103484", "en": "Uses titanium to produce titanium plating used for construction.", "ko": "티타늄으로 건설에 쓰는 티타늄 도금판을 생산합니다.", "status": "reviewed"}
+{"key": "103485", "en": "Uses fusion power cells and rare earth elements to produce anti-g compensators needed by your employees.", "ko": "핵융합 동력 전지와 희토류로 직원들에게 필요한 반중력 보정기를 생산합니다.", "status": "reviewed"}
+{"key": "103486", "en": "Uses Nano Ceramics and Cobalt to produce Construct-o-bots used for construction.", "ko": "나노 세라믹과 코발트로 건설에 쓰는 건설 로봇을 생산합니다.", "status": "reviewed"}
+{"key": "103487", "en": "Provides helium-3 for further processing.", "ko": "가공에 쓸 헬륨-3을 생산합니다.", "status": "reviewed"}
+{"key": "103488", "en": "Provides moon ice for further processing.", "ko": "가공에 쓸 달 얼음을 생산합니다.", "status": "reviewed"}
+{"key": "103489", "en": "Provides rare earth elements for further processing.", "ko": "가공에 쓸 희토류를 생산합니다.", "status": "reviewed"}
+{"key": "103490", "en": "Provides titanium for further processing.", "ko": "가공에 쓸 티타늄을 생산합니다.", "status": "reviewed"}
+{"key": "102766", "en": "Provides energy to power factories. </br>Productivity drops when the effective zones of several windparks overlap.", "ko": "공장을 가동할 에너지를 공급합니다. </br>풍력 단지 여러 곳의 유효 범위가 겹치면 생산성이 떨어집니다.", "status": "reviewed"}
+{"key": "105814", "en": "\"Energy concerns, gone with the wind.\"", "ko": "\"에너지 걱정, 바람과 함께 사라지다.\"", "status": "reviewed"}
+{"key": "102808", "en": "Provides energy to power factories.", "ko": "공장을 가동할 에너지를 공급합니다.", "status": "reviewed"}
+{"key": "102810", "en": "Provides energy to power factories.", "ko": "공장을 가동할 에너지를 공급합니다.", "status": "reviewed"}
+{"key": "102809", "en": "Provides energy to power factories.", "ko": "공장을 가동할 에너지를 공급합니다.", "status": "reviewed"}
+{"key": "102811", "en": "Provides energy to power factories by consuming methane ice.", "ko": "메탄 얼음을 소비해 공장을 가동할 에너지를 공급합니다.", "status": "reviewed"}
+{"key": "102812", "en": "Provides energy to power factories by consuming fusion power cells.", "ko": "핵융합 동력 전지를 소비해 공장을 가동할 에너지를 공급합니다.", "status": "reviewed"}
+{"key": "102739", "en": "Employees provide you with credits and workforce in exchange for basic consumer goods.", "ko": "직원은 기본 소비 물품을 받는 대가로 크레딧과 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "102740", "en": "[GUIDNAME 102739] ", "ko": null, "status": "keep"}
+{"key": "102741", "en": "Operators provide you with credits and workforce in exchange for advanced consumer goods.", "ko": "운영자는 고급 소비 물품을 받는 대가로 크레딧과 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "102744", "en": "[GUIDNAME 102741] ", "ko": null, "status": "keep"}
+{"key": "102745", "en": "Executives provide you with credits and workforce in exchange for upscale consumer goods.", "ko": "임원은 상급 소비 물품을 받는 대가로 크레딧과 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "102746", "en": "[GUIDNAME 102745] ", "ko": null, "status": "keep"}
+{"key": "102748", "en": "Investors provide you with credits and workforce in exchange for luxurious consumer goods.", "ko": "투자자는 사치 소비 물품을 받는 대가로 크레딧과 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "102749", "en": "[GUIDNAME 102748]", "ko": null, "status": "keep"}
+{"key": "102750", "en": "Employees provide you with credits and workforce in exchange for basic consumer goods.", "ko": "직원들은 기본 소비 물품을 받는 대가로 크레딧과 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "102751", "en": "Scientists provide you with credits and workforce in exchange for refined consumer goods.", "ko": "과학자는 고급 소비 물품을 받는 대가로 크레딧과 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "102752", "en": "Employees provide you with credits and workforce in exchange for basic consumer goods.", "ko": "직원들은 기본 소비 물품을 받는 대가로 크레딧과 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "102753", "en": "Officers provide you with credits and workforce in exchange for refined consumer goods.", "ko": "장교는 고급 소비 물품을 받는 대가로 크레딧과 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "105095", "en": "Fully satisfied [POPULATION_LEVEL] can be promoted.", "ko": "완전히 만족한 [POPULATION_LEVEL] 주민은 승격할 수 있습니다.", "status": "reviewed"}
+{"key": "105496", "en": "Employees above 80% satisfaction are euphoric. Euphoric employees can be promoted to the next employee level.", "ko": "만족도가 80%를 넘는 직원은 열광합니다. 열광한 직원은 다음 직원 계층으로 승격할 수 있습니다.", "status": "reviewed"}
+{"key": "105497", "en": "Employees below 40% satisfaction become angry. Angry employees move out.", "ko": "만족도가 40% 아래인 직원은 분노합니다. 분노한 직원은 이사를 나갑니다.", "status": "reviewed"}
+{"key": "102707", "en": "Provides your factories logistic services to keep productivity high.", "ko": "공장에 물류 서비스를 제공해 생산성을 높게 유지합니다.", "status": "reviewed"}
+{"key": "102787", "en": "Provides a basic amount of workforce and energy to supply a new settlement. All buildings on an island must have a traffic connection to its warehouse.", "ko": "새 정착지를 지원할 기본 노동력과 에너지를 제공합니다. 섬의 모든 건물은 창고와 교통로로 연결되어야 합니다.", "status": "reviewed"}
+{"key": "102813", "en": "Provides a basic amount of workforce and energy to supply a new colony. All buildings in a crater must have a traffic connection to its warehouse.", "ko": "새 식민지를 지원할 기본 노동력과 에너지를 제공합니다. 크레이터의 모든 건물은 창고와 교통로로 연결되어야 합니다.", "status": "reviewed"}
+{"key": "108546", "en": "Increases the buildable area in a crater.", "ko": "크레이터의 건설 가능 지역을 넓힙니다.", "status": "reviewed"}
+{"key": "117226", "en": "Satisifies all your citizens' public needs. Ideal as a City Centre.", "ko": "모든 시민의 공공 욕구를 충족합니다. 도시 중심지로 제격입니다.", "status": "reviewed"}
+{"key": "102779", "en": "Fulfills the need for information. Place it close to residences to supply them.", "ko": "정보 욕구를 충족합니다. 주택 가까이에 지어야 공급됩니다.", "status": "reviewed"}
+{"key": "102780", "en": "Fulfills the need for security. Place it close to residences to supply them.", "ko": "치안 욕구를 충족합니다. 주택 가까이에 지어야 공급됩니다.", "status": "reviewed"}
+{"key": "102781", "en": "Fulfills the need for mobility. Place it close to residences to supply them.", "ko": "교통 욕구를 충족합니다. 주택 가까이에 지어야 공급됩니다.", "status": "reviewed"}
+{"key": "102782", "en": "Fulfills the need for entertainment. Place it close to residences to supply them.", "ko": "오락 욕구를 충족합니다. 주택 가까이에 지어야 공급됩니다.", "status": "reviewed"}
+{"key": "102783", "en": "Fulfills the need for provision. Place it close to residences to supply them.", "ko": "보급 욕구를 충족합니다. 주택 가까이에 지어야 공급됩니다.", "status": "reviewed"}
+{"key": "102784", "en": "Fulfills the need for secrecy. Place it close to residences to supply them.", "ko": "기밀 유지 욕구를 충족합니다. 주택 가까이에 지어야 공급됩니다.", "status": "reviewed"}
+{"key": "102785", "en": "Fulfills the need for repairs. Place it close to residences to supply them.", "ko": "수리 욕구를 충족합니다. 주택 가까이에 지어야 공급됩니다.", "status": "reviewed"}
+{"key": "102786", "en": "Fulfills the need for health care. Place it close to residences to supply them.", "ko": "의료 욕구를 충족합니다. 주택 가까이에 지어야 공급됩니다.", "status": "reviewed"}
+{"key": "105767", "en": "Connects remote construction areas to your traffic network, allowing you to settle them.", "ko": "멀리 떨어진 건설 지역을 교통망에 연결해 정착할 수 있게 합니다.", "status": "reviewed"}
+{"key": "102794", "en": "Reduces the amount of transporters required by this factory.", "ko": "이 공장에 필요한 수송차 수를 줄입니다.", "status": "reviewed"}
+{"key": "102795", "en": "Reduces the amount of workforce required by this factory.", "ko": "이 공장에 필요한 노동력을 줄입니다.", "status": "reviewed"}
+{"key": "102796", "en": "Reduces the amount of energy required by this factory.", "ko": "이 공장에 필요한 에너지를 줄입니다.", "status": "reviewed"}
+{"key": "102797", "en": "Increases the overall performance of the Facility.", "ko": "시설의 전체 성능을 높입니다.", "status": "reviewed"}
+{"key": "102798", "en": "Reduces the credit costs incurred to maintain this factory.", "ko": "이 공장 유지에 드는 크레딧 비용을 줄입니다.", "status": "reviewed"}
+{"key": "105380", "en": "Module maximum for this type reached.", "ko": "이 종류의 모듈 최대 개수에 도달했습니다.", "status": "reviewed"}
+{"key": "109089", "en": "[MODULE_SLOT_NAME] increases Facility Productivity by", "ko": "[MODULE_SLOT_NAME]의 시설 생산성 증가량:", "status": "reviewed"}
+{"key": "109091", "en": "[MODULE_SLOT_NAME] decreases Credit Cost by", "ko": "[MODULE_SLOT_NAME]의 크레딧 비용 감소량:", "status": "reviewed"}
+{"key": "109092", "en": "[MODULE_SLOT_NAME] decreases Energy Consumption by", "ko": "[MODULE_SLOT_NAME]의 에너지 소비 감소량:", "status": "reviewed"}
+{"key": "109093", "en": "[MODULE_SLOT_NAME] decreases logistic required by", "ko": "[MODULE_SLOT_NAME]의 필요 물류 감소량:", "status": "reviewed"}
+{"key": "109094", "en": "[MODULE_SLOT_NAME] decreases Workforce requirements by", "ko": "[MODULE_SLOT_NAME]의 필요 노동력 감소량:", "status": "reviewed"}
+{"key": "115377", "en": "[MODULE_SLOT_NAME] active", "ko": "[MODULE_SLOT_NAME] 활성", "status": "reviewed"}
+{"key": "116465", "en": "Beautifies your settlement.", "ko": "정착지를 아름답게 꾸밉니다.", "status": "reviewed"}
+{"key": "120871", "en": "Beautifies your settlement. <br/>A symbol for the winter holidays bringing your employees together.", "ko": "정착지를 아름답게 꾸밉니다. <br/>직원들을 한데 모으는 겨울 연휴의 상징입니다.", "status": "reviewed"}
+{"key": "121433", "en": "Grants additional additional promotion rights depending on the number of residences in its surroundings.", "ko": "주변 주택 수에 따라 추가 승격 권한을 줍니다.", "status": "reviewed"}
+{"key": "102735", "en": "Residential buildings accommodate <font [GUI_COLOR OrangeHighlight]>employees</font> and provide<font [GUI_COLOR OrangeHighlight]>credits</font> and <font [GUI_COLOR OrangeHighlight]>workforce</font>.", "ko": "주거 건물은 <font [GUI_COLOR OrangeHighlight]>직원</font>을 수용하고 <font [GUI_COLOR OrangeHighlight]>크레딧</font>과 <font [GUI_COLOR OrangeHighlight]>노동력</font>을 제공합니다.", "status": "reviewed"}
+{"key": "102767", "en": "Connects buildings and transports goods. All buildings must have a connection to a warehouse.", "ko": "건물을 연결하고 물품을 운반합니다. 모든 건물은 창고와 연결되어야 합니다.", "status": "reviewed"}
+{"key": "102768", "en": "NO LOCA [DUMMYTAG] extract [DUMMYTAG 2]. They can only be build on a <font [GUI_COLOR OrangeHighlight]>mountain building site</font> in sessions with <font [GUI_COLOR OrangeHighlight]>[DUMMYTAG 3]</font> deposits. ", "ko": null, "status": "keep"}
+{"key": "102772", "en": "[NO LOCA DUMMYTAG] cultivate [DUMMYTAG 2]. They can only be build in sessions with a <font [GUI_COLOR OrangeHighlight]>[DUMMYTAG 3]</font> fertility. ", "ko": "[NO LOCA DUMMYTAG] 시설에서 [DUMMYTAG 2] 작물을 재배합니다. <font [GUI_COLOR OrangeHighlight]>[DUMMYTAG 3]</font> 비옥도가 있는 섹터에만 지을 수 있습니다.", "status": "reviewed"}
+{"key": "102777", "en": "InfoTip Building Menu Descr. Construction Material Production", "ko": "InfoTip Building Menu Descr. Construction Material Production", "status": "reviewed"}
+{"key": "102773", "en": "NO LOCA [DUMMYTAG] harvest [DUMMYTAG 2]. They can only be build on a <font [GUI_COLOR OrangeHighlight]>coastal building site</font> in sessions with a <font [GUI_COLOR OrangeHighlight]>[DUMMYTAG 3]</font> fertility. ", "ko": null, "status": "keep"}
+{"key": "102774", "en": "NO LOCA [DUMMYTAG] gather [DUMMYTAG 2]. They can only be build on a <font [GUI_COLOR OrangeHighlight]>coastal building site</font> in sessions with a <font [GUI_COLOR OrangeHighlight]>[DUMMYTAG 3]</font> deposit. ", "ko": null, "status": "keep"}
+{"key": "102776", "en": "Tidal Power Stations supply the <font [GUI_COLOR OrangeHighlight]>energy</font> needed by factories and public buildings. They can only be build on a <font [GUI_COLOR OrangeHighlight]>coastal building site</font>.", "ko": "조력 발전소는 공장과 공공 건물에 필요한 <font [GUI_COLOR OrangeHighlight]>에너지</font>를 공급합니다. <font [GUI_COLOR OrangeHighlight]>해안 건설 부지</font>에만 지을 수 있습니다.", "status": "reviewed"}
+{"key": "102754", "en": "This residential building can house more <font [GUI_COLOR OrangeHighlight]>employees</font> than its smaller counterpart. It provides <font [GUI_COLOR OrangeHighlight]>credits</font> and <font [GUI_COLOR OrangeHighlight]>workforce</font>.", "ko": "이 주거 건물은 작은 건물보다 <font [GUI_COLOR OrangeHighlight]>직원</font>을 더 많이 수용합니다. <font [GUI_COLOR OrangeHighlight]>크레딧</font>과 <font [GUI_COLOR OrangeHighlight]>노동력</font>을 제공합니다.", "status": "reviewed"}
+{"key": "109002", "en": "Your Building is missing a Connection to the Island's Logistics Network", "ko": "건물이 섬의 물류망에 연결되어 있지 않습니다", "status": "reviewed"}
+{"key": "105831", "en": "\"Basic and biotic.\"", "ko": "\"기본에 충실한 유기농.\"", "status": "reviewed"}
+{"key": "105832", "en": "\"The fabric of the past, reimagined.\"", "ko": "\"과거의 섬유, 새롭게 태어나다.\"", "status": "reviewed"}
+{"key": "105833", "en": "\"It's highly adhesive.\"", "ko": "\"접착력이 아주 뛰어납니다.\"", "status": "reviewed"}
+{"key": "105834", "en": "\"The taste of sunshine.\"", "ko": "\"햇살의 맛.\"", "status": "reviewed"}
+{"key": "105835", "en": "\"The wonder plant from the deeps.\"", "ko": "\"심해에서 온 기적의 식물.\"", "status": "reviewed"}
+{"key": "105836", "en": "\"This libation shows your station.\"", "ko": "\"한 잔이 품격을 말해 줍니다.\"", "status": "reviewed"}
+{"key": "105837", "en": "\"Ripe meat off authentic bones.\"", "ko": "\"진짜 뼈에서 발라낸 잘 숙성된 고기.\"", "status": "reviewed"}
+{"key": "105838", "en": "\"Highly nutritious beans.\"", "ko": "\"영양 만점 콩.\"", "status": "reviewed"}
+{"key": "105839", "en": "\"The multi-purpose tissue substitude.\"", "ko": "\"다용도 조직 대체물.\"", "status": "reviewed"}
+{"key": "105840", "en": "\"And by tomorrow you'll look like yesterday.\"", "ko": "\"내일이면 어제의 얼굴로.\"", "status": "reviewed"}
+{"key": "105841", "en": "\"The racing minds of biocomputing.\"", "ko": "\"바이오컴퓨팅의 질주하는 두뇌.\"", "status": "reviewed"}
+{"key": "105842", "en": "\"Fresh from Earth's largest well.\"", "ko": "\"지구에서 가장 큰 우물에서 갓 길어 올린 물.\"", "status": "reviewed"}
+{"key": "105843", "en": "\"Great innovations come in small shapes.\"", "ko": "\"위대한 혁신은 작은 모습으로 찾아온다.\"", "status": "reviewed"}
+{"key": "105844", "en": "\"Trust your style, it knows better.\"", "ko": "\"스타일을 믿으십시오. 스타일이 더 잘 압니다.\"", "status": "reviewed"}
+{"key": "105848", "en": "\"The small-scale materia printer.\"", "ko": "\"소형 물질 프린터.\"", "status": "reviewed"}
+{"key": "105849", "en": "\"The hardworking disproof of mankind's singularity.\"", "ko": "\"인류가 유일무이하지 않다는 부지런한 반증.\"", "status": "reviewed"}
+{"key": "105850", "en": "\"Basic and biotic.\"", "ko": "\"기본에 충실한 유기농.\"", "status": "reviewed"}
+{"key": "105851", "en": "\"Bagged wellness.\"", "ko": "\"봉지에 담은 건강.\"", "status": "reviewed"}
+{"key": "105853", "en": "\"The flavor that came in from the cold.\"", "ko": "\"추위 속에서 찾아온 맛.\"", "status": "reviewed"}
+{"key": "105854", "en": "\"Have a taste of nostalgia.\"", "ko": "\"향수를 맛보십시오.\"", "status": "reviewed"}
+{"key": "105856", "en": "\"Cause plastics are so 2070's.\"", "ko": "\"플라스틱은 2070년대에나 쓰던 거니까.\"", "status": "reviewed"}
+{"key": "105857", "en": "\"Superb, superior, superalloys!\"", "ko": "\"최고, 최상, 초합금!\"", "status": "reviewed"}
+{"key": "105858", "en": "\"Shine on, you high-tech diamond.\"", "ko": "\"빛나라, 첨단의 다이아몬드여.\"", "status": "reviewed"}
+{"key": "105859", "en": "\"For high precision machinery.\"", "ko": "\"고정밀 기계를 위하여.\"", "status": "reviewed"}
+{"key": "105860", "en": "\"The investor's best friends.\"", "ko": "\"투자자의 가장 좋은 친구.\"", "status": "reviewed"}
+{"key": "105861", "en": "\"Don't be silly, use silicon!\"", "ko": "\"실없는 소리 말고 실리콘을 쓰십시오!\"", "status": "reviewed"}
+{"key": "105862", "en": "\"A unique kind of blue.\"", "ko": "\"특별한 파란색.\"", "status": "reviewed"}
+{"key": "105863", "en": "\"When regular water is not enough.\"", "ko": "\"보통 물로는 부족할 때.\"", "status": "reviewed"}
+{"key": "105864", "en": "\"Quantum power, toenail-sized.\"", "ko": "\"발톱만 한 크기의 양자 파워.\"", "status": "reviewed"}
+{"key": "105865", "en": "\"A different pair of eyes.\"", "ko": "\"또 하나의 눈.\"", "status": "reviewed"}
+{"key": "105866", "en": "\"The breakthrough to a new era of computing.\"", "ko": "\"컴퓨팅의 새 시대를 여는 돌파구.\"", "status": "reviewed"}
+{"key": "105867", "en": "\"Half extinct, fully delicious.\"", "ko": "\"반은 멸종, 맛은 완전.\"", "status": "reviewed"}
+{"key": "105868", "en": "\"Medicine from the icy rifts.\"", "ko": "\"얼음 틈새에서 온 약.\"", "status": "reviewed"}
+{"key": "105869", "en": "\"Three a day keep the doctor away.\"", "ko": "\"하루 세 알이면 의사가 필요 없다.\"", "status": "reviewed"}
+{"key": "105870", "en": "\"Tidbits from the tin.\"", "ko": "\"깡통에서 꺼낸 별미.\"", "status": "reviewed"}
+{"key": "105871", "en": "\"The foam that builds your home.\"", "ko": "\"집을 짓는 거품.\"", "status": "reviewed"}
+{"key": "105872", "en": "\"Arctic cold, destilled for home use.\"", "ko": "\"가정용으로 증류한 북극의 냉기.\"", "status": "reviewed"}
+{"key": "105873", "en": "\"This winter's hottest fashion statement.\"", "ko": "\"이번 겨울 가장 뜨거운 패션.\"", "status": "reviewed"}
+{"key": "105874", "en": "\"Burning ice, what else is there to say?\"", "ko": "\"불타는 얼음. 더 무슨 말이 필요할까?\"", "status": "reviewed"}
+{"key": "105875", "en": "\"Unutterably useful.\"", "ko": "\"말로 다 못 할 만큼 쓸모 있음.\"", "status": "reviewed"}
+{"key": "105876", "en": "\"Your metallic allrounder.\"", "ko": "\"금속계의 만능선수.\"", "status": "reviewed"}
+{"key": "105877", "en": "\"Evolution through superior technology.\"", "ko": "\"뛰어난 기술로 이룬 진화.\"", "status": "reviewed"}
+{"key": "105878", "en": "\"Quality you can breathe.\"", "ko": "\"숨 쉴 수 있는 품질.\"", "status": "reviewed"}
+{"key": "105879", "en": "\"Unlimited energy in hand-held form.\"", "ko": "\"손에 쥘 수 있는 무한한 에너지.\"", "status": "reviewed"}
+{"key": "105880", "en": "\"Food from the lunar garden.\"", "ko": "\"달의 정원에서 온 음식.\"", "status": "reviewed"}
+{"key": "105881", "en": "\"Food reduced to its basics.\"", "ko": "\"기본만 남긴 음식.\"", "status": "reviewed"}
+{"key": "105882", "en": "\"Real meals for real pioneers.\"", "ko": "\"진정한 개척자를 위한 진짜 식사.\"", "status": "reviewed"}
+{"key": "105883", "en": "\"Guaranteed comet-proof.\"", "ko": "\"혜성에도 끄떡없음 보장.\"", "status": "reviewed"}
+{"key": "105884", "en": "\"Oh gravity, thou art a portable device.\"", "ko": "\"오, 중력이여, 그대는 휴대용 장치로다.\"", "status": "reviewed"}
+{"key": "105885", "en": "\"Builder's trusted tools.\"", "ko": "\"건설 노동자들이 믿고 쓰는 도구.\"", "status": "reviewed"}
+{"key": "105886", "en": "\"The fuel of the future.\"", "ko": "\"미래의 연료.\"", "status": "reviewed"}
+{"key": "105887", "en": "\"Frozen life.\"", "ko": "\"얼어붙은 생명.\"", "status": "reviewed"}
+{"key": "105888", "en": "\"So rare that we have to search the stars.\"", "ko": "\"너무 귀해서 별까지 뒤져야 할 정도.\"", "status": "reviewed"}
+{"key": "105889", "en": "\"Withstands any environment.\"", "ko": "\"어떤 환경도 견딘다.\"", "status": "reviewed"}
+{"key": "116772", "en": "Improved command ship with better armor and missiles. Slightly increases the fuel bar of your fleet.", "ko": "개량된 지휘함으로, 장갑과 미사일이 더 뛰어납니다. 함대의 연료 막대가 조금 늘어납니다.", "status": "reviewed"}
+{"key": "116773", "en": "Battle-hardened command ship with striking missiles and formidable defense. Increases the fuel bar significantly.", "ko": "실전으로 단련된 지휘함으로, 강력한 미사일과 막강한 방어력을 갖췄습니다. 연료 막대가 크게 늘어납니다.", "status": "reviewed"}
+{"key": "116774", "en": "A command ship of the highest honors. Hardly matched in both offense and defense. Adds a large amount of power by default.", "ko": "최고의 영예를 받은 지휘함. 공격과 방어 모두 견줄 상대가 거의 없습니다. 기본적으로 많은 동력을 더합니다.", "status": "reviewed"}
+{"key": "116775", "en": "An armored ship that is harder to defeat, equipped with faster torpedoes that deal more damage against vehicles.", "ko": "더 잘 버티는 장갑함입니다. 더 빠른 어뢰를 갖춰 유닛에 더 큰 피해를 줍니다.", "status": "reviewed"}
+{"key": "116776", "en": "Durable, armored ship with improved plating. It fires its Torpedos even faster to deal bonus damage to vehicles.", "ko": "장갑판을 강화한 튼튼한 장갑함입니다. 어뢰를 더욱 빠르게 발사해 유닛에 추가 피해를 줍니다.", "status": "reviewed"}
+{"key": "116777", "en": "A nearly indestructible armored ship, plated with experimental nanomaterials. Its torpedoes are devastating to enemy vehicles.", "ko": "실험용 나노 소재로 덮은, 거의 파괴되지 않는 장갑함입니다. 어뢰는 적 유닛에 치명적입니다.", "status": "reviewed"}
+{"key": "116790", "en": "Resilient catamaran with more destructive chain sparks, which greatly damage all enemies nearby.", "ko": "더 파괴적인 연쇄 스파크로 주변의 모든 적에게 큰 피해를 주는 튼튼한 쌍동선입니다.", "status": "reviewed"}
+{"key": "116791", "en": "Vastly improved Catamaran rapidly firing chain sparks to damage several enemies at one go.", "ko": "연쇄 스파크를 빠르게 발사해 여러 적에게 한 번에 피해를 주는, 크게 개량된 쌍동선입니다.", "status": "reviewed"}
+{"key": "116792", "en": "The most powerful Catamaran, armed with unavoidable chain sparks. It deals enormous damage to all enemies in its vicinity.", "ko": "피할 수 없는 연쇄 스파크로 무장한 가장 강력한 쌍동선입니다. 주변의 모든 적에게 막대한 피해를 줍니다.", "status": "reviewed"}
+{"key": "116781", "en": "Better plated artillery ship with higher perseverance. Reloads it's mortars noticeably faster to destroy enemy structures.", "ko": "장갑을 강화해 더 오래 버티는 포격함입니다. 박격포 재장전이 눈에 띄게 빨라 적 건물을 더 빨리 파괴합니다.", "status": "reviewed"}
+{"key": "116782", "en": "Rapid-firing artillery ship which mortars dealing effective damage against enemy Structures. Carbon coating improves its defenses significantly.", "ko": "박격포로 적 건물에 효과적인 피해를 주는 속사 포격함입니다. 탄소 코팅으로 방어력이 크게 향상되었습니다.", "status": "reviewed"}
+{"key": "116783", "en": "Formidable artillery ship that decimates entire groups of enemies. It razes structures in record time thanks to devastating mortar cannons.", "ko": "적 무리를 통째로 쓸어버리는 막강한 포격함입니다. 파괴적인 박격포로 건물을 순식간에 무너뜨립니다.", "status": "reviewed"}
+{"key": "116778", "en": "[GUIDNAME 116790]", "ko": null, "status": "keep"}
+{"key": "116779", "en": "[GUIDNAME 116791]", "ko": null, "status": "keep"}
+{"key": "116780", "en": "[GUIDNAME 116792]", "ko": null, "status": "keep"}
+{"key": "116787", "en": "[GUIDNAME 116775]", "ko": null, "status": "keep"}
+{"key": "116788", "en": "[GUIDNAME 116776]", "ko": null, "status": "keep"}
+{"key": "116789", "en": "[GUIDNAME 116777]", "ko": null, "status": "keep"}
+{"key": "116793", "en": "[GUIDNAME 116781]", "ko": null, "status": "keep"}
+{"key": "116794", "en": "[GUIDNAME 116782]", "ko": null, "status": "keep"}
+{"key": "116795", "en": "[GUIDNAME 116783]", "ko": null, "status": "keep"}
+{"key": "116784", "en": "[GUIDNAME 116790]", "ko": null, "status": "keep"}
+{"key": "116785", "en": "[GUIDNAME 116791]", "ko": null, "status": "keep"}
+{"key": "116786", "en": "[GUIDNAME 116792]", "ko": null, "status": "keep"}
+{"key": "102944", "en": "Large command ship that excels in both defense and offense. It's armed with missiles.", "ko": "방어와 공격 모두 뛰어난 대형 지휘함입니다. 미사일로 무장했습니다.", "status": "reviewed"}
+{"key": "102945", "en": "Firepower: High", "ko": "화력: 높음", "status": "reviewed"}
+{"key": "102946", "en": "No bonus", "ko": "보너스 없음", "status": "reviewed"}
+{"key": "102937", "en": "Armored, close-combat ship built for enduring enemy fire. Armed with slow torpedos, that deal bonus damage against vehicles.", "ko": "적의 포화를 견디도록 만든 근접 전투용 장갑함입니다. 느린 어뢰로 무장했으며 유닛에 추가 피해를 줍니다.", "status": "reviewed"}
+{"key": "102938", "en": "Firepower: Low", "ko": "화력: 낮음", "status": "reviewed"}
+{"key": "102939", "en": "Bonus vs. vehicles", "ko": "유닛 상대 보너스", "status": "reviewed"}
+{"key": "108359", "en": "Fast but fragile catamaran attacking with experimental chain spark projectiles, which branch off to hit multiple enemies.", "ko": "실험용 연쇄 스파크 탄으로 공격하는, 빠르지만 약한 쌍동선입니다. 탄이 갈라져 여러 적을 맞힙니다.", "status": "reviewed"}
+{"key": "108360", "en": "Firepower: Medium", "ko": "화력: 중간", "status": "reviewed"}
+{"key": "108361", "en": "No bonus<br />Hits multiple enmies", "ko": "보너스 없음<br />여러 적 공격", "status": "reviewed"}
+{"key": "108365", "en": "Vulnearable artillery ship that increases a fleet's offense with wide-range mortar, which are effective against Structures.", "ko": "장거리 박격포로 함대의 공격력을 높이는 취약한 포격함입니다. 건물에 효과적입니다.", "status": "reviewed"}
+{"key": "108366", "en": "Firepower: Highest", "ko": "화력: 최고", "status": "reviewed"}
+{"key": "108367", "en": "Bonus vs. Structures<br />Hits multiple enemies", "ko": "건물 상대 보너스<br />여러 적 공격", "status": "reviewed"}
+{"key": "102940", "en": "[GUIDNAME 108359]", "ko": null, "status": "keep"}
+{"key": "102942", "en": "[GUIDNAME 108360]", "ko": null, "status": "keep"}
+{"key": "102943", "en": "[GUIDNAME 108361]", "ko": null, "status": "keep"}
+{"key": "108362", "en": "[GUIDNAME 102937]", "ko": null, "status": "keep"}
+{"key": "108363", "en": "[GUIDNAME 102938]", "ko": null, "status": "keep"}
+{"key": "108364", "en": "[GUIDNAME 102939]", "ko": null, "status": "keep"}
+{"key": "103257", "en": "[GUIDNAME 108365]", "ko": null, "status": "keep"}
+{"key": "103258", "en": "[GUIDNAME 108366]", "ko": null, "status": "keep"}
+{"key": "103259", "en": "[GUIDNAME 108367]", "ko": null, "status": "keep"}
+{"key": "108356", "en": "[GUIDNAME 108359]", "ko": null, "status": "keep"}
+{"key": "108357", "en": "[GUIDNAME 108360]", "ko": null, "status": "keep"}
+{"key": "108358", "en": "[GUIDNAME 108361]", "ko": null, "status": "keep"}
+{"key": "105926", "en": "Employees demand specific services. This need for infrastructure can be met by erecting public buildings.", "ko": "직원들은 특정 서비스를 요구합니다. 이 기반 시설 욕구는 공공 건물을 세워 충족할 수 있습니다.", "status": "reviewed"}
+{"key": "105930", "en": "Workers demand basic supplies. Produce specific consumer goods to meet this need.", "ko": "노동자는 기본 물품을 요구합니다. 특정 소비 물품을 생산해 이 욕구를 충족하십시오.", "status": "reviewed"}
+{"key": "105931", "en": "Operators and Executives ask for a wider range of products. Produce specific consumer goods to meet this need.", "ko": "운영자와 임원은 더 다양한 물품을 원합니다. 특정 소비 물품을 생산해 이 욕구를 충족하십시오.", "status": "reviewed"}
+{"key": "105932", "en": "Investors want to wallow in luxury. Produce specific consumer goods to meet this need.", "ko": "투자자는 사치품에 파묻혀 지내고 싶어 합니다. 특정 소비 물품을 생산해 이 욕구를 충족하십시오.", "status": "reviewed"}
+{"key": "105933", "en": "Protectors demand basic supplies. Produce specific consumer goods to meet this need.", "ko": "보호대원은 기본 물품을 요구합니다. 특정 소비 물품을 생산해 이 욕구를 충족하십시오.", "status": "reviewed"}
+{"key": "105934", "en": "Scientists ask for a wider range of products. Produce specific consumer goods to meet this need.", "ko": "과학자는 더 다양한 물품을 원합니다. 특정 소비 물품을 생산해 이 욕구를 충족하십시오.", "status": "reviewed"}
+{"key": "105935", "en": "Miners demand basic supplies. Produce specific consumer goods to meet this need.", "ko": "광부는 기본 물품을 요구합니다. 특정 소비 물품을 생산해 이 욕구를 충족하십시오.", "status": "reviewed"}
+{"key": "105936", "en": "Officers ask for a wider range of products. Produce specific consumer goods to meet this need.", "ko": "장교는 더 다양한 물품을 원합니다. 특정 소비 물품을 생산해 이 욕구를 충족하십시오.", "status": "reviewed"}
+{"key": "105944", "en": "InfoTip GlobalBar Descr. Session", "ko": "InfoTip GlobalBar Descr. Session", "status": "reviewed"}
+{"key": "108553", "en": "InfoTip Needs Descr. Information", "ko": "InfoTip Needs Descr. Information", "status": "reviewed"}
+{"key": "108554", "en": "InfoTip Needs Descr. Security", "ko": "InfoTip Needs Descr. Security", "status": "reviewed"}
+{"key": "108555", "en": "InfoTip Needs Descr. Mobility", "ko": "InfoTip Needs Descr. Mobility", "status": "reviewed"}
+{"key": "108556", "en": "InfoTip Needs Descr. ", "ko": "InfoTip Needs Descr. ", "status": "reviewed"}
+{"key": "108557", "en": "InfoTip Needs Descr.", "ko": "InfoTip Needs Descr.", "status": "reviewed"}
+{"key": "108558", "en": "InfoTip Needs Descr. Forbidden Science", "ko": "InfoTip Needs Descr. Forbidden Science", "status": "reviewed"}
+{"key": "108559", "en": "InfoTip Needs Descr. Colony Safety", "ko": "InfoTip Needs Descr. Colony Safety", "status": "reviewed"}
+{"key": "108560", "en": "InfoTip Needs Descr. Health Care", "ko": "InfoTip Needs Descr. Health Care", "status": "reviewed"}
+{"key": "110392", "en": "Basic Needs", "ko": "기본 욕구", "status": "reviewed"}
+{"key": "110393", "en": "Advanced Needs", "ko": "고급 욕구", "status": "reviewed"}
+{"key": "110394", "en": "Sophisticated Needs", "ko": "세련된 욕구", "status": "reviewed"}
+{"key": "110395", "en": "Exquisite Needs", "ko": "최상급 욕구", "status": "reviewed"}
+{"key": "108570", "en": "- Houses employees<br />- Provides workforce", "ko": "- 직원 거주<br />- 노동력 제공", "status": "reviewed"}
+{"key": "108571", "en": "- Generates energy", "ko": "- 에너지 생산", "status": "reviewed"}
+{"key": "114570", "en": "<font [GUI_COLOR OrangeHighlight]>Lowered maintenance costs<br />No production output</font>", "ko": "<font [GUI_COLOR OrangeHighlight]>유지비 감소<br />생산량 없음</font>", "status": "reviewed"}
+{"key": "115071", "en": "<font [GUI_COLOR OrangeHighlightDark1]>Overlapping influence zones</font>", "ko": "<font [GUI_COLOR OrangeHighlightDark1]>영향 범위 겹침</font>", "status": "reviewed"}
+{"key": "113527", "en": "Mountain Building Site", "ko": "산악 건설 부지", "status": "reviewed"}
+{"key": "113528", "en": "Coastal Building Site", "ko": "해안 건설 부지", "status": "reviewed"}
+{"key": "113978", "en": "Warehouse Building Site", "ko": "창고 건설 부지", "status": "reviewed"}
+{"key": "114979", "en": "Bridge Building Site", "ko": "다리 건설 부지", "status": "reviewed"}
+{"key": "114379", "en": "Decreased productivity", "ko": "생산성 감소", "status": "reviewed"}
+{"key": "114380", "en": "Demands not fulfilled", "ko": "욕구 미충족", "status": "reviewed"}
+{"key": "114381", "en": "Monuments", "ko": "기념비", "status": "reviewed"}
+{"key": "114385", "en": "Ready", "ko": "준비됨", "status": "reviewed"}
+{"key": "114386", "en": "Paused", "ko": "중지됨", "status": "reviewed"}
+{"key": "116828", "en": "Disable all Fireworks.", "ko": "모든 불꽃놀이를 끕니다.", "status": "reviewed"}
+{"key": "116829", "en": "Activates the fireworks and has them display cool colors.", "ko": "불꽃놀이를 켜고 차가운 색으로 표시합니다.", "status": "reviewed"}
+{"key": "119914", "en": "Activates the fireworks and has them display warm colors.", "ko": "불꽃놀이를 켜고 따뜻한 색으로 표시합니다.", "status": "reviewed"}
+{"key": "119915", "en": "Activates the fireworks and has them display shining colors.", "ko": "불꽃놀이를 켜고 빛나는 색으로 표시합니다.", "status": "reviewed"}
+{"key": "119916", "en": "Activates the fireworks and has them display hearts.", "ko": "불꽃놀이를 켜고 하트 모양으로 표시합니다.", "status": "reviewed"}
+{"key": "117125", "en": "The default weather setting.", "ko": "기본 날씨 설정입니다.", "status": "reviewed"}
+{"key": "117126", "en": "The Climate Stabilizer creates more snow in the arctic and more rain in the temperate zone.", "ko": "기후 안정기가 북극에는 눈을, 온대 지역에는 비를 더 많이 내리게 합니다.", "status": "reviewed"}
+{"key": "117127", "en": "The climate stabilizer creates snowstorms and extensive rainfall.", "ko": "기후 안정기가 눈보라와 큰비를 일으킵니다.", "status": "reviewed"}
+{"key": "117128", "en": "The climate stabilizer creates strong blizzards and stormy monsoons.", "ko": "기후 안정기가 강한 블리자드와 거센 몬순을 일으킵니다.", "status": "reviewed"}
+{"key": "117129", "en": "The climate stabilizer creates catastrophic weather conditions. Will you dare to face them?", "ko": "기후 안정기가 재앙 같은 기상 조건을 만듭니다. 맞설 용기가 있습니까?", "status": "reviewed"}
+{"key": "119917", "en": "Disable all lightshows.", "ko": "모든 조명 쇼를 끕니다.", "status": "reviewed"}
+{"key": "119918", "en": "Activates the lightshow and has it display cool colors.", "ko": "조명 쇼를 켜고 차가운 색으로 표시합니다.", "status": "reviewed"}
+{"key": "119919", "en": "Activates the lightshow and has it display warm colors.", "ko": "조명 쇼를 켜고 따뜻한 색으로 표시합니다.", "status": "reviewed"}
+{"key": "119920", "en": "Activates the lightshow and has it display shining colors.", "ko": "조명 쇼를 켜고 빛나는 색으로 표시합니다.", "status": "reviewed"}
+{"key": "119921", "en": "Activates the attractions and changes their lighting to gold.", "ko": "어트랙션을 켜고 조명을 금색으로 바꿉니다.", "status": "reviewed"}
+{"key": "117798", "en": "Unlocks the [GUIDNAME 5000001] region.", "ko": "[GUIDNAME 5000001] 지역을 엽니다.", "status": "reviewed"}
+{"key": "117788", "en": "Allows Transfer Routes.", "ko": "수송 경로를 쓸 수 있습니다.", "status": "reviewed"}
+{"key": "117790", "en": "Grants access to the world market.", "ko": "세계 시장에 접근할 수 있습니다.", "status": "reviewed"}
+{"key": "117799", "en": "Unlocks the [GUIDNAME 5000002] region.", "ko": "[GUIDNAME 5000002] 지역을 엽니다.", "status": "reviewed"}
+{"key": "117789", "en": "Allows lunar Transfer Routes.", "ko": "달 수송 경로를 쓸 수 있습니다.", "status": "reviewed"}
+{"key": "117787", "en": "Allows energy Transfer Routes.", "ko": "에너지 수송 경로를 쓸 수 있습니다.", "status": "reviewed"}
+{"key": "102789", "en": "Provides the goods storage.", "ko": "물품 저장소를 제공합니다.", "status": "reviewed"}
+{"key": "103254", "en": "Begin construction of [NEXT_LEVEL_GUIDNAME]", "ko": "[NEXT_LEVEL_GUIDNAME] 건설 시작", "status": "reviewed"}
+{"key": "117982", "en": "Pause construction of [NEXT_LEVEL_GUIDNAME]", "ko": "[NEXT_LEVEL_GUIDNAME] 건설 일시 중지", "status": "reviewed"}
+{"key": "117978", "en": "Resume construction of [NEXT_LEVEL_GUIDNAME]", "ko": "[NEXT_LEVEL_GUIDNAME] 건설 재개", "status": "reviewed"}
+{"key": "117977", "en": "Complete construction of [NEXT_LEVEL_GUIDNAME]", "ko": "[NEXT_LEVEL_GUIDNAME] 건설 완료", "status": "reviewed"}
+{"key": "120709", "en": "All requirements are met to initiate the upgrade process", "ko": "업그레이드를 시작할 조건을 모두 갖췄습니다", "status": "reviewed"}
+{"key": "121149", "en": "All requirements to initiate the construction process fulfilled", "ko": "건설을 시작할 조건을 모두 갖췄습니다", "status": "reviewed"}
+{"key": "121151", "en": "Begin marsh drainage", "ko": "습지 배수 시작", "status": "reviewed"}
+{"key": "121153", "en": "Marsh drainable", "ko": "습지 배수 가능", "status": "reviewed"}
+{"key": "121154", "en": "Unlocks new building ground", "ko": "새 건설 부지 개방", "status": "reviewed"}
+{"key": "121155", "en": "Pause drainage", "ko": "배수 일시 중지", "status": "reviewed"}
+{"key": "121156", "en": "Resume drainage", "ko": "배수 재개", "status": "reviewed"}
+{"key": "121157", "en": "Complete drainage", "ko": "배수 완료", "status": "reviewed"}
+{"key": "122129", "en": "Remove Drainage Pump", "ko": "배수 펌프 제거", "status": "reviewed"}
+{"key": "103316", "en": "Warehouse Details", "ko": "창고 정보", "status": "reviewed"}
+{"key": "103329", "en": "Obtained on last level up", "ko": "지난 등급 상승 때 얻은 것", "status": "reviewed"}
+{"key": "103330", "en": "Rewards for next level up", "ko": "다음 등급 상승 보상", "status": "reviewed"}
+{"key": "105014", "en": "Residence Details", "ko": "주택 정보", "status": "reviewed"}
+{"key": "105105", "en": "Mountain Building Site", "ko": "산악 건설 부지", "status": "reviewed"}
+{"key": "108921", "en": "<font [GUI_COLOR White]>Requires [PRODUCTION_REQUIRED_SLOT_TYPE]</font>", "ko": "<font [GUI_COLOR White]>[PRODUCTION_REQUIRED_SLOT_TYPE] 필요</font>", "status": "reviewed"}
+{"key": "116442", "en": "Efficiency", "ko": "효율", "status": "reviewed"}
+{"key": "105777", "en": "In Storage", "ko": "보관 중", "status": "reviewed"}
+{"key": "105778", "en": "Goods transfer", "ko": "물품 수송", "status": "reviewed"}
+{"key": "105780", "en": "Sector supply", "ko": "섹터 공급", "status": "reviewed"}
+{"key": "105783", "en": "Production", "ko": "생산", "status": "reviewed"}
+{"key": "105784", "en": "Consumption", "ko": "소비", "status": "reviewed"}
+{"key": "105785", "en": "Import", "ko": "수입", "status": "reviewed"}
+{"key": "105786", "en": "Export", "ko": "수출", "status": "reviewed"}
+{"key": "105798", "en": "NO LOCA 105781", "ko": null, "status": "keep"}
+{"key": "117361", "en": "No such goods present in your goods storage.", "ko": "물품 저장소에 해당 물품이 없습니다.", "status": "reviewed"}
+{"key": "105892", "en": "Transporters provided", "ko": "제공된 수송차", "status": "reviewed"}
+{"key": "105900", "en": "Free Transporters", "ko": "여유 수송차", "status": "reviewed"}
+{"key": "105910", "en": "Needs", "ko": "욕구", "status": "reviewed"}
+{"key": "105894", "en": "[GUIDNAME] Balance", "ko": "[GUIDNAME] 수지", "status": "reviewed"}
+{"key": "105893", "en": "Transporter in use", "ko": "사용 중인 수송차", "status": "reviewed"}
+{"key": "114584", "en": "There is no fluctuation on your bank account.", "ko": "계좌 잔고에 변동이 없습니다.", "status": "reviewed"}
+{"key": "120109", "en": "Employee Count", "ko": "직원 수", "status": "reviewed"}
+{"key": "114585", "en": "You haven't employed anyone yet.", "ko": "아직 고용한 직원이 없습니다.", "status": "reviewed"}
+{"key": "117395", "en": "Mainly obtained by completing Assignments and crisis sector missions.", "ko": "주로 의뢰와 위기 섹터 임무를 완료해 얻습니다.", "status": "reviewed"}
+{"key": "119737", "en": "Employees working for [CORPORATION_NAME]", "ko": "[CORPORATION_NAME]에서 일하는 직원", "status": "reviewed"}
+{"key": "108422", "en": "NO LOCA No appropriate fertility in this Session", "ko": "이 섹터에 알맞은 비옥도가 없음", "status": "reviewed"}
+{"key": "120633", "en": "[GUIDNAME 100796]", "ko": null, "status": "keep"}
+{"key": "120634", "en": "Energy consumed", "ko": "에너지 소비", "status": "reviewed"}
+{"key": "120635", "en": "Workforce Provided", "ko": "제공 노동력", "status": "reviewed"}
+{"key": "120636", "en": "Workforce Required", "ko": "필요 노동력", "status": "reviewed"}
+{"key": "120637", "en": "Logistic Provided", "ko": "제공 물류", "status": "reviewed"}
+{"key": "120638", "en": "Logistic Required", "ko": "필요 물류", "status": "reviewed"}
+{"key": "120667", "en": "Credits", "ko": "크레딧", "status": "reviewed"}
+{"key": "120668", "en": "Revenue", "ko": "수익", "status": "reviewed"}
+{"key": "120690", "en": "Corporation", "ko": "기업", "status": "reviewed"}
+{"key": "120691", "en": "Employees", "ko": "직원", "status": "reviewed"}
+{"key": "120674", "en": "Revenue", "ko": "수익", "status": "reviewed"}
+{"key": "120675", "en": "Expense", "ko": "지출", "status": "reviewed"}
+{"key": "120676", "en": "Balance", "ko": "수지", "status": "reviewed"}
+{"key": "120715", "en": "Credit Balance", "ko": "크레딧 수지", "status": "reviewed"}
+{"key": "121278", "en": "Currently", "ko": "현재", "status": "reviewed"}
+{"key": "121355", "en": "[STOCKAMOUNT]/[SESSION_STORAGE_MAX]", "ko": null, "status": "keep"}
+{"key": "116628", "en": "Employee Promotion", "ko": "직원 승격", "status": "reviewed"}
+{"key": "116629", "en": "Enable automatic promotion", "ko": "자동 승격 켜기", "status": "reviewed"}
+{"key": "120545", "en": "The company quota allows for [ASCENSION_RIGHTS] more promotions", "ko": "회사 할당량에 따라 [ASCENSION_RIGHTS]번 더 승격할 수 있습니다", "status": "reviewed"}
+{"key": "120555", "en": "<font [GUI_COLOR GreyLight1]>Shift-click to promote as many employees as possible</font>", "ko": "<font [GUI_COLOR GreyLight1]>Shift-클릭하면 최대한 많은 직원을 승격합니다</font>", "status": "reviewed"}
+{"key": "120559", "en": "Promotion denied", "ko": "승격 거부됨", "status": "reviewed"}
+{"key": "120560", "en": "The company quota requires you to acquire more [POPULATION_LEVEL_REFERENCE] before issuing additional promotions in this field.", "ko": "회사 할당량에 따라, 이 분야에서 승격을 더 하려면 [POPULATION_LEVEL_REFERENCE] 인구를 더 확보해야 합니다.", "status": "reviewed"}
+{"key": "120561", "en": "[POPULATION_LEVEL_REFERENCE]' needs are not satisfied or construction material is missing", "ko": "[POPULATION_LEVEL_REFERENCE]의 욕구가 충족되지 않았거나 건설 자재가 부족합니다", "status": "reviewed"}
+{"key": "120562", "en": "You are about to promote employees in [ASCENSION_RIGHTS_USABLE] [RESIDENCE_NAMES]", "ko": "[ASCENSION_RIGHTS_USABLE] [RESIDENCE_NAMES]의 직원을 승격하려고 합니다", "status": "reviewed"}
+{"key": "120563", "en": "Promote to [NEXT_LEVEL_GUIDNAME_REFERENCE]", "ko": "[NEXT_LEVEL_GUIDNAME_REFERENCE] 계층으로 승격", "status": "reviewed"}
+{"key": "100176", "en": "NO LOCA This fertility allows the cultivation of:", "ko": "이 비옥도에서 재배할 수 있는 작물:", "status": "reviewed"}
+{"key": "100340", "en": "Session Minimap", "ko": "섹터 미니맵", "status": "reviewed"}
+{"key": "102513", "en": "Filters", "ko": "필터", "status": "reviewed"}
+{"key": "108922", "en": "Idle", "ko": "대기", "status": "reviewed"}
+{"key": "108923", "en": "Moving", "ko": "이동 중", "status": "reviewed"}
+{"key": "108939", "en": "Collecting", "ko": "수집 중", "status": "reviewed"}
+{"key": "116607", "en": "Moving towards target", "ko": "목표로 이동 중", "status": "reviewed"}
+{"key": "116608", "en": "Awaiting orders", "ko": "명령 대기 중", "status": "reviewed"}
+{"key": "116729", "en": "Requires", "ko": "필요 조건", "status": "reviewed"}
+{"key": "120598", "en": "Obtained by completing optional assignments or finishing mission Assignments.", "ko": "선택 의뢰를 완료하거나 임무 의뢰를 끝내면 얻습니다.", "status": "reviewed"}
+{"key": "120805", "en": "<font [GUI_COLOR OrangeHighlight]>[GUIDNAME 112925]</font>", "ko": null, "status": "keep"}
+{"key": "116860", "en": "<font [GUI_COLOR White]>Area blocked</font>", "ko": "<font [GUI_COLOR White]>구역 막힘</font>", "status": "reviewed"}
+{"key": "116861", "en": "<font [GUI_COLOR White]>Not adjacent</font>", "ko": "<font [GUI_COLOR White]>인접하지 않음</font>", "status": "reviewed"}
+{"key": "119845", "en": "<font [GUI_COLOR White]>Area not claimed</font>", "ko": "<font [GUI_COLOR White]>소유하지 않은 구역</font>", "status": "reviewed"}
+{"key": "120806", "en": "<font [GUI_COLOR OrangeHighlight]>No heat source nearby</font>", "ko": "<font [GUI_COLOR OrangeHighlight]>근처에 열원 없음</font>", "status": "reviewed"}
+{"key": "120807", "en": "<font [GUI_COLOR White]>Limit reached</font>", "ko": "<font [GUI_COLOR White]>한도 도달</font>", "status": "reviewed"}
+{"key": "120812", "en": "Gain", "ko": "획득", "status": "reviewed"}
+{"key": "120852", "en": "Refund", "ko": "환급", "status": "reviewed"}
+{"key": "120941", "en": "Missing Construction Material", "ko": "건설 자재 부족", "status": "reviewed"}
+{"key": "121220", "en": "[GUIDNAME 100152]", "ko": null, "status": "keep"}
+{"key": "121638", "en": "All Industries", "ko": "모든 산업", "status": "reviewed"}
+{"key": "121669", "en": "No building selected", "ko": "선택한 건물 없음", "status": "reviewed"}

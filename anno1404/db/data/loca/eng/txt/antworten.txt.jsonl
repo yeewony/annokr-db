@@ -1,0 +1,16 @@
+{"key": "80009000", "en": "Sehr gut", "ko": "매우 좋음", "status": "reviewed"}
+{"key": "80009001", "en": "Gut", "ko": "좋음", "status": "reviewed"}
+{"key": "80009002", "en": "Befriedigend", "ko": "만족", "status": "reviewed"}
+{"key": "80009003", "en": "Ausreichend", "ko": "보통", "status": "reviewed"}
+{"key": "80009004", "en": "Mangelhaft", "ko": "미흡", "status": "reviewed"}
+{"key": "80009005", "en": "Ungenügend", "ko": "매우 미흡", "status": "reviewed"}
+{"key": "80009010", "en": "Viel zu kurz", "ko": "너무 짧음", "status": "reviewed"}
+{"key": "80009011", "en": "Etwas zu kurz", "ko": "약간 짧음", "status": "reviewed"}
+{"key": "80009012", "en": "Genau richtig", "ko": "딱 좋음", "status": "reviewed"}
+{"key": "80009013", "en": "Etwas zu lang", "ko": "약간 긺", "status": "reviewed"}
+{"key": "80009014", "en": "Viel zu lang", "ko": "너무 긺", "status": "reviewed"}
+{"key": "80009020", "en": "Viel zu billig", "ko": "너무 쌈", "status": "reviewed"}
+{"key": "80009021", "en": "Etwas zu billig", "ko": "약간 쌈", "status": "reviewed"}
+{"key": "80009022", "en": "Etwas zu teuer", "ko": "약간 비쌈", "status": "reviewed"}
+{"key": "80009023", "en": "Viel zu teuer", "ko": "너무 비쌈", "status": "reviewed"}
+{"key": "80009030", "en": "Ok", "ko": "OK", "status": "reviewed"}

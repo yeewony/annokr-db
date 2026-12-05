@@ -1,0 +1,128 @@
+500797	호위할 선박을 선택하면 호위가 시작됩니다.[CR]남은 시간: [QUEST_ESCORTWAITINGTIME]
+500552	표류물 [QUEST_NUMBER] [QUEST_AMOUNT]개를 건져 [QUEST_SENDER]의 창고로 가져가십시오.
+500549	[CR][QUEST_NUMBER] [QUEST_AMOUNT]명을 구조하여 생존자들을 [QUEST_SENDER]의 창고로 데려가십시오
+500541	적 함대를 파괴하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.
+500540	선박 한 척을 이 해역 밖으로 호위하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.
+500763	선박 [QUEST_AMOUNT]척 중 최소 [QUEST_MINSURVIVORS]척을 이 해역 밖으로 호위하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.
+500764	표시된 섬을 측량하고 지도를 [QUEST_SENDER]의 창고로 전달하십시오. 지도 하나를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]
+500543	표시된 섬 [QUEST_AMOUNT]곳을 측량하고 지도를 [QUEST_SENDER]의 창고로 전달하십시오. 지도 하나를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]
+500544	해적선 [QUEST_AMOUNT]척을 격침하고 깃발을 [QUEST_SENDER]의 창고로 가져가십시오.
+500582	[QUEST_SENDER]을(를) 위해 [QUEST_NUMBER]을(를) 찾으십시오(목표 [QUEST_AMOUNT]). 섬 [QUEST_ISLANDCOUNT]곳에 수색대를 보내십시오. 수색대를 보낼 때마다 배에 다음이 필요합니다:[CR][QUEST_MAPWARES]
+500545	[QUEST_SENDER]의 창고로 다음을 전달하십시오: [CR][QUEST_GETWARES]
+500548	도주하는 선박을 격침하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.
+500539	[QUEST_CITY] 앞바다의 봉쇄를 끝내고 증거를 [QUEST_SENDER]의 창고로 전달하십시오.
+500591	선박들이 지도에 표시되어 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.
+500575	당신의 도시 [QUEST_CITY]에서 누군가를 찾고 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]명을 [QUEST_SENDER]의 창고로 데려가십시오
+500542	바다에 있는 선박에 다음 물품을 전달하십시오: [CR][QUEST_GETWARES]
+500795	[QUEST_ENEMY]의 전함을 최소 [QUEST_AMOUNT]척 파괴하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.
+500798	[QUEST_SENDER]이(가) 큰 곤경에 처했습니다! [QUEST_ENEMY]이(가) 언제든 공격할 태세인 전함들을 보냈습니다.[CR] [CR]서둘러 [QUEST_SENDER]을(를) 돕고 [QUEST_ENEMY]의 선박을 파괴하십시오![CR] [CR][QUEST_SENDER]이(가) 당신의 지원을 믿고 있습니다!
+500746	배를 이용해 표시된 섬에서 [QUEST_SENDER]의 사업에 알맞은 장소를 찾으십시오. 지도 하나를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]
+500747	배를 이용해 다음 섬들을 탐사하고 [QUEST_SENDER]에게 보고하십시오. 보고서를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]
+500748	배를 이용해 표시된 섬에 구호 물자를 전달하십시오. 섬마다 구호 물자는 다음과 같습니다: [CR][QUEST_MAPWARES]
+500749	배를 이용해 표시된 섬에서 귀중한 성유물을 찾아 [QUEST_SENDER]에게 가져가십시오. 수색대를 보낼 때마다 배에 다음이 필요합니다:[CR][QUEST_MAPWARES]
+500750	배를 이용해 승객 모두를 표시된 섬으로 실어 나르고 증거를 [QUEST_SENDER]에게 가져가십시오. 섬마다 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]
+500740	배를 이용해 전사들을 표시된 섬 중 하나에 내버려 두고 증거를 [QUEST_SENDER]에게 가져가십시오.
+500741	표시된 섬에서 훈련받은 암살자들을 태워 모두 [QUEST_SENDER]에게 데려가십시오.
+500794	배를 몰고 [QUEST_SENDER]의 창고로 가십시오.
+500728	표류물 [QUEST_NUMBER] [QUEST_AMOUNT]개를 건져 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오.
+500720	적 함대를 파괴하고 증거를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오.
+500718	[QUEST_NUMBER] [QUEST_AMOUNT]명을 구조하여 생존자들을 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 데려가십시오.
+500719	선박 한 척을 이 해역 밖으로 호위하고 증거를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오.
+500769	선박 [QUEST_AMOUNT]척 중 최소 [QUEST_MINSURVIVORS]척을 이 해역 밖으로 호위하고 증거를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오.
+500770	표시된 섬을 측량하고 지도를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오. 지도 하나를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]
+500722	표시된 섬 [QUEST_AMOUNT]곳을 측량하고 지도를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오. 섬마다 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]
+500723	[QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 깃발을 [QUEST_EXECUTIONCITY]의 창고로 가져가십시오.
+500724	섬 [QUEST_ISLANDCOUNT]곳에 수색대를 보내 [QUEST_NUMBER]을(를) 찾고(목표 [QUEST_AMOUNT]) [QUEST_EXECUTIONCITY]의 창고로 가져가십시오. 수색대를 보낼 때마다 다음 물품을 배에 실어야 합니다:[CR][QUEST_MAPWARES]
+500717	[QUEST_EXECUTIONCITY]의 창고에 다음 물품을 준비하십시오:[CR][QUEST_GETWARES]
+500727	도주하는 배를 격침하고 증거물을 [QUEST_EXECUTIONCITY]의 창고로 가져가십시오.
+500773	[QUEST_EXECUTIONCITY]의 봉쇄를 풀고 증거물을 [QUEST_EXECUTIONCITY]의 창고로 가져가십시오.
+500725	배들이 지도에 표시되어 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 증거물을 [QUEST_EXECUTIONCITY]의 창고로 가져가십시오.
+500729	당신의 도시 [QUEST_CITY]에 수배자가 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]명을 [QUEST_EXECUTIONCITY]의 창고로 데려가십시오.
+500634	표류물 [QUEST_NUMBER] [QUEST_AMOUNT]개를 건져 [QUEST_SENDER]에게 가져가십시오.
+500631	[QUEST_NUMBER] [QUEST_AMOUNT]명을 구조하여 생존자들을 [QUEST_SENDER]에게 데려가십시오.
+500626	적 함대를 격침하고 증거물을 [QUEST_SENDER]에게 가져가십시오.
+500625	배 한 척을 이 해역 밖으로 호위하고 증거물을 [QUEST_SENDER]에게 가져가십시오.
+500774	배 [QUEST_AMOUNT]척 중 최소 [QUEST_MINSURVIVORS]척을 이 해역 밖으로 호위하고 증거물을 [QUEST_SENDER]에게 가져가십시오.
+500775	표시된 섬들의 지도를 작성하여 [QUEST_SENDER]에게 가져가십시오. 지도를 하나 만들 때마다 다음 물품을 배에 실어야 합니다: [CR][QUEST_MAPWARES]
+500627	표시된 섬 [QUEST_AMOUNT]곳의 지도를 작성하여 [QUEST_SENDER]에게 가져가십시오. 섬 하나마다 다음 물품을 배에 실어야 합니다: [CR][QUEST_MAPWARES]
+500628	[QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 깃발을 [QUEST_SENDER]에게 가져가십시오.
+500629	[QUEST_SENDER]을(를) 위해 [QUEST_NUMBER]을(를) 찾으십시오(목표 [QUEST_AMOUNT]). 수색대를 섬 [QUEST_ISLANDCOUNT]곳에 보내십시오. 수색대를 보낼 때마다 다음 물품을 배에 실어야 합니다:[CR][QUEST_MAPWARES]
+500623	[QUEST_SENDER]에게 다음 물품을 전달하십시오:[CR][QUEST_GETWARES]
+500630	도주하는 배를 격침하고 증거물을 [QUEST_SENDER]에게 가져가십시오.
+500624	[QUEST_CITY] 앞바다의 봉쇄를 풀고 증거물을 [QUEST_SENDER]에게 전달하십시오.
+500637	배들이 지도에 표시되어 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 증거물을 [QUEST_SENDER]에게 가져가십시오.
+500635	[QUEST_SENDER]이(가) 누군가를 찾고 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]명을 [QUEST_CITY]의 창고로 데려가십시오.
+500532	조난자
+500555	조난자
+500556	상자
+500562	곡예사
+500566	암살자
+500564	기사
+500567	연금술사
+500570	동방 전사
+500571	수도사
+500569	동방 전사
+500568	연금술사
+500563	기사
+500573	광대
+500574	첩자
+500572	마녀
+500557	상자
+500565	암살자
+500558	벨리 댄서
+500559	해적
+500560	해적
+500561	곡예사
+500608	벨리 댄서
+500609	마녀
+500610	수도사
+500611	광대
+500612	수녀
+500613	수녀
+500614	첩자
+500615	보물
+500616	보물
+500765	실종자
+500766	실종자
+500767	해적선
+500768	해적선
+500776	무역선
+500777	무역선
+500778	전함
+500779	전함
+500581	금화 [QUEST_AMOUNT]닢 이상의 재산을 모으십시오.
+500583	[QUEST_BUILDINGTYPE]을(를) [QUEST_AMOUNT]채 건설하십시오.
+500584	총인구를 주민 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]명까지 늘리십시오.
+500585	최소한 다음을 달성하십시오:[CR][QUEST_GETRESIDENTSPERLEVEL].
+500586	총 금화 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]닢의 재산을 달성하십시오.
+500587	명예 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]을(를) 달성하십시오.
+500838	다음 병력으로 구성된 군대를 지휘하십시오:[CR][QUEST_WINCONDITION_OBJECTS]
+500839	다음 배들로 구성된 함대를 지휘하십시오:[CR][QUEST_WINCONDITION_OBJECTS]
+500840	다음 업적을 달성하십시오: [QUEST_WINCONDITION_OBJECTS]
+500841	퀘스트 의뢰인 한 명을 위해 퀘스트를 최소 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]개 완료하십시오.[QUEST_VICTORYCONDITION_PLAYERCOUNTER 0]
+500842	도시에 [QUEST_GETRESIDENTSPERLEVEL]이(가) 살도록 하십시오.
+500843	해적선 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]척을 격침하십시오.[CR][QUEST_VICTORYCONDITION_PLAYERCOUNTER 0]
+500844	구빈원에 최소 [QUEST_GETRESIDENTSPERLEVEL]을(를) 수용하십시오.
+500857	 [CR][AUTOSIZE_ICONGUID 179025] 제국 대성당을 건설하십시오.[CR] [CR][AUTOSIZE_ICONGUID 179026] 술탄의 모스크를 건설하십시오.
+500780	 [CR][AUTOSIZE_ICONGUID 179027] 금화 모으기:
+500781	 [CR][AUTOSIZE_ICONGUID 179028] 주민 정착시키기:
+500782	 [CR][AUTOSIZE_ICONGUID 179029] 퀘스트 완료하기:
+500783	 [CR][AUTOSIZE_ICONGUID 179030] 배 격침하기:
+500784	 [CR][AUTOSIZE_ICONGUID 179031] 사절 정착시키기:
+500785	 [CR][AUTOSIZE_ICONGUID 179032] 귀족 정착시키기:
+500786	 [CR][AUTOSIZE_ICONGUID 179043] 황제의 퀘스트 완료하기:
+500787	 [CR][AUTOSIZE_ICONGUID 179042] 술탄의 퀘스트 완료하기:
+500788	 [CR][AUTOSIZE_ICONGUID 179033] 대도시 퀘스트 완료하기:
+500790	 [CR][AUTOSIZE_ICONGUID 38000] 군대 편성하기:
+500791	 [CR][AUTOSIZE_ICONGUID 15917] 해적선 파괴하기:
+500792	 [CR][AUTOSIZE_ICONGUID 38022] 배 건조하기:
+500793	 [CR][AUTOSIZE_ICONGUID 1156] 명예 쌓기:
+500799	 [CR][AUTOSIZE_ICONGUID 179030] 배 파괴하기:
+500870	 [CR][AUTOSIZE_ICONGUID 179024] 모든 성과 달성하기
+500034	벌목꾼 오두막
+500038	직조실
+500040	채소 농장
+500042	노리아
+500072	염소
+500123	아몬드 농장
+500131	대마 농장

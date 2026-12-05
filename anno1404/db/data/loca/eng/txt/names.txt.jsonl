@@ -1,0 +1,606 @@
+{"key": "1635000", "en": "Kingsport", "ko": "킹스포트", "status": "reviewed"}
+{"key": "1636000", "en": "Shapur el Sheik", "ko": "샤푸르 엘 셰이크", "status": "reviewed"}
+{"key": "1637000", "en": "Corsair Lair", "ko": "해적 소굴", "status": "reviewed"}
+{"key": "1638000", "en": "Goldford", "ko": "골드퍼드", "status": "reviewed"}
+{"key": "1638001", "en": "Wolf's Haven", "ko": "울프스 헤이븐", "status": "reviewed"}
+{"key": "1638002", "en": "Sheepbridge", "ko": "십브리지", "status": "reviewed"}
+{"key": "1638003", "en": "Roseyard", "ko": "로즈야드", "status": "reviewed"}
+{"key": "1638004", "en": "Frowstham", "ko": "프라우스엄", "status": "reviewed"}
+{"key": "1638005", "en": "Bushelhill", "ko": "부셸힐", "status": "reviewed"}
+{"key": "1638006", "en": "Trehmund", "ko": "트레문트", "status": "reviewed"}
+{"key": "1638007", "en": "Mountford", "ko": "마운트퍼드", "status": "reviewed"}
+{"key": "1638008", "en": "Ballham", "ko": "볼럼", "status": "reviewed"}
+{"key": "1638009", "en": "Entrund", "ko": "엔트룬트", "status": "reviewed"}
+{"key": "1638010", "en": "Corrieham", "ko": "코리엄", "status": "reviewed"}
+{"key": "1638011", "en": "Darnsbridge", "ko": "단스브리지", "status": "reviewed"}
+{"key": "1638012", "en": "Parlourshome", "ko": "팔러스홈", "status": "reviewed"}
+{"key": "1638013", "en": "Lienmund", "ko": "린문트", "status": "reviewed"}
+{"key": "1638014", "en": "Deerbrook", "ko": "디어브룩", "status": "reviewed"}
+{"key": "1638015", "en": "Tafelrod", "ko": "타펠로트", "status": "reviewed"}
+{"key": "1638016", "en": "Churchville", "ko": "처치빌", "status": "reviewed"}
+{"key": "1638017", "en": "Fishbrook", "ko": "피시브룩", "status": "reviewed"}
+{"key": "1638018", "en": "Vulturebrook", "ko": "벌처브룩", "status": "reviewed"}
+{"key": "1638019", "en": "Thunderbrook", "ko": "선더브룩", "status": "reviewed"}
+{"key": "1638020", "en": "Oxrock", "ko": "옥스록", "status": "reviewed"}
+{"key": "1638021", "en": "Blockvalley", "ko": "블록밸리", "status": "reviewed"}
+{"key": "1638022", "en": "Firtown", "ko": "퍼타운", "status": "reviewed"}
+{"key": "1638023", "en": "Beaverbrook", "ko": "비버브룩", "status": "reviewed"}
+{"key": "1638024", "en": "Birchfield", "ko": "버치필드", "status": "reviewed"}
+{"key": "1638025", "en": "Deershome", "ko": "디어스홈", "status": "reviewed"}
+{"key": "1638026", "en": "Angelhardt", "ko": "앙겔하르트", "status": "reviewed"}
+{"key": "1638027", "en": "Oldhamlet", "ko": "올드햄릿", "status": "reviewed"}
+{"key": "1638028", "en": "Dorningen", "ko": "도르닝겐", "status": "reviewed"}
+{"key": "1638029", "en": "Flaxburg", "ko": "플락스부르크", "status": "reviewed"}
+{"key": "1638030", "en": "Frogshamlet", "ko": "프록스햄릿", "status": "reviewed"}
+{"key": "1638031", "en": "Gaenslingen", "ko": "갠슬링겐", "status": "reviewed"}
+{"key": "1638032", "en": "Grovefield", "ko": "그로브필드", "status": "reviewed"}
+{"key": "1638033", "en": "Ilsenheim", "ko": "일젠하임", "status": "reviewed"}
+{"key": "1638034", "en": "Michaelwells", "ko": "마이클웰스", "status": "reviewed"}
+{"key": "1638035", "en": "Limehome", "ko": "라임홈", "status": "reviewed"}
+{"key": "1638036", "en": "Smallhill", "ko": "스몰힐", "status": "reviewed"}
+{"key": "1638037", "en": "Mayvalley", "ko": "메이밸리", "status": "reviewed"}
+{"key": "1638038", "en": "Nuthamlet", "ko": "넛햄릿", "status": "reviewed"}
+{"key": "1638039", "en": "Otterbrook", "ko": "오터브룩", "status": "reviewed"}
+{"key": "1638040", "en": "Oldyard", "ko": "올드야드", "status": "reviewed"}
+{"key": "1638041", "en": "Poplargrove", "ko": "포플러그로브", "status": "reviewed"}
+{"key": "1638042", "en": "Parsonyard", "ko": "파슨야드", "status": "reviewed"}
+{"key": "1638043", "en": "Lowerhill", "ko": "로어힐", "status": "reviewed"}
+{"key": "1638044", "en": "Elmvalley", "ko": "엘름밸리", "status": "reviewed"}
+{"key": "1638045", "en": "Birdtown", "ko": "버드타운", "status": "reviewed"}
+{"key": "1638046", "en": "Wolfhill", "ko": "울프힐", "status": "reviewed"}
+{"key": "1638047", "en": "Zoeham", "ko": "조엄", "status": "reviewed"}
+{"key": "1638048", "en": "Pondyard", "ko": "폰드야드", "status": "reviewed"}
+{"key": "1638049", "en": "Volkach", "ko": "폴카흐", "status": "reviewed"}
+{"key": "1638050", "en": "Winterwoods", "ko": "윈터우즈", "status": "reviewed"}
+{"key": "1638051", "en": "Fieldhill", "ko": "필드힐", "status": "reviewed"}
+{"key": "1638052", "en": "Threeoaks", "ko": "스리오크스", "status": "reviewed"}
+{"key": "1638053", "en": "Hartham", "ko": "하텀", "status": "reviewed"}
+{"key": "1638054", "en": "Firebrook", "ko": "파이어브룩", "status": "reviewed"}
+{"key": "1638055", "en": "Shepardsmeadow", "ko": "셰퍼즈메도", "status": "reviewed"}
+{"key": "1638056", "en": "Ravenyard", "ko": "레이븐야드", "status": "reviewed"}
+{"key": "1638057", "en": "Thornbrook", "ko": "손브룩", "status": "reviewed"}
+{"key": "1638058", "en": "Millhome", "ko": "밀홈", "status": "reviewed"}
+{"key": "1638059", "en": "Mossex", "ko": "모섹스", "status": "reviewed"}
+{"key": "1638060", "en": "Bordermoore", "ko": "보더무어", "status": "reviewed"}
+{"key": "1638061", "en": "Willowvalley", "ko": "윌로밸리", "status": "reviewed"}
+{"key": "1638062", "en": "Highford", "ko": "하이퍼드", "status": "reviewed"}
+{"key": "1638063", "en": "Birdsong", "ko": "버드송", "status": "reviewed"}
+{"key": "1638064", "en": "Lowpoplar", "ko": "로포플러", "status": "reviewed"}
+{"key": "1638065", "en": "Firyard", "ko": "퍼야드", "status": "reviewed"}
+{"key": "1638066", "en": "Limemeadow", "ko": "라임메도", "status": "reviewed"}
+{"key": "1638067", "en": "Sevenbridge", "ko": "세븐브리지", "status": "reviewed"}
+{"key": "1638068", "en": "Wiscasset", "ko": "위스캐싯", "status": "reviewed"}
+{"key": "1638069", "en": "Greenstable", "ko": "그린스테이블", "status": "reviewed"}
+{"key": "1638070", "en": "Woodham", "ko": "우덤", "status": "reviewed"}
+{"key": "1638071", "en": "Stoneoaks", "ko": "스톤오크스", "status": "reviewed"}
+{"key": "1638072", "en": "Churchtown", "ko": "처치타운", "status": "reviewed"}
+{"key": "1638073", "en": "Bearvalley", "ko": "베어밸리", "status": "reviewed"}
+{"key": "1638074", "en": "Bishopshamlet", "ko": "비숍스햄릿", "status": "reviewed"}
+{"key": "1638075", "en": "Vineyard", "ko": "포도원", "status": "reviewed"}
+{"key": "1638076", "en": "Swantown", "ko": "스완타운", "status": "reviewed"}
+{"key": "1638077", "en": "Sunnyrock", "ko": "서니록", "status": "reviewed"}
+{"key": "1638078", "en": "Seafield", "ko": "시필드", "status": "reviewed"}
+{"key": "1638079", "en": "Whitechurch", "ko": "화이트처치", "status": "reviewed"}
+{"key": "1638080", "en": "Woodshome", "ko": "우즈홈", "status": "reviewed"}
+{"key": "1638081", "en": "Rockbridge", "ko": "록브리지", "status": "reviewed"}
+{"key": "1638082", "en": "Kingshill", "ko": "킹스힐", "status": "reviewed"}
+{"key": "1638083", "en": "Goosebrook", "ko": "구스브룩", "status": "reviewed"}
+{"key": "1638084", "en": "Boarhome", "ko": "보어홈", "status": "reviewed"}
+{"key": "1638085", "en": "Steedbrook", "ko": "스티드브룩", "status": "reviewed"}
+{"key": "1638086", "en": "Willowsmeadow", "ko": "윌로스메도", "status": "reviewed"}
+{"key": "1638087", "en": "Woodchurch", "ko": "우드처치", "status": "reviewed"}
+{"key": "1638088", "en": "Firhill", "ko": "퍼힐", "status": "reviewed"}
+{"key": "1638089", "en": "Redlarch", "ko": "레드라치", "status": "reviewed"}
+{"key": "1638090", "en": "Lilyrock", "ko": "릴리록", "status": "reviewed"}
+{"key": "1638091", "en": "Birdmeadow", "ko": "버드메도", "status": "reviewed"}
+{"key": "1638092", "en": "Heathenham", "ko": "히던엄", "status": "reviewed"}
+{"key": "1638093", "en": "Rockford", "ko": "록퍼드", "status": "reviewed"}
+{"key": "1638094", "en": "Eagleshome", "ko": "이글스홈", "status": "reviewed"}
+{"key": "1638095", "en": "Hawkshome", "ko": "호크스홈", "status": "reviewed"}
+{"key": "1638096", "en": "Moorebrook", "ko": "무어브룩", "status": "reviewed"}
+{"key": "1638097", "en": "Lowmeadow", "ko": "로메도", "status": "reviewed"}
+{"key": "1638098", "en": "Webham", "ko": "웹엄", "status": "reviewed"}
+{"key": "1638099", "en": "Gravechurch", "ko": "그레이브처치", "status": "reviewed"}
+{"key": "1638100", "en": "Godholm", "ko": "갓홀름", "status": "reviewed"}
+{"key": "1638500", "en": "Aschgabad", "ko": "아슈하바트", "status": "reviewed"}
+{"key": "1638501", "en": "Ku'Raast", "ko": "쿠라스트", "status": "reviewed"}
+{"key": "1638502", "en": "Merw", "ko": "메르브", "status": "reviewed"}
+{"key": "1638503", "en": "Kuhrang", "ko": "쿠랑", "status": "reviewed"}
+{"key": "1638504", "en": "Shiraz", "ko": "시라즈", "status": "reviewed"}
+{"key": "1638505", "en": "Yazd", "ko": "야즈드", "status": "reviewed"}
+{"key": "1638506", "en": "Azeer", "ko": "아지르", "status": "reviewed"}
+{"key": "1638507", "en": "Isfahan", "ko": "이스파한", "status": "reviewed"}
+{"key": "1638508", "en": "Kashan", "ko": "카샨", "status": "reviewed"}
+{"key": "1638509", "en": "Lut Kholein", "ko": "루트 콜레인", "status": "reviewed"}
+{"key": "1638510", "en": "Rasha", "ko": "라샤", "status": "reviewed"}
+{"key": "1638511", "en": "Kharazan", "ko": "카라잔", "status": "reviewed"}
+{"key": "1638512", "en": "Kerak", "ko": "케라크", "status": "reviewed"}
+{"key": "1638513", "en": "Baktran", "ko": "박트란", "status": "reviewed"}
+{"key": "1638514", "en": "Yatrib", "ko": "야트리브", "status": "reviewed"}
+{"key": "1638515", "en": "Tarbuk", "ko": "타르부크", "status": "reviewed"}
+{"key": "1638516", "en": "Tabarya", "ko": "타바리야", "status": "reviewed"}
+{"key": "1638517", "en": "Wadi Rhun", "ko": "와디 룬", "status": "reviewed"}
+{"key": "1638518", "en": "Mazar", "ko": "마자르", "status": "reviewed"}
+{"key": "1638519", "en": "Saphra", "ko": "사프라", "status": "reviewed"}
+{"key": "1638520", "en": "Agran", "ko": "아그란", "status": "reviewed"}
+{"key": "1638521", "en": "Ramman", "ko": "람만", "status": "reviewed"}
+{"key": "1638522", "en": "Bhaka", "ko": "바카", "status": "reviewed"}
+{"key": "1638523", "en": "Dameseq", "ko": "다메섹", "status": "reviewed"}
+{"key": "1638524", "en": "Al-Ghata", "ko": "알가타", "status": "reviewed"}
+{"key": "1638525", "en": "Jumirah", "ko": "주미라", "status": "reviewed"}
+{"key": "1638526", "en": "Khorum", "ko": "코룸", "status": "reviewed"}
+{"key": "1638527", "en": "Safid", "ko": "사피드", "status": "reviewed"}
+{"key": "1638528", "en": "Al-Mhadin", "ko": "알마딘", "status": "reviewed"}
+{"key": "1638529", "en": "Yatrib", "ko": "야트리브", "status": "reviewed"}
+{"key": "1638530", "en": "Wadi Mun", "ko": "와디 문", "status": "reviewed"}
+{"key": "1638531", "en": "Pamyrna", "ko": "파미르나", "status": "reviewed"}
+{"key": "1638532", "en": "Rakhum", "ko": "라쿰", "status": "reviewed"}
+{"key": "1638533", "en": "Mharesh", "ko": "마레시", "status": "reviewed"}
+{"key": "1638534", "en": "Khasbah", "ko": "카스바", "status": "reviewed"}
+{"key": "1638535", "en": "Ar-Jhad", "ko": "아르자드", "status": "reviewed"}
+{"key": "1638536", "en": "Thagran", "ko": "타그란", "status": "reviewed"}
+{"key": "1638537", "en": "Rhagas", "ko": "라가스", "status": "reviewed"}
+{"key": "1638538", "en": "Shabbaz", "ko": "샤바즈", "status": "reviewed"}
+{"key": "1638539", "en": "Talrûn", "ko": "탈룬", "status": "reviewed"}
+{"key": "1638540", "en": "Meknas", "ko": "메크나스", "status": "reviewed"}
+{"key": "1638541", "en": "Baghari", "ko": "바가리", "status": "reviewed"}
+{"key": "1638542", "en": "El Jahida", "ko": "엘 자히다", "status": "reviewed"}
+{"key": "1638543", "en": "Sidi Bendour", "ko": "시디 벤두르", "status": "reviewed"}
+{"key": "1638544", "en": "Jerada", "ko": "제라다", "status": "reviewed"}
+{"key": "1638545", "en": "Tarakous", "ko": "타라쿠스", "status": "reviewed"}
+{"key": "1638546", "en": "Anou Amrad", "ko": "아누 암라드", "status": "reviewed"}
+{"key": "1638547", "en": "Sakoura", "ko": "사쿠라", "status": "reviewed"}
+{"key": "1638548", "en": "Fraita", "ko": "프라이타", "status": "reviewed"}
+{"key": "1638549", "en": "Mazouri", "ko": "마주리", "status": "reviewed"}
+{"key": "1638550", "en": "Ras el-Rahal", "ko": "라스 엘라할", "status": "reviewed"}
+{"key": "1638551", "en": "Anisha", "ko": "아니샤", "status": "reviewed"}
+{"key": "1638552", "en": "Chemaya", "ko": "셰마야", "status": "reviewed"}
+{"key": "1638553", "en": "Khuadra", "ko": "쿠아드라", "status": "reviewed"}
+{"key": "1638554", "en": "Souk el-Shamir", "ko": "수크 엘샤미르", "status": "reviewed"}
+{"key": "1638555", "en": "Beni Idir", "ko": "베니 이디르", "status": "reviewed"}
+{"key": "1638556", "en": "Sefiret", "ko": "세피레트", "status": "reviewed"}
+{"key": "1638557", "en": "Najima", "ko": "나지마", "status": "reviewed"}
+{"key": "1638558", "en": "El Heddir", "ko": "엘 헤디르", "status": "reviewed"}
+{"key": "1638559", "en": "Thaya", "ko": "타야", "status": "reviewed"}
+{"key": "1638560", "en": "Khalfala", "ko": "칼팔라", "status": "reviewed"}
+{"key": "1638561", "en": "Djalfa", "ko": "잘파", "status": "reviewed"}
+{"key": "1638562", "en": "Al Farez", "ko": "알 파레즈", "status": "reviewed"}
+{"key": "1638563", "en": "Mit Yazid", "ko": "미트 야지드", "status": "reviewed"}
+{"key": "1638564", "en": "Abu ash Shuq", "ko": "아부 아시 슈크", "status": "reviewed"}
+{"key": "1638565", "en": "Senjaha", "ko": "센자하", "status": "reviewed"}
+{"key": "1638566", "en": "Kafr Salam", "ko": "카프르 살람", "status": "reviewed"}
+{"key": "1638567", "en": "Izab Difshu", "ko": "이자브 디프슈", "status": "reviewed"}
+{"key": "1638568", "en": "Abu Qir", "ko": "아부 키르", "status": "reviewed"}
+{"key": "1638569", "en": "Mit Hashim", "ko": "미트 하심", "status": "reviewed"}
+{"key": "1638570", "en": "Al Amir", "ko": "알 아미르", "status": "reviewed"}
+{"key": "1638571", "en": "Buhayrat", "ko": "부하이라트", "status": "reviewed"}
+{"key": "1638572", "en": "Mahellat ", "ko": "마할라트", "status": "reviewed"}
+{"key": "1638573", "en": "Al Hamul", "ko": "알 하물", "status": "reviewed"}
+{"key": "1638574", "en": "Tunus", "ko": "투누스", "status": "reviewed"}
+{"key": "1638575", "en": "Awlad Salmahi", "ko": "아울라드 살마히", "status": "reviewed"}
+{"key": "1638576", "en": "Ish Shaykh", "ko": "이시 샤이크", "status": "reviewed"}
+{"key": "1638577", "en": "Barekah", "ko": "바레카", "status": "reviewed"}
+{"key": "1638578", "en": "El Hubayl", "ko": "엘 후바일", "status": "reviewed"}
+{"key": "1638579", "en": " Al Halefi ", "ko": " 알 할레피", "status": "reviewed"}
+{"key": "1638580", "en": "Awlad Khalif", "ko": "아울라드 칼리프", "status": "reviewed"}
+{"key": "1638581", "en": "Ma’alla", "ko": "마알라", "status": "reviewed"}
+{"key": "1638582", "en": "Mekhasirnah", "ko": "메카시르나", "status": "reviewed"}
+{"key": "1638583", "en": "Dabud", "ko": "다부드", "status": "reviewed"}
+{"key": "1638584", "en": "Naj’ Kuludul", "ko": "나지 쿨루둘", "status": "reviewed"}
+{"key": "1638585", "en": "Dihmat", "ko": "디흐마트", "status": "reviewed"}
+{"key": "1638586", "en": "Wadi al ’Arab", "ko": "와디 알 아랍", "status": "reviewed"}
+{"key": "1638587", "en": "Dahiryah", "ko": "다히리야", "status": "reviewed"}
+{"key": "1638588", "en": "Haffir", "ko": "하피르", "status": "reviewed"}
+{"key": "1638589", "en": "Quafas", "ko": "쿠아파스", "status": "reviewed"}
+{"key": "1638590", "en": "Hadar Kash", "ko": "하다르 카시", "status": "reviewed"}
+{"key": "1639000", "en": "Small Settlement", "ko": "소규모 정착지", "status": "reviewed"}
+{"key": "1639001", "en": "Settlement", "ko": "정착지", "status": "reviewed"}
+{"key": "1639002", "en": "Village", "ko": "마을", "status": "reviewed"}
+{"key": "1639003", "en": "Small Town", "ko": "소도시", "status": "reviewed"}
+{"key": "1639004", "en": "City", "ko": "도시", "status": "reviewed"}
+{"key": "1639005", "en": "Major city", "ko": "큰 도시", "status": "reviewed"}
+{"key": "1639006", "en": "Western City", "ko": "서방 도시", "status": "reviewed"}
+{"key": "1639007", "en": "Western Metropolis", "ko": "서방 대도시", "status": "reviewed"}
+{"key": "1639008", "en": "Emperor's Residence", "ko": "황제의 거처", "status": "reviewed"}
+{"key": "1639009", "en": "Large Metropolis", "ko": "거대 대도시", "status": "reviewed"}
+{"key": "1639010", "en": "Small Settlement", "ko": "소규모 정착지", "status": "reviewed"}
+{"key": "1639011", "en": "Settlement", "ko": "정착지", "status": "reviewed"}
+{"key": "1639012", "en": "Village", "ko": "마을", "status": "reviewed"}
+{"key": "1639013", "en": "Small Town", "ko": "소도시", "status": "reviewed"}
+{"key": "1639014", "en": "City", "ko": "도시", "status": "reviewed"}
+{"key": "1639015", "en": "Major city", "ko": "큰 도시", "status": "reviewed"}
+{"key": "1639016", "en": "Pilgrim's City", "ko": "순례자의 도시", "status": "reviewed"}
+{"key": "1639017", "en": "Eastern Metropolis", "ko": "동방 대도시", "status": "reviewed"}
+{"key": "1639018", "en": "Sultan's Residence", "ko": "술탄의 거처", "status": "reviewed"}
+{"key": "1639019", "en": "Small Settlement", "ko": "소규모 정착지", "status": "reviewed"}
+{"key": "1639020", "en": "Settlement", "ko": "정착지", "status": "reviewed"}
+{"key": "1639021", "en": "Village", "ko": "마을", "status": "reviewed"}
+{"key": "1639022", "en": "Small Town", "ko": "소도시", "status": "reviewed"}
+{"key": "1639023", "en": "City", "ko": "도시", "status": "reviewed"}
+{"key": "1639024", "en": "Major city", "ko": "큰 도시", "status": "reviewed"}
+{"key": "1639025", "en": "Commercial Centre", "ko": "상업 중심지", "status": "reviewed"}
+{"key": "1639026", "en": "Metropolis", "ko": "대도시", "status": "reviewed"}
+{"key": "1639027", "en": "Cosmopolitan City", "ko": "국제 도시", "status": "reviewed"}
+{"key": "1639507", "en": "Foreigner", "ko": "이방인", "status": "reviewed"}
+{"key": "1639508", "en": "Visitor from the Orient", "ko": "동방의 방문객", "status": "reviewed"}
+{"key": "1639509", "en": "Guest of the Bedouins", "ko": "베두인의 손님", "status": "reviewed"}
+{"key": "1639510", "en": "Ally of the Sheik", "ko": "셰이크의 동맹", "status": "reviewed"}
+{"key": "1639511", "en": "The Caliph's favourite", "ko": "칼리프의 총신", "status": "reviewed"}
+{"key": "1639512", "en": "Adviser to the Grand vizier", "ko": "대재상의 고문", "status": "reviewed"}
+{"key": "1639513", "en": "The Sultan's confidante", "ko": "술탄의 심복", "status": "reviewed"}
+{"key": "1645000", "en": "Lord Richard Northburgh", "ko": "리처드 노스버그 경", "status": "reviewed"}
+{"key": "1645001", "en": "Grand Vizier Al Zahir", "ko": "대재상 알 자히르", "status": "reviewed"}
+{"key": "1645002", "en": "Karim", "ko": "카림", "status": "reviewed"}
+{"key": "1645003", "en": "Udo", "ko": "우도", "status": "reviewed"}
+{"key": "1645004", "en": "Izmir", "ko": "이즈미르", "status": "reviewed"}
+{"key": "1645006", "en": "Marie d'Artois", "ko": "마리 다르투아", "status": "reviewed"}
+{"key": "1645007", "en": "Udo_WAR", "ko": "Udo_WAR", "status": "keep"}
+{"key": "1645008", "en": "Udo_PEACE", "ko": "Udo_PEACE", "status": "keep"}
+{"key": "1645009", "en": "Udo_TRADE", "ko": "Udo_TRADE", "status": "keep"}
+{"key": "1645010", "en": "Udo_ALLY", "ko": "Udo_ALLY", "status": "keep"}
+{"key": "1645011", "en": "Brother Hilarius", "ko": "힐라리우스 수사", "status": "reviewed"}
+{"key": "1645012", "en": "Cuno von Rembold", "ko": "쿠노 폰 렘볼트", "status": "reviewed"}
+{"key": "1645013", "en": "Benedicta", "ko": "베네딕타", "status": "reviewed"}
+{"key": "1645014", "en": "Hekata", "ko": "헤카타", "status": "reviewed"}
+{"key": "1645016", "en": "Barnabas", "ko": "바르나바스", "status": "reviewed"}
+{"key": "1645017", "en": "Al Rashid", "ko": "알 라시드", "status": "reviewed"}
+{"key": "1645019", "en": "GlobalEnemy", "ko": "GlobalEnemy", "status": "reviewed"}
+{"key": "1645020", "en": "Baronessa Constanza Zanchi", "ko": "콘스탄차 잔키 남작 부인", "status": "reviewed"}
+{"key": "1645021", "en": "Leif Jorgensen", "ko": "레이프 요르겐센", "status": "reviewed"}
+{"key": "1645022", "en": "Sir Gavin Langton", "ko": "개빈 랭턴 경", "status": "reviewed"}
+{"key": "1645023", "en": "Hildegard von Lewenstein", "ko": "힐데가르트 폰 레벤슈타인", "status": "reviewed"}
+{"key": "1645024", "en": "Kardinal Lucius", "ko": "루키우스 추기경", "status": "reviewed"}
+{"key": "1645025", "en": "Willem van der Mark", "ko": "빌럼 판 데르 마르크", "status": "reviewed"}
+{"key": "1645026", "en": "Giovanni di Mercante", "ko": "조반니 디 메르칸테", "status": "reviewed"}
+{"key": "1645027", "en": "Helena Flores", "ko": "헬레나 플로레스", "status": "reviewed"}
+{"key": "1645028", "en": "Guy Forcas", "ko": "기 포르카스", "status": "reviewed"}
+{"key": "1645079", "en": "Emperor", "ko": "황제", "status": "reviewed"}
+{"key": "1645080", "en": "Emperor", "ko": "황제", "status": "reviewed"}
+{"key": "1645081", "en": "Hassan ben Sahid", "ko": "하산 벤 사히드", "status": "reviewed"}
+{"key": "1645082", "en": "Sultan", "ko": "술탄", "status": "reviewed"}
+{"key": "1645083", "en": "Messenger", "ko": "전령", "status": "reviewed"}
+{"key": "1645084", "en": "Merchant", "ko": "상인", "status": "reviewed"}
+{"key": "1645085", "en": "Ibn al Hakim ", "ko": "이븐 알 하킴", "status": "reviewed"}
+{"key": "1649915", "en": "Sultan", "ko": "술탄", "status": "reviewed"}
+{"key": "1649916", "en": "Hassan ben Sahid", "ko": "하산 벤 사히드", "status": "reviewed"}
+{"key": "1649917", "en": "Hassan ben Sahid", "ko": "하산 벤 사히드", "status": "reviewed"}
+{"key": "1645029", "en": "Lord Richard Northburgh", "ko": "리처드 노스버그 경", "status": "reviewed"}
+{"key": "1645030", "en": "Grand Vizier Al Zahir", "ko": "대재상 알 자히르", "status": "reviewed"}
+{"key": "1649900", "en": "Lord Northburgh", "ko": "노스버그 경", "status": "reviewed"}
+{"key": "1649901", "en": "Al Zahir", "ko": "알 자히르", "status": "reviewed"}
+{"key": "1649902", "en": "Baronessa Constanza", "ko": "콘스탄차 남작 부인", "status": "reviewed"}
+{"key": "1649903", "en": "Sir Gavin", "ko": "개빈 경", "status": "reviewed"}
+{"key": "1649904", "en": "Abbess Hildegard", "ko": "힐데가르트 수녀원장", "status": "reviewed"}
+{"key": "1649920", "en": "Lucius", "ko": "루키우스", "status": "reviewed"}
+{"key": "1649906", "en": "Trader Giovanni", "ko": "상인 조반니", "status": "reviewed"}
+{"key": "1649907", "en": "Guy", "ko": "기", "status": "reviewed"}
+{"key": "1649919", "en": "Marie", "ko": "마리", "status": "reviewed"}
+{"key": "1649921", "en": "Helena", "ko": "헬레나", "status": "reviewed"}
+{"key": "1649922", "en": "Willem", "ko": "빌럼", "status": "reviewed"}
+{"key": "1649923", "en": "Leif", "ko": "레이프", "status": "reviewed"}
+{"key": "1649924", "en": "Hassan", "ko": "하산", "status": "reviewed"}
+{"key": "1649925", "en": "Cuno", "ko": "쿠노", "status": "reviewed"}
+{"key": "1649905", "en": "Beggar", "ko": "거지", "status": "reviewed"}
+{"key": "1649908", "en": "Bandit", "ko": "산적", "status": "reviewed"}
+{"key": "1649909", "en": "Peasant", "ko": "농민", "status": "reviewed"}
+{"key": "1649910", "en": "Citizen", "ko": "시민", "status": "reviewed"}
+{"key": "1649911", "en": "Patrician", "ko": "상류층", "status": "reviewed"}
+{"key": "1649912", "en": "Noblemen", "ko": "귀족", "status": "reviewed"}
+{"key": "1649913", "en": "Nomad", "ko": "유목민", "status": "reviewed"}
+{"key": "1649914", "en": "Ambassador", "ko": "대사", "status": "reviewed"}
+{"key": "1645018", "en": "Residents", "ko": "주민", "status": "reviewed"}
+{"key": "1640000", "en": "Santa Maria", "ko": "산타 마리아", "status": "reviewed"}
+{"key": "1640001", "en": "Neptune", "ko": "넵튠", "status": "reviewed"}
+{"key": "1640002", "en": "Seagull", "ko": "갈매기", "status": "reviewed"}
+{"key": "1640003", "en": "Santa Barbara", "ko": "산타 바르바라", "status": "reviewed"}
+{"key": "1640004", "en": "Tornado", "ko": "토네이도", "status": "reviewed"}
+{"key": "1640005", "en": "Swallow", "ko": "제비", "status": "reviewed"}
+{"key": "1640006", "en": "Orena", "ko": "오레나", "status": "reviewed"}
+{"key": "1640007", "en": "Swordfish", "ko": "황새치", "status": "reviewed"}
+{"key": "1640008", "en": "Poseidon", "ko": "포세이돈", "status": "reviewed"}
+{"key": "1640009", "en": "Taurus", "ko": "타우루스", "status": "reviewed"}
+{"key": "1640010", "en": "Scorpio", "ko": "스코르피오", "status": "reviewed"}
+{"key": "1640011", "en": "Pinta", "ko": "핀타", "status": "reviewed"}
+{"key": "1640012", "en": "Nina", "ko": "니냐", "status": "reviewed"}
+{"key": "1640013", "en": "Columbus", "ko": "콜럼버스", "status": "reviewed"}
+{"key": "1640014", "en": "Excalibur", "ko": "엑스칼리버", "status": "reviewed"}
+{"key": "1640015", "en": "North Wind", "ko": "북풍", "status": "reviewed"}
+{"key": "1640016", "en": "Magellan", "ko": "마젤란", "status": "reviewed"}
+{"key": "1640017", "en": "Argo", "ko": "아르고", "status": "reviewed"}
+{"key": "1640018", "en": "Rio Grande", "ko": "리오 그란데", "status": "reviewed"}
+{"key": "1640019", "en": "Pegasus", "ko": "페가수스", "status": "reviewed"}
+{"key": "1640020", "en": "Comet", "ko": "혜성", "status": "reviewed"}
+{"key": "1640021", "en": "Hermes", "ko": "헤르메스", "status": "reviewed"}
+{"key": "1640022", "en": "Achilles", "ko": "아킬레우스", "status": "reviewed"}
+{"key": "1640023", "en": "Ulysses", "ko": "율리시스", "status": "reviewed"}
+{"key": "1640024", "en": "Orion", "ko": "오리온", "status": "reviewed"}
+{"key": "1640025", "en": "Atalanta", "ko": "아탈란타", "status": "reviewed"}
+{"key": "1640026", "en": "Genesis", "ko": "제네시스", "status": "reviewed"}
+{"key": "1640027", "en": "Mistral", "ko": "미스트랄", "status": "reviewed"}
+{"key": "1640028", "en": "Albatross", "ko": "앨버트로스", "status": "reviewed"}
+{"key": "1640029", "en": "Pacific", "ko": "태평양", "status": "reviewed"}
+{"key": "1640030", "en": "Polaris", "ko": "폴라리스", "status": "reviewed"}
+{"key": "1640031", "en": "Triton", "ko": "트리톤", "status": "reviewed"}
+{"key": "1640032", "en": "Aries", "ko": "아리에스", "status": "reviewed"}
+{"key": "1640033", "en": "Stoertebecker", "ko": "슈퇴르테베커", "status": "reviewed"}
+{"key": "1640034", "en": "Isamar", "ko": "이사마르", "status": "reviewed"}
+{"key": "1640035", "en": "Sea urchin", "ko": "성게", "status": "reviewed"}
+{"key": "1640036", "en": "Breeze", "ko": "산들바람", "status": "reviewed"}
+{"key": "1640037", "en": "Prometheus", "ko": "프로메테우스", "status": "reviewed"}
+{"key": "1640038", "en": "Britanic", "ko": "브리타닉", "status": "reviewed"}
+{"key": "1640039", "en": "Minnow", "ko": "피라미", "status": "reviewed"}
+{"key": "1640040", "en": "Interceptor", "ko": "인터셉터", "status": "reviewed"}
+{"key": "1640041", "en": "Excelsior", "ko": "엑셀시어", "status": "reviewed"}
+{"key": "1640042", "en": "Marlin", "ko": "청새치", "status": "reviewed"}
+{"key": "1640043", "en": "Essex", "ko": "에식스", "status": "reviewed"}
+{"key": "1640044", "en": "Arctic", "ko": "북극", "status": "reviewed"}
+{"key": "1640045", "en": "Nemesis", "ko": "네메시스", "status": "reviewed"}
+{"key": "1640046", "en": "Vanadis", "ko": "바나디스", "status": "reviewed"}
+{"key": "1640047", "en": "Jellyfish", "ko": "해파리", "status": "reviewed"}
+{"key": "1640048", "en": "Far Journey", "ko": "머나먼 여정", "status": "reviewed"}
+{"key": "1640049", "en": "Narvic", "ko": "나르비크", "status": "reviewed"}
+{"key": "1640050", "en": "Walrus", "ko": "월러스", "status": "reviewed"}
+{"key": "1640051", "en": "Ol' Lainey", "ko": "올드 레이니", "status": "reviewed"}
+{"key": "1640052", "en": "Mermaid", "ko": "인어", "status": "reviewed"}
+{"key": "1640053", "en": "Octopus", "ko": "문어", "status": "reviewed"}
+{"key": "1640054", "en": "Herring", "ko": "청어", "status": "reviewed"}
+{"key": "1640055", "en": "Pelican", "ko": "펠리컨", "status": "reviewed"}
+{"key": "1640056", "en": "Zeus", "ko": "제우스", "status": "reviewed"}
+{"key": "1640057", "en": "Orca", "ko": "범고래", "status": "reviewed"}
+{"key": "1640058", "en": "Nymph", "ko": "님프", "status": "reviewed"}
+{"key": "1640059", "en": "Aquarius", "ko": "아쿠아리우스", "status": "reviewed"}
+{"key": "1640060", "en": "Mercury", "ko": "머큐리", "status": "reviewed"}
+{"key": "1640061", "en": "Monsoon", "ko": "몬순", "status": "reviewed"}
+{"key": "1640062", "en": "Loreley", "ko": "로렐라이", "status": "reviewed"}
+{"key": "1640063", "en": "Sea Otter", "ko": "해달", "status": "reviewed"}
+{"key": "1640064", "en": "Ondina", "ko": "온디나", "status": "reviewed"}
+{"key": "1640065", "en": "Vistamar", "ko": "비스타마르", "status": "reviewed"}
+{"key": "1640066", "en": "Santa Cruz", "ko": "산타 크루스", "status": "reviewed"}
+{"key": "1640067", "en": "Stella Maris", "ko": "스텔라 마리스", "status": "reviewed"}
+{"key": "1640068", "en": "Jelmar", "ko": "옐마르", "status": "reviewed"}
+{"key": "1640069", "en": "Horizons", "ko": "수평선", "status": "reviewed"}
+{"key": "1640070", "en": "Perseus", "ko": "페르세우스", "status": "reviewed"}
+{"key": "1640071", "en": "Tuna", "ko": "참치", "status": "reviewed"}
+{"key": "1640072", "en": "Solaris", "ko": "솔라리스", "status": "reviewed"}
+{"key": "1640073", "en": "Gloriana", "ko": "글로리아나", "status": "reviewed"}
+{"key": "1640074", "en": "Marco Polo", "ko": "마르코 폴로", "status": "reviewed"}
+{"key": "1640075", "en": "Regina Maris", "ko": "레지나 마리스", "status": "reviewed"}
+{"key": "1640076", "en": "Windbote", "ko": "바람의 전령", "status": "reviewed"}
+{"key": "1640077", "en": "Catfish", "ko": "메기", "status": "reviewed"}
+{"key": "1640078", "en": "Jolly Roger", "ko": "졸리 로저", "status": "reviewed"}
+{"key": "1640079", "en": "Blue Vastness", "ko": "푸른 대양", "status": "reviewed"}
+{"key": "1640080", "en": "Sigandor", "ko": "시간도르", "status": "reviewed"}
+{"key": "1640081", "en": "Capricorn", "ko": "카프리콘", "status": "reviewed"}
+{"key": "1640082", "en": "Acasta", "ko": "아카스타", "status": "reviewed"}
+{"key": "1640083", "en": "Heureka", "ko": "유레카", "status": "reviewed"}
+{"key": "1640084", "en": "Minotaur", "ko": "미노타우로스", "status": "reviewed"}
+{"key": "1640085", "en": "Daedalus", "ko": "다이달로스", "status": "reviewed"}
+{"key": "1640086", "en": "Orpheus", "ko": "오르페우스", "status": "reviewed"}
+{"key": "1640087", "en": "Antigua", "ko": "앤티가", "status": "reviewed"}
+{"key": "1640088", "en": "Fortuna", "ko": "포르투나", "status": "reviewed"}
+{"key": "1640089", "en": "Endurance", "ko": "인듀어런스", "status": "reviewed"}
+{"key": "1640090", "en": "Typhoon", "ko": "태풍", "status": "reviewed"}
+{"key": "1640091", "en": "Argo", "ko": "아르고", "status": "reviewed"}
+{"key": "1640500", "en": "Topaz", "ko": "토파즈", "status": "reviewed"}
+{"key": "1640501", "en": "Daria", "ko": "다리아", "status": "reviewed"}
+{"key": "1640502", "en": "Ikara", "ko": "이카라", "status": "reviewed"}
+{"key": "1640503", "en": "Rashida", "ko": "라시다", "status": "reviewed"}
+{"key": "1640504", "en": "Bahira", "ko": "바히라", "status": "reviewed"}
+{"key": "1640505", "en": "Jaida", "ko": "자이다", "status": "reviewed"}
+{"key": "1640506", "en": "Jasmine", "ko": "자스민", "status": "reviewed"}
+{"key": "1640507", "en": "Halima", "ko": "할리마", "status": "reviewed"}
+{"key": "1640508", "en": "Noura", "ko": "누라", "status": "reviewed"}
+{"key": "1640509", "en": "Shahar", "ko": "샤하르", "status": "reviewed"}
+{"key": "1640510", "en": "Tabitha", "ko": "타비타", "status": "reviewed"}
+{"key": "1640511", "en": "Munya", "ko": "무냐", "status": "reviewed"}
+{"key": "1640512", "en": "Nadrah", "ko": "나드라", "status": "reviewed"}
+{"key": "1640513", "en": "Malakeh", "ko": "말라케", "status": "reviewed"}
+{"key": "1640514", "en": "Abida", "ko": "아비다", "status": "reviewed"}
+{"key": "1640515", "en": "Abqurah", "ko": "압쿠라", "status": "reviewed"}
+{"key": "1640516", "en": "Ad’ifaah", "ko": "아디파", "status": "reviewed"}
+{"key": "1640517", "en": "Baschira", "ko": "바시라", "status": "reviewed"}
+{"key": "1640518", "en": "Chanda", "ko": "찬다", "status": "reviewed"}
+{"key": "1640519", "en": "Daneen", "ko": "다닌", "status": "reviewed"}
+{"key": "1640520", "en": "Erum", "ko": "에룸", "status": "reviewed"}
+{"key": "1640521", "en": "Atiya", "ko": "아티야", "status": "reviewed"}
+{"key": "1640522", "en": "Eshal", "ko": "에샬", "status": "reviewed"}
+{"key": "1640523", "en": "Azeeza", "ko": "아지자", "status": "reviewed"}
+{"key": "1640524", "en": "Fairuzah", "ko": "파이루자", "status": "reviewed"}
+{"key": "1640525", "en": "Ghania", "ko": "가니아", "status": "reviewed"}
+{"key": "1640526", "en": "Hanan", "ko": "하난", "status": "reviewed"}
+{"key": "1640527", "en": "Binesh", "ko": "비네시", "status": "reviewed"}
+{"key": "1640528", "en": "Jadah", "ko": "자다", "status": "reviewed"}
+{"key": "1640529", "en": "Maira", "ko": "마이라", "status": "reviewed"}
+{"key": "1640530", "en": "Huma", "ko": "후마", "status": "reviewed"}
+{"key": "1640531", "en": "Jawna", "ko": "자우나", "status": "reviewed"}
+{"key": "1640532", "en": "Awa", "ko": "아와", "status": "reviewed"}
+{"key": "1640533", "en": "Fiza", "ko": "피자", "status": "reviewed"}
+{"key": "1640534", "en": "Habiba", "ko": "하비바", "status": "reviewed"}
+{"key": "1640535", "en": "Aroosa", "ko": "아루사", "status": "reviewed"}
+{"key": "1640536", "en": "Malayeka", "ko": "말라예카", "status": "reviewed"}
+{"key": "1640537", "en": "Senada", "ko": "세나다", "status": "reviewed"}
+{"key": "1640538", "en": "Wafiyah", "ko": "와피야", "status": "reviewed"}
+{"key": "1640539", "en": "Yamha", "ko": "얌하", "status": "reviewed"}
+{"key": "1640540", "en": "Aimal", "ko": "아이말", "status": "reviewed"}
+{"key": "1640541", "en": "Meymona", "ko": "메이모나", "status": "reviewed"}
+{"key": "1640542", "en": "Rabab", "ko": "라바브", "status": "reviewed"}
+{"key": "1640543", "en": "Zahara", "ko": "자하라", "status": "reviewed"}
+{"key": "1640544", "en": "Noor-Al-haya", "ko": "누르 알하야", "status": "reviewed"}
+{"key": "1640545", "en": "Yakootah", "ko": "야쿠타", "status": "reviewed"}
+{"key": "1640546", "en": "Reeha", "ko": "리하", "status": "reviewed"}
+{"key": "1640547", "en": "Mirah", "ko": "미라", "status": "reviewed"}
+{"key": "1640548", "en": "Kanzah", "ko": "칸자", "status": "reviewed"}
+{"key": "1640549", "en": "Hazar", "ko": "하자르", "status": "reviewed"}
+{"key": "1640550", "en": "Nabilah", "ko": "나빌라", "status": "reviewed"}
+{"key": "1640551", "en": "Sfiyah", "ko": "스피야", "status": "reviewed"}
+{"key": "1640552", "en": "Wareesha", "ko": "와리샤", "status": "reviewed"}
+{"key": "1640553", "en": "Anjum", "ko": "안줌", "status": "reviewed"}
+{"key": "1640554", "en": "Reja", "ko": "레자", "status": "reviewed"}
+{"key": "1640555", "en": "Shahana", "ko": "샤하나", "status": "reviewed"}
+{"key": "1640556", "en": "Nejat", "ko": "네자트", "status": "reviewed"}
+{"key": "1640557", "en": "Husna", "ko": "후스나", "status": "reviewed"}
+{"key": "1640558", "en": "Sobia", "ko": "소비아", "status": "reviewed"}
+{"key": "1640559", "en": "Warqa", "ko": "와르카", "status": "reviewed"}
+{"key": "1640560", "en": "Nagheen", "ko": "나긴", "status": "reviewed"}
+{"key": "1640561", "en": "Iraj", "ko": "이라지", "status": "reviewed"}
+{"key": "1640562", "en": "Mishel", "ko": "미셸", "status": "reviewed"}
+{"key": "1640563", "en": "Hiyam", "ko": "히얌", "status": "reviewed"}
+{"key": "1640564", "en": "Nafiah", "ko": "나피아", "status": "reviewed"}
+{"key": "1640565", "en": "Shajee’ah", "ko": "샤지아", "status": "reviewed"}
+{"key": "1640566", "en": "Naseemah", "ko": "나시마", "status": "reviewed"}
+{"key": "1640567", "en": "Heela", "ko": "힐라", "status": "reviewed"}
+{"key": "1640568", "en": "Aimal", "ko": "아이말", "status": "reviewed"}
+{"key": "1640569", "en": "Mubashirah", "ko": "무바시라", "status": "reviewed"}
+{"key": "1641000", "en": "Calypso", "ko": "칼립소", "status": "reviewed"}
+{"key": "1641001", "en": "Pantera", "ko": "판테라", "status": "reviewed"}
+{"key": "1641002", "en": "Mantis", "ko": "만티스", "status": "reviewed"}
+{"key": "1641003", "en": "Red Devil", "ko": "붉은 악마", "status": "reviewed"}
+{"key": "1641004", "en": "Virago", "ko": "비라고", "status": "reviewed"}
+{"key": "1641005", "en": "Zodiac", "ko": "조디악", "status": "reviewed"}
+{"key": "1641006", "en": "Calmar", "ko": "칼마르", "status": "reviewed"}
+{"key": "1641007", "en": "Pele", "ko": "펠레", "status": "reviewed"}
+{"key": "1641008", "en": "Hessa", "ko": "헤사", "status": "reviewed"}
+{"key": "1641009", "en": "Iba", "ko": "이바", "status": "reviewed"}
+{"key": "1641010", "en": "Afya", "ko": "아피야", "status": "reviewed"}
+{"key": "1641011", "en": "Amira", "ko": "아미라", "status": "reviewed"}
+{"key": "1641012", "en": "Basilah", "ko": "바실라", "status": "reviewed"}
+{"key": "1641013", "en": "Fauzia", "ko": "파우지아", "status": "reviewed"}
+{"key": "1641014", "en": "Ghaziyah", "ko": "가지야", "status": "reviewed"}
+{"key": "1641015", "en": "Jalilah", "ko": "잘릴라", "status": "reviewed"}
+{"key": "1641016", "en": "Kehkashan", "ko": "케카샨", "status": "reviewed"}
+{"key": "1641017", "en": "Leyla", "ko": "레일라", "status": "reviewed"}
+{"key": "1641018", "en": "Muazzaz", "ko": "무아자즈", "status": "reviewed"}
+{"key": "1641019", "en": "Shaheenah", "ko": "샤히나", "status": "reviewed"}
+{"key": "1641020", "en": "Nargis", "ko": "나르기스", "status": "reviewed"}
+{"key": "1641021", "en": "Varisha", "ko": "바리샤", "status": "reviewed"}
+{"key": "1641022", "en": "Mehvesh", "ko": "메베시", "status": "reviewed"}
+{"key": "1641023", "en": "Jammana", "ko": "잠마나", "status": "reviewed"}
+{"key": "1641024", "en": "Binesh", "ko": "비네시", "status": "reviewed"}
+{"key": "1641025", "en": "Khulud", "ko": "쿨루드", "status": "reviewed"}
+{"key": "1641026", "en": "Zoufishan", "ko": "조피샨", "status": "reviewed"}
+{"key": "1641027", "en": "Saiqa", "ko": "사이카", "status": "reviewed"}
+{"key": "1641028", "en": "Leyla", "ko": "레일라", "status": "reviewed"}
+{"key": "1641029", "en": "Musnah", "ko": "무스나", "status": "reviewed"}
+{"key": "1650014", "en": "ANNOnymous", "ko": "ANNOnymous", "status": "reviewed"}
+{"key": "1650007", "en": "Lord Richard Northburgh", "ko": "리처드 노스버그 경", "status": "reviewed"}
+{"key": "1650030", "en": "Hassan ben Sahid", "ko": "하산 벤 사히드", "status": "reviewed"}
+{"key": "1650001", "en": "Al Zahir", "ko": "알 자히르", "status": "reviewed"}
+{"key": "1650029", "en": "Emperor", "ko": "황제", "status": "reviewed"}
+{"key": "1650031", "en": "Sultan", "ko": "술탄", "status": "reviewed"}
+{"key": "1650011", "en": "Patrician", "ko": "상류층", "status": "reviewed"}
+{"key": "1650009", "en": "Nobleman", "ko": "귀족", "status": "reviewed"}
+{"key": "1650004", "en": "Citizen", "ko": "시민", "status": "reviewed"}
+{"key": "1650012", "en": "Peasant", "ko": "농민", "status": "reviewed"}
+{"key": "1650027", "en": "Beggar", "ko": "거지", "status": "reviewed"}
+{"key": "1650000", "en": "Nomad", "ko": "유목민", "status": "reviewed"}
+{"key": "1650002", "en": "Baronessa Constanza Zanchi", "ko": "콘스탄차 잔키 남작 부인", "status": "reviewed"}
+{"key": "1650003", "en": "Cardinal Lucius", "ko": "루키우스 추기경", "status": "reviewed"}
+{"key": "1650005", "en": "Helena Flores", "ko": "헬레나 플로레스", "status": "reviewed"}
+{"key": "1650006", "en": "Leif Jorgensen", "ko": "레이프 요르겐센", "status": "reviewed"}
+{"key": "1650008", "en": "Marie d'Artois", "ko": "마리 다르투아", "status": "reviewed"}
+{"key": "1650013", "en": "Sir Gavin Langton", "ko": "개빈 랭턴 경", "status": "reviewed"}
+{"key": "1650025", "en": "Willem van der Mark", "ko": "빌럼 판 데르 마르크", "status": "reviewed"}
+{"key": "1650022", "en": "Hildegard von Lewenstein", "ko": "힐데가르트 폰 레벤슈타인", "status": "reviewed"}
+{"key": "1650026", "en": "Giovanni di Mercante", "ko": "조반니 디 메르칸테", "status": "reviewed"}
+{"key": "1650028", "en": "Guy Forcas", "ko": "기 포르카스", "status": "reviewed"}
+{"key": "1650016", "en": "Karim", "ko": "카림", "status": "reviewed"}
+{"key": "1650017", "en": "Izmir", "ko": "이즈미르", "status": "reviewed"}
+{"key": "1650018", "en": "Brother Hilarius", "ko": "힐라리우스 수사", "status": "reviewed"}
+{"key": "1650019", "en": "Cuno von Rembold", "ko": "쿠노 폰 렘볼트", "status": "reviewed"}
+{"key": "1650020", "en": "Benedicta", "ko": "베네딕타", "status": "reviewed"}
+{"key": "1650021", "en": "Hekata", "ko": "헤카타", "status": "reviewed"}
+{"key": "1650023", "en": "Barnabas", "ko": "바르나바스", "status": "reviewed"}
+{"key": "1650024", "en": "Al Rashid", "ko": "알 라시드", "status": "reviewed"}
+{"key": "1650032", "en": "Ibn al Hakim", "ko": "이븐 알 하킴", "status": "reviewed"}
+{"key": "1650033", "en": "Ambassador", "ko": "대사", "status": "reviewed"}
+{"key": "1650034", "en": "Lord Richard Northburgh orientalisch", "ko": "리처드 노스버그 경 (동방)", "status": "reviewed"}
+{"key": "1650035", "en": "Sick Emperor", "ko": "병든 황제", "status": "reviewed"}
+{"key": "1650650", "en": "Harbour island", "ko": "항구 섬", "status": "reviewed"}
+{"key": "1650651", "en": "Small Reef", "ko": "작은 암초", "status": "reviewed"}
+{"key": "1650652", "en": "Large Reef", "ko": "큰 암초", "status": "reviewed"}
+{"key": "1650653", "en": "Stonebrook", "ko": "스톤브룩", "status": "reviewed"}
+{"key": "1650654", "en": "Cathedral city", "ko": "대성당 도시", "status": "reviewed"}
+{"key": "1650655", "en": "Refugee ship", "ko": "피난선", "status": "reviewed"}
+{"key": "1650800", "en": "Flower", "ko": "꽃", "status": "reviewed"}
+{"key": "1650801", "en": "Lily", "ko": "백합", "status": "reviewed"}
+{"key": "1650802", "en": "Tower", "ko": "탑", "status": "reviewed"}
+{"key": "1650803", "en": "Wheel", "ko": "바퀴", "status": "reviewed"}
+{"key": "1650804", "en": "Cross", "ko": "십자가", "status": "reviewed"}
+{"key": "1650805", "en": "Northern star", "ko": "북극성", "status": "reviewed"}
+{"key": "1650806", "en": "Shield", "ko": "방패", "status": "reviewed"}
+{"key": "1650807", "en": "Southern star", "ko": "남쪽 별", "status": "reviewed"}
+{"key": "1650808", "en": "Edelweiss", "ko": "에델바이스", "status": "reviewed"}
+{"key": "1650809", "en": "Potholder", "ko": "냄비 받침", "status": "reviewed"}
+{"key": "1650810", "en": "Knight's Cross", "ko": "기사 십자", "status": "reviewed"}
+{"key": "1650811", "en": "Sun", "ko": "태양", "status": "reviewed"}
+{"key": "1650812", "en": "Emblem 13", "ko": "문장 13", "status": "reviewed"}
+{"key": "1650813", "en": "Emblem 14", "ko": "문장 14", "status": "reviewed"}
+{"key": "1650814", "en": "Emblem 15", "ko": "문장 15", "status": "reviewed"}
+{"key": "1650815", "en": "Emblem 16", "ko": "문장 16", "status": "reviewed"}
+{"key": "1650816", "en": "Emblem 17", "ko": "문장 17", "status": "reviewed"}
+{"key": "1650817", "en": "Emblem 18", "ko": "문장 18", "status": "reviewed"}
+{"key": "1650818", "en": "Emblem 19", "ko": "문장 19", "status": "reviewed"}
+{"key": "1650819", "en": "Emblem 20", "ko": "문장 20", "status": "reviewed"}
+{"key": "1650820", "en": "Emblem 21", "ko": "문장 21", "status": "reviewed"}
+{"key": "1650821", "en": "Emblem 22", "ko": "문장 22", "status": "reviewed"}
+{"key": "1650822", "en": "Emblem 23", "ko": "문장 23", "status": "reviewed"}
+{"key": "1650823", "en": "Emblem 24", "ko": "문장 24", "status": "reviewed"}
+{"key": "1650824", "en": "Emblem 25", "ko": "문장 25", "status": "reviewed"}
+{"key": "1650825", "en": "Emblem 26", "ko": "문장 26", "status": "reviewed"}
+{"key": "1650826", "en": "Preorder", "ko": "예약 구매", "status": "reviewed"}
+{"key": "1650900", "en": "1.", "ko": "1.", "status": "keep"}
+{"key": "1650901", "en": "2.", "ko": "2.", "status": "keep"}
+{"key": "1650902", "en": "3.", "ko": "3.", "status": "keep"}
+{"key": "1650903", "en": "4.", "ko": "4.", "status": "keep"}
+{"key": "1650904", "en": "5.", "ko": "5.", "status": "keep"}
+{"key": "1650905", "en": "6.", "ko": "6.", "status": "keep"}
+{"key": "1650906", "en": "7.", "ko": "7.", "status": "keep"}
+{"key": "1650907", "en": "8.", "ko": "8.", "status": "keep"}
+{"key": "1650908", "en": "9.", "ko": "9.", "status": "keep"}
+{"key": "1650909", "en": "10.", "ko": "10.", "status": "keep"}
+{"key": "1650910", "en": "11.", "ko": "11.", "status": "keep"}
+{"key": "1650911", "en": "12.", "ko": "12.", "status": "keep"}
+{"key": "1650912", "en": "13.", "ko": "13.", "status": "keep"}
+{"key": "1650913", "en": "14.", "ko": "14.", "status": "keep"}
+{"key": "1650914", "en": "15.", "ko": "15.", "status": "keep"}
+{"key": "1651000", "en": "Order of the Star", "ko": "별의 기사단", "status": "reviewed"}
+{"key": "1651001", "en": "Order of the Cross", "ko": "십자가 기사단", "status": "reviewed"}
+{"key": "1651002", "en": "Order of the Sword", "ko": "검의 기사단", "status": "reviewed"}
+{"key": "1651003", "en": "Order of the Temple", "ko": "성전 기사단", "status": "reviewed"}
+{"key": "1651004", "en": "Order of the Rosary", "ko": "묵주 기사단", "status": "reviewed"}
+{"key": "1651005", "en": "Order of the Lily", "ko": "백합 기사단", "status": "reviewed"}
+{"key": "1651006", "en": "Order of the Rose", "ko": "장미 기사단", "status": "reviewed"}
+{"key": "1651007", "en": "Order of the Mantel", "ko": "망토 기사단", "status": "reviewed"}
+{"key": "1651008", "en": "Order of the Crane", "ko": "두루미 기사단", "status": "reviewed"}
+{"key": "1651009", "en": "Order of the Griffin", "ko": "그리핀 기사단", "status": "reviewed"}
+{"key": "1651010", "en": "Lion Regiment", "ko": "사자 연대", "status": "reviewed"}
+{"key": "1651011", "en": "Unicorn Regiment", "ko": "유니콘 연대", "status": "reviewed"}
+{"key": "1651012", "en": "Angel Regiment", "ko": "천사 연대", "status": "reviewed"}
+{"key": "1651013", "en": "Blade Regiment", "ko": "칼날 연대", "status": "reviewed"}
+{"key": "1651014", "en": "Prince's Regiment", "ko": "왕자의 연대", "status": "reviewed"}
+{"key": "1651015", "en": "Sovereign's Regiment", "ko": "군주의 연대", "status": "reviewed"}
+{"key": "1651016", "en": "Order of Lancers", "ko": "창기병단", "status": "reviewed"}
+{"key": "1651017", "en": "Banner Regiment", "ko": "깃발 연대", "status": "reviewed"}
+{"key": "1651018", "en": "Order of the Phoenix", "ko": "불사조 기사단", "status": "reviewed"}
+{"key": "1651019", "en": "Order of the Eagle", "ko": "독수리 기사단", "status": "reviewed"}
+{"key": "1651020", "en": "Shield Regiment", "ko": "방패 연대", "status": "reviewed"}
+{"key": "1651200", "en": "Caliph's Guard", "ko": "칼리프 근위대", "status": "reviewed"}
+{"key": "1651201", "en": "Falcon Regiment", "ko": "매 연대", "status": "reviewed"}
+{"key": "1651202", "en": "Dragon Regiment", "ko": "용 연대", "status": "reviewed"}
+{"key": "1651203", "en": "Ruby Guard", "ko": "루비 근위대", "status": "reviewed"}
+{"key": "1651204", "en": "Leopard Guard", "ko": "표범 근위대", "status": "reviewed"}
+{"key": "1651205", "en": "Wolf Guard", "ko": "늑대 근위대", "status": "reviewed"}
+{"key": "1651206", "en": "Camel Guard", "ko": "낙타 근위대", "status": "reviewed"}
+{"key": "1651207", "en": "Elephant Guard", "ko": "코끼리 근위대", "status": "reviewed"}
+{"key": "1651208", "en": "Bedouin Cohort", "ko": "베두인 대대", "status": "reviewed"}
+{"key": "1651209", "en": "Serpent Guard", "ko": "뱀 근위대", "status": "reviewed"}
+{"key": "1651210", "en": "Desert Guard", "ko": "사막 근위대", "status": "reviewed"}
+{"key": "1651211", "en": "Oasis Legion", "ko": "오아시스 군단", "status": "reviewed"}
+{"key": "1651212", "en": "Pearl Guard", "ko": "진주 근위대", "status": "reviewed"}
+{"key": "1651213", "en": "Hero Cohort", "ko": "영웅 대대", "status": "reviewed"}
+{"key": "1651214", "en": "Sultan's Guard", "ko": "술탄 근위대", "status": "reviewed"}
+{"key": "1651215", "en": "Half moon Guard", "ko": "초승달 근위대", "status": "reviewed"}
+{"key": "1651216", "en": "Topaz Guard", "ko": "토파즈 근위대", "status": "reviewed"}
+{"key": "1651217", "en": "Sabre Cohort", "ko": "곡도 대대", "status": "reviewed"}
+{"key": "1651218", "en": "Tulip Cohort", "ko": "튤립 대대", "status": "reviewed"}
+{"key": "1651219", "en": "Spear Guard", "ko": "창 근위대", "status": "reviewed"}

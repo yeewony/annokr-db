@@ -1,0 +1,31 @@
+name: 번역 문제
+description: 오역, 미번역, 어색한 문장, 용어 불일치를 제보해 주세요.
+labels:
+- 번역 문제
+body:
+- type: dropdown
+  id: game
+  attributes:
+    label: 게임
+    options:
+    - Anno 1404
+    - Anno 2070
+    - Anno 2205
+  validations:
+    required: true
+- type: input
+  id: key
+  attributes:
+    label: 키 (모르면 비워 두세요)
+    description: DB의 key 값. 저장소에서 지금 문장 일부로 검색하면 나옵니다.
+- type: textarea
+  id: current
+  attributes:
+    label: 지금 문장
+    description: 모르는 키라면 문장이 보인 화면이나 상황도 적어 주세요.
+  validations:
+    required: true
+- type: textarea
+  id: suggested
+  attributes:
+    label: 고칠 문장 (선택)

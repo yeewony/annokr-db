@@ -1,0 +1,34 @@
+{"key": "100731", "en": "Player vehicle", "ko": "플레이어 유닛", "status": "reviewed"}
+{"key": "100732", "en": "Enemy vehicle", "ko": "적 유닛", "status": "reviewed"}
+{"key": "100733", "en": "Enemy structure", "ko": "적 건물", "status": "reviewed"}
+{"key": "100734", "en": "Destructible structure", "ko": "파괴 가능한 건물", "status": "reviewed"}
+{"key": "100737", "en": "Vehicle creator", "ko": "유닛 생성기", "status": "reviewed"}
+{"key": "100735", "en": "Strategic target", "ko": "전략 목표", "status": "reviewed"}
+{"key": "100738", "en": "Collectable object", "ko": "수집 가능한 물체", "status": "reviewed"}
+{"key": "102715", "en": "Allied vehicle", "ko": "동맹 유닛", "status": "reviewed"}
+{"key": "105090", "en": "Neutral vehicle", "ko": "중립 유닛", "status": "reviewed"}
+{"key": "105806", "en": "Object for assignment", "ko": "의뢰 대상 물체", "status": "reviewed"}
+{"key": "119982", "en": "Destructible storage", "ko": "파괴 가능한 저장고", "status": "reviewed"}
+{"key": "100754", "en": "Straight", "ko": "직선", "status": "reviewed"}
+{"key": "100755", "en": "Arc", "ko": "곡사", "status": "reviewed"}
+{"key": "100707", "en": "Mission failed!", "ko": "임무 실패!", "status": "reviewed"}
+{"key": "100706", "en": "Mission accomplished!", "ko": "임무 완수!", "status": "reviewed"}
+{"key": "100715", "en": "Mission Objective", "ko": "임무 목표", "status": "reviewed"}
+{"key": "100716", "en": "You failed to achieve the objective:", "ko": "목표를 달성하지 못했습니다:", "status": "reviewed"}
+{"key": "100717", "en": "<font face=\"Roboto Medium\">Leave</font> Mission", "ko": "임무 <font face=\"Roboto Medium\">떠나기</font>", "status": "reviewed"}
+{"key": "100718", "en": "Rewards Summary", "ko": "보상 요약", "status": "reviewed"}
+{"key": "100720", "en": "Hitpoints", "ko": "내구도", "status": "reviewed"}
+{"key": "102675", "en": "Current rewards:", "ko": "현재 보상:", "status": "reviewed"}
+{"key": "102679", "en": "Results", "ko": "결과", "status": "reviewed"}
+{"key": "102681", "en": "Select All", "ko": "모두 선택", "status": "reviewed"}
+{"key": "102725", "en": "The Orbital Watch turns the Arctic sea into a battlefield. From a secret outpost concealed between glaciers and pack ice, the terrorists send out armed ships. Their mission: Forage along the Arctic Custodian trade routes and block the transport of the precious polar resources needed by the Global Union space program.", "ko": "궤도 감시단이 북극해를 전쟁터로 만들고 있습니다. 빙하와 유빙 사이에 숨긴 비밀 전초 기지에서 테러리스트들이 무장 함선을 내보냅니다. 그들의 임무는 북극 수호단의 무역 경로를 따라 약탈하고, 세계 연합 우주 계획에 필요한 귀중한 극지 자원의 수송을 막는 것입니다.", "status": "reviewed"}
+{"key": "102861", "en": "Max", "ko": "최대", "status": "reviewed"}
+{"key": "102932", "en": "<font face=\"Roboto Medium\">Return</font> to Mission", "ko": "임무로 <font face=\"Roboto Medium\">돌아가기</font>", "status": "reviewed"}
+{"key": "105659", "en": "<font face=\"Roboto Medium\">Leave</font> Mission", "ko": "임무 <font face=\"Roboto Medium\">떠나기</font>", "status": "reviewed"}
+{"key": "116693", "en": "Military Level", "ko": "군사 등급", "status": "reviewed"}
+{"key": "116749", "en": "Assignment was not accepted", "ko": "의뢰를 수락하지 않음", "status": "reviewed"}
+{"key": "116827", "en": "Your Military Level is now XX!", "ko": "군사 등급이 XX에 도달했습니다!", "status": "reviewed"}
+{"key": "117375", "en": "Upgrade your ships here", "ko": "여기서 함선을 업그레이드하십시오", "status": "reviewed"}
+{"key": "117967", "en": "Standard", "ko": "표준", "status": "reviewed"}
+{"key": "117968", "en": "Advanced", "ko": "숙련", "status": "reviewed"}
+{"key": "117969", "en": "Expert", "ko": "전문가", "status": "reviewed"}

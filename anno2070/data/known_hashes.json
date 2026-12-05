@@ -1,0 +1,20 @@
+{
+  "editions": [
+    {
+      "name": "Steam 3.0.8051",
+      "files": {
+        "maindata/addon_eng0.rda": "a4f2f33e2794498ddd18aca99431e18d86c8ade6bb90fc597c6a009e96c5b664",
+        "maindata/addon_eng1.rda": "a5f753c3568824f4f41059adc3ba9bd28343ef93af2215bcb99942a077195fff",
+        "maindata/eng0.rda": "6692693ea2cbc4d928bde67ff1dd54b2fd9b33114f7b85fae4ef6c7448e13931",
+        "maindata/eng1.rda": "c0dd33453959cb99a7603c0bea2e82e11d347e4a29cde3dab0eb22cc5482c560",
+        "maindata/eng4.rda": "45e41d8db70d2196db17ccc8c3fc240b9adc4ddd93cfde7b35e9b1e624232bee",
+        "maindata/eng7.rda": "03cb63bb0f5da93ee818e8e8e4636a9fabbc1066f12171b9ebe48645af029495",
+        "maindata/eng8.rda": "6b59ed9d93e48c187d5cf4be4323ac28f846dcf5c9b05a6f9ac08fe5f6ef75f4",
+        "maindata/patch9.rda": "dfb6b9f210e9cf4d84fc48d708ea9c84091dd6dd9b5240f840d29a16929d3e3c",
+        "maindata/patch7.rda": "8ba2a4dd994346542d0335ccc65ff6a100734a71d609ec56421d1291e0848597",
+        "maindata/patch8.rda": "f6f56028a95dac430d6db116f15d7b360108ba393654a0e44426bd2c9a7d3197",
+        "Anno5.exe": "02611f4f309e33e5310e08853893ab54f933885a3eac8f3ba840801e7633a403"
+      }
+    }
+  ]
+}

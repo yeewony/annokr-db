@@ -1,0 +1,88 @@
+{"key": "2001045", "en": "NO LOCA NoProduct", "ko": null, "status": "keep"}
+{"key": "2001326", "en": "Energy", "ko": "에너지", "status": "reviewed"}
+{"key": "2001046", "en": "Workforce", "ko": "노동력", "status": "reviewed"}
+{"key": "2002091", "en": "[GUIDNAME 2001399]", "ko": null, "status": "keep"}
+{"key": "2002092", "en": "[GUIDNAME 6000480]", "ko": null, "status": "keep"}
+{"key": "2002093", "en": "[GUIDNAME 6000482]", "ko": null, "status": "keep"}
+{"key": "2002094", "en": "[GUIDNAME 6000484]", "ko": null, "status": "keep"}
+{"key": "2001001", "en": "Credits", "ko": "크레딧", "status": "reviewed"}
+{"key": "2001399", "en": "Iridium", "ko": "이리듐", "status": "reviewed"}
+{"key": "6000480", "en": "Graphene", "ko": "그래핀", "status": "reviewed"}
+{"key": "6000482", "en": "Petrochemicals", "ko": "석유화학 제품", "status": "reviewed"}
+{"key": "6000484", "en": "Magnetite", "ko": "자철석", "status": "reviewed"}
+{"key": "2001188", "en": "Bioresin", "ko": "바이오 수지", "status": "reviewed"}
+{"key": "2001002", "en": "Organic Food", "ko": "유기농 식품", "status": "reviewed"}
+{"key": "2001024", "en": "Water", "ko": "물", "status": "reviewed"}
+{"key": "2001226", "en": "Fruits", "ko": "과일", "status": "reviewed"}
+{"key": "2001253", "en": "Vitamin Drinks", "ko": "비타민 음료", "status": "reviewed"}
+{"key": "2001225", "en": "Algae", "ko": "조류", "status": "reviewed"}
+{"key": "2001234", "en": "Wine", "ko": "와인", "status": "reviewed"}
+{"key": "2001272", "en": "Soy Beans", "ko": "대두", "status": "reviewed"}
+{"key": "2001232", "en": "Beef", "ko": "소고기", "status": "reviewed"}
+{"key": "2001258", "en": "Luxury Food", "ko": "사치 식품", "status": "reviewed"}
+{"key": "2001229", "en": "Flax Fibers", "ko": "아마 섬유", "status": "reviewed"}
+{"key": "2001224", "en": "Biopolymers", "ko": "바이오폴리머", "status": "reviewed"}
+{"key": "2001231", "en": "Synthcells", "ko": "합성 세포", "status": "reviewed"}
+{"key": "2001257", "en": "Rejuvenators", "ko": "회춘제", "status": "reviewed"}
+{"key": "2001259", "en": "Replicators", "ko": "복제기", "status": "reviewed"}
+{"key": "2001251", "en": "Synaptic Circuits", "ko": "시냅스 회로", "status": "reviewed"}
+{"key": "2001256", "en": "Androids", "ko": "안드로이드", "status": "reviewed"}
+{"key": "2001606", "en": "Construct-o-Bots", "ko": "건설 로봇", "status": "reviewed"}
+{"key": "2001228", "en": "Microchips", "ko": "마이크로칩", "status": "reviewed"}
+{"key": "2001255", "en": "IntelliWear", "ko": null, "status": "keep"}
+{"key": "2001021", "en": "Nano Ceramics", "ko": "나노 세라믹", "status": "reviewed"}
+{"key": "2001242", "en": "Cobalt", "ko": "코발트", "status": "reviewed"}
+{"key": "2001269", "en": "Silicon", "ko": "실리콘", "status": "reviewed"}
+{"key": "2001235", "en": "Diamonds", "ko": "다이아몬드", "status": "reviewed"}
+{"key": "2001236", "en": "Multispec Prisms", "ko": "다중 분광 프리즘", "status": "reviewed"}
+{"key": "2001238", "en": "Fish", "ko": "생선", "status": "reviewed"}
+{"key": "2001260", "en": "Canned Food", "ko": "통조림 식품", "status": "reviewed"}
+{"key": "2001347", "en": "Deep-water Corals", "ko": "심해 산호", "status": "reviewed"}
+{"key": "2001263", "en": "Neuro Implants", "ko": "신경 임플란트", "status": "reviewed"}
+{"key": "2001261", "en": "Stimulants", "ko": "각성제", "status": "reviewed"}
+{"key": "2001245", "en": "Super Coolants", "ko": "초냉각제", "status": "reviewed"}
+{"key": "2001246", "en": "Qubit Processors", "ko": "큐비트 프로세서", "status": "reviewed"}
+{"key": "2001264", "en": "Quantum Computers", "ko": "양자 컴퓨터", "status": "reviewed"}
+{"key": "2001243", "en": "Methane Ice", "ko": "메탄 얼음", "status": "reviewed"}
+{"key": "2001230", "en": "Deuterium", "ko": "중수소", "status": "reviewed"}
+{"key": "2001240", "en": "Aluminum", "ko": "알루미늄", "status": "reviewed"}
+{"key": "2001223", "en": "Metal Foam", "ko": "금속 폼", "status": "reviewed"}
+{"key": "2001237", "en": "Molybdenum", "ko": "몰리브덴", "status": "reviewed"}
+{"key": "2001020", "en": "Superalloys", "ko": "초합금", "status": "reviewed"}
+{"key": "2001252", "en": "Moon Crops", "ko": "달 작물", "status": "reviewed"}
+{"key": "2001268", "en": "Lunar Lunch", "ko": "달 도시락", "status": "reviewed"}
+{"key": "2001051", "en": "Oxygen", "ko": "산소", "status": "reviewed"}
+{"key": "2001267", "en": "BioEnhancers", "ko": null, "status": "keep"}
+{"key": "2001266", "en": "Anti-Grav Compensators", "ko": "반중력 보정기", "status": "reviewed"}
+{"key": "2001248", "en": "Helium-3", "ko": "헬륨-3", "status": "reviewed"}
+{"key": "2001249", "en": "Fusion Power Cells", "ko": "핵융합 동력 전지", "status": "reviewed"}
+{"key": "2001022", "en": "Titanium", "ko": "티타늄", "status": "reviewed"}
+{"key": "2001003", "en": "Titanium Plating", "ko": "티타늄 도금판", "status": "reviewed"}
+{"key": "2001052", "en": "Moon Ice", "ko": "달 얼음", "status": "reviewed"}
+{"key": "2001250", "en": "Rare Earth Elements", "ko": "희토류", "status": "reviewed"}
+{"key": "2001004", "en": "Organic Food", "ko": "유기농 식품", "status": "reviewed"}
+{"key": "2001254", "en": "Fine Food", "ko": "고급 식품", "status": "reviewed"}
+{"key": "2001262", "en": "Thermal Shells", "ko": "단열 외피", "status": "reviewed"}
+{"key": "2001053", "en": "Sustenance Packs", "ko": "생존 식량 팩", "status": "reviewed"}
+{"key": "2001086", "en": "NO LOCA Rice Fertility", "ko": null, "status": "keep"}
+{"key": "2001273", "en": "NO LOCA Algae Fertility", "ko": null, "status": "keep"}
+{"key": "2001276", "en": "NO LOCA Fruit Fertility", "ko": null, "status": "keep"}
+{"key": "2001284", "en": "NO LOCA Cobalt Deposit", "ko": null, "status": "keep"}
+{"key": "2001275", "en": "NO LOCA Flax Fertility", "ko": null, "status": "keep"}
+{"key": "2001277", "en": "NO LOCA Grapes Fertility", "ko": null, "status": "keep"}
+{"key": "2001353", "en": "NO LOCA Soy Fertility", "ko": null, "status": "keep"}
+{"key": "2001279", "en": "NO LOCA Diamond Deposit", "ko": null, "status": "keep"}
+{"key": "2001278", "en": "NO LOCA Silicon Deposit", "ko": null, "status": "keep"}
+{"key": "2001280", "en": "NO LOCA Aluminum Deposit", "ko": null, "status": "keep"}
+{"key": "2001281", "en": "NO LOCA Fish Fertility", "ko": null, "status": "keep"}
+{"key": "2001354", "en": "NO LOCA Fungus Fertility", "ko": null, "status": "keep"}
+{"key": "2001282", "en": "NO LOCA Molybdenum Deposit", "ko": null, "status": "keep"}
+{"key": "2001283", "en": "NO LOCA Methane Ice Deposit", "ko": null, "status": "keep"}
+{"key": "2001274", "en": "NO LOCA Deuterium Deposit", "ko": null, "status": "keep"}
+{"key": "2001285", "en": "NO LOCA Sun Exposure", "ko": null, "status": "keep"}
+{"key": "2001286", "en": "NO LOCA Titanium Deposit", "ko": null, "status": "keep"}
+{"key": "2001176", "en": "NO LOCA Moon Ice Deposit", "ko": null, "status": "keep"}
+{"key": "2001287", "en": "NO LOCA KREEP Deposit", "ko": null, "status": "keep"}
+{"key": "2001177", "en": "NO LOCA Helium-3 Deposit", "ko": null, "status": "keep"}
+{"key": "2001773", "en": "OneShotTradeItem", "ko": null, "status": "keep"}
+{"key": "2002479", "en": "NO LOCA PopulationSatisfactionDowngrade", "ko": null, "status": "keep"}

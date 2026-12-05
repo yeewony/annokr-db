@@ -1,0 +1,50 @@
+{"key": "13000058", "en": "This archipelago is made up of small and medium-sized islands. The Global Union conducted their first spaceport tests here and Nic Papadakis, an opportunist with a keen business sense, has taken over the abandoned prototype.", "ko": "이 군도는 중소형 섬들로 이루어져 있습니다. 세계 연합이 처음으로 우주항을 시험한 곳이며, 사업 감각이 뛰어난 기회주의자 닉 파파다키스가 버려진 시제품을 차지했습니다.", "status": "reviewed"}
+{"key": "13000421", "en": "The many small islands that comprise this sector house a sprawling, centuries-old structure. Uncovering the purpose of this complex that predates even the Global Union will require a significant amount of resources.", "ko": "이 섹터를 이루는 작은 섬들에는 수백 년 된 거대한 구조물이 넓게 뻗어 있습니다. 세계 연합보다도 오래된 이 시설의 목적을 밝히려면 상당한 자원이 필요합니다.", "status": "reviewed"}
+{"key": "13000422", "en": "Tectonic activity below this fragmented coastline has riddled it with numerous hot springs. These natural heat sources can be harnessed for their warmth or to power your settlement.", "ko": "조각난 해안선 아래의 지각 활동으로 이곳 곳곳에 온천이 솟아 있습니다. 이 천연 열원은 난방에 쓰거나 정착지의 동력원으로 활용할 수 있습니다.", "status": "reviewed"}
+{"key": "13000720", "en": "This archipelago is made up of innumerous islands ranging from small to medium-sized.", "ko": "이 군도는 작은 섬부터 중간 크기 섬까지 수많은 섬으로 이루어져 있습니다.", "status": "reviewed"}
+{"key": "13000721", "en": "The many small islets that comprise this sector house a sprawling, centuries-old structure.", "ko": "이 섹터를 이루는 작은 섬들에는 수백 년 된 거대한 구조물이 넓게 뻗어 있습니다.", "status": "reviewed"}
+{"key": "13001122", "en": "There is no available Sector Project.", "ko": "이용할 수 있는 섹터 프로젝트가 없습니다.", "status": "reviewed"}
+{"key": "13000361", "en": "Call Fleet to this Sector", "ko": "함대를 이 섹터로 호출", "status": "reviewed"}
+{"key": "13000362", "en": "Do you want to call your fleet to this sector? It will leave the sector it is currently stationed in.", "ko": "함대를 이 섹터로 부르시겠습니까? 함대는 지금 주둔한 섹터를 떠나게 됩니다.", "status": "reviewed"}
+{"key": "13000875", "en": "Invasion Difficulty", "ko": "침공 난이도", "status": "reviewed"}
+{"key": "13000874", "en": "Enemy Invasions", "ko": "적 침공", "status": "reviewed"}
+{"key": "13000873", "en": "Share Effect", "ko": "주식 효과", "status": "reviewed"}
+{"key": "13000460", "en": "Provided Workforce", "ko": "제공 노동력", "status": "reviewed"}
+{"key": "13000461", "en": "Goods Consumption", "ko": "물품 소비", "status": "reviewed"}
+{"key": "13000872", "en": "Satisfaction Impact", "ko": "만족도 영향", "status": "reviewed"}
+{"key": "13000556", "en": "Regular", "ko": "보통", "status": "reviewed"}
+{"key": "13000557", "en": "Challenging", "ko": "어려움", "status": "reviewed"}
+{"key": "13000558", "en": "Deadly", "ko": "치명적", "status": "reviewed"}
+{"key": "13000760", "en": "No Impact", "ko": "영향 없음", "status": "reviewed"}
+{"key": "13000761", "en": "Medium Impact", "ko": "중간 영향", "status": "reviewed"}
+{"key": "13000762", "en": "High Impact", "ko": "큰 영향", "status": "reviewed"}
+{"key": "13001057", "en": "Frontiers DLC available", "ko": "프런티어스 DLC 이용 가능", "status": "reviewed"}
+{"key": "13001058", "en": "Expand into three new sectors", "ko": "새 섹터 세 곳으로 확장", "status": "reviewed"}
+{"key": "13001059", "en": "Create a new type of employees", "ko": "새로운 유형의 직원 창조", "status": "reviewed"}
+{"key": "13001060", "en": "Deploy your fleet to fight off invaders", "ko": "함대를 배치해 침략자 격퇴", "status": "reviewed"}
+{"key": "13001061", "en": "Beautify your metropolises", "ko": "대도시 미화", "status": "reviewed"}
+{"key": "13001063", "en": "Purchase now", "ko": "지금 구매", "status": "reviewed"}
+{"key": "13001064", "en": "You own the Frontiers DLC", "ko": "프런티어스 DLC를 보유하고 있습니다", "status": "reviewed"}
+{"key": "13001065", "en": "Illuminate shady dealings in Madrigal Islands", "ko": "마드리갈 제도의 수상한 거래 폭로", "status": "reviewed"}
+{"key": "13001066", "en": "Uncover the mystery of Greentide Archipelago", "ko": "그린타이드 군도의 수수께끼 규명", "status": "reviewed"}
+{"key": "13001067", "en": "and more ...", "ko": "그 밖에도 ...", "status": "reviewed"}
+{"key": "13001111", "en": "<font size=\"24\">New Company Policies:</font><br /><br />Your corporation’s <font [GUI_COLOR BlueLight]>revenue</font> is linked to your employees’ <font [GUI_COLOR BlueLight]>satisfaction</font>. Keeping your employees happy will directly lead to more revenue.<br /><br />Furthermore, working hours will be reduced. More employees will be necessary to constitute the same <font [GUI_COLOR BlueLight]>workforce</font>. Employees will also be needing <font [GUI_COLOR BlueLight]>more goods</font>, which necessitates a higher and more agile production from the start. <br /><br />Holding <font [GUI_COLOR BlueLight]>competitor shares</font> now allows you to tap into your rivals’ expertise. Each share will increase your facilities’ productivity in the corresponding field.", "ko": "<font size=\"24\">새 회사 정책:</font><br /><br />기업의 <font [GUI_COLOR BlueLight]>수익</font>이 직원 <font [GUI_COLOR BlueLight]>만족도</font>와 연동됩니다. 직원을 행복하게 할수록 수익이 곧바로 늘어납니다.<br /><br />또한 근무 시간이 줄어듭니다. 같은 <font [GUI_COLOR BlueLight]>노동력</font>을 얻으려면 직원이 더 많이 필요합니다. 직원은 <font [GUI_COLOR BlueLight]>물품도 더 많이</font> 필요로 하므로 처음부터 더 많이, 더 기민하게 생산해야 합니다. <br /><br /><font [GUI_COLOR BlueLight]>경쟁사 주식</font>을 보유하면 이제 경쟁사의 노하우를 활용할 수 있습니다. 주식 하나마다 해당 분야 시설의 생산성이 오릅니다.", "status": "reviewed"}
+{"key": "13001113", "en": "The Global Union stipulates new conditions.", "ko": "세계 연합이 새 조건을 제시합니다.", "status": "reviewed"}
+{"key": "13001289", "en": "Revenue is now linked to your employees’ satisfaction. Furthermore, more employees will be necessary to constitute the same workforce and they will need more goods.<br /><br />Holding competitor shares will increase your facilities’ productivity in the corresponding field.", "ko": "이제 수익이 직원 만족도와 연동됩니다. 또한 같은 노동력을 얻으려면 직원이 더 많이 필요하며, 직원은 물품도 더 많이 필요로 합니다.<br /><br />경쟁사 주식을 보유하면 해당 분야 시설의 생산성이 오릅니다.", "status": "reviewed"}
+{"key": "13001290", "en": "The Orbital Watch will invade your sectors unless this option is turned off before accepting these changes.", "ko": "이 변경 사항을 수락하기 전에 이 옵션을 끄지 않으면 궤도 감시단이 섹터를 침공합니다.", "status": "reviewed"}
+{"key": "13000438", "en": "Core Unit", "ko": "핵심 장치", "status": "reviewed"}
+{"key": "13000440", "en": "Synthetics are sentient androids and function autonomously from their mainframe. They provide reliable and low-maintenance workforce. Upgrade Investors' estates to have Synthetics move in.", "ko": "합성인간은 자아가 있는 안드로이드로, 메인프레임과 상관없이 스스로 작동합니다. 믿을 만하고 유지비가 적게 드는 노동력을 제공합니다. 투자자의 저택을 업그레이드하면 합성인간이 입주합니다.", "status": "reviewed"}
+{"key": "13001050", "en": "Core Unit", "ko": "핵심 장치", "status": "reviewed"}
+{"key": "13000439", "en": "Production Plant", "ko": "생산 공장", "status": "reviewed"}
+{"key": "13000561", "en": "Activate", "ko": "활성화", "status": "reviewed"}
+{"key": "13000449", "en": "Employees on this island", "ko": "이 섬의 직원", "status": "reviewed"}
+{"key": "13000450", "en": "Material Expenses", "ko": "자재 비용", "status": "reviewed"}
+{"key": "13000451", "en": "Reactivate", "ko": "재가동", "status": "reviewed"}
+{"key": "13000447", "en": "Decommissioned Reactor", "ko": "폐쇄된 원자로", "status": "reviewed"}
+{"key": "13001048", "en": "Reactor", "ko": "원자로", "status": "reviewed"}
+{"key": "13000448", "en": "Abandoned Structure", "ko": "버려진 구조물", "status": "reviewed"}
+{"key": "13001049", "en": "Supportive Structure", "ko": "지원 구조물", "status": "reviewed"}
+{"key": "13000554", "en": "[GUIDNAME 116498]", "ko": null, "status": "keep"}
+{"key": "13001055", "en": "The Orbital Watch is intercepting all incoming and outgoing goods", "ko": "궤도 감시단이 드나드는 모든 물품을 가로채고 있습니다", "status": "reviewed"}
+{"key": "13001056", "en": "The Orbital Watch has occupied islands causing a panic", "ko": "궤도 감시단이 섬을 점령해 공황이 일어났습니다", "status": "reviewed"}
+{"key": "13000613", "en": "The Orbital Watch is seizing your goods: [GOODS_THEFT_RESOURCE_NAME]", "ko": "궤도 감시단이 물품을 빼앗고 있습니다: [GOODS_THEFT_RESOURCE_NAME]", "status": "reviewed"}

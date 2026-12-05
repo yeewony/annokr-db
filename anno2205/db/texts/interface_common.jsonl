@@ -1,0 +1,10 @@
+{"key": "105091", "en": "t", "ko": null, "status": "keep"}
+{"key": "105092", "en": "t/min", "ko": "t/분", "status": "reviewed"}
+{"key": "108979", "en": "%d.%m. %H:%M", "ko": null, "status": "keep"}
+{"key": "108982", "en": "%H:%M", "ko": null, "status": "keep"}
+{"key": "116534", "en": "No", "ko": "아니요", "status": "reviewed"}
+{"key": "116533", "en": "Yes", "ko": "예", "status": "reviewed"}
+{"key": "118402", "en": "-", "ko": null, "status": "keep"}
+{"key": "119961", "en": ">999", "ko": null, "status": "keep"}
+{"key": "119963", "en": "<-999", "ko": null, "status": "keep"}
+{"key": "120419", "en": "Club Units", "ko": "클럽 유닛", "status": "reviewed"}

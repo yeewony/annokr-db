@@ -1,0 +1,249 @@
+{"key": "102694", "en": "Enter the [CONDITION_ACTIVE_REGION_REGION] region", "ko": "[CONDITION_ACTIVE_REGION_REGION] 지역에 들어가십시오", "status": "reviewed"}
+{"key": "100693", "en": "Enter \"[CONDITION_ACTIVE_SESSION_SESSION]\"", "ko": "\"[CONDITION_ACTIVE_SESSION_SESSION]\"에 들어가십시오", "status": "reviewed"}
+{"key": "116549", "en": "Start the event \"[CONDITION_ACTIVE_SESSION_SESSION]\"", "ko": "\"[CONDITION_ACTIVE_SESSION_SESSION]\" 이벤트를 시작하십시오", "status": "reviewed"}
+{"key": "102645", "en": "NO LOCA DummyText", "ko": null, "status": "keep"}
+{"key": "100677", "en": "Collect <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font> with your vehicle", "ko": "유닛으로 수집하십시오: <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "status": "reviewed"}
+{"key": "108993", "en": "Collect [CONDITION_SOURCE_OBJECT_ASSET] with your vehicle [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "유닛으로 수집하십시오: [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "100686", "en": "[CONDITION_COLLECTQUEST_OBJECT_AMOUNT_CURRENT] / [CONDITION_COLLECTQUEST_OBJECT_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "100688", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET]", "ko": "찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "120399", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] on any island", "ko": "아무 섬에서 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "120611", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] in any crater", "ko": "아무 크레이터에서 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "120744", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] on land", "ko": "육지에서 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "120745", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] out at sea", "ko": "바다에서 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "120746", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] along the coast", "ko": "해안을 따라 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "108994", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "100689", "en": "Recover all [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "모두 회수하십시오: [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "116456", "en": "Collect the monitored <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font> with your vehicle", "ko": "유닛으로 감시 중인 대상을 수집하십시오: <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "status": "reviewed"}
+{"key": "119899", "en": "Activate <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "ko": "작동시키십시오: <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "status": "reviewed"}
+{"key": "120074", "en": "Remove <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "ko": "제거하십시오: <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "status": "reviewed"}
+{"key": "120747", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] at the glacier channels", "ko": "빙하 수로에서 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "120748", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] on the ice floes", "ko": "유빙 위에서 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "103250", "en": "Load your vehicle with [CONDITION_DELIVERY_AMOUNT] [CONDITION_DELIVERY_GOODS] from your spaceport", "ko": "우주항에서 유닛에 화물을 실으십시오: [CONDITION_DELIVERY_GOODS] [CONDITION_DELIVERY_AMOUNT]", "status": "reviewed"}
+{"key": "108995", "en": "Load your vehicle with [CONDITION_DELIVERY_AMOUNT] [CONDITION_DELIVERY_GOODS] from your spaceport [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "우주항에서 유닛에 화물을 실으십시오: [CONDITION_DELIVERY_GOODS] [CONDITION_DELIVERY_AMOUNT] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "103251", "en": "Deliver the cargo to <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "ko": "<font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>에 화물을 배달하십시오", "status": "reviewed"}
+{"key": "108996", "en": "Deliver the cargo to [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "[CONDITION_SOURCE_OBJECT_ASSET]에 화물을 배달하십시오 [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "108477", "en": "Pick up the cargo at <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "ko": "<font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>에서 화물을 실으십시오", "status": "reviewed"}
+{"key": "108997", "en": "Pick up the cargo at [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "[CONDITION_SOURCE_OBJECT_ASSET]에서 화물을 실으십시오 [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "116458", "en": "Deliver the cargo to the monitored <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "ko": "감시 중인 <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>에 화물을 배달하십시오", "status": "reviewed"}
+{"key": "116462", "en": "Pick up the cargo at the monitored <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "ko": "감시 중인 <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>에서 화물을 실으십시오", "status": "reviewed"}
+{"key": "105099", "en": "Destroy [CONDITION_AMOUNT_COUNTER_AMOUNT] [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "[CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT] [CONDITION_AMOUNT_COUNTER_AMOUNT]개를 파괴하십시오", "status": "reviewed"}
+{"key": "108999", "en": "Destroy [CONDITION_AMOUNT_COUNTER_AMOUNT] [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "[CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT] [CONDITION_AMOUNT_COUNTER_AMOUNT]개를 파괴하십시오 [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "108502", "en": "Use the drone to destroy [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "드론으로 파괴하십시오: [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "109001", "en": "Use the drone to destroy [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "드론으로 파괴하십시오: [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "116459", "en": "Use the drone to destroy the monitored [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "드론으로 파괴하십시오: 감시 중인 [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "120073", "en": "Attach [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to your [COMMANDO_VEHICLE]", "ko": "[COMMANDO_VEHICLE]에 연결하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "100787", "en": "News Room", "ko": "뉴스룸", "status": "reviewed"}
+{"key": "100549", "en": "Strategy Map", "ko": "전략 지도", "status": "reviewed"}
+{"key": "100788", "en": "Assignment center", "ko": "의뢰 센터", "status": "reviewed"}
+{"key": "100789", "en": "Corporate Profile", "ko": "기업 프로필", "status": "reviewed"}
+{"key": "100791", "en": "global storage", "ko": "글로벌 저장고", "status": "reviewed"}
+{"key": "100842", "en": "Council Menu", "ko": "평의회 메뉴", "status": "reviewed"}
+{"key": "103065", "en": "Corporate Profile", "ko": "기업 프로필", "status": "reviewed"}
+{"key": "103066", "en": "Corporation Level", "ko": "기업 등급", "status": "reviewed"}
+{"key": "103081", "en": "docks", "ko": "도크", "status": "reviewed"}
+{"key": "108437", "en": "voting", "ko": "투표", "status": "reviewed"}
+{"key": "117118", "en": "space station", "ko": "우주 정거장", "status": "reviewed"}
+{"key": "102760", "en": "Sink the Eradicator ship", "ko": "이래디케이터 함선을 격침하십시오", "status": "reviewed"}
+{"key": "102761", "en": "Destroy 6 Research Labs", "ko": "연구소 6곳을 파괴하십시오", "status": "reviewed"}
+{"key": "102762", "en": "Sink 50 Charger Class ships", "ko": "차저급 함선 50척을 격침하십시오", "status": "reviewed"}
+{"key": "100105", "en": "[CONDITION_EVENT_SPECIFIC_TEXT]", "ko": null, "status": "keep"}
+{"key": "100191", "en": "NO LOCA Start the Assignment [CONDITION_EVENT_CONTEXT]", "ko": null, "status": "keep"}
+{"key": "100106", "en": "Fulfill the Assignment [CONDITION_EVENT_CONTEXT].", "ko": "[CONDITION_EVENT_CONTEXT] 의뢰를 완수하십시오.", "status": "reviewed"}
+{"key": "100107", "en": "Open the [CONDITION_EVENT_CONTEXT] menu", "ko": "[CONDITION_EVENT_CONTEXT] 메뉴를 여십시오", "status": "reviewed"}
+{"key": "100108", "en": "NO LOCA Enter sector [CONDITION_EVENT_CONTEXT]", "ko": null, "status": "keep"}
+{"key": "100130", "en": "Find [CONDITION_EVENT_CONTEXT].", "ko": "찾으십시오: [CONDITION_EVENT_CONTEXT].", "status": "reviewed"}
+{"key": "100131", "en": "NO LOCA Upgrade to [CONDITION_EVENT_CONTEXT]", "ko": null, "status": "keep"}
+{"key": "100187", "en": "NO LOCA Load the sector [CONDITION_EVENT_CONTEXT]", "ko": null, "status": "keep"}
+{"key": "102668", "en": "Destroy [CONDITION_EVENT_CONTEXT]", "ko": "파괴하십시오: [CONDITION_EVENT_CONTEXT]", "status": "reviewed"}
+{"key": "119831", "en": "Unlock [CONDITION_EVENT_CONTEXT]", "ko": "[CONDITION_EVENT_CONTEXT]의 잠금을 해제하십시오", "status": "reviewed"}
+{"key": "120062", "en": "[CONDITION_AMOUNT_COUNTER_CURRENT_AMOUNT] / [CONDITION_AMOUNT_COUNTER_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "100725", "en": "Collect [CONDITION_AMOUNT_COUNTER_AMOUNT] [CONDITION_SOURCE_OBJECT_ASSET] with your vehicles", "ko": "유닛으로 [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_AMOUNT_COUNTER_AMOUNT]개를 수집하십시오", "status": "reviewed"}
+{"key": "100726", "en": "[CONDITION_AMOUNT_COUNTER_CURRENT_AMOUNT] / [CONDITION_AMOUNT_COUNTER_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "105899", "en": "Deliver <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_DELIVERY_AMOUNT] [CONDITION_DELIVERY_GOODS]</font> to [CONDITION_SOURCE_OBJECT_ASSET]", "ko": "[CONDITION_SOURCE_OBJECT_ASSET]에 배달하십시오: <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_DELIVERY_GOODS] [CONDITION_DELIVERY_AMOUNT]</font>", "status": "reviewed"}
+{"key": "105182", "en": "Hit [CONDITION_SOURCE_OBJECT_ASSET] with [CONDITION_SPECIAL_ACTION_USED_OBJECT_NAME]", "ko": "[CONDITION_SPECIAL_ACTION_USED_OBJECT_NAME] 특수 행동으로 맞히십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "105183", "en": "[CONDITION_AMOUNT_COUNTER_CURRENT_AMOUNT]/[CONDITION_AMOUNT_COUNTER_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "105157", "en": "Use the <font [MINIMAPDOT_COLOR 2001947]> [CONDITION_SPECIAL_ACTION_USED_OBJECT_NAME]</font> [CONDITION_AMOUNT_COUNTER_AMOUNT] times", "ko": "[CONDITION_AMOUNT_COUNTER_AMOUNT]회 사용하십시오: <font [MINIMAPDOT_COLOR 2001947]> [CONDITION_SPECIAL_ACTION_USED_OBJECT_NAME]</font>", "status": "reviewed"}
+{"key": "105162", "en": "[CONDITION_AMOUNT_COUNTER_CURRENT_AMOUNT]/[CONDITION_AMOUNT_COUNTER_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "105102", "en": "Follow <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font> with your vehicle", "ko": "유닛으로 따라가십시오: <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "status": "reviewed"}
+{"key": "100104", "en": "Move the [COMMANDO_VEHICLE]", "ko": "[COMMANDO_VEHICLE]에 이동 명령을 내리십시오", "status": "reviewed"}
+{"key": "105261", "en": "Move your [COMMANDO_VEHICLE] to [CONDITION_SOURCE_OBJECT_ASSET]", "ko": "[COMMANDO_VEHICLE]에 [CONDITION_SOURCE_OBJECT_ASSET]까지 이동 명령을 내리십시오", "status": "reviewed"}
+{"key": "109003", "en": "Move your [COMMANDO_VEHICLE] to [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "[COMMANDO_VEHICLE]에 [CONDITION_SOURCE_OBJECT_ASSET]까지 이동 명령을 내리십시오 [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "103114", "en": "Visit [CONDITION_SOURCE_OBJECT_ASSET] with your [COMMANDO_VEHICLE]", "ko": "[COMMANDO_VEHICLE]에 [CONDITION_SOURCE_OBJECT_ASSET] 방문 명령을 내리십시오", "status": "reviewed"}
+{"key": "109004", "en": "Visit [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT] with your [COMMANDO_VEHICLE].", "ko": "[COMMANDO_VEHICLE]에 [CONDITION_SOURCE_OBJECT_ASSET] 방문 명령을 내리십시오 [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT].", "status": "reviewed"}
+{"key": "116460", "en": "Visit the monitored [CONDITION_SOURCE_OBJECT_ASSET] with your [COMMANDO_VEHICLE].", "ko": "[COMMANDO_VEHICLE]에 감시 중인 [CONDITION_SOURCE_OBJECT_ASSET] 방문 명령을 내리십시오.", "status": "reviewed"}
+{"key": "108287", "en": "Bring the objects collected to <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "ko": "수집한 물체를 가져가십시오: <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "status": "reviewed"}
+{"key": "109005", "en": "Bring the collected objects to [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "수집한 물체를 [CONDITION_SOURCE_OBJECT_ASSET]에게 가져가십시오 [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "103078", "en": "Select [CONDITION_SOURCE_OBJECT_ASSET]", "ko": "선택하십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "109006", "en": "Select [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "선택하십시오: [CONDITION_SOURCE_OBJECT_ASSET] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "105412", "en": "Select Spaceport", "ko": "우주항을 선택하십시오", "status": "reviewed"}
+{"key": "109007", "en": "Select Spaceport [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "우주항을 선택하십시오 [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "100095", "en": "exactly", "ko": "정확히", "status": "reviewed"}
+{"key": "100097", "en": "at least", "ko": "최소", "status": "reviewed"}
+{"key": "100098", "en": "at most", "ko": "최대", "status": "reviewed"}
+{"key": "102527", "en": "more than", "ko": "초과", "status": "reviewed"}
+{"key": "102526", "en": "less than", "ko": "미만", "status": "reviewed"}
+{"key": "100301", "en": "in [CONDITION_PROFILE_COUNTER_SCOPE_CONTEXT]", "ko": "([CONDITION_PROFILE_COUNTER_SCOPE_CONTEXT] 섹터)", "status": "reviewed"}
+{"key": "100302", "en": "in the [CONDITION_PROFILE_COUNTER_SCOPE_CONTEXT] region", "ko": "([CONDITION_PROFILE_COUNTER_SCOPE_CONTEXT] 지역)", "status": "reviewed"}
+{"key": "108934", "en": "Maintain a stock of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 재고를 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117934", "en": "Maintain a bank account of [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레딧 잔고를 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "108935", "en": "Maintain a production surplus of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 잉여 생산량을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117925", "en": "Maintain a workforce balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "노동력 수지를 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117926", "en": "Maintain an energy balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "에너지 수지를 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117927", "en": "Maintain a credit balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레딧 수지를 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "108936", "en": "Maintain a production of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 생산량을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117928", "en": "Maintain a supply of workforce [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "노동력 공급량을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117929", "en": "Maintain an energy production [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "에너지 생산량을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117930", "en": "Maintain a credit revenue [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레딧 수입을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115245", "en": "Keep your production of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT] below a limit", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 생산량을 한도 아래로 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "108937", "en": "Maintain a consumption of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 소비량을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117931", "en": "Maintain a utilization of workforce [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "노동력 사용량을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117932", "en": "Maintain a utilization of energy [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "에너지 사용량을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117933", "en": "Maintain a credits expenditure [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레딧 지출을 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115456", "en": "Keep your population of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT] below a limit", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 인구를 한도 아래로 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "120785", "en": "Build and maintain [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "건설하고 유지하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "120920", "en": "Maintain a logistic balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "물류 수지를 유지하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "100808", "en": "Have [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "보유하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117910", "en": "Have credits", "ko": "크레딧을 모으십시오", "status": "reviewed"}
+{"key": "100827", "en": "Reach a balance of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 수지를 달성하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117911", "en": "Reach an energy balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "에너지 수지를 달성하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117912", "en": "Reach a workforce balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "노동력 수지를 달성하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117913", "en": "Reach a credit balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레딧 수지를 달성하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "100819", "en": "Produce [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "생산하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117922", "en": "Allocate workforce [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "노동력을 배정하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117923", "en": "Produce energy [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "에너지를 생산하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117924", "en": "Generate a credit revenue [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레딧 수입을 올리십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "108930", "en": "Consume [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "소비하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117919", "en": "Utilize workforce [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "노동력을 사용하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117920", "en": "Utilize energy [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "에너지를 사용하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117921", "en": "Have a credit expenditure [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레딧을 지출하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "100092", "en": "[CONDITION_PROFILE_COUNTER_COUNTER_TEXT]", "ko": null, "status": "keep"}
+{"key": "116548", "en": "[CONDITION_PROFILE_COUNTER_VALUE_QUESTSTART]", "ko": null, "status": "keep"}
+{"key": "100813", "en": "[CONDITION_PROFILE_COUNTER_VALUE_CURRENT] / [CONDITION_PROFILE_COUNTER_VALUE]", "ko": null, "status": "keep"}
+{"key": "100814", "en": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_VALUE_CURRENT] / [CONDITION_PROFILE_COUNTER_VALUE]", "ko": null, "status": "keep"}
+{"key": "102606", "en": "Provide sufficient [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "충분히 제공하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "102528", "en": "Upgrade [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "업그레이드하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "105522", "en": "Claim an island [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "섬을 확보하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "105523", "en": "Claim a crater [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레이터를 확보하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "105599", "en": "Have vehicle \"[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]\"", "ko": "\"[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]\" 유닛을 보유하십시오", "status": "reviewed"}
+{"key": "105600", "en": "Build vehicle \"[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]\"", "ko": "\"[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]\" 유닛을 건조하십시오", "status": "reviewed"}
+{"key": "105712", "en": "Attract [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "유치하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "100100", "en": "Build [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "건설하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "100803", "en": "Buy [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] from a trader", "ko": "상인에게서 구매하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "status": "reviewed"}
+{"key": "100804", "en": "Sell [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] to a trader", "ko": "상인에게 판매하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "status": "reviewed"}
+{"key": "100805", "en": "Attract a population of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 인구를 유치하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "100806", "en": "Attract a population of [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 인구를 유치하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "100807", "en": "Reach a total population", "ko": "총인구 목표에 도달하십시오", "status": "reviewed"}
+{"key": "102933", "en": "Destroy [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "파괴하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "108598", "en": "Reach Corporation Level", "ko": "기업 등급 목표에 도달하십시오", "status": "reviewed"}
+{"key": "108984", "en": "Seize [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "점령하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115266", "en": "Suffer a defeat in \"[CONDITION_PROFILE_COUNTER_SCOPE_CONTEXT]\"", "ko": "\"[CONDITION_PROFILE_COUNTER_SCOPE_CONTEXT]\"에서 패배하십시오", "status": "reviewed"}
+{"key": "114517", "en": "Achieve victory in \"[CONDITION_PROFILE_COUNTER_SCOPE_CONTEXT]\"", "ko": "\"[CONDITION_PROFILE_COUNTER_SCOPE_CONTEXT]\"에서 승리하십시오", "status": "reviewed"}
+{"key": "115445", "en": "Use special action [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "특수 행동을 사용하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115265", "en": "Settle island [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 섬에 정착하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115268", "en": "Research [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] in the docks", "ko": "도크에서 연구하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "status": "reviewed"}
+{"key": "115271", "en": "Vote for [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]에 투표하십시오", "status": "reviewed"}
+{"key": "115272", "en": "Move buildings [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 건물을 이전하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115273", "en": "NO LOCA Create express routes for [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "ko": null, "status": "keep"}
+{"key": "115274", "en": "Earn credits on the world market", "ko": "세계 시장에서 크레딧을 버십시오", "status": "reviewed"}
+{"key": "115275", "en": "Spend credits on the world market", "ko": "세계 시장에서 크레딧을 지출하십시오", "status": "reviewed"}
+{"key": "115276", "en": "Gain credits from a single transfer route to the world market", "ko": "세계 시장으로 가는 수송 경로 하나로 크레딧을 버십시오", "status": "reviewed"}
+{"key": "115278", "en": "Spend credits on a single Transfer Route to the world market", "ko": "세계 시장으로 가는 수송 경로 하나에 크레딧을 지출하십시오", "status": "reviewed"}
+{"key": "115324", "en": "Obtain credits by selling goods to [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]에게 물품을 팔아 크레딧을 얻으십시오", "status": "reviewed"}
+{"key": "115325", "en": "Spend credits by buying from [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]에게서 구매해 크레딧을 지출하십시오", "status": "reviewed"}
+{"key": "115326", "en": "Obtain credits by selling [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 판매로 크레딧을 얻으십시오", "status": "reviewed"}
+{"key": "115327", "en": "Spend credits buying [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 구매에 크레딧을 지출하십시오", "status": "reviewed"}
+{"key": "115337", "en": "Complete optional Assignments from [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]의 선택 의뢰를 완료하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115338", "en": "Complete optional event missions from [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]의 선택 이벤트 임무를 완료하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117915", "en": "Decline optional Assignments from [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]의 선택 의뢰를 거절하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115439", "en": "Demolish [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "철거하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115442", "en": "Obtain achievement points", "ko": "업적 점수를 얻으십시오", "status": "reviewed"}
+{"key": "115443", "en": "Build and connect [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "ko": "건설하고 연결하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]", "status": "reviewed"}
+{"key": "115444", "en": "Have no street connection to [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT]에 도로가 연결되지 않게 하십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "115461", "en": "Build [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "건설하십시오: [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117917", "en": "Attain Combat Experience", "ko": "전투 경험을 얻으십시오", "status": "reviewed"}
+{"key": "117918", "en": "Reach Military Level", "ko": "군사 등급 목표에 도달하십시오", "status": "reviewed"}
+{"key": "109008", "en": "Satisfy the need for [CONDITION_POPULATION_NEEDS_GOOD]", "ko": "[CONDITION_POPULATION_NEEDS_GOOD] 욕구를 충족하십시오", "status": "reviewed"}
+{"key": "105557", "en": "Satisfy the need for [CONDITION_POPULATION_NEEDS_GOOD] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "[CONDITION_POPULATION_NEEDS_GOOD] 욕구를 충족하십시오 [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "105558", "en": "[CONDITION_POPULATION_NEEDS_CURRENT_VALUE] / [CONDITION_POPULATION_NEEDS_AMOUNT]%", "ko": null, "status": "keep"}
+{"key": "108931", "en": "NO LOCA Sessionwide [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] balance", "ko": null, "status": "keep"}
+{"key": "108932", "en": "NO LOCA Sessionwide [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] provided", "ko": null, "status": "keep"}
+{"key": "108933", "en": "NO LOCA Sessionwide [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] used", "ko": null, "status": "keep"}
+{"key": "100690", "en": "Remaining time", "ko": "남은 시간", "status": "reviewed"}
+{"key": "100691", "en": "[CONDITION_TIMER_VALUE]", "ko": null, "status": "keep"}
+{"key": "121596", "en": "[TEMPORARY_SECTOR_EFFECT_TIMER]", "ko": null, "status": "keep"}
+{"key": "108548", "en": "Tow [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "[CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]까지 견인하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "109009", "en": "NO LOCA Tow [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": null, "status": "keep"}
+{"key": "120378", "en": "Attach [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to your [COMMANDO_VEHICLE]", "ko": "[COMMANDO_VEHICLE]에 연결하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "120395", "en": "Attach monitored [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to your [COMMANDO_VEHICLE]", "ko": "[COMMANDO_VEHICLE]에 연결하십시오: 감시 중인 [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "120408", "en": "[CONDITION_AMOUNT_COUNTER_CURRENT_AMOUNT] / [CONDITION_AMOUNT_COUNTER_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "121059", "en": "Deliver [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "[CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]까지 운반하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "105815", "en": "Follow the drone signal and collect [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "드론 신호를 따라가 수집하십시오: [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "109010", "en": "Track down and collect [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "ko": "추적해 수집하십시오: [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT] [CONDITION_CONDITIONAL_SESSION_TEXT_FRAGMENT]", "status": "reviewed"}
+{"key": "120063", "en": "Attach [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to your [COMMANDO_VEHICLE]", "ko": "[COMMANDO_VEHICLE]에 연결하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "122043", "en": "Follow the drone signal and collect monitored [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "드론 신호를 따라가 수집하십시오: 감시 중인 [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "100800", "en": "Create a Transfer Route for [CONDITION_TRADEROUTE_PRODUCT_NAME] [CONDITION_TRADEROUTE_CONDITIONAL_SOURCESESSION] [CONDITION_TRADEROUTE_CONDITIONAL_TARGETSESSION]", "ko": "[CONDITION_TRADEROUTE_CONDITIONAL_SOURCESESSION] [CONDITION_TRADEROUTE_CONDITIONAL_TARGETSESSION] [CONDITION_TRADEROUTE_PRODUCT_NAME] 수송 경로를 만드십시오", "status": "reviewed"}
+{"key": "100801", "en": "[CONDITION_TRADEROUTE_ROUTE_COUNT_CURRENT] / [CONDITION_TRADEROUTE_ROUTE_COUNT]", "ko": null, "status": "keep"}
+{"key": "116502", "en": "from [CONDITION_TRADEROUTE_SOURCESESSION_NAME]", "ko": "[CONDITION_TRADEROUTE_SOURCESESSION_NAME]에서", "status": "reviewed"}
+{"key": "116503", "en": "to [CONDITION_TRADEROUTE_TARGETSESSION_NAME]", "ko": "[CONDITION_TRADEROUTE_TARGETSESSION_NAME]까지", "status": "reviewed"}
+{"key": "103493", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] with a space elevator", "ko": "[CONDITION_OBJECT_SESSION]의 우주항에 우주 엘리베이터를 설치해 업그레이드하십시오", "status": "reviewed"}
+{"key": "104913", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] to a Global Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 글로벌 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "104914", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] to an Orbital Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 궤도 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "104915", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] to a Transmission Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 전송 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "104916", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] with a space elevator", "ko": "[CONDITION_OBJECT_SESSION]의 우주항에 우주 엘리베이터를 설치하는 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "104917", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] to a Global Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 글로벌 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "104918", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] to an Orbital Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 궤도 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "104919", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] to a Transmission Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 전송 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "104920", "en": "Finalize your spaceport upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 우주항 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "104921", "en": "Finalize your spaceport upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 우주항 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "104922", "en": "Finalize your spaceport upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 우주항 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "104923", "en": "Finalize your spaceport upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 우주항 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "104926", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] to a Global Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 글로벌 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "104925", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] to an Orbital Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 궤도 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "104924", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] to a Transmission Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 전송 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "104927", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] to a Global Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 글로벌 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "104928", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] to an Orbital Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 궤도 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "104929", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] to a Transmission Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 전송 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "104930", "en": "Finalize your spaceport upgrade in [CONDITION_OBJECT_SESSION] to a Global Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 글로벌 우주항으로 업그레이드하는 작업을 완료하십시오", "status": "reviewed"}
+{"key": "104931", "en": "Finalize your spaceport upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 우주항 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "104932", "en": "Finalize your spaceport upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 우주항 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "104933", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] to an Orbital Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 궤도 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "104934", "en": "Upgrade your spaceport in [CONDITION_OBJECT_SESSION] to a Transmission Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 전송 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "104935", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] to an Orbital Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 궤도 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "104936", "en": "Start upgrading your spaceport in [CONDITION_OBJECT_SESSION] to a Transmission Spaceport", "ko": "[CONDITION_OBJECT_SESSION]의 우주항을 전송 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "104937", "en": "Finalize your spaceport upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 우주항 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "104938", "en": "Finalize your spaceport upgrade [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 우주항 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "105566", "en": "Upgrade your spaceport with a space elevator", "ko": "우주항에 우주 엘리베이터를 설치해 업그레이드하십시오", "status": "reviewed"}
+{"key": "105567", "en": "Upgrade your spaceport with icebreaker docks", "ko": "우주항에 쇄빙선 도크를 설치해 업그레이드하십시오", "status": "reviewed"}
+{"key": "105568", "en": "Upgrade your spaceport with a launch pad", "ko": "우주항에 발사대를 설치해 업그레이드하십시오", "status": "reviewed"}
+{"key": "105569", "en": "Upgrade your spaceport with an energy transmitter", "ko": "우주항에 에너지 송신기를 설치해 업그레이드하십시오", "status": "reviewed"}
+{"key": "105560", "en": "Start upgrading your spaceport to a Global Spaceport", "ko": "우주항을 글로벌 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "105561", "en": "Start upgrading your spaceport to a Global Spaceport", "ko": "우주항을 글로벌 우주항으로 업그레이드하는 작업을 시작하십시오", "status": "reviewed"}
+{"key": "105562", "en": "Start upgrading your spaceport with a launch pad", "ko": "우주항에 발사대를 설치하는 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "105563", "en": "Start upgrading your spaceport with an energy transmitter", "ko": "우주항에 에너지 송신기를 설치하는 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "105564", "en": "Finalize the construction of Global Spaceport", "ko": "글로벌 우주항 건설을 완료하십시오", "status": "reviewed"}
+{"key": "105565", "en": "Finalize the icebreaker docks upgrade at your spaceport", "ko": "우주항의 쇄빙선 도크 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "105570", "en": "Finalize the launch pad upgrade at your spaceport", "ko": "우주항의 발사대 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "105571", "en": "Finalize the energy transmitter upgrade at your spaceport", "ko": "우주항의 에너지 송신기 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "105572", "en": "Upgrade your spaceport with icebreaker docks", "ko": "우주항에 쇄빙선 도크를 설치해 업그레이드하십시오", "status": "reviewed"}
+{"key": "105573", "en": "Upgrade your spaceport to a Global Spaceport", "ko": "우주항을 글로벌 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "105574", "en": "Upgrade your spaceport in the Arctic Region to an Orbital Spaceport", "ko": "북극 지역의 우주항을 궤도 우주항으로 업그레이드하십시오", "status": "reviewed"}
+{"key": "105575", "en": "Start to upgrade your spaceport with icebreaker docks", "ko": "우주항에 쇄빙선 도크를 설치하는 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "105576", "en": "Start to upgrade your spaceport with a launch pad", "ko": "우주항에 발사대를 설치하는 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "105577", "en": "Start to upgrade your spaceport with an energy transmitter", "ko": "우주항에 에너지 송신기를 설치하는 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "105578", "en": "Finalize the icebreaker docks upgrade at your spaceport", "ko": "우주항의 쇄빙선 도크 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "105579", "en": "Finalize the launch pad upgrade at your spaceport", "ko": "우주항의 발사대 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "105580", "en": "Finalize the energy transmitter upgrade at your spaceport", "ko": "우주항의 에너지 송신기 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "105581", "en": "Upgrade your spaceport with a launch pad", "ko": "우주항에 발사대를 설치해 업그레이드하십시오", "status": "reviewed"}
+{"key": "105582", "en": "Upgrade your spaceport with an energy transmitter", "ko": "우주항에 에너지 송신기를 설치해 업그레이드하십시오", "status": "reviewed"}
+{"key": "105583", "en": "Start to upgrade your spaceport with a launch pad", "ko": "우주항에 발사대를 설치하는 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "105584", "en": "Start to upgrade your spaceport with an energy transmitter", "ko": "우주항에 에너지 송신기를 설치하는 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "105585", "en": "Finalize the launch pad upgrade at your spaceport", "ko": "우주항의 발사대 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "105586", "en": "Finalize the energy transmitter upgrade at your Space Port", "ko": "우주항의 에너지 송신기 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "102517", "en": "Upgrade [CONDITION_SOURCE_OBJECT_ASSET] in [CONDITION_OBJECT_SESSION]", "ko": "업그레이드하십시오: [CONDITION_OBJECT_SESSION]의 [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "103137", "en": "Start the [CONDITION_SOURCE_OBJECT_ASSET] upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 [CONDITION_SOURCE_OBJECT_ASSET] 업그레이드를 시작하십시오", "status": "reviewed"}
+{"key": "103269", "en": "Finalize the [CONDITION_SOURCE_OBJECT_ASSET] upgrade in [CONDITION_OBJECT_SESSION]", "ko": "[CONDITION_OBJECT_SESSION]의 [CONDITION_SOURCE_OBJECT_ASSET] 업그레이드를 완료하십시오", "status": "reviewed"}
+{"key": "121282", "en": "Distribute [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "[CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]에 배분하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "105411", "en": "Clear the Crisis Sector [CONDITION_ACTIVE_SESSION_SESSION]", "ko": "위기 섹터 [CONDITION_ACTIVE_SESSION_SESSION]의 적을 소탕하십시오", "status": "reviewed"}
+{"key": "102650", "en": "Promote the employees living in a designated residential building", "ko": "지정된 주거 건물에 사는 직원들을 승격하십시오", "status": "reviewed"}
+{"key": "117380", "en": "Reach the next corporation level", "ko": "다음 기업 등급에 도달하십시오", "status": "reviewed"}
+{"key": "116501", "en": "in [CONDITION_OBJECT_SESSION]", "ko": "([CONDITION_OBJECT_SESSION]에서)", "status": "reviewed"}

@@ -1,0 +1,13 @@
+{
+  "editions": [
+    {
+      "name": "Ubisoft Connect (Anno2205.exe 2018-09-25)",
+      "files": {
+        "maindata/data17.rda": "e0e81e76d89b844fb94ee9bedbd77eaae05b8394f61beae59451f4d0cddb4e34",
+        "maindata/data18.rda": "a4fe8ab167bd0ff152b4375bb15888eb48609a432caf795cbc7fa0938bf85b6c",
+        "maindata/file.db": "e7b6df38dbf6354fa9fcc0e57871a86ed825aa5db36974875c04c45ba358b173",
+        "Bin/Win64/Anno2205.exe": "4a368ae410b5c04383581017af3d31b4074230c244026ab3c26d4eb4ef141a7e"
+      }
+    }
+  ]
+}

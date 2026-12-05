@@ -1,0 +1,24 @@
+{"key": "100000", "en": "Anno 2205", "ko": "Anno 2205", "status": "reviewed"}
+{"key": "100001", "en": "Construction", "ko": "건설", "status": "reviewed"}
+{"key": "100002", "en": "Session Storage", "ko": "섹터 창고", "status": "reviewed"}
+{"key": "100003", "en": "Move Mode", "ko": "이동 모드", "status": "reviewed"}
+{"key": "100005", "en": "Select", "ko": "선택", "status": "reviewed"}
+{"key": "100004", "en": "Demolish Mode", "ko": "철거 모드", "status": "reviewed"}
+{"key": "100006", "en": "Meta", "ko": "메타", "status": "reviewed"}
+{"key": "100007", "en": "Earth 1.1", "ko": "지구 1.1", "status": "reviewed"}
+{"key": "100008", "en": "Earth 1.2", "ko": "지구 1.2", "status": "reviewed"}
+{"key": "100360", "en": "Copy Mode", "ko": "복사 모드", "status": "reviewed"}
+{"key": "100361", "en": "Click on an object to destroy it", "ko": "파괴할 대상을 클릭하십시오", "status": "reviewed"}
+{"key": "100362", "en": "Click on a building to select it", "ko": "선택할 건물을 클릭하십시오", "status": "reviewed"}
+{"key": "100363", "en": "Click on an empty area to move", "ko": "이동할 빈 곳을 클릭하십시오", "status": "reviewed"}
+{"key": "100722", "en": "Export Goods", "ko": "물품 수출", "status": "reviewed"}
+{"key": "100364", "en": "Click on an empty area to copy", "ko": "복사할 빈 곳을 클릭하십시오", "status": "reviewed"}
+{"key": "100723", "en": "Import Goods", "ko": "물품 수입", "status": "reviewed"}
+{"key": "108506", "en": "German", "ko": "독일어", "status": "reviewed"}
+{"key": "108507", "en": "English", "ko": "영어", "status": "reviewed"}
+{"key": "108508", "en": "French", "ko": "프랑스어", "status": "reviewed"}
+{"key": "108509", "en": "Spanish", "ko": "스페인어", "status": "reviewed"}
+{"key": "108510", "en": "Polish", "ko": "폴란드어", "status": "reviewed"}
+{"key": "108511", "en": "Russian", "ko": "러시아어", "status": "reviewed"}
+{"key": "108683", "en": "Promotion Mode", "ko": "승격 모드", "status": "reviewed"}
+{"key": "108684", "en": "Click on an appropriate residence to promote", "ko": "승격할 주택을 클릭하십시오", "status": "reviewed"}

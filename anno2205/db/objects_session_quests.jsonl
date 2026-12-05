@@ -1,0 +1,133 @@
+{"key": "1002747", "en": "Dr. Eleanor Hofwegen's Plane", "ko": "엘리너 호프베겐 박사의 항공기", "status": "reviewed"}
+{"key": "1001707", "en": "May Tian's Plane", "ko": "메이 톈의 항공기", "status": "reviewed"}
+{"key": "1002748", "en": "Anthony Goodwin's Ship", "ko": "앤서니 굿윈의 함선", "status": "reviewed"}
+{"key": "1002749", "en": "Ville Jorgensen's Ship", "ko": "빌레 요르겐센의 함선", "status": "reviewed"}
+{"key": "1002750", "en": "Luca Volodin's Plane", "ko": "루카 볼로딘의 항공기", "status": "reviewed"}
+{"key": "1002751", "en": "Emem Buhari's Plane", "ko": "에멤 부하리의 항공기", "status": "reviewed"}
+{"key": "1002752", "en": "Zandra Haynes' Buggy", "ko": "잔드라 헤인스의 버기", "status": "reviewed"}
+{"key": "1002753", "en": "Aidan Bhargava's Buggy", "ko": "에이든 바르가바의 버기", "status": "reviewed"}
+{"key": "1002754", "en": "The Mysterious Woman's Buggy", "ko": "수수께끼의 여인의 버기", "status": "reviewed"}
+{"key": "1003512", "en": "Sunken Structure", "ko": "가라앉은 구조물", "status": "reviewed"}
+{"key": "1003513", "en": "Hydroelectric Power Plant", "ko": "수력 발전소", "status": "reviewed"}
+{"key": "1003642", "en": "[GUIDNAME 1003513]", "ko": null, "status": "keep"}
+{"key": "1003643", "en": "[GUIDNAME 1003513]", "ko": null, "status": "keep"}
+{"key": "1003514", "en": "[GUIDNAME 1002986]", "ko": null, "status": "keep"}
+{"key": "1003515", "en": "[GUIDNAME 1002827]", "ko": null, "status": "keep"}
+{"key": "1003517", "en": "Oil Rig", "ko": "시추 시설", "status": "reviewed"}
+{"key": "1003516", "en": "Channel Checkpoint", "ko": "운하 검문소", "status": "reviewed"}
+{"key": "1003644", "en": "[GUIDNAME 1003516]", "ko": null, "status": "keep"}
+{"key": "1003645", "en": "[GUIDNAME 1003516]", "ko": null, "status": "keep"}
+{"key": "1003519", "en": "Refugee Camp", "ko": "난민 수용소", "status": "reviewed"}
+{"key": "1003646", "en": "[GUIDNAME 1003519]", "ko": null, "status": "keep"}
+{"key": "1003647", "en": "[GUIDNAME 1003519]", "ko": null, "status": "keep"}
+{"key": "1003518", "en": "Big Meteor", "ko": "거대 운석", "status": "reviewed"}
+{"key": "1003520", "en": "Crater Hotel", "ko": "크레이터 호텔", "status": "reviewed"}
+{"key": "1002825", "en": "Sunken Structure", "ko": "가라앉은 구조물", "status": "reviewed"}
+{"key": "1003495", "en": "Partially Lifted Ark", "ko": "일부 인양된 방주", "status": "reviewed"}
+{"key": "1002880", "en": "Reclaimed Ark", "ko": "인양된 방주", "status": "reviewed"}
+{"key": "1002881", "en": "Sunken Ark", "ko": "가라앉은 방주", "status": "reviewed"}
+{"key": "1002770", "en": "Hydroelectric Power Plant", "ko": "수력 발전소", "status": "reviewed"}
+{"key": "1003648", "en": "[GUIDNAME 1002770]", "ko": null, "status": "keep"}
+{"key": "1003649", "en": "[GUIDNAME 1002770]", "ko": null, "status": "keep"}
+{"key": "1002826", "en": "Unfinished Monument", "ko": "미완성 기념비", "status": "reviewed"}
+{"key": "1002985", "en": "Unfinished Monument", "ko": "미완성 기념비", "status": "reviewed"}
+{"key": "1002986", "en": "Second Wave Monument", "ko": "2차 물결 기념비", "status": "reviewed"}
+{"key": "1002827", "en": "Broken Climate Stabilizer", "ko": "고장 난 기후 안정기", "status": "reviewed"}
+{"key": "1003373", "en": "Broken Climate Stabilizer", "ko": "고장 난 기후 안정기", "status": "reviewed"}
+{"key": "1003374", "en": "Climate Stabilizer", "ko": "기후 안정기", "status": "reviewed"}
+{"key": "1003375", "en": "Oil Rig", "ko": "시추 시설", "status": "reviewed"}
+{"key": "1002828", "en": "Oil Rig", "ko": "시추 시설", "status": "reviewed"}
+{"key": "1003569", "en": "Oil Rig", "ko": "시추 시설", "status": "reviewed"}
+{"key": "1002829", "en": "Channel Checkpoint", "ko": "운하 검문소", "status": "reviewed"}
+{"key": "1003650", "en": "[GUIDNAME 1002829]", "ko": null, "status": "keep"}
+{"key": "1003651", "en": "[GUIDNAME 1002829]", "ko": null, "status": "keep"}
+{"key": "1002830", "en": "Refugee Camp", "ko": "난민 수용소", "status": "reviewed"}
+{"key": "1003652", "en": "[GUIDNAME 1002830]", "ko": null, "status": "keep"}
+{"key": "1003653", "en": "[GUIDNAME 1002830]", "ko": null, "status": "keep"}
+{"key": "1002831", "en": "Big Meteor", "ko": "거대 운석", "status": "reviewed"}
+{"key": "1003376", "en": "Meteor Mining Site", "ko": "운석 채굴장", "status": "reviewed"}
+{"key": "1003393", "en": "Meteor Mining Site", "ko": "운석 채굴장", "status": "reviewed"}
+{"key": "1002832", "en": "Crater Hotel", "ko": "크레이터 호텔", "status": "reviewed"}
+{"key": "1003525", "en": "[GUIDNAME 1002832]", "ko": null, "status": "keep"}
+{"key": "1002871", "en": "Ibarra-FoxCom Sensor Drone", "ko": "이바라폭스컴 센서 드론", "status": "reviewed"}
+{"key": "1002872", "en": "Scattered Remains", "ko": "흩어진 잔해", "status": "reviewed"}
+{"key": "1003170", "en": "Worker Residences", "ko": "노동자 주택", "status": "reviewed"}
+{"key": "1002873", "en": "Diving Team", "ko": "잠수 팀", "status": "reviewed"}
+{"key": "1002874", "en": "Ibarra-FoxCom Combat Drone", "ko": "이바라폭스컴 전투 드론", "status": "reviewed"}
+{"key": "1002875", "en": "Competitor Drone", "ko": "경쟁사 드론", "status": "reviewed"}
+{"key": "1003420", "en": "[GUIDNAME 1003409]", "ko": null, "status": "keep"}
+{"key": "1002776", "en": "Dam Remains", "ko": "댐 잔해", "status": "reviewed"}
+{"key": "1002777", "en": "Turbulence Causing Rock", "ko": "난류를 일으키는 바위", "status": "reviewed"}
+{"key": "1002846", "en": "Lei Sheng Combat Drone", "ko": "레이성 전투 드론", "status": "reviewed"}
+{"key": "1002843", "en": "Unuseable Remains", "ko": "쓸 수 없는 잔해", "status": "reviewed"}
+{"key": "1002850", "en": "Lei Sheng Sensor Drone", "ko": "레이성 센서 드론", "status": "reviewed"}
+{"key": "1002849", "en": "Hidden Explosives", "ko": "숨겨진 폭발물", "status": "reviewed"}
+{"key": "1002778", "en": "Lei Sheng CEO's Cruiser", "ko": "레이성 CEO의 유람선", "status": "reviewed"}
+{"key": "1003409", "en": "Security Boat", "ko": "치안 보트", "status": "reviewed"}
+{"key": "1003424", "en": "[GUIDNAME 1002850]", "ko": null, "status": "keep"}
+{"key": "1003505", "en": "Orbital Watch Intruders", "ko": "궤도 감시단 침입자", "status": "reviewed"}
+{"key": "1003507", "en": "[GUIDNAME 1002846]", "ko": null, "status": "keep"}
+{"key": "1002890", "en": "Global Union Combat Drone", "ko": "세계 연합 전투 드론", "status": "reviewed"}
+{"key": "1002891", "en": "Boulder", "ko": "바위", "status": "reviewed"}
+{"key": "1002892", "en": "Worker Boat", "ko": "작업선", "status": "reviewed"}
+{"key": "1002893", "en": "Suitable Tree", "ko": "알맞은 나무", "status": "reviewed"}
+{"key": "1002895", "en": "Marble Stone", "ko": "대리석", "status": "reviewed"}
+{"key": "1002896", "en": "Firework Ship", "ko": "불꽃놀이 함선", "status": "reviewed"}
+{"key": "1003407", "en": "[GUIDNAME 1002892]", "ko": null, "status": "keep"}
+{"key": "1003366", "en": "Fireworks", "ko": "불꽃놀이", "status": "reviewed"}
+{"key": "1003367", "en": "Fireworks 2", "ko": "불꽃놀이 2", "status": "reviewed"}
+{"key": "1003368", "en": "Fireworks 3", "ko": "불꽃놀이 3", "status": "reviewed"}
+{"key": "1002912", "en": "Weather Balloon", "ko": "기상 관측 기구", "status": "reviewed"}
+{"key": "1002913", "en": "Climate Experts' Ship", "ko": "기후 전문가 함선", "status": "reviewed"}
+{"key": "1002914", "en": "Arctic Custodian Sensor Drone", "ko": "북극 수호단 센서 드론", "status": "reviewed"}
+{"key": "1002915", "en": "Robot Wreckage", "ko": "로봇 잔해", "status": "reviewed"}
+{"key": "1002916", "en": "Troposphere Regulator", "ko": "대류권 조절기", "status": "reviewed"}
+{"key": "1002917", "en": "Arctic Custodian Combat Drone", "ko": "북극 수호단 전투 드론", "status": "reviewed"}
+{"key": "1002918", "en": "Orbital Watch Scouts", "ko": "궤도 감시단 정찰대", "status": "reviewed"}
+{"key": "1002919", "en": "Core Upgrade Ship", "ko": "코어 업그레이드 함선", "status": "reviewed"}
+{"key": "1002921", "en": "Oil Traces", "ko": "기름 흔적", "status": "reviewed"}
+{"key": "1002922", "en": "Worker Boat", "ko": "작업선", "status": "reviewed"}
+{"key": "1002923", "en": "Spilling Oil Barrels", "ko": "기름이 새는 통", "status": "reviewed"}
+{"key": "1002924", "en": "Usoyev Combat Drone", "ko": "우소예프 전투 드론", "status": "reviewed"}
+{"key": "1002925", "en": "Expendable Parts", "ko": "불필요한 부품", "status": "reviewed"}
+{"key": "1002926", "en": "Security Valves", "ko": "안전밸브", "status": "reviewed"}
+{"key": "1002927", "en": "Emergency Team Ship", "ko": "긴급 대응팀 함선", "status": "reviewed"}
+{"key": "1003453", "en": "Experts' Ship", "ko": "전문가 함선", "status": "reviewed"}
+{"key": "1003457", "en": "[GUIDNAME 1002923]", "ko": null, "status": "keep"}
+{"key": "1002934", "en": "Scientists' Boat", "ko": "과학자 보트", "status": "reviewed"}
+{"key": "1003395", "en": "[GUIDNAME 1002934]", "ko": null, "status": "keep"}
+{"key": "1003396", "en": "[GUIDNAME 1002934]", "ko": null, "status": "keep"}
+{"key": "1002935", "en": "Saayman Combat Drone", "ko": "사이만 전투 드론", "status": "reviewed"}
+{"key": "1002936", "en": "Iceberg", "ko": "빙산", "status": "reviewed"}
+{"key": "1002938", "en": "Lifeboat", "ko": "구명정", "status": "reviewed"}
+{"key": "1003310", "en": "Observation Drone", "ko": "관측 드론", "status": "reviewed"}
+{"key": "1003311", "en": "[GUIDNAME 1002934]", "ko": null, "status": "keep"}
+{"key": "1003397", "en": "[GUIDNAME 1002934]", "ko": null, "status": "keep"}
+{"key": "1003398", "en": "[GUIDNAME 1002934]", "ko": null, "status": "keep"}
+{"key": "1003312", "en": "Seal Colony", "ko": "물범 군집", "status": "reviewed"}
+{"key": "1003320", "en": "Detonator", "ko": "기폭 장치", "status": "reviewed"}
+{"key": "1003399", "en": "[GUIDNAME 1003320]", "ko": null, "status": "keep"}
+{"key": "1003400", "en": "[GUIDNAME 1003320]", "ko": null, "status": "keep"}
+{"key": "1003321", "en": "Saayman Sensor Drone", "ko": "사이만 센서 드론", "status": "reviewed"}
+{"key": "1003322", "en": "Ship Parts", "ko": "함선 부품", "status": "reviewed"}
+{"key": "1002947", "en": "Refugee Group", "ko": "난민 무리", "status": "reviewed"}
+{"key": "1002948", "en": "Dropped Shelter", "ko": "투하된 대피소", "status": "reviewed"}
+{"key": "1002949", "en": "LEC Sensor Drone", "ko": "LEC 센서 드론", "status": "reviewed"}
+{"key": "1002950", "en": "Landmine", "ko": "지뢰", "status": "reviewed"}
+{"key": "1002951", "en": "Refugee Rover", "ko": "난민 로버", "status": "reviewed"}
+{"key": "1002952", "en": "Hunted Refugees", "ko": "쫓기는 난민", "status": "reviewed"}
+{"key": "1003458", "en": "Infiltrator's Buggy", "ko": "침입자의 버기", "status": "reviewed"}
+{"key": "1002957", "en": "Meteorite", "ko": "운석", "status": "reviewed"}
+{"key": "1002958", "en": "Cassian Combat Drone", "ko": "캐시언 전투 드론", "status": "reviewed"}
+{"key": "1002960", "en": "Meteor Shell", "ko": "운석 껍데기", "status": "reviewed"}
+{"key": "1002962", "en": "Expedition Rover", "ko": "탐사 로버", "status": "reviewed"}
+{"key": "1002967", "en": "Radioactive Stone", "ko": "방사성 암석", "status": "reviewed"}
+{"key": "1002968", "en": "Large Drill", "ko": "대형 드릴", "status": "reviewed"}
+{"key": "1003463", "en": "[GUIDNAME 1002962]", "ko": null, "status": "keep"}
+{"key": "1002963", "en": "Tourist Transporter", "ko": "관광객 수송차", "status": "reviewed"}
+{"key": "1002966", "en": "Landmine", "ko": "지뢰", "status": "reviewed"}
+{"key": "1002964", "en": "Safari Buggy", "ko": "사파리 버기", "status": "reviewed"}
+{"key": "1002965", "en": "[GUIDNAME 1002615]", "ko": null, "status": "keep"}
+{"key": "1003529", "en": "[GUIDNAME 1003167]", "ko": null, "status": "keep"}
+{"key": "1003530", "en": "[GUIDNAME 1003168]", "ko": null, "status": "keep"}
+{"key": "1003531", "en": "[GUIDNAME 1003169]", "ko": null, "status": "keep"}

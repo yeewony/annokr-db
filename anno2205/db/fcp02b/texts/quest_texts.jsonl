@@ -1,0 +1,73 @@
+{"key": "14001639", "en": "[CONDITION_AMOUNT_COUNTER_CURRENT_AMOUNT]%", "ko": null, "status": "keep"}
+{"key": "14001272", "en": "Maintain enough Parks, Gardens, Trees, or Preserves", "ko": "공원, 정원, 나무, 보호 구역을 충분히 유지하십시오", "status": "reviewed"}
+{"key": "14001291", "en": "Vote for Lei Sheng in the Council", "ko": "평의회에서 레이성에 투표하십시오", "status": "reviewed"}
+{"key": "14001292", "en": "Sell one of your Lei Sheng shares", "ko": "보유한 레이성 주식 1주를 매각하십시오", "status": "reviewed"}
+{"key": "14001293", "en": "Transfer a patent to Lei Sheng through Espionage", "ko": "첩보 활동으로 레이성에 특허를 넘기십시오", "status": "reviewed"}
+{"key": "14001776", "en": "Your counter measure was unsuccessful", "ko": "대응책이 실패했습니다", "status": "reviewed"}
+{"key": "14001779", "en": "You supported Lei Sheng's competitor", "ko": "레이성의 경쟁사를 지지했습니다", "status": "reviewed"}
+{"key": "14001780", "en": "Your actions harmed Lei Sheng", "ko": "귀사의 행동이 레이성에 피해를 주었습니다", "status": "reviewed"}
+{"key": "14001794", "en": "Construction can now be resumed", "ko": "이제 건설을 재개할 수 있습니다", "status": "reviewed"}
+{"key": "14001795", "en": "Energy Transfer Routes now operate losslessly", "ko": "이제 에너지 수송 경로가 손실 없이 작동합니다", "status": "reviewed"}
+{"key": "14001984", "en": "Enter the Sector: [TEMPORARY_SECTOR_EFFECT_SESSION]", "ko": "다음 섹터로 진입하십시오: [TEMPORARY_SECTOR_EFFECT_SESSION]", "status": "reviewed"}
+{"key": "14001294", "en": "[NOTIFICATION_CHARACTER_NAME] offers to help your ailing account.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 위태로운 귀사의 계좌를 돕겠다고 제안합니다.", "status": "reviewed"}
+{"key": "14001295", "en": "[NOTIFICATION_CHARACTER_NAME] implores you to fight the root cause of the deluge.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 폭우의 근본 원인과 싸워 달라고 간청합니다.", "status": "reviewed"}
+{"key": "14001296", "en": "[NOTIFICATION_CHARACTER_NAME] knows who is behind this data breach.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이 데이터 유출의 배후를 알고 있습니다.", "status": "reviewed"}
+{"key": "14001297", "en": "[NOTIFICATION_CHARACTER_NAME] wants to help you meet the new safety standards.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 새 안전 기준을 맞추도록 돕고 싶어 합니다.", "status": "reviewed"}
+{"key": "14001298", "en": "[NOTIFICATION_CHARACTER_NAME] warns you to take care of your employees' health.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 직원들의 건강을 챙기라고 경고합니다.", "status": "reviewed"}
+{"key": "14001299", "en": "[NOTIFICATION_CHARACTER_NAME] observed your struggles and offers a deal.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사가 고전하는 모습을 지켜보다가 거래를 제안합니다.", "status": "reviewed"}
+{"key": "14001300", "en": "[NOTIFICATION_CHARACTER_NAME] is exasperated about the air quality.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 대기 질 때문에 몹시 화가 났습니다.", "status": "reviewed"}
+{"key": "14001420", "en": "[GUIDNAME 121399]: [GUIDNAME 121421]", "ko": null, "status": "keep"}
+{"key": "14001395", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121422]", "ko": null, "status": "keep"}
+{"key": "14001396", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121423]", "ko": null, "status": "keep"}
+{"key": "14001403", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121424]", "ko": null, "status": "keep"}
+{"key": "14001407", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121425]", "ko": null, "status": "keep"}
+{"key": "14001408", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121426]", "ko": null, "status": "keep"}
+{"key": "14001409", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121427]", "ko": null, "status": "keep"}
+{"key": "14001410", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121428]", "ko": null, "status": "keep"}
+{"key": "14001411", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121429]", "ko": null, "status": "keep"}
+{"key": "14001412", "en": "[GUIDNAME 121399]: [GUIDNAME 121421] [GUIDNAME 121430]", "ko": null, "status": "keep"}
+{"key": "14001775", "en": "\"If you decide to blunder around there isn't much I can save. But you're loaded anyway, right?\"", "ko": "\"그렇게 허둥대시면 제가 건질 수 있는 게 별로 없습니다. 하지만 어차피 돈은 많으시잖습니까?\"", "status": "reviewed"}
+{"key": "14001778", "en": "\"So that's how you choose to respond to our generous offer.\"", "ko": "\"그것이 저희의 관대한 제안에 대한 답이군요.\"", "status": "reviewed"}
+{"key": "14001796", "en": "\"Alright! I got the new scaffolding set up and supplied your staff, new construction work is good to go.\"", "ko": "\"좋습니다! 새 비계를 설치하고 직원들에게 장비도 지급했습니다. 이제 새 공사를 시작해도 됩니다.\"", "status": "reviewed"}
+{"key": "14001797", "en": "\"Excellent. And now, for our part of the bargain we've extended our magnetic shielding to your transfer routes.\"", "ko": "\"훌륭합니다. 그럼 거래에서 저희 몫으로, 저희 자기 차폐막을 귀사의 수송 경로까지 넓혔습니다.\"", "status": "reviewed"}
+{"key": "14001284", "en": "\"Huh, Usoyev seems way too old-fashioned to employ this level of ingenuity, but no doubt it's them. I think bribing Volodin with his precious oil is your best chance here.\"", "ko": "\"흠, 우소예프는 이런 수준의 기발한 수법을 쓰기엔 너무 구식 같지만, 그들이 틀림없습니다. 그 귀한 석유로 볼로딘을 매수하는 게 최선일 겁니다.\"", "status": "reviewed"}
+{"key": "14001285", "en": "\"Oh you found Ibarra-FoxCom's newest transmitters! Get me the rest and I can reprogram them to kick out the intruders. And I get state-of-the-art tech! Win-win.\"", "ko": "\"오, 이바라폭스컴의 최신 송신기를 찾으셨군요! 나머지를 가져다주시면 침입자를 쫓아내도록 다시 프로그래밍하겠습니다. 저는 최신 기술을 얻고요! 서로 이득이죠.\"", "status": "reviewed"}
+{"key": "14001286", "en": "\"Cassian Industries has been really agressive lately, must be their merger preparations. I don't think they'll back down easily. I propose taking an eye for an eye or something.\"", "ko": "\"캐시언 인더스트리스가 요즘 정말 공격적입니다. 합병 준비 때문이겠죠. 쉽게 물러서지 않을 겁니다. 눈에는 눈, 뭐 그런 식으로 가시죠.\"", "status": "reviewed"}
+{"key": "14001287", "en": "\"Sorry, Lei Sheng are pretty much professionals at this. Other than getting on Tian's good side, you don't stand a chance stopping this, let alone taking it to court.\"", "ko": "\"죄송하지만, 레이성은 이 분야에선 거의 전문가입니다. 톈의 환심을 사는 것 말고는 이걸 막을 방법이 없습니다. 법정에 세우는 건 말할 것도 없고요.\"", "status": "reviewed"}
+{"key": "14001288", "en": "\"You don't seriously think Saayman got their lead position by playing nice? Maybe if you properly scare them they'll learn not to mess with you.\"", "ko": "\"사이만이 착하게 굴어서 선두 자리에 올랐다고 진심으로 생각하시는 건 아니겠죠? 제대로 겁을 주면 다시는 귀사를 건드리지 않을 겁니다.\"", "status": "reviewed"}
+{"key": "14001260", "en": "\"This isn't regulated rainfall, this is the Orbital Watch controlling our Climate Stabilizer! You have to act before it turns worse.\"", "ko": "\"이건 조절된 강우가 아닙니다. 궤도 감시단이 저희 기후 안정기를 조종하고 있는 겁니다! 더 나빠지기 전에 조치하셔야 합니다.\"", "status": "reviewed"}
+{"key": "14001261", "en": "\"My friend, are you trying to choke your citizens? I can't do business like this! Here's a tip, free of charge: a metropolis needs greenery to breathe.\"", "ko": "\"친구, 시민들을 질식시키려는 겁니까? 이래서는 장사를 할 수 없습니다! 공짜로 조언 하나 드리지요. 대도시가 숨을 쉬려면 녹지가 필요합니다.\"", "status": "reviewed"}
+{"key": "14001262", "en": "\"Looks like a pretty sophisticated data breach. It'll be far easier to find the culprits first. If you knock out the jammers I can tell you who's to blame.\"", "ko": "\"꽤 정교한 데이터 유출 같습니다. 범인부터 찾는 게 훨씬 쉬울 겁니다. 방해 장치를 무력화해 주시면 누구 짓인지 알려 드리겠습니다.\"", "status": "reviewed"}
+{"key": "14001264", "en": "\"Sorry, Custodian safety laws won't let you build during the polar night just like that. You'll need to reinforce your equipment against the extreme cold.\"", "ko": "\"죄송하지만, 수호단 안전법상 극야에는 그냥 건설할 수 없습니다. 혹한에 견디도록 장비를 보강하셔야 합니다.\"", "status": "reviewed"}
+{"key": "14001265", "en": "\"Upgrading your machines isn't enough, though. Not seeing the sun for so long always makes me seriously cranky! Your staff needs some additional nutrients, too.\"", "ko": "\"하지만 기계만 업그레이드해선 부족합니다. 해를 이렇게 오래 못 보면 저는 늘 신경이 곤두서거든요! 직원들에게도 영양 보충이 필요합니다.\"", "status": "reviewed"}
+{"key": "14001266", "en": "\"Electricity is our business and solar flares are a danger Lei Sheng is well-prepared for. Show your support and I'll arrange for a shared use of our artificial magnetic field.\"", "ko": "\"전기는 저희 사업이고, 태양 플레어는 레이성이 충분히 대비한 위험입니다. 지지를 보여 주시면 저희 인공 자기장을 함께 쓸 수 있게 해 드리겠습니다.\"", "status": "reviewed"}
+{"key": "14001613", "en": "[GUIDNAME 109065] [GUIDNAME 14001555]", "ko": null, "status": "keep"}
+{"key": "14001614", "en": "[GUIDNAME 109065] [GUIDNAME 14001565]", "ko": null, "status": "keep"}
+{"key": "14001615", "en": "[GUIDNAME 109065] [GUIDNAME 14001566]", "ko": null, "status": "keep"}
+{"key": "14001616", "en": "[GUIDNAME 109065] [GUIDNAME 14001567]", "ko": null, "status": "keep"}
+{"key": "14001617", "en": "[GUIDNAME 109065] [GUIDNAME 14001568]", "ko": null, "status": "keep"}
+{"key": "14001618", "en": "[GUIDNAME 109075] [GUIDNAME 14001555]", "ko": null, "status": "keep"}
+{"key": "14001619", "en": "[GUIDNAME 109075] [GUIDNAME 14001565]", "ko": null, "status": "keep"}
+{"key": "14001620", "en": "[GUIDNAME 109075] [GUIDNAME 14001566]", "ko": null, "status": "keep"}
+{"key": "14001621", "en": "[GUIDNAME 109075] [GUIDNAME 14001567]", "ko": null, "status": "keep"}
+{"key": "14001622", "en": "[GUIDNAME 109075] [GUIDNAME 14001568]", "ko": null, "status": "keep"}
+{"key": "14001623", "en": "[GUIDNAME 109078] [GUIDNAME 14001555]", "ko": null, "status": "keep"}
+{"key": "14001624", "en": "[GUIDNAME 109078] [GUIDNAME 14001565]", "ko": null, "status": "keep"}
+{"key": "14001625", "en": "[GUIDNAME 109078] [GUIDNAME 14001566]", "ko": null, "status": "keep"}
+{"key": "14001626", "en": "[GUIDNAME 109078] [GUIDNAME 14001567]", "ko": null, "status": "keep"}
+{"key": "14001627", "en": "[GUIDNAME 109078] [GUIDNAME 14001568]", "ko": null, "status": "keep"}
+{"key": "14001628", "en": "[GUIDNAME 109081] [GUIDNAME 14001555]", "ko": null, "status": "keep"}
+{"key": "14001629", "en": "[GUIDNAME 109081] [GUIDNAME 14001565]", "ko": null, "status": "keep"}
+{"key": "14001630", "en": "[GUIDNAME 109081] [GUIDNAME 14001566]", "ko": null, "status": "keep"}
+{"key": "14001631", "en": "[GUIDNAME 109081] [GUIDNAME 14001567]", "ko": null, "status": "keep"}
+{"key": "14001632", "en": "[GUIDNAME 109081] [GUIDNAME 14001568]", "ko": null, "status": "keep"}
+{"key": "14001633", "en": "[GUIDNAME 109084] [GUIDNAME 14001555]", "ko": null, "status": "keep"}
+{"key": "14001634", "en": "[GUIDNAME 109084] [GUIDNAME 14001565]", "ko": null, "status": "keep"}
+{"key": "14001635", "en": "[GUIDNAME 109084] [GUIDNAME 14001566]", "ko": null, "status": "keep"}
+{"key": "14001636", "en": "[GUIDNAME 109084] [GUIDNAME 14001567]", "ko": null, "status": "keep"}
+{"key": "14001637", "en": "[GUIDNAME 109084] [GUIDNAME 14001568]", "ko": null, "status": "keep"}
+{"key": "14002099", "en": "Unlimited branded modules for Biotech Facilities", "ko": "생명공학 시설용 브랜드 모듈 무제한", "status": "reviewed"}
+{"key": "14002100", "en": "Unlimited branded modules for Electronics Facilities", "ko": "전자 시설용 브랜드 모듈 무제한", "status": "reviewed"}
+{"key": "14002101", "en": "Unlimited branded modules for Energy Facilities", "ko": "에너지 시설용 브랜드 모듈 무제한", "status": "reviewed"}
+{"key": "14002102", "en": "Unlimited branded modules for Heavy Industry Facilities", "ko": "중공업 시설용 브랜드 모듈 무제한", "status": "reviewed"}
+{"key": "14002103", "en": "Unlimited branded modules for Agriculture Facilities", "ko": "농업 시설용 브랜드 모듈 무제한", "status": "reviewed"}

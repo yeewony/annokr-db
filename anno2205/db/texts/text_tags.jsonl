@@ -1,0 +1,325 @@
+{"key": "120175", "en": "[SERVICE_STATUS_INTERNET]", "ko": null, "status": "keep"}
+{"key": "120174", "en": "[SERVICE_STATUS_UPLAY]", "ko": null, "status": "keep"}
+{"key": "105919", "en": "[SERVICE_STATUS_WORLDMARKET]", "ko": null, "status": "keep"}
+{"key": "108266", "en": "[SERVICE_STATUS_VOTING]", "ko": null, "status": "keep"}
+{"key": "121231", "en": "[SHAREMARKET_BALANCE -1]", "ko": null, "status": "keep"}
+{"key": "121232", "en": "[SHAREMARKET_BALANCE 1]", "ko": null, "status": "keep"}
+{"key": "121277", "en": "[INFLUENCE_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "121528", "en": "[CORPORATION_INFLUENCE_BALANCE]", "ko": null, "status": "keep"}
+{"key": "122165", "en": "[TRADE_ROUTE_COSTS]", "ko": null, "status": "keep"}
+{"key": "122166", "en": "[METROPOLIS_FACTOR_COSTS]", "ko": null, "status": "keep"}
+{"key": "121526", "en": "[AUCTION_ACTION_COST 0]", "ko": null, "status": "keep"}
+{"key": "121553", "en": "[AUCTION_ACTION_COST 1]", "ko": null, "status": "keep"}
+{"key": "121554", "en": "[AUCTION_ACTION_COST 2]", "ko": null, "status": "keep"}
+{"key": "119747", "en": "[UPLAY_POINTS_FOR_UNLOCK]", "ko": null, "status": "keep"}
+{"key": "122119", "en": "[SESSION_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "122120", "en": "[SESSION_FEATURE_AMOUNT 0]", "ko": null, "status": "keep"}
+{"key": "122121", "en": "[SESSION_FEATURE_AMOUNT 2]", "ko": null, "status": "keep"}
+{"key": "122122", "en": "[SESSION_FEATURE_AMOUNT 1]", "ko": null, "status": "keep"}
+{"key": "122123", "en": "[SESSION_FEATURE_TEXT 0]", "ko": null, "status": "keep"}
+{"key": "122124", "en": "[SESSION_FEATURE_TEXT 2]", "ko": null, "status": "keep"}
+{"key": "122125", "en": "[SESSION_FEATURE_TEXT 1]", "ko": null, "status": "keep"}
+{"key": "122127", "en": "[SESSION_SHORT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "110504", "en": "[UNLOCK_ICON]", "ko": null, "status": "keep"}
+{"key": "110505", "en": "[UNLOCK_TEXT]", "ko": null, "status": "keep"}
+{"key": "110506", "en": "[UNLOCK_POPULATION_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120346", "en": "[UNLOCK_POPULATION_NAME]", "ko": null, "status": "keep"}
+{"key": "121115", "en": "[PUBLIC_BUILDING_POPULATION_NAME]", "ko": null, "status": "keep"}
+{"key": "119935", "en": "[GUID_WORLD_MARKET_PRICE_TREND]", "ko": null, "status": "keep"}
+{"key": "119933", "en": "[GUID_WORLD_MARKET_PRICE_TREND_ICON]", "ko": null, "status": "keep"}
+{"key": "120648", "en": "[WORLD_MARKET_ROUTE_DELTA]", "ko": null, "status": "keep"}
+{"key": "120655", "en": "[WORLD_MARKET_ROUTE_COUNT]", "ko": null, "status": "keep"}
+{"key": "120656", "en": "[WORLD_MARKET_ROUTE_LIMIT]", "ko": null, "status": "keep"}
+{"key": "120782", "en": "[WORLD_MARKET_CREDIT_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "120783", "en": "[WORLD_MARKET_CREDIT_CONSUMPTION]", "ko": null, "status": "keep"}
+{"key": "103129", "en": "[TRADEROUTE_AMOUNT_OUTGOING]", "ko": null, "status": "keep"}
+{"key": "103130", "en": "[TRADEROUTE_AMOUNT_INCOMING]", "ko": null, "status": "keep"}
+{"key": "120780", "en": "[CORPORATION_TRADE_ROUTE_UPKEEP_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120823", "en": "[TRADE_ROUTE_CUR_RATE]", "ko": null, "status": "keep"}
+{"key": "120824", "en": "[TRADE_ROUTE_MAX_RATE]", "ko": null, "status": "keep"}
+{"key": "120825", "en": "[TRADE_ROUTE_CUR_RATE] / [TRADE_ROUTE_MAX_RATE]", "ko": null, "status": "keep"}
+{"key": "118400", "en": "[ROUTES_EDIT_GOOD_NAME]", "ko": null, "status": "keep"}
+{"key": "118378", "en": "[ROUTES_EDIT_GOOD_COSTS]", "ko": null, "status": "keep"}
+{"key": "118395", "en": "[ROUTES_EDIT_GOOD_STORAGE]", "ko": null, "status": "keep"}
+{"key": "118379", "en": "[ROUTES_EDIT_VEHICLE_COSTS]", "ko": null, "status": "keep"}
+{"key": "118380", "en": "[ROUTES_EDIT_LIMITS]", "ko": null, "status": "keep"}
+{"key": "120837", "en": "[TRADE_ROUTE_STORAGE]", "ko": null, "status": "keep"}
+{"key": "121639", "en": "[ROUTES_EFFICIENCY_DELTA]", "ko": null, "status": "keep"}
+{"key": "102538", "en": "[CORPORATION_CREDIT_MAX]", "ko": null, "status": "keep"}
+{"key": "120678", "en": "[RARE_MATERIAL_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120662", "en": "[CORPORATION_CREDIT_COUNT]", "ko": null, "status": "keep"}
+{"key": "120677", "en": "[CORPORATION_CREDIT_BALANCE]", "ko": null, "status": "keep"}
+{"key": "120679", "en": "[CORPORATION_POPULATION_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120778", "en": "[CORPORATION_TAX_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120779", "en": "[CORPORATION_PRODUCTION_MAINTENANCE_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120784", "en": "[CORPORATION_WAREHOUSE_CREDIT_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "121181", "en": "[CORPORATION_ADMINISTRATION_COSTS]", "ko": null, "status": "keep"}
+{"key": "121603", "en": "[HACKER_ATTACK_DELTA]", "ko": null, "status": "keep"}
+{"key": "120842", "en": "[OBJECT_NAME_STRATEGIC_VIEW_FILTER]", "ko": null, "status": "keep"}
+{"key": "120841", "en": "[GUID_FILTERED_ITEM_STOCK]", "ko": null, "status": "keep"}
+{"key": "121114", "en": "[SSQL_COMBINED_REWARDS_STRATEGIC_VIEW_FILTER]", "ko": null, "status": "keep"}
+{"key": "108710", "en": "[GUID_GOODS_CONSUMPTION_STRATEGIC_VIEW]", "ko": null, "status": "keep"}
+{"key": "108711", "en": "[GUID_GOODS_PRODUCTION_STRATEGIC_VIEW]", "ko": null, "status": "keep"}
+{"key": "108712", "en": "[GUID_GOODS_IMPORT_STRATEGIC_VIEW]", "ko": null, "status": "keep"}
+{"key": "108713", "en": "[GUID_GOODS_EXPORT_STRATEGIC_VIEW]", "ko": null, "status": "keep"}
+{"key": "122075", "en": "[SESSION_TAX_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "122076", "en": "[SESSION_WAREHOUSE_CREDIT_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "122077", "en": "[SESSION_PRODUCTION_MAINTENANCE_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "122078", "en": "[SESSION_CREDIT_BALANCE]", "ko": null, "status": "keep"}
+{"key": "121092", "en": "[SSQL_COMBINEDREWARDSTEXT]", "ko": null, "status": "keep"}
+{"key": "120918", "en": "[SSQL_SECTORNAME]", "ko": null, "status": "keep"}
+{"key": "120919", "en": "[SSQL_SECTORICON]", "ko": null, "status": "keep"}
+{"key": "120917", "en": "[SSQL_PROJECTNAME]", "ko": null, "status": "keep"}
+{"key": "121112", "en": "[SECTOR_PROJECT_SSQLTITLE]", "ko": null, "status": "keep"}
+{"key": "120411", "en": "[SECTOR_PROJECT_PROGRESS_TEXT]", "ko": null, "status": "keep"}
+{"key": "120410", "en": "[SECTOR_PROJECT_TITLE]", "ko": null, "status": "keep"}
+{"key": "120412", "en": "[SECTOR_PROJECT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "120409", "en": "[SECTOR_PROJECT_ICON]", "ko": null, "status": "keep"}
+{"key": "121450", "en": "[SHARE_INFO_CURRENT_OWNER]", "ko": null, "status": "keep"}
+{"key": "121441", "en": "[SHARE_INFO_ORIGINAL_OWNER]", "ko": null, "status": "keep"}
+{"key": "121444", "en": "[SHARE_INFO_CREDIT_VALUE]", "ko": null, "status": "keep"}
+{"key": "121445", "en": "[SHARE_INFO_BALANCE_GAIN]", "ko": null, "status": "keep"}
+{"key": "121453", "en": "[SHARE_INFO_INFLUENCE_VALUE]", "ko": null, "status": "keep"}
+{"key": "121464", "en": "(Branded Modules Description TextTag)", "ko": "(Branded Modules Description TextTag)", "status": "reviewed"}
+{"key": "121467", "en": "(Number of owned Shares)", "ko": "(Number of owned Shares)", "status": "reviewed"}
+{"key": "121477", "en": "[DOMINANCE_INDUSTRY_NAME]", "ko": null, "status": "keep"}
+{"key": "121478", "en": "[DOMINANCE_QUEST_CORPORATION_NAME]", "ko": null, "status": "keep"}
+{"key": "121605", "en": "[DOMINANCE_QUEST_INDUSTRY_NAME]", "ko": null, "status": "keep"}
+{"key": "121488", "en": "[DOMINANCE_CORPORATION_NAME]", "ko": null, "status": "keep"}
+{"key": "121491", "en": "[DOMINANCE_CURRENT]", "ko": null, "status": "keep"}
+{"key": "121494", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "121559", "en": "[SUCCESS_BONUS_AGENTS]", "ko": null, "status": "keep"}
+{"key": "121560", "en": "[SUCCESS_MALUS_SECURITY]", "ko": null, "status": "keep"}
+{"key": "121590", "en": "[SUCCESS_BONUS_PER_AGENT]", "ko": null, "status": "keep"}
+{"key": "121601", "en": "[DOMINANCE_TARGET]", "ko": null, "status": "keep"}
+{"key": "121602", "en": "[DOMINANCE_INDUSTRY_NAME]", "ko": null, "status": "keep"}
+{"key": "121630", "en": "[SHARE_INFO_EFFECT_VALUE]", "ko": null, "status": "keep"}
+{"key": "121631", "en": "[SHARE_INFO_EFFECT_NAME]", "ko": null, "status": "keep"}
+{"key": "121632", "en": "[SHARE_INFO_EFFECT_ICON]", "ko": null, "status": "keep"}
+{"key": "121634", "en": "[SHARE_INFO_SET_EFFECT_VALUE]", "ko": null, "status": "keep"}
+{"key": "121635", "en": "[SHARE_INFO_TOTAL_EFFECT_VALUE]", "ko": null, "status": "keep"}
+{"key": "121644", "en": "[NPC_BALANCE_BY_ECONOMY]", "ko": null, "status": "keep"}
+{"key": "121645", "en": "[NPC_BALANCE_BY_SHARES]", "ko": null, "status": "keep"}
+{"key": "121646", "en": "[NPC_BALANCE_TOTAL]", "ko": null, "status": "keep"}
+{"key": "108610", "en": "[CORPORATION_NAME]", "ko": null, "status": "keep"}
+{"key": "120907", "en": "[CORPORATION_TITLE]", "ko": null, "status": "keep"}
+{"key": "102609", "en": "[CORPORATION_LEVEL]", "ko": null, "status": "keep"}
+{"key": "102539", "en": "[CREDITS_MAX_CAPACITY_INCREASE_PER_CORPORATION_LEVEL]", "ko": null, "status": "keep"}
+{"key": "120781", "en": "[BAILOUT_PAYBACK_CREDIT_CONSUMPTION]", "ko": null, "status": "keep"}
+{"key": "120814", "en": "[CORPORATION_DESCRIPTION_NPC]", "ko": null, "status": "keep"}
+{"key": "120813", "en": "[CORPORATION_NAME_NPC]", "ko": null, "status": "keep"}
+{"key": "122065", "en": "[TRADE_ROUTE_INCREASED_DURATION]", "ko": null, "status": "keep"}
+{"key": "102666", "en": "[SESSION_POPULATION]", "ko": null, "status": "keep"}
+{"key": "110355", "en": "[POPULATION_NEEDS_DEMAND]", "ko": null, "status": "keep"}
+{"key": "110359", "en": "[POPULATION_NEEDS_LEVEL_TEXT]", "ko": null, "status": "keep"}
+{"key": "103136", "en": "[SESSION_STORAGE_MAX]", "ko": null, "status": "keep"}
+{"key": "105782", "en": "[SESSION_GOODS_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "105781", "en": "[SESSION_GOODS_CONSUMPTION]", "ko": null, "status": "keep"}
+{"key": "105787", "en": "[SESSION_GOODS_IMPORT]", "ko": null, "status": "keep"}
+{"key": "105788", "en": "[SESSION_GOODS_EXPORT]", "ko": null, "status": "keep"}
+{"key": "105799", "en": "[SESSION_GOODS_BALANCE]", "ko": null, "status": "keep"}
+{"key": "102948", "en": "[SESSION_WORKFORCE_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "102949", "en": "[SESSION_WORKFORCE_CONSUMPTION]", "ko": null, "status": "keep"}
+{"key": "120686", "en": "[SESSION_WORKFORCE_BALANCE]", "ko": null, "status": "keep"}
+{"key": "102565", "en": "[SESSION_ENERGY_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "120798", "en": "[SESSION_ENERGY_PRODUCTION_SUM]", "ko": null, "status": "keep"}
+{"key": "102566", "en": "[SESSION_ENERGY_CONSUMPTION]", "ko": null, "status": "keep"}
+{"key": "120685", "en": "[SESSION_ENERGY_BALANCE]", "ko": null, "status": "keep"}
+{"key": "108563", "en": "[SESSION_ENERGY_IMPORT]", "ko": null, "status": "keep"}
+{"key": "108564", "en": "[SESSION_ENERGY_EXPORT]", "ko": null, "status": "keep"}
+{"key": "108989", "en": "[GUID_BUILDING_PRODUCTION_STATE]", "ko": null, "status": "keep"}
+{"key": "108991", "en": "[GUID_BUILDING_OUTPUT_TEXT]", "ko": null, "status": "keep"}
+{"key": "108572", "en": "[BUILDING_PRODUCTION_HINT_TEXT]", "ko": null, "status": "keep"}
+{"key": "108990", "en": "[GUID_BUILDING_PRODUCTION_ICON]", "ko": null, "status": "keep"}
+{"key": "120036", "en": "[PRODUCTION_INPUT_MODULE_EFFECTS]%", "ko": null, "status": "keep"}
+{"key": "119993", "en": "[PRODUCTION_PRODUCTIVITY_MAX]%", "ko": null, "status": "keep"}
+{"key": "119992", "en": "[PRODUCTION_PRODUCTIVITY_CURRENT]%", "ko": null, "status": "keep"}
+{"key": "119996", "en": "[PRODUCTION_PRODUCTIVITY_CURRENT]/[PRODUCTION_PRODUCTIVITY_MAX]%", "ko": null, "status": "keep"}
+{"key": "120037", "en": "[PRODUCTION_OUTPUT_MODULE_EFFECTS]%", "ko": null, "status": "keep"}
+{"key": "121033", "en": "[PRODUCTION_OPTIONAL_PRODUCTIVITY_CURRENT]%", "ko": null, "status": "keep"}
+{"key": "121034", "en": "[PRODUCTION_OPTIONAL_PRODUCTIVITY_CURRENT]/[PRODUCTION_OPTIONAL_PRODUCTIVITY_MAX]%", "ko": null, "status": "keep"}
+{"key": "119970", "en": "[PRODUCTION_MAINTENANCE_TYPE_NAME]", "ko": null, "status": "keep"}
+{"key": "119971", "en": "[PRODUCTION_MAINTENANCE_BASE_COSTS]", "ko": null, "status": "keep"}
+{"key": "119972", "en": "[PRODUCTION_MAINTENANCE_MODULE_EFFECTS]", "ko": null, "status": "keep"}
+{"key": "119973", "en": "[PRODUCTION_MAINTENANCE_LOGISTIC_DISTANCE_COSTS]", "ko": null, "status": "keep"}
+{"key": "121219", "en": "[PRODUCTION_MAINTENANCE_INACTIVE_COSTS]", "ko": null, "status": "keep"}
+{"key": "121592", "en": "(+/- % through mods)", "ko": "(+/- % through mods)", "status": "reviewed"}
+{"key": "121593", "en": "(+/- % through mods)", "ko": "(+/- % through mods)", "status": "reviewed"}
+{"key": "121594", "en": "(+/- % through mods)", "ko": "(+/- % through mods)", "status": "reviewed"}
+{"key": "121595", "en": "(+/- % through mods)", "ko": "(+/- % through mods)", "status": "reviewed"}
+{"key": "120930", "en": "[PRODUCTION_OBJECT_MODULE_INPUT_NAME]", "ko": null, "status": "keep"}
+{"key": "120931", "en": "[PRODUCTION_OBJECT_MODULE_INPUT_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120932", "en": "[PRODUCTION_OBJECT_MODULE_INPUT_ICON]", "ko": null, "status": "keep"}
+{"key": "122041", "en": "[PRODUCTION_INPUT_CURRENT_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "108987", "en": "[PRODUCTION_INPUT_MAX_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "122042", "en": "[PRODUCTION_INPUT_CURRENT_AMOUNT] / [PRODUCTION_INPUT_MAX_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120934", "en": "[PRODUCTION_OUTPUT_CURRENT_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "108986", "en": "[PRODUCTION_OUTPUT_MAX_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120935", "en": "[PRODUCTION_OUTPUT_CURRENT_AMOUNT]/[PRODUCTION_OUTPUT_MAX_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "121158", "en": "[GUIDCATEGORY_SELECTED]", "ko": null, "status": "keep"}
+{"key": "110368", "en": "[RESIDENCE_MOOD_TEXT]", "ko": null, "status": "keep"}
+{"key": "119700", "en": "[RESIDENCE_SATISFACTION_VALUE]%", "ko": null, "status": "keep"}
+{"key": "119736", "en": "[RESIDENCE_NEED_GROUP_MOOD_TEXT]", "ko": null, "status": "keep"}
+{"key": "110360", "en": "[RESIDENCE_NEED_GROUP_SATISFACTION_VALUE]", "ko": null, "status": "keep"}
+{"key": "119759", "en": "[RESIDENCE_NEED_MOOD_TEXT]", "ko": null, "status": "keep"}
+{"key": "119760", "en": "[RESIDENCE_NEED_SATISFACTION_VALUE]", "ko": null, "status": "keep"}
+{"key": "119701", "en": "[RESIDENCE_RESIDENTS_CURRENT]", "ko": null, "status": "keep"}
+{"key": "119702", "en": "[RESIDENCE_RESIDENTS_MAX]", "ko": null, "status": "keep"}
+{"key": "119703", "en": "[RESIDENCE_WORKFORCE_CURRENT]", "ko": null, "status": "keep"}
+{"key": "119704", "en": "[RESIDENCE_WORKFORCE_MAX]", "ko": null, "status": "keep"}
+{"key": "119705", "en": "[RESIDENCE_TAXES_CURRENT]", "ko": null, "status": "keep"}
+{"key": "119706", "en": "[RESIDENCE_TAXES_MAX]", "ko": null, "status": "keep"}
+{"key": "120374", "en": "[SESSION_WAREHOUSE_ENERGY_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "120390", "en": "[SESSION_WAREHOUSE_WORKFORCE_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "120391", "en": "[SESSION_WAREHOUSE_LOGISTIC_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "120443", "en": "[TRADER_PRODUCT_NAME]", "ko": null, "status": "keep"}
+{"key": "120444", "en": "[TRADER_SELECTED_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120445", "en": "[TRADER_AVAILABLE_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "120446", "en": "[TRADER_TOTAL_COST]", "ko": null, "status": "keep"}
+{"key": "121358", "en": "[TRADER_TOTAL_GAIN]", "ko": null, "status": "keep"}
+{"key": "120370", "en": "[SESSION_SECTOR_PROJECT_ENERGY_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "120388", "en": "[SESSION_SECTOR_PROJECT_WORKFORCE_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "120389", "en": "[SESSION_SECTOR_PROJECT_LOGISTIC_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "120199", "en": "[SESSION_SPACEPORT_NAME]", "ko": null, "status": "keep"}
+{"key": "120200", "en": "[SESSION_SPACEPORT_ICON]", "ko": null, "status": "keep"}
+{"key": "120203", "en": "[SESSION_SPACEPORT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "120360", "en": "[SESSION_NEXT_SPACEPORT_NAME]", "ko": null, "status": "keep"}
+{"key": "120361", "en": "[SESSION_NEXT_SPACEPORT_ICON]", "ko": null, "status": "keep"}
+{"key": "120363", "en": "[SESSION_SPACEPORT_UPGRADE_PERCENTAGE]", "ko": null, "status": "keep"}
+{"key": "120835", "en": "[LOGISTIC_CAPACITY]", "ko": null, "status": "keep"}
+{"key": "120836", "en": "[LOGISTIC_TRANSPORTER_TYPE]", "ko": null, "status": "keep"}
+{"key": "120839", "en": "[LOGISTIC_TYPE]", "ko": null, "status": "keep"}
+{"key": "121015", "en": "[LOGISTIC_BASE_SUPPLY 1]", "ko": null, "status": "keep"}
+{"key": "121017", "en": "[LOGISTIC_BASE_SUPPLY 2]", "ko": null, "status": "keep"}
+{"key": "121018", "en": "[LOGISTIC_BASE_SUPPLY 3]", "ko": null, "status": "keep"}
+{"key": "121019", "en": "[LOGISTIC_BASE_SUPPLY 4]", "ko": null, "status": "keep"}
+{"key": "121020", "en": "[LOGISTIC_MODULE_SUPPLY 1]", "ko": null, "status": "keep"}
+{"key": "121021", "en": "[LOGISTIC_MODULE_SUPPLY 2]", "ko": null, "status": "keep"}
+{"key": "121022", "en": "[LOGISTIC_MODULE_SUPPLY 3]", "ko": null, "status": "keep"}
+{"key": "121023", "en": "[LOGISTIC_MODULE_SUPPLY 4]", "ko": null, "status": "keep"}
+{"key": "121028", "en": "[LOGISTIC_TOTAL_SUPPLY 1]", "ko": null, "status": "keep"}
+{"key": "121029", "en": "[LOGISTIC_TOTAL_SUPPLY 2]", "ko": null, "status": "keep"}
+{"key": "121030", "en": "[LOGISTIC_TOTAL_SUPPLY 3]", "ko": null, "status": "keep"}
+{"key": "121031", "en": "[LOGISTIC_TOTAL_SUPPLY 4]", "ko": null, "status": "keep"}
+{"key": "121510", "en": "[RESIDENTS_AMOUNT_VICINITY]", "ko": null, "status": "keep"}
+{"key": "121511", "en": "[RESIDENTS_AMOUNT_VICINITY_NEEDED]", "ko": null, "status": "keep"}
+{"key": "121513", "en": "[BONUS_ASCENSION_RIGHTS_SELECTED]", "ko": null, "status": "keep"}
+{"key": "122021", "en": "[LAB_CURRENT_BANDWIDTH]", "ko": null, "status": "keep"}
+{"key": "122022", "en": "[LAB_MAX_BANDWIDTH]", "ko": null, "status": "keep"}
+{"key": "122023", "en": "[GUIDNAME 122021] / [GUIDNAME 122022]", "ko": null, "status": "keep"}
+{"key": "122024", "en": "[LAB_BONUS_PERCENT]", "ko": null, "status": "keep"}
+{"key": "122025", "en": "[LAB_SYNERGY_PERCENT]", "ko": null, "status": "keep"}
+{"key": "122026", "en": "[LAB_STANDARD_TEMPERATURE]", "ko": null, "status": "keep"}
+{"key": "122027", "en": "[LAB_EXTERNAL_TEMPERATURE]", "ko": null, "status": "keep"}
+{"key": "122028", "en": "[LAB_OPTIMAL_TEMPERATURE]", "ko": null, "status": "keep"}
+{"key": "122029", "en": "[GUIDNAME 105787] / [GUIDNAME 105781]", "ko": null, "status": "keep"}
+{"key": "102983", "en": "[UPGRADE_MISSING_ASCENSIONRIGHTS]", "ko": null, "status": "keep"}
+{"key": "102982", "en": "[UPGRADE_MISSING_SATISFACTION]", "ko": null, "status": "keep"}
+{"key": "121236", "en": "[BUILDING_AVAILABLE_PERMISSIONS]", "ko": null, "status": "keep"}
+{"key": "122071", "en": "[INFLUENCE_PRODUCED_BY_BUILDING]", "ko": null, "status": "keep"}
+{"key": "122072", "en": "[AVAILABLE_EXPERTS_OF_TYPE]", "ko": null, "status": "keep"}
+{"key": "122079", "en": "[ASTRONAUT_TYPE_IN_WORKSHOP_ICON]", "ko": null, "status": "keep"}
+{"key": "118124", "en": "[ITER_NAME] [GUIDNAME 100077]", "ko": null, "status": "keep"}
+{"key": "103073", "en": "[ITER_NAME]", "ko": null, "status": "keep"}
+{"key": "105456", "en": "[ITER_NAME_1]", "ko": null, "status": "keep"}
+{"key": "105457", "en": "[ITER_NAME_2]", "ko": null, "status": "keep"}
+{"key": "106025", "en": "[ITER_NAME_3]", "ko": null, "status": "keep"}
+{"key": "103074", "en": "[ITER_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "105458", "en": "[ITER_AMOUNT_1]", "ko": null, "status": "keep"}
+{"key": "105459", "en": "[ITER_AMOUNT_2]", "ko": null, "status": "keep"}
+{"key": "106024", "en": "[ITER_AMOUNT_3]", "ko": null, "status": "keep"}
+{"key": "116906", "en": "<font [GUI_COLOR Green]>[ITER_NAME]</font>", "ko": null, "status": "keep"}
+{"key": "116907", "en": "<font [GUI_COLOR Green]>[ITER_AMOUNT]</font>", "ko": null, "status": "keep"}
+{"key": "102551", "en": "TextTAG DUMMY", "ko": "TextTAG DUMMY", "status": "reviewed"}
+{"key": "102549", "en": "TextTAG DUMMY", "ko": "TextTAG DUMMY", "status": "reviewed"}
+{"key": "102545", "en": "TextTAG DUMMY", "ko": "TextTAG DUMMY", "status": "reviewed"}
+{"key": "102547", "en": "TextTAG DUMMY", "ko": "TextTAG DUMMY", "status": "reviewed"}
+{"key": "102554", "en": "TextTAG DUMMY", "ko": "TextTAG DUMMY", "status": "reviewed"}
+{"key": "102558", "en": "TextTAG DUMMY", "ko": "TextTAG DUMMY", "status": "reviewed"}
+{"key": "102561", "en": "TextTAG DUMMY", "ko": "TextTAG DUMMY", "status": "reviewed"}
+{"key": "102562", "en": "TextTAG DUMMY", "ko": "TextTAG DUMMY", "status": "reviewed"}
+{"key": "108980", "en": "[GUIDICON]", "ko": null, "status": "keep"}
+{"key": "108985", "en": "[GUID_BALANCE_ICON]", "ko": null, "status": "keep"}
+{"key": "120826", "en": "[SESSION_SPACEPORT_ICON]", "ko": null, "status": "keep"}
+{"key": "120827", "en": "[SESSION_NEXT_SPACEPORT_ICON]", "ko": null, "status": "keep"}
+{"key": "120828", "en": "[SECTOR_PROJECT_ICON]", "ko": null, "status": "keep"}
+{"key": "110353", "en": "[GUID_MODULE_BONUS_ICON]", "ko": null, "status": "keep"}
+{"key": "113579", "en": "[PUBLIC_BUILDING_POPULATION_ICON]", "ko": null, "status": "keep"}
+{"key": "120829", "en": "[UNLOCK_ICON]", "ko": null, "status": "keep"}
+{"key": "118396", "en": "[ROUTES_EDIT_GOOD_ICON]", "ko": null, "status": "keep"}
+{"key": "115242", "en": "[NATURAL_RESOURCES_SUPPLY_ARROW_ICON]", "ko": null, "status": "keep"}
+{"key": "119900", "en": "[CORPORATION_ICON]", "ko": null, "status": "keep"}
+{"key": "120838", "en": "[TRADE_ROUTE_ICON]", "ko": null, "status": "keep"}
+{"key": "120840", "en": "[GUID_FILTERED_ITEM_ICON]", "ko": null, "status": "keep"}
+{"key": "121466", "en": "(Big 5 Icon)", "ko": "(Big 5 Icon)", "status": "reviewed"}
+{"key": "121490", "en": "[DOMINANCE_INDUSTRY_ICON]", "ko": null, "status": "keep"}
+{"key": "100009", "en": "[GUIDNAME] [UNSIGNED_NUMBER]", "ko": null, "status": "keep"}
+{"key": "115244", "en": "[LOGISTICS_AVAILABLE_TEXT]", "ko": null, "status": "keep"}
+{"key": "100010", "en": "[GUIDCATEGORY]", "ko": null, "status": "keep"}
+{"key": "105630", "en": "[CONSTRUCTION_RESIDENTS_CAPACITY]", "ko": null, "status": "keep"}
+{"key": "102651", "en": "[BUILDCOST]", "ko": null, "status": "keep"}
+{"key": "102595", "en": "[UNSIGNED_NUMBER]", "ko": null, "status": "keep"}
+{"key": "102611", "en": "[GLOBAL_POPULATION_NEEDED_FOR_NEXT_CORPORATION_LEVEL]", "ko": null, "status": "keep"}
+{"key": "103139", "en": "[UPGRADE_TIME_LEFT]", "ko": null, "status": "keep"}
+{"key": "103135", "en": "[SESSION_DISTRIBUTION_MAX]", "ko": null, "status": "keep"}
+{"key": "104955", "en": "[CORPORATION_LEVEL] / [VEHICLE_SLOT_LEVEL_REQUIRED]", "ko": null, "status": "keep"}
+{"key": "104957", "en": "[VEHICLE_SLOT_SHIP_CLASS]", "ko": null, "status": "keep"}
+{"key": "105208", "en": "[SESSION_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "105378", "en": "[GUID_BUILDING_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "105895", "en": "[NEEDS_LOGISTIC_BASE_VALUE -1 -1]", "ko": null, "status": "keep"}
+{"key": "105896", "en": "[NEEDS_LOGISTIC_USAGE_VALUE]", "ko": null, "status": "keep"}
+{"key": "105897", "en": "[NEEDS_LOGISTIC_DELTA_VALUE]", "ko": null, "status": "keep"}
+{"key": "105929", "en": "[GUID_EVENT_DATA_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "108176", "en": "[GUID_SPECIAL_ACTION_UPGRADE_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "108274", "en": "[GUID_FLEET_VEHICLE_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "108491", "en": "[GUID_TRADER_SESSION_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "108495", "en": "[GUID_FILTERED_ITEM_NAME]", "ko": null, "status": "keep"}
+{"key": "108496", "en": "[GUID_FILTERED_ITEM_TRADER_PRICE]", "ko": null, "status": "keep"}
+{"key": "108497", "en": "[GUID_FILTERED_ITEM_TRADER_STOCK]", "ko": null, "status": "keep"}
+{"key": "108512", "en": "[GUID_VEHICLE_UPGRADE_LEVEL]", "ko": null, "status": "keep"}
+{"key": "108515", "en": "<font [GUI_COLOR BlueLight]>[GUID_SLOT_DESCRIPTION]</font>", "ko": null, "status": "keep"}
+{"key": "108646", "en": "[QUEST_OBJECT_CATEGORY]", "ko": null, "status": "keep"}
+{"key": "108945", "en": "[GUID_EVENT_SESSION_QUEST_NAME]", "ko": null, "status": "keep"}
+{"key": "108946", "en": "[ACHIEVEMENT_TEXT]", "ko": null, "status": "keep"}
+{"key": "108947", "en": "[ACHIEVEMENT_TITLE]", "ko": null, "status": "keep"}
+{"key": "108992", "en": "[GUID_BUILDING_INPUT_TEXT]", "ko": null, "status": "keep"}
+{"key": "109098", "en": "[MODULE_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "109524", "en": "[GUID_MODULE_PRODUCTIVITY_BONUS]", "ko": null, "status": "keep"}
+{"key": "109527", "en": "[GUID_MODULE_MAINTENANCE_MALUS]", "ko": null, "status": "keep"}
+{"key": "110352", "en": "[GUID_MODULE_BONUS_NAME]", "ko": null, "status": "keep"}
+{"key": "114565", "en": "[NATURAL_RESOURCE_ICON]", "ko": null, "status": "keep"}
+{"key": "114575", "en": "[GUID_WORLD_MARKET_BASE_PRICE]", "ko": null, "status": "keep"}
+{"key": "114576", "en": "[GUID_WORLD_MARKET_SELL_PRICE]", "ko": null, "status": "keep"}
+{"key": "114577", "en": "[GUID_WORLD_MARKET_BUY_PRICE]", "ko": null, "status": "keep"}
+{"key": "114598", "en": "[GHOST_SLOT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "114633", "en": "[MODULE_HEADER]", "ko": null, "status": "keep"}
+{"key": "114915", "en": "[SELECTED_QUEST_NAME]", "ko": null, "status": "keep"}
+{"key": "114916", "en": "[SELECTED_QUEST_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "115241", "en": "[NATURAL_RESOURCES_SUPPLY]", "ko": null, "status": "keep"}
+{"key": "115397", "en": "[MODULE_SLOT_EFFECT]", "ko": null, "status": "keep"}
+{"key": "116087", "en": "[SESSION_NAME_FROM_SECTOR]", "ko": null, "status": "keep"}
+{"key": "116370", "en": "[SERVICE_STATUS_WORLDMARKET]", "ko": null, "status": "keep"}
+{"key": "116432", "en": "[NOTIFICATION_MAINTENANCE_ISSUE]", "ko": null, "status": "keep"}
+{"key": "116433", "en": "[NOTIFICATION_TOP_MAINTENANCE_BUILDING]", "ko": null, "status": "keep"}
+{"key": "116438", "en": "[HOVERED_QUEST_NAME]", "ko": null, "status": "keep"}
+{"key": "116439", "en": "[HOVERED_QUEST_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "116545", "en": "[EVENT_SESSION_DIFFICULTY]", "ko": null, "status": "keep"}
+{"key": "116550", "en": "[EVENT_SESSION_DIFFICULTY_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "116730", "en": "[CURRENT_MILITARY_LEVEL] / [REQUIRED_MILITARY_LEVEL]", "ko": null, "status": "keep"}
+{"key": "116766", "en": "[VEHICLE_UPGRADE_NAME]", "ko": null, "status": "keep"}
+{"key": "116767", "en": "[VEHICLE_UPGRADE_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "116770", "en": "[NEXT_VEHICLE_UPGRADE_NAME]", "ko": null, "status": "keep"}
+{"key": "116771", "en": "[NEXT_VEHICLE_UPGRADE_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "116796", "en": "[CURRENT_MILITARY_LEVEL] / [REQUIRED_MILITARY_LEVEL_VEHICLE_UPGRADE]", "ko": null, "status": "keep"}
+{"key": "117160", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "117521", "en": "[STOCKAMOUNT]", "ko": null, "status": "keep"}
+{"key": "118405", "en": "[GUID_GOOD_FLAVOR_TEXT]", "ko": null, "status": "keep"}
+{"key": "119974", "en": "[ENERGY_PRODUCTIVITY]%", "ko": null, "status": "keep"}
+{"key": "113526", "en": "[POPULATION_NEEDS_PROVIDED]", "ko": null, "status": "keep"}
+{"key": "120794", "en": "[ROUTES_VEHICLE_COSTS]", "ko": null, "status": "keep"}
+{"key": "120795", "en": "[ROUTES_VEHICLE_CAPACITY]", "ko": null, "status": "keep"}
+{"key": "120809", "en": "[CONSTRUCTION_FEEDBACK_GAIN]", "ko": null, "status": "keep"}
+{"key": "120994", "en": "[REFERENCE_TEXT]", "ko": null, "status": "keep"}
+{"key": "121416", "en": "[REFERENCE_ICON]", "ko": null, "status": "keep"}
+{"key": "122096", "en": "[CONSTRUCTION_FEEDBACK_GAIN2]", "ko": null, "status": "keep"}
+{"key": "122101", "en": "[GUIDNAME] [CONSTRUCTION_MENU_SHORTCUT]", "ko": null, "status": "keep"}

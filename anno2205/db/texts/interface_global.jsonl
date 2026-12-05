@@ -1,0 +1,197 @@
+{"key": "100139", "en": "Friends", "ko": "친구", "status": "reviewed"}
+{"key": "100140", "en": "Add a friend", "ko": "친구 추가", "status": "reviewed"}
+{"key": "100141", "en": "Online", "ko": "온라인", "status": "reviewed"}
+{"key": "100142", "en": "Offline", "ko": "오프라인", "status": "reviewed"}
+{"key": "100367", "en": "NO LOCA Annolyzer10", "ko": null, "status": "keep"}
+{"key": "100372", "en": "NO LOCA Brightside Inc.", "ko": null, "status": "keep"}
+{"key": "100368", "en": "NO LOCA Schneider", "ko": null, "status": "keep"}
+{"key": "100373", "en": "NO LOCA Alphaworks", "ko": null, "status": "keep"}
+{"key": "100369", "en": "NO LOCA JupiterGirl18", "ko": null, "status": "keep"}
+{"key": "100374", "en": "NO LOCA Tools United", "ko": null, "status": "keep"}
+{"key": "100370", "en": "NO LOCA Starchitect", "ko": null, "status": "keep"}
+{"key": "100375", "en": "NO LOCA Superstruction Inc.", "ko": null, "status": "keep"}
+{"key": "100371", "en": "NO LOCA M00nwalker", "ko": null, "status": "keep"}
+{"key": "100376", "en": "NO LOCA Neo Corp", "ko": null, "status": "keep"}
+{"key": "100674", "en": "Assignments", "ko": "의뢰", "status": "reviewed"}
+{"key": "100074", "en": "Current Assignments", "ko": "현재 의뢰", "status": "reviewed"}
+{"key": "102510", "en": "OR", "ko": "또는", "status": "reviewed"}
+{"key": "102984", "en": "<font size=\"16\" [GUI_COLOR GreyLight1]>REWARDS</font>", "ko": "<font size=\"16\" [GUI_COLOR GreyLight1]>보상</font>", "status": "reviewed"}
+{"key": "108275", "en": "<font size=\"16\" [GUI_COLOR GreyLight1]>REWARDS READY FOR COLLECTING</font>", "ko": "<font size=\"16\" [GUI_COLOR GreyLight1]>보상 수령 가능</font>", "status": "reviewed"}
+{"key": "108278", "en": "Collect Rewards", "ko": "보상 받기", "status": "reviewed"}
+{"key": "108279", "en": "Delete", "ko": "삭제", "status": "reviewed"}
+{"key": "108280", "en": "Abort", "ko": "중단", "status": "reviewed"}
+{"key": "114631", "en": "Confirm", "ko": "확인", "status": "reviewed"}
+{"key": "119857", "en": "<font size=\"16\" [GUI_COLOR GreyLight1]>PROJECT REWARDS</font>", "ko": "<font size=\"16\" [GUI_COLOR GreyLight1]>프로젝트 보상</font>", "status": "reviewed"}
+{"key": "100531", "en": "Consumer good", "ko": "소비재", "status": "reviewed"}
+{"key": "100532", "en": "Intermediate good", "ko": "중간재", "status": "reviewed"}
+{"key": "100533", "en": "Construction material", "ko": "건설 자재", "status": "reviewed"}
+{"key": "100697", "en": "Container", "ko": "컨테이너", "status": "reviewed"}
+{"key": "100709", "en": "Mining", "ko": "광업", "status": "reviewed"}
+{"key": "100708", "en": "Heavy Industry", "ko": "중공업", "status": "reviewed"}
+{"key": "100710", "en": "Biotech", "ko": "생명공학", "status": "reviewed"}
+{"key": "100711", "en": "Food", "ko": "식품", "status": "reviewed"}
+{"key": "100712", "en": "Biotech", "ko": "생명공학", "status": "reviewed"}
+{"key": "100713", "en": "Agriculture", "ko": "농업", "status": "reviewed"}
+{"key": "100714", "en": "Electronics", "ko": "전자", "status": "reviewed"}
+{"key": "100719", "en": "Energy", "ko": "에너지", "status": "reviewed"}
+{"key": "121386", "en": "Electronics Industry", "ko": "전자 산업", "status": "reviewed"}
+{"key": "121388", "en": "Heavy Industry", "ko": "중공업", "status": "reviewed"}
+{"key": "121387", "en": "Biotech Industry", "ko": "생명공학 산업", "status": "reviewed"}
+{"key": "121385", "en": "Energy Industry", "ko": "에너지 산업", "status": "reviewed"}
+{"key": "121389", "en": "Agricultural Industry", "ko": "농업 산업", "status": "reviewed"}
+{"key": "102586", "en": "Video Settings", "ko": "비디오 설정", "status": "reviewed"}
+{"key": "102587", "en": "Audio Settings", "ko": "오디오 설정", "status": "reviewed"}
+{"key": "102588", "en": "Keybindings", "ko": "키 설정", "status": "reviewed"}
+{"key": "103053", "en": "Gameplay", "ko": "게임플레이", "status": "reviewed"}
+{"key": "102591", "en": "Master Volume", "ko": "전체 음량", "status": "reviewed"}
+{"key": "102592", "en": "Music Volume", "ko": "음악 음량", "status": "reviewed"}
+{"key": "105608", "en": "Buildings Volume", "ko": "건물 음량", "status": "reviewed"}
+{"key": "105606", "en": "Ambient Volume", "ko": "환경음 음량", "status": "reviewed"}
+{"key": "105609", "en": "Combat Volume", "ko": "전투 음량", "status": "reviewed"}
+{"key": "105610", "en": "Units Volume", "ko": "유닛 음량", "status": "reviewed"}
+{"key": "105611", "en": "Voice Volume", "ko": "음성 음량", "status": "reviewed"}
+{"key": "105626", "en": "UI Volume", "ko": "UI 음량", "status": "reviewed"}
+{"key": "117337", "en": "SFX Volume", "ko": "효과음 음량", "status": "reviewed"}
+{"key": "102593", "en": "Resolution", "ko": "해상도", "status": "reviewed"}
+{"key": "102594", "en": "Fullscreen", "ko": "전체 화면", "status": "reviewed"}
+{"key": "103021", "en": "Water Quality", "ko": "물 품질", "status": "reviewed"}
+{"key": "103022", "en": "Lighting Quality", "ko": "조명 품질", "status": "reviewed"}
+{"key": "103023", "en": "Shadow Quality", "ko": "그림자 품질", "status": "reviewed"}
+{"key": "103024", "en": "Terrain Quality", "ko": "지형 품질", "status": "reviewed"}
+{"key": "116315", "en": "Graphic Settings", "ko": "그래픽 설정", "status": "reviewed"}
+{"key": "116317", "en": "Window Mode", "ko": "창 모드", "status": "reviewed"}
+{"key": "103025", "en": "Texture Quality", "ko": "텍스처 품질", "status": "reviewed"}
+{"key": "103026", "en": "Anti-Aliasing", "ko": "안티에일리어싱", "status": "reviewed"}
+{"key": "103027", "en": "Enable VSync", "ko": "수직 동기화 사용", "status": "reviewed"}
+{"key": "103028", "en": "Object Quality", "ko": "오브젝트 품질", "status": "reviewed"}
+{"key": "103052", "en": "Graphics Quality", "ko": "그래픽 품질", "status": "reviewed"}
+{"key": "114555", "en": "Low", "ko": "낮음", "status": "reviewed"}
+{"key": "114556", "en": "Medium", "ko": "중간", "status": "reviewed"}
+{"key": "114557", "en": "High", "ko": "높음", "status": "reviewed"}
+{"key": "114558", "en": "Custom", "ko": "사용자 지정", "status": "reviewed"}
+{"key": "114559", "en": "Off", "ko": "끔", "status": "reviewed"}
+{"key": "116408", "en": "Windowed", "ko": "창 모드", "status": "reviewed"}
+{"key": "116409", "en": "Windowed Fullscreen", "ko": "전체 화면 창 모드", "status": "reviewed"}
+{"key": "116410", "en": "Crowds", "ko": "군중", "status": "reviewed"}
+{"key": "116411", "en": "Posteffects", "ko": "후처리 효과", "status": "reviewed"}
+{"key": "116412", "en": "Very High", "ko": "매우 높음", "status": "reviewed"}
+{"key": "116413", "en": "Ultra High", "ko": "최상", "status": "reviewed"}
+{"key": "116414", "en": "Adjust Gamma", "ko": "감마 조정", "status": "reviewed"}
+{"key": "116441", "en": "View Distance", "ko": "시야 거리", "status": "reviewed"}
+{"key": "120376", "en": "Shader Quality", "ko": "셰이더 품질", "status": "reviewed"}
+{"key": "120863", "en": "Enhanced Reflections", "ko": "향상된 반사", "status": "reviewed"}
+{"key": "116897", "en": "Move camera to the left", "ko": "카메라 왼쪽으로 이동", "status": "reviewed"}
+{"key": "116899", "en": "Move camera to the right", "ko": "카메라 오른쪽으로 이동", "status": "reviewed"}
+{"key": "116900", "en": "Move camera up", "ko": "카메라 위로 이동", "status": "reviewed"}
+{"key": "116901", "en": "Move camera down", "ko": "카메라 아래로 이동", "status": "reviewed"}
+{"key": "120033", "en": "Rotate Camera around your current position", "ko": "현재 위치를 중심으로 카메라 회전", "status": "reviewed"}
+{"key": "120034", "en": "Start Camera Flight No°1", "ko": "카메라 비행 1번 시작", "status": "reviewed"}
+{"key": "120035", "en": "Start Camera Flight No°2", "ko": "카메라 비행 2번 시작", "status": "reviewed"}
+{"key": "120002", "en": "Store Camera Position No°1", "ko": "카메라 위치 1번 저장", "status": "reviewed"}
+{"key": "120011", "en": "Store Camera Position No°2", "ko": "카메라 위치 2번 저장", "status": "reviewed"}
+{"key": "120012", "en": "Store Camera Position No°3", "ko": "카메라 위치 3번 저장", "status": "reviewed"}
+{"key": "120013", "en": "Store Camera Position No°4", "ko": "카메라 위치 4번 저장", "status": "reviewed"}
+{"key": "120014", "en": "Store Camera Position No°5", "ko": "카메라 위치 5번 저장", "status": "reviewed"}
+{"key": "120015", "en": "Store Camera Position No°6", "ko": "카메라 위치 6번 저장", "status": "reviewed"}
+{"key": "120016", "en": "Store Camera Position No°7", "ko": "카메라 위치 7번 저장", "status": "reviewed"}
+{"key": "120018", "en": "Jump to Camera Position No°1", "ko": "카메라 위치 1번으로 이동", "status": "reviewed"}
+{"key": "120019", "en": "Jump to Camera Position No°2", "ko": "카메라 위치 2번으로 이동", "status": "reviewed"}
+{"key": "120020", "en": "Jump to Camera Position No°3", "ko": "카메라 위치 3번으로 이동", "status": "reviewed"}
+{"key": "120021", "en": "Jump to Camera Position No°4", "ko": "카메라 위치 4번으로 이동", "status": "reviewed"}
+{"key": "120022", "en": "Jump to Camera Position No°5 & rotate", "ko": "카메라 위치 5번으로 이동 및 회전", "status": "reviewed"}
+{"key": "120023", "en": "Jump to Camera Position No°6 & rotate", "ko": "카메라 위치 6번으로 이동 및 회전", "status": "reviewed"}
+{"key": "120024", "en": "Jump to Camera Position No°7 & rotate", "ko": "카메라 위치 7번으로 이동 및 회전", "status": "reviewed"}
+{"key": "120027", "en": "Jump to Camera Position No°8 & rotate", "ko": "카메라 위치 8번으로 이동 및 회전", "status": "reviewed"}
+{"key": "120365", "en": "Zoom Camera In", "ko": "카메라 확대", "status": "reviewed"}
+{"key": "120366", "en": "Zoom Camera Out", "ko": "카메라 축소", "status": "reviewed"}
+{"key": "120591", "en": "Rotate camera clockwise", "ko": "카메라 시계 방향 회전", "status": "reviewed"}
+{"key": "120592", "en": "Rotate camera counter-clockwise", "ko": "카메라 반시계 방향 회전", "status": "reviewed"}
+{"key": "102596", "en": "Mouse Sensivity", "ko": "마우스 감도", "status": "reviewed"}
+{"key": "102604", "en": "Demolish city", "ko": "도시 철거", "status": "reviewed"}
+{"key": "105226", "en": "Destroy selected building", "ko": "선택한 건물 철거", "status": "reviewed"}
+{"key": "105227", "en": "Rotate building clockwise", "ko": "건물 시계 방향 회전", "status": "reviewed"}
+{"key": "105228", "en": "Rotate building counter-clockwise", "ko": "건물 반시계 방향 회전", "status": "reviewed"}
+{"key": "105229", "en": "Switch residence appearance", "ko": "주택 외관 바꾸기", "status": "reviewed"}
+{"key": "105230", "en": "Residence variation <", "ko": "주택 외관 <", "status": "reviewed"}
+{"key": "105231", "en": "Activate relocation mode", "ko": "이전 모드 켜기", "status": "reviewed"}
+{"key": "105232", "en": "Activate copy mode", "ko": "복사 모드 켜기", "status": "reviewed"}
+{"key": "105233", "en": "Activate demolition mode", "ko": "철거 모드 켜기", "status": "reviewed"}
+{"key": "105234", "en": "Pause the game", "ko": "게임 일시 정지", "status": "reviewed"}
+{"key": "105235", "en": "Show/hide info symbols", "ko": "정보 아이콘 표시/숨기기", "status": "reviewed"}
+{"key": "105236", "en": "Promote employees in building", "ko": "건물의 직원 승격", "status": "reviewed"}
+{"key": "105237", "en": "Promote multiple employees around", "ko": "주변 여러 직원 승격", "status": "reviewed"}
+{"key": "105238", "en": "Pause production of selected factory", "ko": "선택한 공장 생산 일시 정지", "status": "reviewed"}
+{"key": "105239", "en": "Pause production of selected factory type", "ko": "선택한 종류의 공장 생산 일시 정지", "status": "reviewed"}
+{"key": "105240", "en": "Select all vehicles", "ko": "모든 유닛 선택", "status": "reviewed"}
+{"key": "105243", "en": "Select & focus ship", "ko": "함선 선택 및 초점 맞추기", "status": "reviewed"}
+{"key": "105244", "en": "Open Construction menu", "ko": "건설 메뉴 열기", "status": "reviewed"}
+{"key": "105245", "en": "Show/hide HUD", "ko": "HUD 표시/숨기기", "status": "reviewed"}
+{"key": "105246", "en": "Show/hide strategy map", "ko": "전략 지도 표시/숨기기", "status": "reviewed"}
+{"key": "105260", "en": "Show/hide minimap", "ko": "미니맵 표시/숨기기", "status": "reviewed"}
+{"key": "105263", "en": "Open Goods Overview", "ko": "물품 현황 열기", "status": "reviewed"}
+{"key": "105264", "en": "Focus spaceport", "ko": "우주항에 초점 맞추기", "status": "reviewed"}
+{"key": "105792", "en": "Launch missile barrage", "ko": "미사일 일제 사격 발사", "status": "reviewed"}
+{"key": "105793", "en": "Call support fleet", "ko": "지원 함대 호출", "status": "reviewed"}
+{"key": "105794", "en": "Fire E.M.-Pulse", "ko": "전자기 펄스 발사", "status": "reviewed"}
+{"key": "105795", "en": "Call repair drones", "ko": "수리 드론 호출", "status": "reviewed"}
+{"key": "105796", "en": "Activate energy shields", "ko": "에너지 보호막 켜기", "status": "reviewed"}
+{"key": "105797", "en": "Fire wave mine", "ko": "파동 기뢰 발사", "status": "reviewed"}
+{"key": "108983", "en": "Reset camera position", "ko": "카메라 위치 초기화", "status": "reviewed"}
+{"key": "120001", "en": "Take Screenshot", "ko": "스크린샷 찍기", "status": "reviewed"}
+{"key": "115460", "en": "Select all vehicles", "ko": "모든 유닛 선택", "status": "reviewed"}
+{"key": "116866", "en": "Exit game", "ko": "게임 종료", "status": "reviewed"}
+{"key": "116867", "en": "Open main menu", "ko": "메인 메뉴 열기", "status": "reviewed"}
+{"key": "116880", "en": "Toggle postcard view", "ko": "엽서 보기 켜기/끄기", "status": "reviewed"}
+{"key": "116895", "en": "Toggle main menu", "ko": "메인 메뉴 켜기/끄기", "status": "reviewed"}
+{"key": "116902", "en": "Copy", "ko": "복사", "status": "reviewed"}
+{"key": "116903", "en": "Paste", "ko": "붙여넣기", "status": "reviewed"}
+{"key": "120031", "en": "Speed game up", "ko": "게임 속도 높이기", "status": "reviewed"}
+{"key": "120032", "en": "Slow game down", "ko": "게임 속도 낮추기", "status": "reviewed"}
+{"key": "120041", "en": "Build [GUIDNAME 1000178]", "ko": "[GUIDNAME 1000178] 건설", "status": "reviewed"}
+{"key": "120042", "en": "Build [GUIDNAME 1000005]", "ko": "[GUIDNAME 1000005] 건설", "status": "reviewed"}
+{"key": "120043", "en": "Build [GUIDNAME 1000151]", "ko": "[GUIDNAME 1000151] 건설", "status": "reviewed"}
+{"key": "120190", "en": "Toggle Day/Night Cycle", "ko": "낮/밤 순환 켜기/끄기", "status": "reviewed"}
+{"key": "120566", "en": "Activate upgrade mode", "ko": "승격 모드 켜기", "status": "reviewed"}
+{"key": "121292", "en": "Jump to previous building", "ko": "이전 건물로 이동", "status": "reviewed"}
+{"key": "121293", "en": "Jump to next building", "ko": "다음 건물로 이동", "status": "reviewed"}
+{"key": "122156", "en": "Call Fleet", "ko": "함대 호출", "status": "reviewed"}
+{"key": "103055", "en": "Display subtitles", "ko": "자막 표시", "status": "reviewed"}
+{"key": "103075", "en": "Day and night cycle", "ko": "낮/밤 순환", "status": "reviewed"}
+{"key": "103436", "en": "Text Language", "ko": "텍스트 언어", "status": "reviewed"}
+{"key": "103437", "en": "Audio Language", "ko": "음성 언어", "status": "reviewed"}
+{"key": "114563", "en": "Enable Free Camera", "ko": "자유 카메라 사용", "status": "reviewed"}
+{"key": "116307", "en": "Language", "ko": "언어", "status": "reviewed"}
+{"key": "116308", "en": "General", "ko": "일반", "status": "reviewed"}
+{"key": "116352", "en": "Enable right-click menu", "ko": "오른쪽 클릭 메뉴 사용", "status": "reviewed"}
+{"key": "116353", "en": "Enable tutorial", "ko": "튜토리얼 사용", "status": "reviewed"}
+{"key": "116407", "en": "Enable edge-scrolling", "ko": "화면 가장자리 스크롤 사용", "status": "reviewed"}
+{"key": "116831", "en": "Show [GUIDNAME 2002281]", "ko": "[GUIDNAME 2002281] 표시", "status": "reviewed"}
+{"key": "119957", "en": "Autosave", "ko": "자동 저장", "status": "reviewed"}
+{"key": "119969", "en": "Enable News Ticker", "ko": "뉴스 자막 사용", "status": "reviewed"}
+{"key": "121390", "en": "Enable reforestation", "ko": "재조림 사용", "status": "reviewed"}
+{"key": "102585", "en": "Settings", "ko": "설정", "status": "reviewed"}
+{"key": "102589", "en": "<font face=\"Roboto Medium\">Apply</font> Changes", "ko": "변경 사항 <font face=\"Roboto Medium\">적용</font>", "status": "reviewed"}
+{"key": "116366", "en": "Press a key to reassign this command", "ko": "이 명령에 새로 지정할 키를 누르십시오", "status": "reviewed"}
+{"key": "116368", "en": "[GUIDNAME] is no longer assigned", "ko": "[GUIDNAME]의 지정이 해제되었습니다", "status": "reviewed"}
+{"key": "102590", "en": "<font face=\"Roboto Medium\">Restore</font> Defaults", "ko": "기본값 <font face=\"Roboto Medium\">복원</font>", "status": "reviewed"}
+{"key": "116367", "en": "Invalid key", "ko": "사용할 수 없는 키", "status": "reviewed"}
+{"key": "116363", "en": "Apply Changes", "ko": "변경 사항 적용", "status": "reviewed"}
+{"key": "116365", "en": "Changes saved", "ko": "변경 사항 저장됨", "status": "reviewed"}
+{"key": "116720", "en": "Manage Corporations", "ko": "기업 관리", "status": "reviewed"}
+{"key": "116721", "en": "Create a new Corporation", "ko": "새 기업 만들기", "status": "reviewed"}
+{"key": "116722", "en": "Continue", "ko": "계속", "status": "reviewed"}
+{"key": "116830", "en": "Not assigned", "ko": "지정 안 됨", "status": "reviewed"}
+{"key": "116857", "en": "You have not saved your setting changes", "ko": "변경한 설정을 저장하지 않았습니다", "status": "reviewed"}
+{"key": "118161", "en": "Credits", "ko": "제작진", "status": "reviewed"}
+{"key": "118407", "en": "Ubisoft Club", "ko": "유비소프트 클럽", "status": "reviewed"}
+{"key": "105978", "en": "You are bankrupt.", "ko": "파산했습니다.", "status": "reviewed"}
+{"key": "105977", "en": "Game Over", "ko": "게임 오버", "status": "reviewed"}
+{"key": "105979", "en": "Go to Main Menu", "ko": "메인 메뉴로 가기", "status": "reviewed"}
+{"key": "105980", "en": "Your corporation fell into insolvency.", "ko": "기업이 지급 불능 상태가 되었습니다.", "status": "reviewed"}
+{"key": "108461", "en": "until bankruptcy. Reach a positive credit balance to pause the timer.<br />Accumulate 5,000 credits to fully avert bankruptcy.", "ko": "후 파산. 크레딧 잔고를 플러스로 만들면 타이머가 멈춥니다.<br />크레딧 5,000을 모으면 파산을 완전히 피할 수 있습니다.", "status": "reviewed"}
+{"key": "117907", "en": "Level [CORPORATION_LEVEL]", "ko": "등급 [CORPORATION_LEVEL]", "status": "reviewed"}
+{"key": "119978", "en": "You are currently offline.<br /><br />Go online and restart the game to get the latest Ubisoft Club news!", "ko": "현재 오프라인 상태입니다.<br /><br />온라인에 접속한 뒤 게임을 다시 시작하면 최신 유비소프트 클럽 소식을 받을 수 있습니다!", "status": "reviewed"}
+{"key": "119979", "en": "Continue", "ko": "계속", "status": "reviewed"}
+{"key": "119980", "en": "Start a game", "ko": "게임 시작", "status": "reviewed"}
+{"key": "120188", "en": "There are no news available at the moment", "ko": "지금은 새 소식이 없습니다", "status": "reviewed"}
+{"key": "121107", "en": "[CORPORATION_TITLE] - Level [CORPORATION_LEVEL]", "ko": "[CORPORATION_TITLE] - 등급 [CORPORATION_LEVEL]", "status": "reviewed"}

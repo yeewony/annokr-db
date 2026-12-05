@@ -1,0 +1,478 @@
+2000000	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">에너지 부족</div></div><div class="newsbody">다음 섬에 에너지가 부족합니다:<br />[LOW_ENERGY_ISLAND_LIST]</div>
+2000001	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">산성 토양</div></div><div class="newsbody">심각한 오염으로 농장의 생산성이 떨어졌습니다: [MSGQUEUE_CITYNAME].</div>
+2000002	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">비옥한 토양</div></div><div class="newsbody">좋은 환경 조건으로 농장의 생산성이 올라갔습니다: [MSGQUEUE_CITYNAME].</div>
+2000003	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">생산 중단</div></div><div class="newsbody">생산 시설이 물품 생산을 멈췄습니다: [MSGQUEUE_GUIDNAME].</div>
+2000005	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">원자재 잔량 부족</div></div><div class="newsbody">원자재 매장지가 거의 고갈되었습니다: [MSGQUEUE_GUIDNAME]</div>
+2000006	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">원자재 매장지 고갈</div></div><div class="newsbody">원자재 매장지가 고갈되었습니다: [MSGQUEUE_GUIDNAME]</div>
+2000009	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">생태 균형 악화</div></div><div class="newsbody">환경 조건이 나빠졌습니다: [MSGQUEUE_CITYNAME]</div>
+2000010	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">생태 균형 개선</div></div><div class="newsbody">환경 조건이 좋아졌습니다: [MSGQUEUE_CITYNAME]</div>
+2000011	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">비효율적인 무역 경로</div></div><div class="newsbody">무역 경로의 함선이 활동하지 않고 있습니다: [MSGQUEUE_TRADEROUTE_NAME]</div>
+2000012	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">무역 경로 경유지 상실</div></div><div class="newsbody">[MSGQUEUE_TRADEROUTE_NAME] 무역 경로에서 더 이상 [MSGQUEUE_CITYNAME]에 갈 수 없습니다.</div>
+2000013	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">무역 경로 개설</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 도시 [MSGQUEUE_CITYNAME](으)로 오는 무역 경로를 개설했습니다.</div>
+2000014	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">무역 경로 중단</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 도시 [MSGQUEUE_CITYNAME](으)로 오는 무역 경로를 중단했습니다.</div>
+2000015	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">유닛 생산 완료</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 다음 [VEHICLETYPE] 생산이 완료되었습니다: [MSGQUEUE_GUIDNAME withicon]</div>
+2000016	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">주문 발송</div></div><div class="newsbody">주문하신 물품이 이 섹터에 도착했습니다.</div>
+2000017	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">주문 도착</div></div><div class="newsbody">주문하신 물품을 방주에서 받아 갈 수 있습니다.</div>
+2000018	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">무역 경로 일시 중지</div></div><div class="newsbody">"[MSGQUEUE_TRADEROUTE_NAME]" 무역 경로에서 다음 물품을 더 이상 구할 수 없습니다: [MSGQUEUE_GUIDNAME]</div>
+2000019	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">무역 경로 일시 중지</div></div><div class="newsbody">"[MSGQUEUE_TRADEROUTE_NAME]" 무역 경로에서 다음 물품의 가격이 바뀌었습니다: [MSGQUEUE_GUIDNAME]</div>
+2000020	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">블랙 스모커 비활성</div></div><div class="newsbody">블랙 스모커 하나가 활동을 멈췄습니다.<br />지금부터 다음 자원을 채굴할 수 있습니다: [MSGQUEUE_GUIDNAME]</div>
+2000500	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">식량 부족!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민이 [MSGQUEUE_GUIDNAME]을(를) 요구합니다.</div>
+2000501	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">음료 부족!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민이 [MSGQUEUE_GUIDNAME]을(를) 요구합니다.</div>
+2000502	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">커뮤니티 부족!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민이 다음 건물로 가는 도로 연결을 요구합니다: [MSGQUEUE_GUIDNAME].</div>
+2000503	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">정보 부족!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민이 다음 건물로 가는 도로 연결을 요구합니다: [MSGQUEUE_GUIDNAME].</div>
+2000504	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">활동 부족!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민이 다음 건물로 가는 도로 연결을 요구합니다: [MSGQUEUE_GUIDNAME].</div>
+2000505	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">반란!</div></div><div class="newsbody">도시 [MSGQUEUE_CITYNAME]에서 반란이 일어났습니다.</div>
+2000506	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">에코 직원</div></div><div class="newsbody">새 인구 집단이 나타났습니다: [MSGQUEUE_CITYNAME]</div>
+2000507	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">타이쿤 직원</div></div><div class="newsbody">새 인구 집단이 나타났습니다: [MSGQUEUE_CITYNAME]</div>
+2000509	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">건설 선택지 확대</div></div><div class="newsbody">새 건물을 건설할 수 있습니다!</div>
+2000510	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">에코 엔지니어</div></div><div class="newsbody">새 인구 집단이 나타났습니다: [MSGQUEUE_CITYNAME]</div>
+2000511	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">에코 임원</div></div><div class="newsbody">새 인구 집단이 나타났습니다: [MSGQUEUE_CITYNAME]</div>
+2000512	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">타이쿤 엔지니어</div></div><div class="newsbody">새 인구 집단이 나타났습니다: [MSGQUEUE_CITYNAME]</div>
+2000513	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">타이쿤 임원</div></div><div class="newsbody">새 인구 집단이 나타났습니다: [MSGQUEUE_CITYNAME]</div>
+2000514	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">연구원</div></div><div class="newsbody">새 인구 집단이 나타났습니다: [MSGQUEUE_CITYNAME]</div>
+2000515	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">기념물 - 건설 단계</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 건설 중간 단계 완료를 축하합니다: [MSGQUEUE_GUIDNAME]</div>
+2000516	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">기념물 - 공사 완료</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 기념물 건설을 마쳤습니다: [MSGQUEUE_GUIDNAME]</div>
+2000517	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">시위!</div></div><div class="newsbody">다음 도시의 주민이 불만 사항에 항의하며 시위를 벌이고 있습니다: [MSGQUEUE_CITYNAME].</div>
+2000518	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">주민 이탈</div></div><div class="newsbody">불만 때문에 주민이 도시를 떠나고 있습니다: [MSGQUEUE_CITYNAME]</div>
+2000522	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">생활 방식 부족!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민이 요구하는 것: [MSGQUEUE_GUIDNAME]</div>
+2000523	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">참여 부족</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민이 다음 건물로 가는 도로 연결을 요구합니다: [MSGQUEUE_GUIDNAME].</div>
+2000524	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">새 인구 집단 개방!</div></div><div class="newsbody">지금부터 다음 인구 집단을 정착시킬 수 있습니다: [MSGQUEUE_GUIDNAME]</div>
+2001000	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">백기 파괴!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]을(를) 다시 공격할 수 있습니다.</div>
+2001001	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">종자 파종</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 이제 다음 작물을 재배할 수 있습니다: [MSGQUEUE_GUIDNAME]</div>
+2001002	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">종자 제거!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 더 이상 다음 작물을 재배할 수 없습니다: [MSGQUEUE_GUIDNAME]</div>
+2001003	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">탐사 시작</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 레이더 범위를 벗어났습니다.</div>
+2001004	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">탐사 성공!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 탐사를 마치고 무사히 돌아왔습니다.</div>
+2001005	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">탐사 실패</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 탐사 중 실종되었습니다.</div>
+2001006	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">적의 승선 시도!</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 아군 [VEHICLETYPE] [MSGQUEUE_SHIPNAME]에 승선하려 합니다.</div>
+2001007	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">승선 성공!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 적 유닛에 승선하는 데 성공했습니다.</div>
+2001008	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">승선 실패</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME](으)로 승선하기 전에 적 유닛이 파괴되었습니다.</div>
+2001009	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">적의 승선 시도 실패</div></div><div class="newsbody">적 유닛이 아군 [VEHICLETYPE] [MSGQUEUE_SHIPNAME]을(를) 빼앗기 전에 파괴되었습니다.</div>
+2001010	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">은폐 모드 종료</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 다시 적에게 보입니다.</div>
+2001011	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">보호막 파괴</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]은(는) 더 이상 적의 공격으로부터 보호받지 못합니다.</div>
+2001012	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">비밀 작전 종료</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]은(는) 더 이상 처벌 없이 평화로운 플레이어를 공격할 수 없습니다.</div>
+2001013	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃의 종자 파종</div></div><div class="newsbody">[PLAYERNAME] 덕분에 [MSGQUEUE_CITYNAME]에서 이제 다음 작물을 심을 수 있습니다: [MSGQUEUE_GUIDNAME]</div>
+2001014	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃의 종자 제거</div></div><div class="newsbody">[PLAYERNAME] 때문에 [MSGQUEUE_CITYNAME]에서 더 이상 다음 작물을 재배할 수 없습니다: [MSGQUEUE_GUIDNAME]</div>
+2001015	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[VEHICLETYPE] 나포됨!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 승선을 시도하다가 다음 플레이어에게 넘어갔습니다: [MSGQUEUE_PLAYERNAME].</div>
+2001016	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">물품 탈취 성공!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 적 유닛의 물품을 훔치는 데 성공했습니다.</div>
+2001017	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">물품 탈취 실패</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 승선대를 막아 냈습니다.</div>
+2001500	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">재해 경보!</div></div><div class="newsbody">[MSGQUEUE_GUIDNAME]이(가) 도시 [MSGQUEUE_CITYNAME]을(를) 위협하고 있습니다.</div>
+2001501	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">건물 파괴</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 재해로 건물을 잃었습니다: [MSGQUEUE_GUIDNAME] </div>
+2001502	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">유닛 파괴</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 재해로 파괴되었습니다: [MSGQUEUE_GUIDNAME] </div>
+2001503	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">유닛 파괴</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 재해로 파괴되었습니다.<br />[MSGQUEUE_TRADEROUTE_NAME] 경로를 운항하던 중이었습니다. </div>
+2001504	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">화재 경보!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 화재가 발생했습니다.</div>
+2001505	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">화재 비상!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에 큰불이 번지고 있습니다.</div>
+2001528	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">대화재!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 전체가 불길에 휩싸였습니다.</div>
+2001506	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">전염병 경보!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민의 건강 상태가 위험한 수준에 이르렀습니다.</div>
+2001508	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">높은 범죄율!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 범죄율 때문에 도시에 비상사태가 선포되었습니다.</div>
+2001509	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">토네이도 경보!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]이(가) 토네이도에 파괴될 위험에 처했습니다.</div>
+2001510	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">토네이도 목격</div></div><div class="newsbody">토네이도가 이 지역을 휩쓸고 있습니다.</div>
+2001511	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">토네이도 경보 해제</div></div><div class="newsbody">토네이도는 더 이상 위협이 되지 않습니다.</div>
+2001516	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">화재 진압</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 화재를 무사히 진압했습니다.</div>
+2001517	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">전염병 진정</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 주민의 건강 상태가 정상으로 돌아왔습니다.</div>
+2001518	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">범죄율 감소</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 범죄율이 정상 수준으로 돌아왔습니다.</div>
+2001519	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">원유 유출!</div></div><div class="newsbody">다음 시설의 사고로 [MSGQUEUE_CITYNAME] 인근 바다에 석유가 유출되었습니다: [MSGQUEUE_GUIDNAME]</div>
+2001520	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">경보 해제: 원유 유출</div></div><div class="newsbody">원유 유출의 위험이 사라졌습니다.</div>
+2001521	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃 섬 화재 경보</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]의 도시 중 한 곳에서 화재가 발생했습니다.</div>
+2001522	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃 섬 전염병 경보</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]의 도시 중 한 곳에서 전염병이 발생했습니다.</div>
+2001523	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃 섬 높은 범죄율</div></div><div class="newsbody">높은 범죄율 때문에 [MSGQUEUE_PLAYERNAME]의 도시 중 한 곳에 비상사태가 선포되었습니다.</div>
+2001524	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">원유 유출이 이웃 섬을 위협</div></div><div class="newsbody">원유 유출이 [MSGQUEUE_PLAYERNAME]의 도시 중 한 곳을 위협하고 있습니다.</div>
+2001526	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">토네이도가 이웃 섬을 파괴</div></div><div class="newsbody">토네이도가 [MSGQUEUE_PLAYERNAME]의 도시 중 한 곳을 휩쓸고 있습니다.</div>
+2001529	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">원자력 발전소 사고!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 원자력 발전소에서 경미한 사고 보고.<br />상황 통제 중, 방사능 누출 없음. 생산성 영향 없음.</div>
+2001530	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">노심 용융 임박!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 원자력 발전소에서 폭발이 일어났습니다.</div>
+2001531	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">원자력 발전소 대재앙!</div></div><div class="newsbody">도시 [MSGQUEUE_CITYNAME]이(가) 원전 대재앙으로 초토화되었습니다.</div>
+2001532	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃 섬 원전 대재앙</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]의 도시 중 한 곳이 원전 대재앙으로 초토화되었습니다.</div>
+2001533	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">실험 중 사고!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 연구소에서 모듈 생산 중 위험한 사고가 일어났다고 보고했습니다.</div>
+2001534	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃 섬 연구 사고</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]의 아카데미 중 한 곳에서 실험 실패를 보고했습니다.</div>
+2001535	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">석유 플랫폼 사고!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 인근 석유 플랫폼에서 폭발이 보고되었습니다.<br />손상을 즉시 수리하지 않으면 원유 유출이 일어납니다.</div>
+2001536	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">산성비</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에 산성비가 내리고 있습니다.<br />농장 생산성이 떨어졌습니다.</div>
+2001537	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">호흡기 질환</div></div><div class="newsbody">[MSGQUEUE_CITYNAME] 전역이 호흡기 질환에 시달리고 있습니다.<br />주민 만족도가 떨어졌습니다.</div>
+2002000	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">육지 발견!</div></div><div class="newsbody">새로운 섬을 발견했습니다.</div>
+2002001	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">수중 고원!</div></div><div class="newsbody">새로운 수중 고원을 발견했습니다.</div>
+2002002	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">목적지 도착</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 목적지에 도착했습니다.</div>
+2002003	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">사람이 사는 섬</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]와(과) 마주쳤습니다.</div>
+2002004	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">귀빈 방문</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 도시 [MSGQUEUE_CITYNAME]을(를) 방문했습니다.</div>
+2002005	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">기지 발견</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]와(과) 마주쳤습니다.</div>
+2002500	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">적 발견!</div></div><div class="newsbody">[PLAYERNAME]이(가) 아군 영토에 들어왔습니다. </div>
+2002501	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">침공!</div></div><div class="newsbody">[PLAYERNAME]이(가) 군사 유닛을 이끌고 아군 영토에 침입했습니다.</div>
+2002502	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">교전 경고!</div></div><div class="newsbody">공격받는 중: [VEHICLETYPE] "[MSGQUEUE_SHIPNAME]"</div>
+2002503	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">공격!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 건물이 공격받고 있습니다: [MSGQUEUE_GUIDNAME]</div>
+2002504	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">유닛 손실!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 파괴되었습니다.</div>
+2002505	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">유닛 손실!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) [PLAYERNAME]에게 격침되었습니다.<br/>운항 중이던 경로: [MSGQUEUE_TRADEROUTE_NAME] </div>
+2002506	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">패배!</div></div><div class="newsbody">전투에서 패배해 [MSGQUEUE_CITYNAME]에서 다음 건물을 잃었습니다: [MSGQUEUE_GUIDNAME]</div>
+2002507	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">무역 건물 파괴!</div></div><div class="newsbody">[PLAYERNAME2]이(가) [MSGQUEUE_CITYNAME]에 있는 아군 무역 건물 하나를 파괴했습니다.</div>
+2002508	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">공격 격퇴!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 공격을 막아 냈습니다.</div>
+2002509	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">승리!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 적 건물을 파괴했습니다: [MSGQUEUE_GUIDNAME]</div>
+2002510	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">승리!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 적 유닛을 파괴했습니다.</div>
+2002511	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">적의 점령 시도!</div></div><div class="newsbody">[PLAYERNAME2]이(가) [MSGQUEUE_CITYNAME]에 있는 아군 무역 건물 하나를 점령하려 하고 있습니다.</div>
+2002512	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">점령 완료!</div></div><div class="newsbody">아군 병력이 [MSGQUEUE_CITYNAME]의 무역 건물을 점령했습니다.</div>
+2002513	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">무역 건물 상실!</div></div><div class="newsbody">[PLAYERNAME2]이(가) [MSGQUEUE_CITYNAME]에 있는 아군 무역 건물 하나를 점령했습니다.</div>
+2002514	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">점령 실패!</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 무역 건물을 점령하지 못했습니다.</div>
+2002515	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">적의 점령 시도 실패!</div></div><div class="newsbody">[PLAYERNAME2]이(가) [MSGQUEUE_CITYNAME]에 있는 아군 무역 건물을 점령하지 못했습니다.</div>
+2002516	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">유닛 정지!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_GUIDNAME]이(가) 목적지에 도달할 수 없습니다.</div>
+2002517	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">해적 습격!</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) [MSGQUEUE_PLAYERNAME]의 공격을 받고 있습니다.</div>
+2002518	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[MSGQUEUE_CITYNAME]에 미사일 공격!</div></div><div class="newsbody">[PLAYERNAME2]이(가) 방금 도시 [MSGQUEUE_CITYNAME]을(를) 향해 장거리 미사일을 발사했습니다.</div>
+2003000	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[MSGQUEUE_PLAYERNAME] 도착</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 이 섹터로 오고 있습니다.</div>
+2003001	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[MSGQUEUE_PLAYERNAME] 떠남</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 이 지역을 떠났습니다.</div>
+2003002	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">독점 종료</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 다음 물품 또는 원자재의 독점권을 잃었습니다: [MSGQUEUE_GUIDNAME]</div>
+2003003	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">새 정착지</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 새 섬에 정착했습니다.</div>
+2003004	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃 섬의 도시 발전</div></div><div class="newsbody">[PLAYERNAME]의 도시 [MSGQUEUE_CITYNAME]이(가) 새 도시 등급에 올랐습니다.</div>
+2003005	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 에코 노동자 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003006	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 에코 직원 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003007	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 에코 엔지니어 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003008	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 에코 임원 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003009	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 타이쿤 노동자 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003010	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 타이쿤 직원 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003011	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 타이쿤 엔지니어 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003012	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 타이쿤 임원 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003013	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 연구 조수 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003014	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 연구원 맞이</div></div><div class="newsbody">[PLAYERNAME]이(가) 새 인구 집단을 맞이했습니다: [MSGQUEUE_CITYNAME]</div>
+2003015	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 기념물 건설 시작</div></div><div class="newsbody">[PLAYERNAME]이(가) [MSGQUEUE_CITYNAME]에서 기념물 건설을 시작했습니다: [MSGQUEUE_GUIDNAME]</div>
+2003016	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 기념물 완공</div></div><div class="newsbody">[PLAYERNAME]이(가) [MSGQUEUE_CITYNAME]에서 기념물 건설을 마쳤습니다: [MSGQUEUE_GUIDNAME]</div>
+2003017	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃 간 전쟁</div></div><div class="newsbody">[MSGQUEUE_TREATYPARTNER]와(과) [PLAYERNAME] 사이에 전쟁이 일어났습니다.</div>
+2003018	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이웃 간 평화 조약</div></div><div class="newsbody">[MSGQUEUE_TREATYPARTNER]와(과) [PLAYERNAME]이(가) 방금 평화 조약을 맺었습니다.</div>
+2003019	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME] 멸망</div></div><div class="newsbody">[MSGQUEUE_TREATYPARTNER]이(가) 방금 [PLAYERNAME]을(를) 무너뜨렸습니다.</div>
+2003020	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">세계 평의회 캠페인 종료</div></div><div class="newsbody">세계 평의회 의장 [PLAYERNAME]이(가) 시행한 다음 조치가 끝났습니다: [MSGQUEUE_GUIDNAME]</div>
+2003021	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">함대 도착</div></div><div class="newsbody">[PLAYERNAME]에게 요청한 함대가 이 섹터에 도착했습니다.</div>
+2003022	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">용병 발견</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]와(과) 그 용병들이 이쪽을 제거하라는 임무를 받았습니다!</div>
+2003023	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">암시장 화물선 발견</div></div><div class="newsbody">암시장 상인 [MSGQUEUE_PLAYERNAME]이(가) 당분간 이 섹터에 머무릅니다.</div>
+2003024	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">유효한 협정</div></div><div class="newsbody">[ACTIVE_DIPLOMACY_ACTIONS]</div>
+2003025	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">선전 포고!</div></div><div class="newsbody">이제 [PLAYERNAME]와(과) 전쟁 중입니다.</div>
+2003500	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">모듈 생산 완료</div></div><div class="newsbody">다음 모듈이 [MSGQUEUE_CITYNAME]에서 생산되어 창고에 보관되었습니다:<br/>[TASK_PRODUCTION_HISTORY]</div>
+2003501	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">연구 성공</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 기술 공식을 발견했습니다:<br />[GUIDNAME]</div>
+2003502	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">TV 프로그램 이용 가능</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]에서 새 TV 프로그램을 볼 수 있습니다: [MSGQUEUE_GUIDNAME]</div>
+2003503	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">기술 연구 완료</div></div><div class="newsbody">다음 기술이 [MSGQUEUE_CITYNAME]에서 개발되어 창고에 보관되었습니다: [GUIDNAME withicon]</div>
+2003504	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">시제품 개발</div></div><div class="newsbody"> [MSGQUEUE_CITYNAME]에서 모듈을 생산하는 중에 시제품이 개발되었습니다:<br/>[GUIDNAME withicon].</div>
+2003505	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">연구 성과 없음</div></div><div class="newsbody">[MSGQUEUE_CITYNAME]의 연구에서 새 기술 공식을 발견하지 못했습니다.</div>
+2004500	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">게임 저장됨</div></div><div class="newsbody">[CONTEXT_STRING]을(를) 저장했습니다.</div>
+2004501	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">게임 불러옴</div></div><div class="newsbody">[CONTEXT_STRING]을(를) 불러왔습니다.</div>
+2004502	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">스크린샷 생성됨</div></div><div class="newsbody">[CONTEXT_STRING]을(를) "screenshots" 폴더에 저장했습니다.</div>
+2004503	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">자동 저장</div></div><div class="newsbody">[CONTEXT_STRING]을(를) 저장했습니다.</div>
+2004504	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">서버 연결</div></div><div class="newsbody">ANNO 서버와의 연결이 끊어졌습니다.</div>
+2004505	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">수중 카메라</div></div><div class="newsbody">수중 카메라가 해제되었습니다.</div>
+2004506	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">새 이벤트</div></div><div class="newsbody">지금부터 새 이벤트에 참여할 수 있습니다.</div>
+2004507	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">이벤트 종료</div></div><div class="newsbody">이벤트가 성공적으로 끝났습니다.</div>
+2004508	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">새 투표</div></div><div class="newsbody">상원에서 새 법령에 투표할 수 있습니다.</div>
+2004509	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">투표 종료</div></div><div class="newsbody">현재 진행 중이던 상원 투표가 끝났습니다.</div>
+2004510	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">크리스마스</div></div><div class="newsbody">ANNO가 즐거운 연휴를 기원합니다!</div>
+2004511	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">새해 전야</div></div><div class="newsbody">ANNO가 행복한 새해를 기원합니다!</div>
+2004512	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">새해</div></div><div class="newsbody">ANNO가 새해에 좋은 일만 가득하길 기원합니다!</div>
+2004513	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">밸런타인데이</div></div><div class="newsbody">ANNO가 행복을 기원합니다!</div>
+2004514	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">핼러윈</div></div><div class="newsbody">ANNO와 함께 오싹하고 즐거운 시간 보내십시오!</div>
+2004515	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">2시간 플레이</div></div><div class="newsbody">잠깐 일어나서 몸을 좀 풀어 보는 건 어떻습니까?</div>
+2004516	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">4시간 플레이</div></div><div class="newsbody">알고 계십니까? "[BINDING /game/togglepause]" 키를 누르면 게임이 일시 정지됩니다. </div>
+2004517	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">6시간 플레이</div></div><div class="newsbody">아직도 피곤하지 않습니까, [PLAYERNAME]? 쉴 때가 한참 지났습니다.</div>
+2004518	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">8시간 플레이</div></div><div class="newsbody">[PLAYERNAME], 제발 좀 쉬십시오! 돌아올 때까지 기다리겠습니다.</div>
+2004519	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">12시간 플레이</div></div><div class="newsbody">좋은 아침입니다, [PLAYERNAME]! 자기 전에 컴퓨터 끄는 걸 잊으셨군요.</div>
+2004520	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">부활절</div></div><div class="newsbody">ANNO가 행복한 부활절을 기원합니다!</div>
+2004521	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">멀티플레이 게임 동기화 오류!</div></div><div class="newsbody">게임을 종료하고 마지막 자동 저장 파일을 불러오십시오.</div>
+2004522	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[CONTEXT_STRING] 나감</div></div><div class="newsbody">플레이어 [CONTEXT_STRING]이(가) 게임을 떠났습니다.</div>
+2004523	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">치트 발견!</div></div><div class="newsbody">[MSGQUEUE_PLAYERNAME]이(가) 방금 치트를 사용했습니다.</div>
+2004524	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">다른 플레이어의 게임 시작</div></div><div class="newsbody">다른 플레이어의 게임을 이어서 하고 있습니다.<br />이 게임에서는 업적을 달성할 수 없습니다.</div>
+2004525	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">비활성 월드 이벤트 불러옴</div></div><div class="newsbody">"비활성 월드 이벤트의 임무를 불러왔습니다.<br />경력 포인트와 업적을 받을 수 없습니다."</div>
+2004526	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">게임 저장됨</div></div><div class="newsbody">지배 임무를 저장했습니다.</div>
+2004527	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">지배 임무 시작</div></div><div class="newsbody">지배 임무를 플레이하고 있습니다. 이 게임에서는 업적을 달성할 수 없습니다.</div>
+2005000	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[GUIDNAME] 찾아냄!</div></div><div class="newsbody">찾던 사람을 다음 도시의 창고로 데려왔습니다: [MSGQUEUE_CITYNAME]</div>
+2005001	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">가라앉은 연구 시설!</div></div><div class="newsbody">잠수정으로 시제품을 찾으십시오.</div>
+2005002	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">탐사 성공</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 여정을 마치고 돌아왔습니다.</div>
+2005003	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">탐사 실패</div></div><div class="newsbody">[VEHICLETYPE] [MSGQUEUE_SHIPNAME]이(가) 실종되었습니다.</div>
+2005004	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">호위 실패</div></div><div class="newsbody">호위하던 유닛이 파괴되었습니다.</div>
+2005005	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">호위 성공!</div></div><div class="newsbody">보호받은 유닛이 호위 증명서를 남겼습니다.</div>
+2005006	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">호위 위기!</div></div><div class="newsbody">호위 대상 유닛이 파괴되었습니다. </div>
+2005007	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">탐색 성공!</div></div><div class="newsbody">결과물을 아군 유닛 [MSGQUEUE_SHIPNAME]에 실었습니다.</div>
+2005008	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">탐색 실패</div></div><div class="newsbody">섬을 탐색했지만 아무것도 찾지 못했습니다.</div>
+2005009	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">추격 실패</div></div><div class="newsbody">목표 유닛이 지역을 벗어났습니다.</div>
+2005010	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">추격 성공!</div></div><div class="newsbody">목표 유닛을 파괴한 증거가 바다에 떠 있습니다.</div>
+2005012	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">전투 승리!</div></div><div class="newsbody">적 유닛을 파괴했습니다.</div>
+2005013	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">전투 패배</div></div><div class="newsbody">적 유닛이 지역을 빠져나갔습니다.</div>
+2005014	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">봉쇄 격파!</div></div><div class="newsbody">적 유닛을 파괴한 증거가 남았습니다.</div>
+2005015	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">함대 도주!</div></div><div class="newsbody">적 함대가 지역 밖으로 달아났습니다.</div>
+2005016	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">함대 격파!</div></div><div class="newsbody">공격해 온 함대를 격파했습니다.</div>
+2005017	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">표류물 인양!</div></div><div class="newsbody">인양한 물품을 [VEHICLETYPE] [MSGQUEUE_SHIPNAME]에 실었습니다.</div>
+2005018	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">조난자 구조!</div></div><div class="newsbody">구조한 사람이 [VEHICLETYPE] [MSGQUEUE_SHIPNAME]에 타고 있습니다.</div>
+2005019	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[PLAYERNAME], 승리 조건 달성</div></div><div class="newsbody">[PLAYERNAME]이(가) 다음 중간 목표를 달성했습니다: [QUEST_INFOTEXT]</div>
+2005020	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">승리 조건 달성</div></div><div class="newsbody">다음 중간 목표를 달성했습니다: [QUEST_INFOTEXT]</div>
+2005021	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">사람 발견!</div></div><div class="newsbody">찾은 사람을 [VEHICLETYPE] [MSGQUEUE_SHIPNAME]에 태웠습니다.</div>
+2005022	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">수색 실패!</div></div><div class="newsbody">섬을 탐색했지만 아무것도 찾지 못했습니다.</div>
+2005023	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[GUIDNAME] 찾아냄!</div></div><div class="newsbody">찾던 동물을 다음 도시의 창고로 데려왔습니다: [MSGQUEUE_CITYNAME]</div>
+2005024	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">[GUIDNAME] 찾아냄!</div></div><div class="newsbody">찾던 유닛을 다음 도시의 창고로 가져왔습니다: [MSGQUEUE_CITYNAME]</div>
+2005025	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">수색 성공!</div></div><div class="newsbody">발견한 물건을 아군 유닛 [MSGQUEUE_SHIPNAME]에 실었습니다.</div>
+2005026	<div class="newsheader"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class="newsname">매복!</div></div><div class="newsbody">호위 중인 [VEHICLETYPE]이(가) 공격받고 있습니다.</div>
+2005501	플레이어 방주
+2005502	이벤트 화재
+2005503	이벤트 질병
+2005506	조선소
+2005507	에코 도심
+2005511	에코 기념물
+2005512	타이쿤 도심
+2005513	카지노
+2005517	테크 도심
+2005519	연구소
+2005520	아카데미
+2005521	테크 기념물
+2005522	공항
+2005523	경찰서
+2005524	병원
+2005525	소방서
+2005526	이벤트 범죄
+2005529	이벤트 폭동
+2050000	경고! 에너지 공급이 위험 수준에 다가갑니다!
+2050001	경고! 에너지 수지 붕괴!
+2050002	생태 균형 악화 감지!
+2050003	생태 균형 수치 하락 중!
+2050004	생태 균형 개선 감지!
+2050005	생태 균형 수치 상승 중!
+2050006	경고! 생산 중단!
+2050007	경고! 생산 정지!
+2050008	에너지 부족 감지!
+2050009	에너지 공급 부족!
+2050010	원자재 매장지 고갈 감지.
+2050011	주의! 원자재 매장지가 거의 바닥났습니다.
+2050012	경고! 원자재 매장지 고갈!
+2050013	경고! 원자재 광맥이 완전히 말랐습니다.
+2050018	경고! 오염으로 비옥도 감소.
+2050019	환경에 대한 악영향으로 비옥도가 떨어집니다.
+2050020	비옥도 상승 감지.
+2050021	비옥도 수치 상승 중.
+2050022	비효율적인 무역 경로. 이용 가능한 물품 없음.
+2050023	무역 경로 물품 수송 없음.
+2050024	무역 경로 오류. 목적지 항구 파괴됨.
+2050025	무역 경로 손상. 목적지 항구 좌표 삭제됨.
+2050026	주의! 무역 경로 중단됨.
+2050027	경고! 무역 경로 끊김.
+2050028	유닛 완성.
+2050029	새 유닛 등록.
+2050030	방주 배송품이 레이더에 포착됨.
+2050031	주문한 물품이 도착했습니다.
+2050032	주문한 물품을 받아 갈 수 있습니다.
+2050033	주문한 물품 배송 완료 보고.
+2050034	무역 상대가 물품 가격을 바꿉니다.
+2050035	이웃의 무역 가격 변동 감지.
+2050036	무역 상대의 취급 물품 변동 감지.
+2050037	무역 상대가 판매 물품을 바꿉니다.
+2050038	비활성 블랙 스모커 감지. 자원 스캔 시작.
+2050039	새 해저 원자재 매장지 등록.
+2050040	무역 상대가 지금부터 항구에 들릅니다.
+2050500	식량 공급 부족!
+2050501	경고: 식량 비축량이 바닥나고 있습니다.
+2050502	음료 공급 부족!
+2050503	경고! 음료 비축량이 바닥나고 있습니다.
+2050504	경고! 커뮤니티 욕구가 충족되지 않음!
+2050505	커뮤니티 시설 수요 감지!
+2050506	경고! 정보 공급 부족.
+2050507	정보 욕구 감지!
+2050508	경보! 주민 사이에 불안 감지!
+2050509	경고! 주민의 폭력 시위 예상!
+2050510	인구 구성 변화 감지!
+2050511	새 인구 계층 등록.
+2050512	건물 선택 범위 확대!
+2050513	건설 가능 항목 확대!
+2050514	추가 건물을 이용할 수 있습니다!
+2050515	새 건물을 건설할 수 있습니다!
+2050516	여가 시설 욕구 감지!
+2050517	경고! 여가 시설 공급 부족!
+2050518	사치 물품 공급 부족!
+2050519	주의! 사치 물품 수요 증가!
+2050520	참여 욕구 증가 감지!
+2050521	주의! 주민이 발언권을 요구합니다!
+2050522	새 인구 집단을 이용할 수 있습니다!
+2050525	기념물 건설 진척 감지.
+2050526	기념물 건설 단계 완료.
+2050527	기념물 완공.
+2050528	기념물 건설 작업 종료.
+2050529	허가받지 않은 시위 감지!
+2050530	경고! 주민이 시위를 위해 모이고 있습니다.
+2050531	경고! 인구 유출 감지.
+2050532	주의! 주민이 도시를 떠나고 있습니다!
+2051000	주의! 백기 파괴됨.
+2051001	경고! 백기 보호 종료.
+2051002	새 비옥도 확보.
+2051003	새 비옥도 등록.
+2051004	비옥도가 제거되었습니다.
+2051005	비옥도를 더 이상 이용할 수 없습니다.
+2051006	탐사 유닛이 레이더 범위를 벗어납니다.
+2051007	탐사 시작.
+2051008	탐사 성공 확인.
+2051009	탐사를 성공적으로 마쳤습니다.
+2051010	탐사 유닛 손실 보고.
+2051011	탐사 유닛과의 연결 끊김.
+2051012	경고! 적이 승선을 시작합니다!
+2051013	경보! 적의 승선 시도 감지.
+2051014	승선 성공 확인.
+2051015	유닛 승선 성공.
+2051016	승선 작전 실패.
+2051017	승선 실패 확인.
+2051018	적의 승선 시도 실패.
+2051019	적의 승선 시도를 막아 냈습니다.
+2051020	경고! 은신 모드 종료.
+2051021	주의! 유닛이 은신 없이 이동 중.
+2051022	경고! 보호막 꺼짐.
+2051023	주의! 유닛이 보호막 없이 이동 중.
+2051024	사략 허가장: 제한 시간 초과.
+2051025	경고! 사략 허가장 만료.
+2051026	승선 시도 실패로 유닛 손실.
+2051027	승선 실패. 유닛 손실 등록.
+2051500	경보! 재해 경고! 경보! 재해 경고!
+2051501	재해로 건물 파괴됨.
+2051502	재해로 인한 건물 손실 감지.
+2051503	재해로 유닛 파괴됨.
+2051504	재해로 인한 유닛 손실 감지.
+2051505	경보! 화재!
+2051506	경고! 화재 발견!
+2051507	경보! 대형 화재!
+2051508	화재 경보! 긴급 진화 조치 필요!
+2051509	경보! 도시에 불이 났습니다!
+2051510	경보! 대형 화재 통제 불능!
+2051511	이웃 섬에서 화재 감지.
+2051512	경고! 주민 건강 상태 위험.
+2051513	전체 주민 건강 상태 악화 감지.
+2051514	경고! 범죄율 상승 감지.
+2051515	경보! 범죄율이 위험 수준에 도달했습니다.
+2051516	경보! 토네이도가 시가지를 위협하고 있습니다.
+2051517	경고! 토네이도가 섬으로 접근 중입니다.
+2051518	이 섹터에서 토네이도 목격.
+2051519	이 섹터에서 토네이도 감지.
+2051520	경보 해제! 토네이도 소멸.
+2051521	토네이도는 더 이상 위협이 되지 않습니다.
+2051522	경보 해제! 화재 진압됨.
+2051523	모든 화재 진화 완료.
+2051524	화재 위험 제거됨.
+2051525	주민 건강 상태 안정.
+2051526	경보 해제! 전염병 위험 통제됨.
+2051527	범죄 감소 감지.
+2051528	경보 해제! 범죄 통제됨.
+2051529	경고! 원유 유출이 섬을 위협하고 있습니다.
+2051530	경보! 원유 유출로 해안 지역 피해 발생.
+2051531	경보 해제! 원유 유출 통제됨.
+2051532	원유 유출 확산 저지 확인.
+2051533	이웃 섬이 화재와 싸우고 있습니다.
+2051534	이웃 섬에서 전염병 위험 보고.
+2051535	이웃 섬의 건강 수준 저하 감지.
+2051536	이웃 섬의 범죄 문제 감지.
+2051537	이웃 섬에서 높은 범죄율 보고.
+2051538	이 지역에서 원유 유출 감지.
+2051539	이웃 섬이 원유 유출로 위협받고 있습니다.
+2051540	이웃 섬이 토네이도로 위협받고 있습니다.
+2051541	이웃 섬에서 토네이도 감지.
+2051542	원자력 발전소 사고 감지!
+2051543	원자력 발전소에서 경미한 고장 보고.
+2051544	경고! 원자력 발전소 폭발!
+2051545	주의! 원자력 발전소에서 중대 사고 발생!
+2051546	경고! 원전 중대 사고 발생!
+2051547	재해 경고! 노심 용융으로 원자력 발전소 파괴!
+2051548	이웃 섬에서 원전 중대 사고 감지.
+2051549	이웃 섬에 원전 중대 사고 발생.
+2051550	연구소 폭발 감지!
+2051551	사고 감지! 연구소 대피 완료.
+2051552	이웃 섬에서 폭발! 아카데미 파괴됨.
+2051553	이웃 섬에서 연구 사고 감지.
+2051554	석유 플랫폼 폭발. 원유 유출 위험!
+2051555	석유 플랫폼 폭발로 원유 유출 임박!
+2052000	섬 위치 확인 중!
+2052001	본토 감지!
+2052002	목표 좌표 도달!
+2052003	새 섬 좌표 확보!
+2052004	미지의 해안 스캔 중!
+2052005	새 섬 발견!
+2052006	유닛이 목적지에 도착했습니다.
+2052007	이 섬에서 신원 미상의 개체 감지.
+2052008	스캐너가 이 섬에서 주민을 감지했습니다.
+2052009	고위 인사 도착 감지.
+2052010	주요 인사가 섹터에 도착했습니다.
+2052500	경고! 적과 접촉!
+2052501	경보! 적 발견!
+2052502	경고! 적이 영토를 침범하고 있습니다.
+2052503	경보! 적이 국경을 넘어 영토로 들어오고 있습니다.
+2052504	경고! 유닛이 공격받고 있습니다.
+2052505	경보! 아군 유닛에 대한 공격 감지.
+2052506	경보! 아군 건물이 적의 공격을 받고 있습니다.
+2052507	경고! 건물이 적의 공격을 받고 있습니다.
+2052508	적의 포화로 유닛 파괴됨.
+2052509	전투 중 유닛 파괴됨.
+2052510	군사 기지와 연락 두절.
+2052511	적이 군사 기지를 제거했습니다.
+2052512	적이 무역 건물을 파괴했습니다.
+2052513	적의 공격으로 무역 건물 파괴됨.
+2052514	공격 격퇴!
+2052515	전투 승리.
+2052516	적 건물 제거.
+2052517	적 건물 파괴 확인.
+2052518	적 유닛 제거.
+2052519	적 유닛 파괴 확인.
+2052520	경고! 적이 아군 건물을 점령하려 하고 있습니다.
+2052521	경보! 적이 건물을 점령하고 있습니다.
+2052522	적 건물 점령 성공.
+2052523	적 건물 탈취 성공.
+2052524	적의 아군 무역 건물 탈취 감지.
+2052525	적이 아군 무역 건물 하나를 탈취했습니다.
+2052526	건물 점령 시도 실패.
+2052527	건물 점령 시도 실패 확인.
+2052528	적의 탈취 시도 저지.
+2052529	적의 건물 점령 저지.
+2052530	주의! 목표 좌표에 도달할 수 없습니다.
+2052531	유닛 정지. 항로 수정 필요.
+2052532	경보! 미사일 공격 임박!
+2052533	경고! 장거리 미사일 발사됨!
+2053000	이 섹터에 개체 도착 감지.
+2053001	레이더 범위 안에 개체 발견.
+2053002	이 섹터에서 개체 이탈 감지.
+2053003	개체가 레이더 범위를 벗어났습니다.
+2053004	독점 종료.
+2053005	독점권 철회.
+2053006	다른 개체의 토지 획득 감지.
+2053007	섬 정착 감지.
+2053008	이웃의 도시 확장 감지.
+2053009	이웃 섬의 생활 환경 변화 중.
+2053010	이웃 섬의 인구 변동 감지.
+2053011	이웃 섬의 인구 구조 변화 중.
+2053012	다른 개체의 새 인구 계층 감지.
+2053013	이웃의 주민 승격 중.
+2053014	이웃 섬에서 기념물 건설 감지.
+2053015	이웃이 기념물 건설을 시작했습니다.
+2053016	이웃 섬의 기념물 건설 완료.
+2053017	기념물 완공 감지.
+2053018	이웃 간 선전 포고 감지.
+2053019	이웃 간 전쟁 발발 정보 수신 중.
+2053020	이웃 간 평화 협정 체결 감지.
+2053021	이웃 간 무력 충돌 종료.
+2053022	이웃이 적 하나를 섬멸했습니다.
+2053023	이웃이 적과의 전쟁에서 승리했습니다.
+2053024	세계 평의회의 지원 종료.
+2053025	세계 평의회 의장의 개입이 만료되었습니다.
+2053026	요청한 함대 도착!
+2053027	새 함대 도착 확인.
+2053028	경보! 섹터에 사설 군대 출현! 공격 임박!
+2053029	암시장 화물선이 섹터에 도착했습니다. 이제 거래할 수 있습니다.
+2053500	모듈 완성!
+2053501	모듈 개발 완료!
+2053502	모듈 제작 마무리!
+2053503	새 공식 발견!
+2053504	공식 추가 확보!
+2053505	새 TV 채널 감지.
+2053506	새 미디어 채널 이용 가능.
+2053507	새 기술 이용 가능!
+2053508	연구원들이 새 기술을 개발 중입니다!
+2053509	기술 완성!
+2053510	새 기술 개발 완료!
+2053511	기술 마무리!
+2053512	새 시제품 개발 완료.
+2053513	시제품 개발 완료.
+2053514	연구 돌파구 없음.
+2053515	새 공식 개발 실패.
+2054500	게임 저장됨!
+2054501	게임 불러옴.
+2054502	허가되지 않은 치트 감지!
+2054503	경고! 이건 반칙입니다!
+2054504	고요한 밤, 거룩한 밤… 죄송합니다! 저는 크리스마스만 되면 늘 너무… 외로워서…
+2054505	새해 전날이군요! 함께 건배하고 싶지만, 그러면 제 시스템이 손상됩니다.
+2054506	새해 첫날입니다. 잠은 주무시긴 했습니까?
+2054507	늘… 말씀드리고 싶었던 게 있는데… 저… 음… 아, 별거 아닙니다.
+2054508	부우우우… 죄송합니다. 누군가 제 진지함 매개변수를 건드린 모양입니다…
+2054509	잠깐 쉬시는 게 어떻습니까? 그러면 다시 최상의 컨디션으로 돌아오실 겁니다.
+2054510	집중력이 약간 떨어진 것이 감지됩니다. 휴식이 도움이 될 수 있습니다.
+2054511	이 게임에 중독성이 있다는 건 압니다만… 건강이 슬슬 걱정되기 시작합니다.
+2054512	여덟 시간 연속입니다! 허리 안 아프십니까?
+2054513	지금 쉬지 않으시면, 저보다 먼저 이 일을 하던 친절한 아저씨를 데려와서 호되게 잔소리를 듣게 하겠습니다!
+2054514	보셨습니까? 방금 부활절 토끼가 깡충 지나갔습니다… 바로 저기로!
+2054515	수중 카메라 가동.
+2055005	상대 플레이어가 승리 조건을 달성했습니다!
+2055006	상대 플레이어의 승리 조건 달성 확인.

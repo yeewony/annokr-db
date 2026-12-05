@@ -1,0 +1,710 @@
+{"key": "114999", "en": "", "ko": null, "status": "skip"}
+{"key": "115000", "en": "Pioniere", "ko": null, "status": "skip"}
+{"key": "115001", "en": "Siedler", "ko": null, "status": "skip"}
+{"key": "115002", "en": "Bürger", "ko": null, "status": "skip"}
+{"key": "115003", "en": "Kaufleute", "ko": null, "status": "skip"}
+{"key": "115004", "en": "Aristokraten", "ko": null, "status": "skip"}
+{"key": "115010", "en": "Benötigte Nahrung", "ko": null, "status": "skip"}
+{"key": "115011", "en": "Benötigte Stoffe", "ko": null, "status": "skip"}
+{"key": "115050", "en": "Benötigtes Dorfzentrum", "ko": null, "status": "skip"}
+{"key": "115051", "en": "Benötigtes Wirtshaus", "ko": null, "status": "skip"}
+{"key": "115100", "en": "Goldmünzen", "ko": null, "status": "skip"}
+{"key": "115101", "en": "[HANDLE_NAME]", "ko": null, "status": "skip"}
+{"key": "115102", "en": "[SEL_HANDLE_CARTCOUNT]", "ko": null, "status": "skip"}
+{"key": "115103", "en": "[SEL_HANDLE_OPERATING_COST]", "ko": null, "status": "skip"}
+{"key": "115104", "en": "Benötigt:", "ko": null, "status": "skip"}
+{"key": "115105", "en": "Erzeugt:", "ko": null, "status": "skip"}
+{"key": "115106", "en": "[SEL_HANDLE_PRODUCTIVITY] %", "ko": null, "status": "skip"}
+{"key": "115107", "en": "Highscores", "ko": null, "status": "skip"}
+{"key": "115108", "en": "Hauptmenü", "ko": null, "status": "skip"}
+{"key": "115109", "en": "Keine Waren zum Verkauf vorhanden.", "ko": null, "status": "skip"}
+{"key": "115110", "en": "Steuereinnahmen", "ko": null, "status": "skip"}
+{"key": "115111", "en": "[GATHERED_KNOWLEDGE SCHOOL]", "ko": null, "status": "skip"}
+{"key": "115112", "en": "[GATHERED_KNOWLEDGE UNIVERSITY]", "ko": null, "status": "skip"}
+{"key": "115113", "en": "[GATHERED_KNOWLEDGE ACADEMY]", "ko": null, "status": "skip"}
+{"key": "115114", "en": "[KNOWLEDGE_GATHERING_CITIZEN_COUNT SCHOOL]", "ko": null, "status": "skip"}
+{"key": "115115", "en": "[KNOWLEDGE_GATHERING_CITIZEN_COUNT UNIVERSITY]", "ko": null, "status": "skip"}
+{"key": "115116", "en": "[KNOWLEDGE_GATHERING_CITIZEN_COUNT ACADEMY]", "ko": null, "status": "skip"}
+{"key": "115117", "en": "[SEL_HANDLE_HITPOINTS_CUR]/[SEL_HANDLE_HITPOINTS_MAX]", "ko": null, "status": "skip"}
+{"key": "115118", "en": "[SEL_HANDLE_SHIPLOAD]", "ko": null, "status": "skip"}
+{"key": "115119", "en": "[SEL_HANDLE_WAREHOUSE_CAPACITY] t", "ko": null, "status": "skip"}
+{"key": "115120", "en": "Gesamtpunktzahl", "ko": null, "status": "skip"}
+{"key": "115121", "en": "Kontor:", "ko": null, "status": "skip"}
+{"key": "115122", "en": "1", "ko": null, "status": "skip"}
+{"key": "115123", "en": "10", "ko": null, "status": "skip"}
+{"key": "115124", "en": "100", "ko": null, "status": "skip"}
+{"key": "115125", "en": "Schiff", "ko": null, "status": "skip"}
+{"key": "115126", "en": "Miliztrupp", "ko": null, "status": "skip"}
+{"key": "115127", "en": "<Betrag>", "ko": null, "status": "skip"}
+{"key": "115128", "en": "Dieser Stadtname ist schon vorhanden.", "ko": null, "status": "skip"}
+{"key": "115129", "en": "Der Name, den Sie Ihrem Kontor zuweisen wollten, ist leider schon vergeben. Bitte wählen Sie einen anderen Namen.", "ko": null, "status": "skip"}
+{"key": "115130", "en": "Wollen Sie diesen Spieler aus dem Spiel ausschließen?", "ko": null, "status": "skip"}
+{"key": "115131", "en": "ANNOholic", "ko": null, "status": "skip"}
+{"key": "115132", "en": "[COLOR 0xFF00FF00]Voll", "ko": null, "status": "skip"}
+{"key": "115133", "en": "[COLOR 0xFFFF0000]Nicht", "ko": null, "status": "skip"}
+{"key": "115134", "en": "Route", "ko": null, "status": "skip"}
+{"key": "115135", "en": "[COLOR FF60FF00]+{MONEY}[ICONGUID 1160 0][DEFAULTCOLOR] {COUNT}t {PRODUCT} eingekauft[CR]", "ko": null, "status": "skip"}
+{"key": "115136", "en": "[COLOR FFFF0000]-{MONEY}[ICONGUID 1160 0][DEFAULTCOLOR] {COUNT}t {PRODUCT} verkauft[CR]", "ko": null, "status": "skip"}
+{"key": "115137", "en": "[COLOR 0xFF00FF00]voll", "ko": null, "status": "skip"}
+{"key": "115138", "en": "[COLOR 0xFFFF0000]nicht", "ko": null, "status": "skip"}
+{"key": "115139", "en": "Laufendes Spiel beenden?", "ko": null, "status": "skip"}
+{"key": "115140", "en": "Baumaterial freigeben", "ko": null, "status": "skip"}
+{"key": "115141", "en": "Spieler entfernen", "ko": null, "status": "skip"}
+{"key": "115142", "en": "Warten auf andere Spieler ...", "ko": null, "status": "skip"}
+{"key": "115143", "en": "Ja", "ko": null, "status": "skip"}
+{"key": "115144", "en": "Nein", "ko": null, "status": "skip"}
+{"key": "115145", "en": "ANNO 1701 beenden?", "ko": null, "status": "skip"}
+{"key": "115146", "en": "Speichern", "ko": null, "status": "skip"}
+{"key": "115147", "en": "Konfigurieren", "ko": null, "status": "skip"}
+{"key": "115148", "en": "Minimap anzeigen", "ko": null, "status": "skip"}
+{"key": "115149", "en": "Zurück zum Spiel", "ko": null, "status": "skip"}
+{"key": "115150", "en": "Schließen", "ko": null, "status": "skip"}
+{"key": "115151", "en": "Einheiten anzeigen", "ko": null, "status": "skip"}
+{"key": "115152", "en": "Bäume anzeigen", "ko": null, "status": "skip"}
+{"key": "115153", "en": "Gras anzeigen", "ko": null, "status": "skip"}
+{"key": "115154", "en": "Erweiterte Tooltipps", "ko": null, "status": "skip"}
+{"key": "115155", "en": "Schatten anzeigen", "ko": null, "status": "skip"}
+{"key": "115156", "en": "Auslastungsanzeige", "ko": null, "status": "skip"}
+{"key": "115157", "en": "Normal Mapping verwenden", "ko": null, "status": "skip"}
+{"key": "115158", "en": "Obergrenze LOD festlegen (0-100)", "ko": null, "status": "skip"}
+{"key": "115159", "en": "FPS anzeigen", "ko": null, "status": "skip"}
+{"key": "115160", "en": "Qualitätsstufe einstellen (niedrig, mittel, hoch, benutzerdefiniert)", "ko": null, "status": "skip"}
+{"key": "115161", "en": "Reflection anzeigen", "ko": null, "status": "skip"}
+{"key": "115162", "en": "Refraction anzeigen", "ko": null, "status": "skip"}
+{"key": "115163", "en": "Terrain anzeigen", "ko": null, "status": "skip"}
+{"key": "115164", "en": "Undiscovered anzeigen", "ko": null, "status": "skip"}
+{"key": "115165", "en": "Field of View einstellen", "ko": null, "status": "skip"}
+{"key": "115166", "en": "Laden", "ko": null, "status": "skip"}
+{"key": "115167", "en": "Partikel anzeigen", "ko": null, "status": "skip"}
+{"key": "115168", "en": "KI aktiv", "ko": null, "status": "skip"}
+{"key": "115169", "en": "Effekte anzeigen", "ko": null, "status": "skip"}
+{"key": "115170", "en": "Handel", "ko": null, "status": "skip"}
+{"key": "115171", "en": "<Abbruch>", "ko": null, "status": "skip"}
+{"key": "115172", "en": "0123456789", "ko": null, "status": "skip"}
+{"key": "115173", "en": "1", "ko": null, "status": "skip"}
+{"key": "115174", "en": "5", "ko": null, "status": "skip"}
+{"key": "115175", "en": "10", "ko": null, "status": "skip"}
+{"key": "115176", "en": "20", "ko": null, "status": "skip"}
+{"key": "115177", "en": "50", "ko": null, "status": "skip"}
+{"key": "115178", "en": "Schiffe", "ko": null, "status": "skip"}
+{"key": "115179", "en": "Militär", "ko": null, "status": "skip"}
+{"key": "115180", "en": "[COLOR 0xFFFFA928]Herzlichen Glückwunsch![CR][DEFAULTCOLOR]Sie haben für Ihre Leistungen folgende Auszeichnung erhalten: [MSGQUEUE_GUIDNAME]", "ko": null, "status": "skip"}
+{"key": "115181", "en": "Nahe Kamerasicht aktivieren", "ko": null, "status": "skip"}
+{"key": "115182", "en": "[COLOR FFFFA928]{PLAYER} hat[CR]", "ko": null, "status": "skip"}
+{"key": "115183", "en": "[COLOR FFFFA928]Ein Kurierschiff hat für Sie[CR]", "ko": null, "status": "skip"}
+{"key": "115184", "en": "[COLOR FF60FF00]+{MONEY}[COLOR FFFFDD78][ICONGUID 1160 0] {COUNT}t {PRODUCT} eingekauft[CR]", "ko": null, "status": "skip"}
+{"key": "115185", "en": "[COLOR FFFF0000]-{MONEY}[COLOR FFFFDD78][ICONGUID 1160 0] {COUNT}t {PRODUCT} verkauft[CR]", "ko": null, "status": "skip"}
+{"key": "115186", "en": "[COLOR FFFFA928]Sie haben an diesem Kontor[CR]", "ko": null, "status": "skip"}
+{"key": "115188", "en": "[COLOR FF60FF00]+{MONEY}[COLOR FFFFDD78][ICONGUID 1160 0] {COUNT}t {PRODUCT} verkauft[CR]", "ko": null, "status": "skip"}
+{"key": "115189", "en": "[COLOR FFFF0000]-{MONEY}[COLOR FFFFDD78][ICONGUID 1160 0] {COUNT}t {PRODUCT} eingekauft[CR]", "ko": null, "status": "skip"}
+{"key": "115190", "en": "[SCENARIONAME]", "ko": null, "status": "skip"}
+{"key": "115200", "en": "Feldweg", "ko": null, "status": "skip"}
+{"key": "115201", "en": "Brücke", "ko": null, "status": "skip"}
+{"key": "115202", "en": "Kontor", "ko": null, "status": "skip"}
+{"key": "115203", "en": "Markthaus (1)", "ko": null, "status": "skip"}
+{"key": "115204", "en": "Dorfzentrum", "ko": null, "status": "skip"}
+{"key": "115205", "en": "Wohnhaus", "ko": null, "status": "skip"}
+{"key": "115206", "en": "Holzfällerhütte", "ko": null, "status": "skip"}
+{"key": "115207", "en": "Fischerhütte", "ko": null, "status": "skip"}
+{"key": "115208", "en": "Jagdhütte", "ko": null, "status": "skip"}
+{"key": "115209", "en": "Schaffarm", "ko": null, "status": "skip"}
+{"key": "115210", "en": "Webstube", "ko": null, "status": "skip"}
+{"key": "115211", "en": "Wirtshaus", "ko": null, "status": "skip"}
+{"key": "115212", "en": "Baum", "ko": null, "status": "skip"}
+{"key": "115213", "en": "", "ko": null, "status": "skip"}
+{"key": "115214", "en": "Markthaus (2)", "ko": null, "status": "skip"}
+{"key": "115215", "en": "Gebäude4", "ko": null, "status": "skip"}
+{"key": "115216", "en": "Gebäude5", "ko": null, "status": "skip"}
+{"key": "115217", "en": "Gebäude6", "ko": null, "status": "skip"}
+{"key": "115218", "en": "Gebäude7", "ko": null, "status": "skip"}
+{"key": "115219", "en": "Gebäude8", "ko": null, "status": "skip"}
+{"key": "115220", "en": "Schiff zur Auftragsliste hinzufügen", "ko": null, "status": "skip"}
+{"key": "115221", "en": "Schiff aus der Auftragsliste entfernen", "ko": null, "status": "skip"}
+{"key": "115222", "en": "Schiffe in der Auftragsliste:", "ko": null, "status": "skip"}
+{"key": "115223", "en": "Wanderprediger", "ko": null, "status": "skip"}
+{"key": "115224", "en": "Bierwagen", "ko": null, "status": "skip"}
+{"key": "115225", "en": "Gauklertruppe", "ko": null, "status": "skip"}
+{"key": "115250", "en": "Objekt wirklich zerstören?", "ko": null, "status": "skip"}
+{"key": "115301", "en": "Wiese", "ko": null, "status": "skip"}
+{"key": "115302", "en": "Bäume", "ko": null, "status": "skip"}
+{"key": "115303", "en": "Getreidefelder", "ko": null, "status": "skip"}
+{"key": "115304", "en": "Hopfenfelder", "ko": null, "status": "skip"}
+{"key": "115305", "en": "Zuckerrohrfelder", "ko": null, "status": "skip"}
+{"key": "115306", "en": "Baumwollfelder", "ko": null, "status": "skip"}
+{"key": "115307", "en": "Seidenplantage", "ko": null, "status": "skip"}
+{"key": "115308", "en": "Tabakplantage", "ko": null, "status": "skip"}
+{"key": "115309", "en": "Fische", "ko": null, "status": "skip"}
+{"key": "115310", "en": "Wale", "ko": null, "status": "skip"}
+{"key": "115311", "en": "[ICONGUID 7141]", "ko": null, "status": "skip"}
+{"key": "115320", "en": "Pause[CR][FONT LoadingFont]Bitte drücken Sie \"[BINDING /game/togglepause]\", um das Spiel fortzusetzen.", "ko": null, "status": "skip"}
+{"key": "115321", "en": "Beenden", "ko": null, "status": "skip"}
+{"key": "115322", "en": "Spiel verloren!", "ko": null, "status": "skip"}
+{"key": "115323", "en": "Spiel gewonnen!", "ko": null, "status": "skip"}
+{"key": "115324", "en": "Screenshot mit Taste \"[BINDING KD_HARDCOPY]\" speichern.", "ko": null, "status": "skip"}
+{"key": "115330", "en": "[VICTORYPLAYERNAME] hat folgende Siegbedingung vor Ihnen erfüllt:[CR][VICTORYREASON]", "ko": null, "status": "skip"}
+{"key": "115331", "en": "Sie haben das Spiel gewonnen und folgende Siegbedingung erfüllt:[CR][VICTORYREASON]", "ko": null, "status": "skip"}
+{"key": "115332", "en": "Für diese Partie gelten folgende Siegbedingungen:", "ko": null, "status": "skip"}
+{"key": "115333", "en": "[VICTORYPLAYERNAME] hat alle Siegbedingungen vor Ihnen erfüllt.", "ko": null, "status": "skip"}
+{"key": "115350", "en": "Zeit-Medaille", "ko": null, "status": "skip"}
+{"key": "115351", "en": "Einwohner-Medaille", "ko": null, "status": "skip"}
+{"key": "115352", "en": "Vermögens-Medaille", "ko": null, "status": "skip"}
+{"key": "115353", "en": "Unabhängigkeits-Medaille", "ko": null, "status": "skip"}
+{"key": "115354", "en": "Szenarien-Medaille", "ko": null, "status": "skip"}
+{"key": "115355", "en": "Einführungs-Medaille", "ko": null, "status": "skip"}
+{"key": "115356", "en": "Kolonialwaren-Medaille", "ko": null, "status": "skip"}
+{"key": "115357", "en": "Kampagnen-Medaille", "ko": null, "status": "skip"}
+{"key": "115380", "en": "Herzlichen Glückwunsch![CR]", "ko": null, "status": "skip"}
+{"key": "115400", "en": "Verkauf von [TRADETEXT_AMOUNT]t [TRADETEXT_PRODUCT] für [TRADETEXT_MONEY] Goldmünzen.", "ko": null, "status": "skip"}
+{"key": "115401", "en": "Einkauf von [TRADETEXT_AMOUNT]t [TRADETEXT_PRODUCT] für [TRADETEXT_MONEY] Goldmünzen.", "ko": null, "status": "skip"}
+{"key": "115405", "en": "Aufträge", "ko": null, "status": "skip"}
+{"key": "115406", "en": "Auftrag abschließen", "ko": null, "status": "skip"}
+{"key": "115407", "en": "Belohnung wählen:", "ko": null, "status": "skip"}
+{"key": "115408", "en": "Tonnen", "ko": null, "status": "skip"}
+{"key": "115409", "en": "Handel", "ko": null, "status": "skip"}
+{"key": "115410", "en": "Karten", "ko": null, "status": "skip"}
+{"key": "115411", "en": "Große Insel", "ko": null, "status": "skip"}
+{"key": "115412", "en": "Mittlere Insel", "ko": null, "status": "skip"}
+{"key": "115413", "en": "Kleine Insel", "ko": null, "status": "skip"}
+{"key": "115414", "en": "Dritte Parteien", "ko": null, "status": "skip"}
+{"key": "115415", "en": "Erz", "ko": null, "status": "skip"}
+{"key": "115416", "en": "Fruchtbarkeiten", "ko": null, "status": "skip"}
+{"key": "115417", "en": "Alles aufdecken", "ko": null, "status": "skip"}
+{"key": "115418", "en": "Kurierschiff", "ko": null, "status": "skip"}
+{"key": "115450", "en": "Handelsroute[CR]erstellen", "ko": null, "status": "skip"}
+{"key": "115451", "en": "Handelsroute aktiv", "ko": null, "status": "skip"}
+{"key": "115500", "en": "Einnahmen", "ko": null, "status": "skip"}
+{"key": "115501", "en": "Ausgaben", "ko": null, "status": "skip"}
+{"key": "115502", "en": "Gesamt", "ko": null, "status": "skip"}
+{"key": "115510", "en": "", "ko": null, "status": "skip"}
+{"key": "115511", "en": "[COLOR FF00FF00]", "ko": null, "status": "skip"}
+{"key": "115512", "en": "[COLOR FFFF0000]", "ko": null, "status": "skip"}
+{"key": "115513", "en": "[COLOR FFFFFF00]", "ko": null, "status": "skip"}
+{"key": "115514", "en": "[COLOR FFFFFF00]", "ko": null, "status": "skip"}
+{"key": "115700", "en": "Kampfkraft", "ko": null, "status": "skip"}
+{"key": "115710", "en": "Stellung halten", "ko": null, "status": "skip"}
+{"key": "115711", "en": "Defensiv", "ko": null, "status": "skip"}
+{"key": "115712", "en": "Offensiv", "ko": null, "status": "skip"}
+{"key": "115713", "en": "Bewegen", "ko": null, "status": "skip"}
+{"key": "115714", "en": "Angriff", "ko": null, "status": "skip"}
+{"key": "115715", "en": "Stop", "ko": null, "status": "skip"}
+{"key": "115716", "en": "Eskorte", "ko": null, "status": "skip"}
+{"key": "115717", "en": "Patrouille", "ko": null, "status": "skip"}
+{"key": "115718", "en": "Truppen zusammenführen", "ko": null, "status": "skip"}
+{"key": "115719", "en": "Truppstärke", "ko": null, "status": "skip"}
+{"key": "115750", "en": "Ausrücken/Sammelpunkt", "ko": null, "status": "skip"}
+{"key": "115751", "en": "Gebäude-Verteidigung", "ko": null, "status": "skip"}
+{"key": "115752", "en": "Gebiets-Verteidigung", "ko": null, "status": "skip"}
+{"key": "115840", "en": "Wollen Sie die bestochene Einheit[CR]jetzt übernehmen?", "ko": null, "status": "skip"}
+{"key": "116200", "en": "[PLAYERNAME 0]", "ko": null, "status": "skip"}
+{"key": "116201", "en": "[PLAYERNAME 1]", "ko": null, "status": "skip"}
+{"key": "116202", "en": "[PLAYERNAME 2]", "ko": null, "status": "skip"}
+{"key": "116203", "en": "[PLAYERNAME 3]", "ko": null, "status": "skip"}
+{"key": "116204", "en": "[PLAYERNAME 4]", "ko": null, "status": "skip"}
+{"key": "116205", "en": "[PLAYERNAME 5]", "ko": null, "status": "skip"}
+{"key": "116206", "en": "[PLAYERNAME 6]", "ko": null, "status": "skip"}
+{"key": "116207", "en": "[PLAYERNAME 7]", "ko": null, "status": "skip"}
+{"key": "116208", "en": "[PLAYERNAME 8]", "ko": null, "status": "skip"}
+{"key": "116209", "en": "[PLAYERNAME 9]", "ko": null, "status": "skip"}
+{"key": "116210", "en": "[PLAYERNAME 10]", "ko": null, "status": "skip"}
+{"key": "116211", "en": "[PLAYERNAME 11]", "ko": null, "status": "skip"}
+{"key": "116212", "en": "[PLAYERNAME 12]", "ko": null, "status": "skip"}
+{"key": "116213", "en": "[PLAYERNAME 13]", "ko": null, "status": "skip"}
+{"key": "116214", "en": "[PLAYERNAME 14]", "ko": null, "status": "skip"}
+{"key": "116231", "en": "Handelsrouten", "ko": null, "status": "skip"}
+{"key": "116232", "en": "Rohstoffe", "ko": null, "status": "skip"}
+{"key": "116233", "en": "Gebiete", "ko": null, "status": "skip"}
+{"key": "116234", "en": "Kontoren", "ko": null, "status": "skip"}
+{"key": "116235", "en": "Der Arzt ist im Einsatz.", "ko": null, "status": "skip"}
+{"key": "116236", "en": "Der Arzt ist einsatzbereit.", "ko": null, "status": "skip"}
+{"key": "116237", "en": "Der Feuerwachmann ist im Einsatz.", "ko": null, "status": "skip"}
+{"key": "116238", "en": "Der Feuerwachmann ist einsatzbereit.", "ko": null, "status": "skip"}
+{"key": "116239", "en": "Verräter", "ko": null, "status": "skip"}
+{"key": "116240", "en": "Saboteur", "ko": null, "status": "skip"}
+{"key": "116241", "en": "Revoluzzer", "ko": null, "status": "skip"}
+{"key": "116242", "en": "Turm", "ko": null, "status": "skip"}
+{"key": "116243", "en": "Spion", "ko": null, "status": "skip"}
+{"key": "116244", "en": "Demagoge", "ko": null, "status": "skip"}
+{"key": "116245", "en": "läuft", "ko": null, "status": "skip"}
+{"key": "116246", "en": "gestoppt", "ko": null, "status": "skip"}
+{"key": "116247", "en": "<Schiff wählen>", "ko": null, "status": "skip"}
+{"key": "116248", "en": "<Kontor wählen>", "ko": null, "status": "skip"}
+{"key": "116249", "en": "ANNOpedia", "ko": null, "status": "skip"}
+{"key": "116250", "en": "<Truppe>", "ko": null, "status": "skip"}
+{"key": "116251", "en": "Laden / Speichern", "ko": null, "status": "skip"}
+{"key": "116252", "en": "Wissen", "ko": null, "status": "skip"}
+{"key": "116253", "en": "keine Wissensgenerierung", "ko": null, "status": "skip"}
+{"key": "116254", "en": "Min.", "ko": null, "status": "skip"}
+{"key": "116255", "en": "und", "ko": null, "status": "skip"}
+{"key": "116256", "en": "oder", "ko": null, "status": "skip"}
+{"key": "116260", "en": "Spionagedaten, ermittelt vor etwa [ESPIONAGE_DATA 1] Minuten.", "ko": null, "status": "skip"}
+{"key": "116261", "en": "[ESPIONAGE_DATA 1]", "ko": null, "status": "skip"}
+{"key": "116262", "en": "[ESPIONAGE_DATA 2]", "ko": null, "status": "skip"}
+{"key": "116263", "en": "[ESPIONAGE_DATA 3]", "ko": null, "status": "skip"}
+{"key": "116264", "en": "[ESPIONAGE_DATA 4]", "ko": null, "status": "skip"}
+{"key": "116265", "en": "[ESPIONAGE_DATA 5]", "ko": null, "status": "skip"}
+{"key": "116266", "en": "[ESPIONAGE_DATA 6]", "ko": null, "status": "skip"}
+{"key": "116267", "en": "[ESPIONAGE_DATA 7]", "ko": null, "status": "skip"}
+{"key": "116268", "en": "[ESPIONAGE_DATA 8]", "ko": null, "status": "skip"}
+{"key": "116269", "en": "[ESPIONAGE_DATA 9]", "ko": null, "status": "skip"}
+{"key": "116270", "en": "[KNOWLEDGE_BUILDING_COUNT SCHOOL] ", "ko": null, "status": "skip"}
+{"key": "116271", "en": "[GATHERED_KNOWLEDGE_COMPLETE SCHOOL]", "ko": null, "status": "skip"}
+{"key": "116272", "en": "[KNOWLEDGE_GATHERING_CITIZEN_COUNT_COMPLETE SCHOOL]", "ko": null, "status": "skip"}
+{"key": "116273", "en": "[KNOWLEDGE_BUILDING_COUNT UNIVERSITY] ", "ko": null, "status": "skip"}
+{"key": "116274", "en": "[GATHERED_KNOWLEDGE_COMPLETE UNIVERSITY]", "ko": null, "status": "skip"}
+{"key": "116275", "en": "[KNOWLEDGE_GATHERING_CITIZEN_COUNT_COMPLETE UNIVERSITY]", "ko": null, "status": "skip"}
+{"key": "116279", "en": " Mio", "ko": null, "status": "skip"}
+{"key": "116280", "en": "Ozean auffüllen ...", "ko": null, "status": "skip"}
+{"key": "116281", "en": "Meerwasser salzen ...", "ko": null, "status": "skip"}
+{"key": "116282", "en": "Wogen glätten ...", "ko": null, "status": "skip"}
+{"key": "116283", "en": "Wolken ausschütteln ...", "ko": null, "status": "skip"}
+{"key": "116284", "en": "Wirbelsturm entwirren ...", "ko": null, "status": "skip"}
+{"key": "116285", "en": "Inseln erschaffen ...", "ko": null, "status": "skip"}
+{"key": "116286", "en": "Gebirge aufschütten ...", "ko": null, "status": "skip"}
+{"key": "116287", "en": "Flussläufe ausheben ...", "ko": null, "status": "skip"}
+{"key": "116288", "en": "Bäume pflanzen ...", "ko": null, "status": "skip"}
+{"key": "116289", "en": "Rasen ausrollen ...", "ko": null, "status": "skip"}
+{"key": "116290", "en": "Rohstoffe vergraben ...", "ko": null, "status": "skip"}
+{"key": "116291", "en": "Fruchtbarkeiten zuweisen ...", "ko": null, "status": "skip"}
+{"key": "116292", "en": "Tiere freilassen ...", "ko": null, "status": "skip"}
+{"key": "116293", "en": "Schätze verstecken ...", "ko": null, "status": "skip"}
+{"key": "116294", "en": "Fremde Völker ansiedeln ...", "ko": null, "status": "skip"}
+{"key": "116295", "en": "Computerspieler einladen ...", "ko": null, "status": "skip"}
+{"key": "116296", "en": "Kontor aufräumen ...", "ko": null, "status": "skip"}
+{"key": "116297", "en": "Schiffe vom Stapel laufen lassen ...", "ko": null, "status": "skip"}
+{"key": "116298", "en": "Ehrengäste einladen ...", "ko": null, "status": "skip"}
+{"key": "116299", "en": "Medaillen polieren ...", "ko": null, "status": "skip"}
+{"key": "116300", "en": "Wetter vorhersagen ...", "ko": null, "status": "skip"}
+{"key": "116350", "en": "Initialisiere Spiel ...", "ko": null, "status": "skip"}
+{"key": "116351", "en": "Ermittle Systemkonfiguration ...", "ko": null, "status": "skip"}
+{"key": "116800", "en": "Hier finden Sie nützliche Informationen zum Aufbau Ihrer Siedlung.[CR] [CR]", "ko": null, "status": "skip"}
+{"key": "116850", "en": "flüstern", "ko": null, "status": "skip"}
+{"key": "116851", "en": "f", "ko": null, "status": "skip"}
+{"key": "116855", "en": "hilfe", "ko": null, "status": "skip"}
+{"key": "116856", "en": "h", "ko": null, "status": "skip"}
+{"key": "116860", "en": "allianz", "ko": null, "status": "skip"}
+{"key": "116861", "en": "a", "ko": null, "status": "skip"}
+{"key": "116900", "en": "Chat-Hilfe - Folgende Befehle stehen Ihnen zur Verfügung[CR]/flüstern <Name>, /f <Name> - flüstern mit diesem Spieler[CR]/allianz, /a - Ermöglicht während einer laufenden Partie das Chatten mit allen verbündeten Spielern.[CR]/hilfe, /h - Zeigt die Hilfe an", "ko": null, "status": "skip"}
+{"key": "116910", "en": "Dieser Spieler wurde nicht gefunden.", "ko": null, "status": "skip"}
+{"key": "116950", "en": "Sie haben den ANNO 1701 Warteraum betreten.", "ko": null, "status": "skip"}
+{"key": "116951", "en": "Sie haben den ANNO 1701 Server [HOSTNAME] betreten.", "ko": null, "status": "skip"}
+{"key": "117000", "en": "Santa Maria", "ko": null, "status": "skip"}
+{"key": "117001", "en": "Neptun", "ko": null, "status": "skip"}
+{"key": "117002", "en": "Möwe", "ko": null, "status": "skip"}
+{"key": "117003", "en": "Santa Barbara", "ko": null, "status": "skip"}
+{"key": "117004", "en": "Tornado", "ko": null, "status": "skip"}
+{"key": "117005", "en": "Schwalbe", "ko": null, "status": "skip"}
+{"key": "117006", "en": "Orena", "ko": null, "status": "skip"}
+{"key": "117007", "en": "Hydra", "ko": null, "status": "skip"}
+{"key": "117008", "en": "Schwertfisch", "ko": null, "status": "skip"}
+{"key": "117009", "en": "Poseidon", "ko": null, "status": "skip"}
+{"key": "117010", "en": "Taurus", "ko": null, "status": "skip"}
+{"key": "117011", "en": "Maritim", "ko": null, "status": "skip"}
+{"key": "117012", "en": "Pinta", "ko": null, "status": "skip"}
+{"key": "117013", "en": "Nina", "ko": null, "status": "skip"}
+{"key": "117014", "en": "Kolumbus", "ko": null, "status": "skip"}
+{"key": "117015", "en": "Excalibur", "ko": null, "status": "skip"}
+{"key": "117016", "en": "Minnow", "ko": null, "status": "skip"}
+{"key": "117017", "en": "Magellan", "ko": null, "status": "skip"}
+{"key": "117018", "en": "Interceptor", "ko": null, "status": "skip"}
+{"key": "117019", "en": "Calmar", "ko": null, "status": "skip"}
+{"key": "117020", "en": "Ulyssus", "ko": null, "status": "skip"}
+{"key": "117021", "en": "Atlantic", "ko": null, "status": "skip"}
+{"key": "117022", "en": "Argo", "ko": null, "status": "skip"}
+{"key": "117023", "en": "Pequod", "ko": null, "status": "skip"}
+{"key": "117024", "en": "Seeigel", "ko": null, "status": "skip"}
+{"key": "117025", "en": "Mantis", "ko": null, "status": "skip"}
+{"key": "117026", "en": "Rio Grande", "ko": null, "status": "skip"}
+{"key": "117027", "en": "Pegasus", "ko": null, "status": "skip"}
+{"key": "117028", "en": "Achilles", "ko": null, "status": "skip"}
+{"key": "117029", "en": "Roter Teufel", "ko": null, "status": "skip"}
+{"key": "117030", "en": "Komet", "ko": null, "status": "skip"}
+{"key": "117031", "en": "Hermes", "ko": null, "status": "skip"}
+{"key": "117032", "en": "Essex", "ko": null, "status": "skip"}
+{"key": "117033", "en": "Orion", "ko": null, "status": "skip"}
+{"key": "117034", "en": "Genesis", "ko": null, "status": "skip"}
+{"key": "117035", "en": "Nemesis", "ko": null, "status": "skip"}
+{"key": "117036", "en": "Arctic", "ko": null, "status": "skip"}
+{"key": "117037", "en": "Atalanta", "ko": null, "status": "skip"}
+{"key": "117038", "en": "Vanadis", "ko": null, "status": "skip"}
+{"key": "117039", "en": "Qualle", "ko": null, "status": "skip"}
+{"key": "117040", "en": "Isamar", "ko": null, "status": "skip"}
+{"key": "117041", "en": "Störtebecker", "ko": null, "status": "skip"}
+{"key": "117042", "en": "Albatros", "ko": null, "status": "skip"}
+{"key": "117043", "en": "Mistral", "ko": null, "status": "skip"}
+{"key": "117044", "en": "Pazific", "ko": null, "status": "skip"}
+{"key": "117045", "en": "Weite Reise", "ko": null, "status": "skip"}
+{"key": "117046", "en": "Polaris", "ko": null, "status": "skip"}
+{"key": "117047", "en": "Triton", "ko": null, "status": "skip"}
+{"key": "117048", "en": "Aries", "ko": null, "status": "skip"}
+{"key": "117049", "en": "Narvic", "ko": null, "status": "skip"}
+{"key": "117050", "en": "Walross", "ko": null, "status": "skip"}
+{"key": "117051", "en": "Brise", "ko": null, "status": "skip"}
+{"key": "117052", "en": "Alte Lotte", "ko": null, "status": "skip"}
+{"key": "117053", "en": "Nixe", "ko": null, "status": "skip"}
+{"key": "117054", "en": "Octopus", "ko": null, "status": "skip"}
+{"key": "117055", "en": "Hering", "ko": null, "status": "skip"}
+{"key": "117056", "en": "Pelikan", "ko": null, "status": "skip"}
+{"key": "117057", "en": "Zeus", "ko": null, "status": "skip"}
+{"key": "117058", "en": "Zodiac", "ko": null, "status": "skip"}
+{"key": "117059", "en": "Orca", "ko": null, "status": "skip"}
+{"key": "117060", "en": "Nymphe", "ko": null, "status": "skip"}
+{"key": "117061", "en": "Prometheus", "ko": null, "status": "skip"}
+{"key": "117062", "en": "Aquarius", "ko": null, "status": "skip"}
+{"key": "117063", "en": "Mercury", "ko": null, "status": "skip"}
+{"key": "117064", "en": "Virago", "ko": null, "status": "skip"}
+{"key": "117065", "en": "Monsun", "ko": null, "status": "skip"}
+{"key": "117066", "en": "Loreley", "ko": null, "status": "skip"}
+{"key": "117067", "en": "Seeotter", "ko": null, "status": "skip"}
+{"key": "117068", "en": "Ondina", "ko": null, "status": "skip"}
+{"key": "117069", "en": "Calypso", "ko": null, "status": "skip"}
+{"key": "117070", "en": "Vistamar", "ko": null, "status": "skip"}
+{"key": "117071", "en": "Santa Cruz", "ko": null, "status": "skip"}
+{"key": "117072", "en": "Stella Maris", "ko": null, "status": "skip"}
+{"key": "117073", "en": "Jelmar", "ko": null, "status": "skip"}
+{"key": "117074", "en": "Horizonte", "ko": null, "status": "skip"}
+{"key": "117075", "en": "Perseus", "ko": null, "status": "skip"}
+{"key": "117076", "en": "Tuna", "ko": null, "status": "skip"}
+{"key": "117077", "en": "Solaris", "ko": null, "status": "skip"}
+{"key": "117078", "en": "Gloriana", "ko": null, "status": "skip"}
+{"key": "117079", "en": "Nordwind", "ko": null, "status": "skip"}
+{"key": "117080", "en": "Ikara", "ko": null, "status": "skip"}
+{"key": "117081", "en": "Marco Polo", "ko": null, "status": "skip"}
+{"key": "117082", "en": "Daria", "ko": null, "status": "skip"}
+{"key": "117083", "en": "Topaz", "ko": null, "status": "skip"}
+{"key": "117084", "en": "Regina Maris", "ko": null, "status": "skip"}
+{"key": "117085", "en": "Windbote", "ko": null, "status": "skip"}
+{"key": "117086", "en": "Taifun", "ko": null, "status": "skip"}
+{"key": "117087", "en": "Seewolf", "ko": null, "status": "skip"}
+{"key": "117088", "en": "Jolly Roger", "ko": null, "status": "skip"}
+{"key": "117089", "en": "Pantera", "ko": null, "status": "skip"}
+{"key": "117090", "en": "Blaue Weite", "ko": null, "status": "skip"}
+{"key": "117091", "en": "Sigandor", "ko": null, "status": "skip"}
+{"key": "117092", "en": "Capricorn", "ko": null, "status": "skip"}
+{"key": "117093", "en": "Acasta", "ko": null, "status": "skip"}
+{"key": "117094", "en": "Heureka", "ko": null, "status": "skip"}
+{"key": "117095", "en": "Minotaure", "ko": null, "status": "skip"}
+{"key": "117096", "en": "Daedalus", "ko": null, "status": "skip"}
+{"key": "117097", "en": "Orpheus", "ko": null, "status": "skip"}
+{"key": "117098", "en": "Antigua", "ko": null, "status": "skip"}
+{"key": "117099", "en": "Fortuna", "ko": null, "status": "skip"}
+{"key": "117500", "en": "Goldfurt", "ko": null, "status": "skip"}
+{"key": "117501", "en": "Wolfshafen", "ko": null, "status": "skip"}
+{"key": "117502", "en": "Schafsbruck", "ko": null, "status": "skip"}
+{"key": "117503", "en": "Röschenhof", "ko": null, "status": "skip"}
+{"key": "117504", "en": "Ranzingen", "ko": null, "status": "skip"}
+{"key": "117505", "en": "Scheffelsberg", "ko": null, "status": "skip"}
+{"key": "117506", "en": "Trehmünden", "ko": null, "status": "skip"}
+{"key": "117507", "en": "Bergenfurt", "ko": null, "status": "skip"}
+{"key": "117508", "en": "Baldingen", "ko": null, "status": "skip"}
+{"key": "117509", "en": "Entrund", "ko": null, "status": "skip"}
+{"key": "117510", "en": "Kahrheim", "ko": null, "status": "skip"}
+{"key": "117511", "en": "Darlingen", "ko": null, "status": "skip"}
+{"key": "117512", "en": "Stubenheim", "ko": null, "status": "skip"}
+{"key": "117513", "en": "Liehnmünden", "ko": null, "status": "skip"}
+{"key": "117514", "en": "Rehlatingen", "ko": null, "status": "skip"}
+{"key": "117515", "en": "Tafelrod", "ko": null, "status": "skip"}
+{"key": "117516", "en": "Kirchdorf", "ko": null, "status": "skip"}
+{"key": "117517", "en": "Fischbach", "ko": null, "status": "skip"}
+{"key": "117518", "en": "Geiersbach", "ko": null, "status": "skip"}
+{"key": "117519", "en": "Donnersbach", "ko": null, "status": "skip"}
+{"key": "117520", "en": "Ochsenstein", "ko": null, "status": "skip"}
+{"key": "117521", "en": "Blockthal", "ko": null, "status": "skip"}
+{"key": "117522", "en": "Tannenstedt", "ko": null, "status": "skip"}
+{"key": "117523", "en": "Biberbach", "ko": null, "status": "skip"}
+{"key": "117524", "en": "Birkfeld", "ko": null, "status": "skip"}
+{"key": "117525", "en": "Hirschheim", "ko": null, "status": "skip"}
+{"key": "117526", "en": "Engelshardt", "ko": null, "status": "skip"}
+{"key": "117527", "en": "Altweiler", "ko": null, "status": "skip"}
+{"key": "117528", "en": "Dorningen", "ko": null, "status": "skip"}
+{"key": "117529", "en": "Flachsburg", "ko": null, "status": "skip"}
+{"key": "117530", "en": "Froschweiler", "ko": null, "status": "skip"}
+{"key": "117531", "en": "Gänslingen", "ko": null, "status": "skip"}
+{"key": "117532", "en": "Hainfelden", "ko": null, "status": "skip"}
+{"key": "117533", "en": "Ilsenheim", "ko": null, "status": "skip"}
+{"key": "117534", "en": "Michelbrünn", "ko": null, "status": "skip"}
+{"key": "117535", "en": "Lindenheim", "ko": null, "status": "skip"}
+{"key": "117536", "en": "Niederberg", "ko": null, "status": "skip"}
+{"key": "117537", "en": "Maienthal", "ko": null, "status": "skip"}
+{"key": "117538", "en": "Nussweiler", "ko": null, "status": "skip"}
+{"key": "117539", "en": "Ottersbach", "ko": null, "status": "skip"}
+{"key": "117540", "en": "Althoff", "ko": null, "status": "skip"}
+{"key": "117541", "en": "Pappelhain", "ko": null, "status": "skip"}
+{"key": "117542", "en": "Pfaffenhof", "ko": null, "status": "skip"}
+{"key": "117543", "en": "Unterberg", "ko": null, "status": "skip"}
+{"key": "117544", "en": "Ulmenthal", "ko": null, "status": "skip"}
+{"key": "117545", "en": "Vogelstedt", "ko": null, "status": "skip"}
+{"key": "117546", "en": "Wolfsberg", "ko": null, "status": "skip"}
+{"key": "117547", "en": "Zöschingen", "ko": null, "status": "skip"}
+{"key": "117548", "en": "Weihershof", "ko": null, "status": "skip"}
+{"key": "117549", "en": "Volkhach", "ko": null, "status": "skip"}
+{"key": "117550", "en": "Winterwald", "ko": null, "status": "skip"}
+{"key": "117551", "en": "Feldberg", "ko": null, "status": "skip"}
+{"key": "117552", "en": "Dreieichen", "ko": null, "status": "skip"}
+{"key": "117553", "en": "Haslingen", "ko": null, "status": "skip"}
+{"key": "117554", "en": "Feuerbach", "ko": null, "status": "skip"}
+{"key": "117555", "en": "Hirtenwiesen", "ko": null, "status": "skip"}
+{"key": "117556", "en": "Rabenhofen", "ko": null, "status": "skip"}
+{"key": "117557", "en": "Dornbach", "ko": null, "status": "skip"}
+{"key": "117558", "en": "Mühlheim", "ko": null, "status": "skip"}
+{"key": "117559", "en": "Moosleiten", "ko": null, "status": "skip"}
+{"key": "117560", "en": "Grenzmoor", "ko": null, "status": "skip"}
+{"key": "117561", "en": "Weidenthal", "ko": null, "status": "skip"}
+{"key": "117562", "en": "Hochfurth", "ko": null, "status": "skip"}
+{"key": "117563", "en": "Vogelsang", "ko": null, "status": "skip"}
+{"key": "117564", "en": "Niederpappel", "ko": null, "status": "skip"}
+{"key": "117565", "en": "Tannenhof", "ko": null, "status": "skip"}
+{"key": "117566", "en": "Lindenau", "ko": null, "status": "skip"}
+{"key": "117567", "en": "Siebenbrücken", "ko": null, "status": "skip"}
+{"key": "117568", "en": "Wieslingen", "ko": null, "status": "skip"}
+{"key": "117569", "en": "Burghofen", "ko": null, "status": "skip"}
+{"key": "117570", "en": "Waldau", "ko": null, "status": "skip"}
+{"key": "117571", "en": "Steineichen", "ko": null, "status": "skip"}
+{"key": "117572", "en": "Kirchdorf", "ko": null, "status": "skip"}
+{"key": "117573", "en": "Bärenthal", "ko": null, "status": "skip"}
+{"key": "117574", "en": "Bischofsweiler", "ko": null, "status": "skip"}
+{"key": "117575", "en": "Rebenhof", "ko": null, "status": "skip"}
+{"key": "117576", "en": "Schwanstedt", "ko": null, "status": "skip"}
+{"key": "117577", "en": "Sonnenfels", "ko": null, "status": "skip"}
+{"key": "117578", "en": "Seefelden", "ko": null, "status": "skip"}
+{"key": "117579", "en": "Weißkirchen", "ko": null, "status": "skip"}
+{"key": "117580", "en": "Waldhausen", "ko": null, "status": "skip"}
+{"key": "117581", "en": "Steinbruck", "ko": null, "status": "skip"}
+{"key": "117582", "en": "Königsberg", "ko": null, "status": "skip"}
+{"key": "117583", "en": "Gänsbach", "ko": null, "status": "skip"}
+{"key": "117584", "en": "Ebersheim", "ko": null, "status": "skip"}
+{"key": "117585", "en": "Rossbach", "ko": null, "status": "skip"}
+{"key": "117586", "en": "Weidenau", "ko": null, "status": "skip"}
+{"key": "117587", "en": "Holzingen", "ko": null, "status": "skip"}
+{"key": "117588", "en": "Tannenberg", "ko": null, "status": "skip"}
+{"key": "117589", "en": "Rotlärchen", "ko": null, "status": "skip"}
+{"key": "117590", "en": "Lilienfels", "ko": null, "status": "skip"}
+{"key": "117591", "en": "Vogelau", "ko": null, "status": "skip"}
+{"key": "117592", "en": "Heidingen", "ko": null, "status": "skip"}
+{"key": "117593", "en": "Steinfurt", "ko": null, "status": "skip"}
+{"key": "117594", "en": "Adlersheim", "ko": null, "status": "skip"}
+{"key": "117595", "en": "Falkenstein", "ko": null, "status": "skip"}
+{"key": "117596", "en": "Moorbach", "ko": null, "status": "skip"}
+{"key": "117597", "en": "Niederau", "ko": null, "status": "skip"}
+{"key": "117598", "en": "Weblingen", "ko": null, "status": "skip"}
+{"key": "117599", "en": "Gravenstedt", "ko": null, "status": "skip"}
+{"key": "117700", "en": "Tippecanoe", "ko": null, "status": "skip"}
+{"key": "117701", "en": "Mantotopah", "ko": null, "status": "skip"}
+{"key": "117702", "en": "Chankoowashtay", "ko": null, "status": "skip"}
+{"key": "117703", "en": "Chowilawu", "ko": null, "status": "skip"}
+{"key": "117704", "en": "Akecheta", "ko": null, "status": "skip"}
+{"key": "117705", "en": "Chochokpi", "ko": null, "status": "skip"}
+{"key": "117706", "en": "Lokni", "ko": null, "status": "skip"}
+{"key": "117707", "en": "Jolon", "ko": null, "status": "skip"}
+{"key": "117708", "en": "Wakan Tanka", "ko": null, "status": "skip"}
+{"key": "117709", "en": "Mimiteh", "ko": null, "status": "skip"}
+{"key": "117710", "en": "Wapasha", "ko": null, "status": "skip"}
+{"key": "117711", "en": "Páqala", "ko": null, "status": "skip"}
+{"key": "117712", "en": "Palátala", "ko": null, "status": "skip"}
+{"key": "117713", "en": "Topsannah", "ko": null, "status": "skip"}
+{"key": "117714", "en": "Amitola", "ko": null, "status": "skip"}
+{"key": "117715", "en": "Awenasa", "ko": null, "status": "skip"}
+{"key": "117716", "en": "Hantaywee", "ko": null, "status": "skip"}
+{"key": "117717", "en": "Magaskawee", "ko": null, "status": "skip"}
+{"key": "117718", "en": "Sanuye", "ko": null, "status": "skip"}
+{"key": "117719", "en": "Aponovi", "ko": null, "status": "skip"}
+{"key": "117730", "en": "Machu Picchu", "ko": null, "status": "skip"}
+{"key": "117731", "en": "Tenochtitlán", "ko": null, "status": "skip"}
+{"key": "117732", "en": "Caral", "ko": null, "status": "skip"}
+{"key": "117733", "en": "Acátitlan", "ko": null, "status": "skip"}
+{"key": "117734", "en": "Choquequiran", "ko": null, "status": "skip"}
+{"key": "117735", "en": "Chichén Itzá", "ko": null, "status": "skip"}
+{"key": "117736", "en": "Apahúalca", "ko": null, "status": "skip"}
+{"key": "117737", "en": "Uxmal", "ko": null, "status": "skip"}
+{"key": "117738", "en": "Tikal", "ko": null, "status": "skip"}
+{"key": "117739", "en": "Palenque", "ko": null, "status": "skip"}
+{"key": "117740", "en": "Texcoco", "ko": null, "status": "skip"}
+{"key": "117741", "en": "Teotihuacán", "ko": null, "status": "skip"}
+{"key": "117742", "en": "Mayapán", "ko": null, "status": "skip"}
+{"key": "117743", "en": "Tulum", "ko": null, "status": "skip"}
+{"key": "117744", "en": "Soconuso", "ko": null, "status": "skip"}
+{"key": "117745", "en": "Tula", "ko": null, "status": "skip"}
+{"key": "117746", "en": "Copán", "ko": null, "status": "skip"}
+{"key": "117747", "en": "Altun Ha", "ko": null, "status": "skip"}
+{"key": "117748", "en": "Yaxchilán", "ko": null, "status": "skip"}
+{"key": "117749", "en": "Caracol", "ko": null, "status": "skip"}
+{"key": "117760", "en": "Taizhou", "ko": null, "status": "skip"}
+{"key": "117761", "en": "Changtai", "ko": null, "status": "skip"}
+{"key": "117762", "en": "Beihai", "ko": null, "status": "skip"}
+{"key": "117763", "en": "Changzhou", "ko": null, "status": "skip"}
+{"key": "117764", "en": "Dalian", "ko": null, "status": "skip"}
+{"key": "117765", "en": "Enshi", "ko": null, "status": "skip"}
+{"key": "117766", "en": "Fuzhou", "ko": null, "status": "skip"}
+{"key": "117767", "en": "Guiyang", "ko": null, "status": "skip"}
+{"key": "117768", "en": "Hangzhou", "ko": null, "status": "skip"}
+{"key": "117769", "en": "Yantai", "ko": null, "status": "skip"}
+{"key": "117770", "en": "Pingxiang", "ko": null, "status": "skip"}
+{"key": "117771", "en": "Qihuangdao", "ko": null, "status": "skip"}
+{"key": "117772", "en": "Ruicheng", "ko": null, "status": "skip"}
+{"key": "117773", "en": "Shantou", "ko": null, "status": "skip"}
+{"key": "117774", "en": "Zuhai", "ko": null, "status": "skip"}
+{"key": "117775", "en": "Xiamen", "ko": null, "status": "skip"}
+{"key": "117776", "en": "Jinzhou", "ko": null, "status": "skip"}
+{"key": "117777", "en": "Wenzhou", "ko": null, "status": "skip"}
+{"key": "117778", "en": "Lijiang", "ko": null, "status": "skip"}
+{"key": "117779", "en": "Nanjing", "ko": null, "status": "skip"}
+{"key": "117790", "en": "Raipur", "ko": null, "status": "skip"}
+{"key": "117791", "en": "Jalandhar", "ko": null, "status": "skip"}
+{"key": "117792", "en": "Madurai", "ko": null, "status": "skip"}
+{"key": "117793", "en": "Durgapur", "ko": null, "status": "skip"}
+{"key": "117794", "en": "Balaghat", "ko": null, "status": "skip"}
+{"key": "117795", "en": "Baswara", "ko": null, "status": "skip"}
+{"key": "117796", "en": "Chandrapur", "ko": null, "status": "skip"}
+{"key": "117797", "en": "Kanpur", "ko": null, "status": "skip"}
+{"key": "117798", "en": "Mandsaur", "ko": null, "status": "skip"}
+{"key": "117799", "en": "Puri", "ko": null, "status": "skip"}
+{"key": "117800", "en": "Rameswaram", "ko": null, "status": "skip"}
+{"key": "117801", "en": "Sholapur", "ko": null, "status": "skip"}
+{"key": "117802", "en": "Shivpuri", "ko": null, "status": "skip"}
+{"key": "117803", "en": "Thanjavur", "ko": null, "status": "skip"}
+{"key": "117804", "en": "Udaipur", "ko": null, "status": "skip"}
+{"key": "117805", "en": "Vidisha", "ko": null, "status": "skip"}
+{"key": "117806", "en": "Vadodara", "ko": null, "status": "skip"}
+{"key": "117807", "en": "Yavatmal", "ko": null, "status": "skip"}
+{"key": "117808", "en": "Tirupathi", "ko": null, "status": "skip"}
+{"key": "117809", "en": "Anantapur", "ko": null, "status": "skip"}
+{"key": "117820", "en": "Bleiküste", "ko": null, "status": "skip"}
+{"key": "117821", "en": "Tortuga", "ko": null, "status": "skip"}
+{"key": "117822", "en": "Cala Negra", "ko": null, "status": "skip"}
+{"key": "117823", "en": "Papageienbucht", "ko": null, "status": "skip"}
+{"key": "117824", "en": "Puerto Dorado", "ko": null, "status": "skip"}
+{"key": "117825", "en": "Pulverhornbucht", "ko": null, "status": "skip"}
+{"key": "117826", "en": "El Bucanero", "ko": null, "status": "skip"}
+{"key": "117827", "en": "Schädelklippe", "ko": null, "status": "skip"}
+{"key": "117828", "en": "Isla de Infiernos", "ko": null, "status": "skip"}
+{"key": "117829", "en": "Knochenfels", "ko": null, "status": "skip"}
+{"key": "117830", "en": "Galgenküste", "ko": null, "status": "skip"}
+{"key": "117831", "en": "Costa Diabolo", "ko": null, "status": "skip"}
+{"key": "117832", "en": "Verdammnisbucht", "ko": null, "status": "skip"}
+{"key": "117833", "en": "Totenkopfinsel", "ko": null, "status": "skip"}
+{"key": "117834", "en": "Pulverstrand", "ko": null, "status": "skip"}
+{"key": "117835", "en": "Sturmriff", "ko": null, "status": "skip"}
+{"key": "117836", "en": "Teufelsbucht", "ko": null, "status": "skip"}
+{"key": "117837", "en": "Bermuda", "ko": null, "status": "skip"}
+{"key": "117838", "en": "Saint Judas", "ko": null, "status": "skip"}
+{"key": "117839", "en": "Nebelriff", "ko": null, "status": "skip"}
+{"key": "117850", "en": "Wiscasset", "ko": null, "status": "skip"}
+{"key": "117875", "en": "09. Archipel", "ko": null, "status": "skip"}
+{"key": "117876", "en": "Eine große Inselwelt mit ausreichend Ressourcen für 4 Spieler.[CR]Siegbedingung: 150.000 Gold oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117877", "en": "02. Monopol", "ko": null, "status": "skip"}
+{"key": "117878", "en": "Vier Ressourcen sind jeweils nur auf einer einzigen Insel verfügbar. Inselwelt für 4 Spieler.[CR]Siegbedingungen: 150.000 Goldmünzen oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117879", "en": "01. Handelsgeschick", "ko": null, "status": "skip"}
+{"key": "117880", "en": "Zahlreiche kleine Inseln erfordern Köpfchen beim Warentransport. Inselwelt für 4 Spieler.[CR]Siegbedingungen: 150.000 Goldmünzen oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117881", "en": "04. Berg aus Flammen", "ko": null, "status": "skip"}
+{"key": "117882", "en": "Die wertvollsten Ressourcen sind nur auf einer Vulkaninsel zu bekommen. Inselwelt für 4 Spieler.[CR]Siegbedingungen: 75.000 Goldmünzen oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117883", "en": "03. Insel-Wettlauf", "ko": null, "status": "skip"}
+{"key": "117884", "en": "Eine zentrale Startinsel ist Ausgangspunkt der Besiedlung. Inselwelt für 4 Spieler.[CR]Siegbedingungen: 75.000 Goldmünzen oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117885", "en": "10. Wettstreit der Vier", "ko": null, "status": "skip"}
+{"key": "117886", "en": "Eine große Inselwelt mit ausreichend Ressourcen für 4 Spieler.[CR]Siegbedingungen: 2.000 Einwohner oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117887", "en": "05. Gegner oder Verbündete?", "ko": null, "status": "skip"}
+{"key": "117888", "en": "Eine kleine Inselwelt mit ausreichend Ressourcen für 2 Spieler.[CR]Siegbedingungen: 150.000 Goldmünzen oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117889", "en": "06. Nord und Süd", "ko": null, "status": "skip"}
+{"key": "117890", "en": "Eine kleine Inselwelt mit ausreichend Ressourcen für 2 Spieler.[CR]Siegbedingungen: 2.000 Einwohner oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117891", "en": "07. Kräftemessen", "ko": null, "status": "skip"}
+{"key": "117892", "en": "Eine mittlere Inselwelt mit ausreichend Ressourcen für 3 Spieler.[CR]Siegbedingung: 2.000 Einwohner oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117893", "en": "08. Eroberer einer neuen Welt", "ko": null, "status": "skip"}
+{"key": "117894", "en": "Eine mittlere Inselwelt mit ausreichend Ressourcen für 3 Spieler.[CR]Siegbedingungen: 150.000 Goldmünzen oder alle Mitspieler vernichten.", "ko": null, "status": "skip"}
+{"key": "117895", "en": "Entdecker neuer Welten", "ko": null, "status": "skip"}
+{"key": "117896", "en": "Exklusiv für die Computer Bild Spiele-Leser: Eine große Inselwelt mit ausreichend Ressourcen für bis zu 4 Spieler.[CR]Die Partie endet mit dem Erreichen der Zivilisationsstufe Bürger oder nach 90 Minuten.", "ko": null, "status": "skip"}
+{"key": "117897", "en": "Aufbruch in eine neue Welt", "ko": null, "status": "skip"}
+{"key": "117898", "en": "Eine große Inselwelt mit ausreichend Ressourcen für bis zu 4 Spieler.[CR]Die Partie endet mit dem Erreichen der Zivilisationsstufe Bürger oder nach 90 Minuten.", "ko": null, "status": "skip"}
+{"key": "117980", "en": "Anno1701.exe", "ko": null, "status": "skip"}
+{"key": "117981", "en": "Anno1701AddOn01.exe", "ko": null, "status": "skip"}
+{"key": "117990", "en": "ANNO 1701", "ko": null, "status": "skip"}
+{"key": "117991", "en": "ANNO 1701: [AddOn01]", "ko": null, "status": "skip"}
+{"key": "118001", "en": "[RESOURCES]", "ko": null, "status": "skip"}
+{"key": "118002", "en": "[REQUIREMENTS]", "ko": null, "status": "skip"}
+{"key": "118003", "en": "[PROGRESS]", "ko": null, "status": "skip"}
+{"key": "118004", "en": "[SETPLAYERCOLOR]", "ko": null, "status": "skip"}
+{"key": "118006", "en": "[VARIABLE]", "ko": null, "status": "skip"}
+{"key": "118007", "en": "[GUIDCOUNTER]", "ko": null, "status": "skip"}
+{"key": "118008", "en": "[TASKSTATUS]", "ko": null, "status": "skip"}
+{"key": "118009", "en": "[COUNTDOWN]", "ko": null, "status": "skip"}
+{"key": "118010", "en": "[KEYID]", "ko": null, "status": "skip"}
+{"key": "118011", "en": "[PLAYERNAME]", "ko": null, "status": "skip"}
+{"key": "118014", "en": "[GUIDNAME]", "ko": null, "status": "skip"}
+{"key": "118020", "en": "[SEL_HANDLE_HITPOINTS_CUR]", "ko": null, "status": "skip"}
+{"key": "118021", "en": "[SEL_HANDLE_HITPOINTS_MAX]", "ko": null, "status": "skip"}
+{"key": "118024", "en": "[SPEAKTEXT]", "ko": null, "status": "skip"}
+{"key": "118025", "en": "[MSGQUEUE_CITYNAME]", "ko": null, "status": "skip"}
+{"key": "118026", "en": "[MSGQUEUE_GUIDNAME]", "ko": null, "status": "skip"}
+{"key": "118027", "en": "[RESEARCH_PRECONDITION]", "ko": null, "status": "skip"}
+{"key": "118028", "en": "[BUILDING_COSTS]", "ko": null, "status": "skip"}
+{"key": "118029", "en": "[INHABITANT_PRECONDITIONS]", "ko": null, "status": "skip"}
+{"key": "118030", "en": "[HIGHEST_CIV_INHABITANTS]", "ko": null, "status": "skip"}
+{"key": "118031", "en": "[NUM_INHABITANTS]", "ko": null, "status": "skip"}
+{"key": "118032", "en": "[WEALTH]", "ko": null, "status": "skip"}
+{"key": "118033", "en": "[RESOURCES_FERTILE]", "ko": null, "status": "skip"}
+{"key": "118034", "en": "[RESOURCES]", "ko": null, "status": "skip"}
+{"key": "118035", "en": "[SEL_HANDLE_HITPOINTS]", "ko": null, "status": "skip"}
+{"key": "118046", "en": "[SEL_HANDLE_WAREHOUSE_CAPACITY]", "ko": null, "status": "skip"}
+{"key": "118048", "en": "[FLOWCONTROL_VARIABLE_VALUE_NUMBER]", "ko": null, "status": "skip"}
+{"key": "118049", "en": "[FLOWCONTROL_VARIABLE_VALUE_TEXTID]", "ko": null, "status": "skip"}
+{"key": "118050", "en": "[SHIP_COSTS]", "ko": null, "status": "skip"}
+{"key": "118051", "en": "[UNIT_COSTS]", "ko": null, "status": "skip"}
+{"key": "118052", "en": "[THIRDPARTY_ACTIVE_PLAYER]", "ko": null, "status": "skip"}
+{"key": "118053", "en": "[THIRDPARTY_PASSIVE_PLAYER]", "ko": null, "status": "skip"}
+{"key": "118054", "en": "[THIRDPARTY_RESIDENT_LEVEL]", "ko": null, "status": "skip"}
+{"key": "118055", "en": "[THIRDPARTY_TRIBUTE]", "ko": null, "status": "skip"}
+{"key": "118056", "en": "[THIRDPARTY_SENDER_PLAYER]", "ko": null, "status": "skip"}
+{"key": "118057", "en": "[THIRDPARTY_THIRD_PLAYER]", "ko": null, "status": "skip"}
+{"key": "118058", "en": "[THIRDPARTY_CITY]", "ko": null, "status": "skip"}
+{"key": "118059", "en": "[MSGQUEUE_WARESAMOUNT]", "ko": null, "status": "skip"}
+{"key": "118060", "en": "[MSGQUEUE_MONEYAMOUNT]", "ko": null, "status": "skip"}
+{"key": "118062", "en": "[MSGQUEUE_TREATYPARTNER]", "ko": null, "status": "skip"}
+{"key": "118071", "en": "[TRADELOG_ENTRY]", "ko": null, "status": "skip"}
+{"key": "118072", "en": "[TRADELOG_ENTRY_SHORT]", "ko": null, "status": "skip"}
+{"key": "118073", "en": "[HANDLE_NAME]", "ko": null, "status": "skip"}
+{"key": "118082", "en": "[GAMEVALUE]", "ko": null, "status": "skip"}
+{"key": "118083", "en": "[PLAYERDESCRIPTION]", "ko": null, "status": "skip"}
+{"key": "118086", "en": "[THIRDPARTY_OBJECT]", "ko": null, "status": "skip"}
+{"key": "118092", "en": "[MULTIPLAYER_LEVELNAME]", "ko": null, "status": "skip"}
+{"key": "118095", "en": "[PROGRESSBARVALUE]", "ko": null, "status": "skip"}
+{"key": "118096", "en": "[THIRDPARTY_WARES]", "ko": null, "status": "skip"}
+{"key": "118097", "en": "[UPGRADE_COSTS]", "ko": null, "status": "skip"}
+{"key": "118098", "en": "[UPGRADE_INFO]", "ko": null, "status": "skip"}
+{"key": "118100", "en": "[BINDING]", "ko": null, "status": "skip"}
+{"key": "118102", "en": "[SCENARIONAME]", "ko": null, "status": "skip"}
+{"key": "118103", "en": "[VICTORYCONDITION_CAPITAL]", "ko": null, "status": "skip"}
+{"key": "118104", "en": "[VICTORYCONDITION_CITIZENS]", "ko": null, "status": "skip"}
+{"key": "118105", "en": "[VICTORYCONDITION_QUESTS]", "ko": null, "status": "skip"}
+{"key": "118109", "en": "[SEL_HANDLE_PLAYER]", "ko": null, "status": "skip"}
+{"key": "118112", "en": "[VICTORYPLAYERNAME]", "ko": null, "status": "skip"}
+{"key": "118113", "en": "[VICTORYREASON]", "ko": null, "status": "skip"}
+{"key": "118116", "en": "[MSGQUEUE_IMPROVEDMINE]", "ko": null, "status": "skip"}
+{"key": "118117", "en": "[LAPTOPBATTERY]", "ko": null, "status": "skip"}
+{"key": "118118", "en": "[LAPTOPWLAN]", "ko": null, "status": "skip"}
+{"key": "118119", "en": "[TRIGGERARRAY_VALUE]", "ko": null, "status": "skip"}
+{"key": "118120", "en": "[TRIGGERARRAY_TEXT]", "ko": null, "status": "skip"}
+{"key": "118121", "en": "[CAMPAIGNINFO]", "ko": null, "status": "skip"}
+{"key": "118126", "en": "[CURRENT_DIFFICULTY_TEXT]", "ko": null, "status": "skip"}
+{"key": "118127", "en": "[ABLTIMER]", "ko": null, "status": "skip"}
+{"key": "118128", "en": "[ABLVARIABLE]", "ko": null, "status": "skip"}
+{"key": "118129", "en": "[HIGHLIGHTED_GAMEVERSION_NAME]", "ko": null, "status": "skip"}
+{"key": "118130", "en": "[SCHEDULED_GAMEVERSION_NAME]", "ko": null, "status": "skip"}
+{"key": "118131", "en": "[FILECHECKINFO]", "ko": null, "status": "skip"}
+{"key": "118133", "en": "[PROFILE_PLAYERNAME]", "ko": null, "status": "skip"}
+{"key": "118134", "en": "[BUILDING_MAINTENANCE]", "ko": null, "status": "skip"}
+{"key": "118135", "en": "[MONEY_INCOME]", "ko": null, "status": "skip"}
+{"key": "118136", "en": "[SHIP_MAINTENANCE]", "ko": null, "status": "skip"}
+{"key": "118137", "en": "[CURRENT_BALANCE]", "ko": null, "status": "skip"}
+{"key": "118138", "en": "[NUM_CITIZENS]", "ko": null, "status": "skip"}
+{"key": "118139", "en": "[NUM_PEASANTS]", "ko": null, "status": "skip"}
+{"key": "118140", "en": "[CURRENT_WOOD_AMOUNT]", "ko": null, "status": "skip"}
+{"key": "118141", "en": "[CURRENT_TOOL_AMOUNT]", "ko": null, "status": "skip"}
+{"key": "118142", "en": "[CURRENT_CITY_NAME]", "ko": null, "status": "skip"}
+{"key": "118143", "en": "[RESERVED_WOOD_AMOUNT]", "ko": null, "status": "skip"}
+{"key": "118144", "en": "[RESERVED_TOOLS_AMOUNT]", "ko": null, "status": "skip"}
+{"key": "118145", "en": "[SEL_BUILDING_LEVEL_INCOME]", "ko": null, "status": "skip"}
+{"key": "118146", "en": "[SEL_BUILDING_EFFICIENCY]", "ko": null, "status": "skip"}
+{"key": "118147", "en": "[SEL_BUILDING_RAW_MATERIAL1_AMOUNT]", "ko": null, "status": "skip"}
+{"key": "118148", "en": "[SEL_BUILDING_RAW_MATERIAL2_AMOUNT]", "ko": null, "status": "skip"}
+{"key": "118149", "en": "[SEL_BUILDING_PRODUCED_AMOUNT]", "ko": null, "status": "skip"}
+{"key": "118150", "en": "[SEL_WAREHOUSE_ISLAND_INCOME]", "ko": null, "status": "skip"}
+{"key": "118151", "en": "[SEL_WAREHOUSE_ISLAND_COSTS]", "ko": null, "status": "skip"}
+{"key": "118152", "en": "[SEL_WAREHOUSE_ISLAND_BALANCE]", "ko": null, "status": "skip"}
+{"key": "118153", "en": "[SEL_WAREHOUSE_CITY_NAME]", "ko": null, "status": "skip"}

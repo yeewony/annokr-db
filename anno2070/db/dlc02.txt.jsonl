@@ -1,0 +1,201 @@
+{"key": "7110000", "en": "Statistics center", "ko": "통계 센터", "status": "reviewed"}
+{"key": "7110001", "en": "Central Statistics", "ko": "중앙 통계국", "status": "reviewed"}
+{"key": "7110002", "en": "Billboard", "ko": "광고판", "status": "reviewed"}
+{"key": "7110003", "en": "Searchlight", "ko": "탐조등", "status": "reviewed"}
+{"key": "7110004", "en": "Shopping Mall Corner", "ko": "쇼핑몰 모서리", "status": "reviewed"}
+{"key": "7110005", "en": "Shopping Mall Intersection", "ko": "쇼핑몰 교차로", "status": "reviewed"}
+{"key": "7110006", "en": "Shopping Mall Entrance", "ko": "쇼핑몰 입구", "status": "reviewed"}
+{"key": "7110007", "en": "Shopping Mall Corridor", "ko": "쇼핑몰 통로", "status": "reviewed"}
+{"key": "7110008", "en": "Fountain \"Waterfall\"", "ko": "분수 \"폭포\"", "status": "reviewed"}
+{"key": "7110009", "en": "Carousel display", "ko": "회전 전시대", "status": "reviewed"}
+{"key": "7110010", "en": "Security fence Corner", "ko": "보안 울타리 모서리", "status": "reviewed"}
+{"key": "7110011", "en": "Safety fence Gate", "ko": "보안 울타리 문", "status": "reviewed"}
+{"key": "7110012", "en": "Security fence Section", "ko": "보안 울타리 직선", "status": "reviewed"}
+{"key": "7110013", "en": "Statue \"Stock crash\"", "ko": "조각상 \"주가 폭락\"", "status": "reviewed"}
+{"key": "7110014", "en": "Covered city center", "ko": "지붕 덮인 도심", "status": "reviewed"}
+{"key": "7110015", "en": "Security fence", "ko": "보안 울타리", "status": "reviewed"}
+{"key": "7110016", "en": "Shopping Mall", "ko": "쇼핑몰", "status": "reviewed"}
+{"key": "7110017", "en": "Central Statistics Package", "ko": "중앙 통계국 패키지", "status": "reviewed"}
+{"key": "7110018", "en": "Crisis Response Package", "ko": "위기 대응 패키지", "status": "reviewed"}
+{"key": "7110019", "en": "\"Distrust Series\" Package ", "ko": "\"디스트러스트 시리즈\" 패키지", "status": "reviewed"}
+{"key": "7110020", "en": "Financial Crisis Complete Package", "ko": "금융 위기 통합 패키지", "status": "reviewed"}
+{"key": "7110021", "en": "Flowerbed", "ko": "화단", "status": "reviewed"}
+{"key": "7110022", "en": "Autumn tree", "ko": "가을 나무", "status": "reviewed"}
+{"key": "7110023", "en": "detrust_line_autumn_tree_lumber", "ko": null, "status": "keep"}
+{"key": "7111000", "en": "The long way there", "ko": "머나먼 길", "status": "reviewed"}
+{"key": "7111001", "en": "Final spurt", "ko": "막판 스퍼트", "status": "reviewed"}
+{"key": "7111085", "en": "<p>Build a Tycoon Metropolis without affecting the Ecobalance in the sector.</p>", "ko": "<p>섹터의 생태 균형을 해치지 않고 타이쿤 대도시를 건설하십시오.</p>", "status": "reviewed"}
+{"key": "7111086", "en": "<p>The Eden Formers turned out to be huge blow to Global Trust. Many of the firm's partners cancel their contracts and invest in the promising new environmental technology instead. It is up to you to prove that conventional industry is still competitive.</p><p><icon type=\"autosize\" guid=\"2600194\" />Scenario objectives:<br/>- Reach 3000 Tycoon Engineers<br />- Do not allow your Ecobalance to drop below -50 at any time</p> <p><senatesubhead>Focus: Development, Ecobalance</senatesubhead></p>", "ko": "<p>에덴 포머는 글로벌 트러스트에 큰 타격이 되었습니다. 회사의 수많은 협력사가 계약을 해지하고 대신 유망한 새 환경 기술에 투자하고 있습니다. 이제 기존 산업이 여전히 경쟁력이 있음을 증명해야 합니다.</p><p><icon type=\"autosize\" guid=\"2600194\" />시나리오 목표:<br/>- 타이쿤 엔지니어 3000명을 달성하십시오<br />- 생태 균형이 한 번도 -50 아래로 떨어지지 않게 하십시오</p> <p><senatesubhead>중점: 발전, 생태 균형</senatesubhead></p>", "status": "reviewed"}
+{"key": "7111087", "en": "<p>Prove your Trading skills by responding quickly to the latest developments in the global market.</p>", "ko": "<p>세계 시장의 최신 동향에 재빨리 대응해 무역 수완을 증명하십시오.</p>", "status": "reviewed"}
+{"key": "7111088", "en": "<p>Global Trust is forced to operate in unprofitable sectors in order to replace the business partners already lost. Forge new Trade agreements in the Company's name by quickly responding to the global markets constantly fluctuating demands.</p> <p><icon type=\"autosize\" guid=\"2600194\" />Scenario objectives: <br/>- Close at least 8 deals<br />- Miss fewer than 3 Deals</p><p><senatesubhead>Focus: Economy, Trade</senatesubhead></p>", "ko": "<p>글로벌 트러스트는 잃어버린 협력사를 대신하기 위해 수익성 없는 분야에서도 사업을 벌여야 하는 처지입니다. 끊임없이 변하는 세계 시장의 수요에 재빨리 대응해 회사의 이름으로 새 무역 협정을 맺으십시오.</p> <p><icon type=\"autosize\" guid=\"2600194\" />시나리오 목표: <br/>- 거래를 8건 이상 성사시키십시오<br />- 놓친 거래가 3건 미만이어야 합니다</p><p><senatesubhead>중점: 경제, 무역</senatesubhead></p>", "status": "reviewed"}
+{"key": "7111093", "en": "[THIRDPARTY_SENDER_PLAYER] asks you to run an environmentally conscious town to compete with the Eden initiative.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 에덴 이니셔티브와 경쟁할 수 있도록 친환경적으로 도시를 운영해 달라고 요청합니다.", "status": "reviewed"}
+{"key": "7111094", "en": "[THIRDPARTY_SENDER_PLAYER] is thrilled with your urban planning skills.", "ko": "[THIRDPARTY_SENDER_PLAYER]은(는) 도시 계획 실력에 감탄합니다.", "status": "reviewed"}
+{"key": "7111095", "en": "[THIRDPARTY_SENDER_PLAYER] is deeply disappointed that you did not manage to make your Settlement more environmentally friendly.", "ko": "[THIRDPARTY_SENDER_PLAYER]은(는) 정착지를 더 친환경적으로 만들지 못해 몹시 실망했습니다.", "status": "reviewed"}
+{"key": "7111096", "en": "[THIRDPARTY_SENDER_PLAYER] announces that attracting new business will demand all of your swiftness of action.", "ko": "[THIRDPARTY_SENDER_PLAYER]은(는) 새 사업을 끌어오려면 최대한 신속하게 움직여야 한다고 알립니다.", "status": "reviewed"}
+{"key": "7111097", "en": "[THIRDPARTY_SENDER_PLAYER] is thrilled that you managed to attract so many new partners for the Company.", "ko": "[THIRDPARTY_SENDER_PLAYER]은(는) 회사를 위해 새 협력사를 이렇게나 많이 끌어와 감격했습니다.", "status": "reviewed"}
+{"key": "7111098", "en": "[THIRDPARTY_SENDER_PLAYER] is deeply disappointed that you have failed to attract enough Trading partner for the Company.", "ko": "[THIRDPARTY_SENDER_PLAYER]은(는) 회사를 위한 무역 협력사를 충분히 끌어오지 못해 몹시 실망했습니다.", "status": "reviewed"}
+{"key": "7111002", "en": "[GUIDNAME 7111000]", "ko": null, "status": "keep"}
+{"key": "7111003", "en": "Last Chance", "ko": "마지막 기회", "status": "reviewed"}
+{"key": "7111004", "en": "LoseQuest", "ko": null, "status": "keep"}
+{"key": "7111005", "en": "Prove that Global Trust is still number one, even when they have to integrate environment-friendly measures into the way they work!", "ko": "환경 친화적인 방식을 업무에 도입해야 하는 상황에서도 글로벌 트러스트가 여전히 최고임을 증명하십시오!", "status": "reviewed"}
+{"key": "7111006", "en": "\"Since the introduction of the Formers, our business partners have begun placing more emphasis on environmental protection. Prove that we can be successful and eco-friendly! \"", "ko": "\"포머가 등장한 뒤로 협력사들이 환경 보호를 더 중시하기 시작했습니다. 우리가 성공하면서도 친환경적일 수 있다는 걸 증명하십시오! \"", "status": "reviewed"}
+{"key": "7111007", "en": "WinSubQuest", "ko": null, "status": "keep"}
+{"key": "7111008", "en": "LoseSubQuest", "ko": null, "status": "keep"}
+{"key": "7111009", "en": "Never let your Islands' Ecobalance fall under the following value for longer than three minutes: -50", "ko": "섬의 생태 균형이 3분 넘게 다음 값 아래로 떨어지지 않게 하십시오: -50", "status": "reviewed"}
+{"key": "7111010", "en": "WinQuest", "ko": null, "status": "keep"}
+{"key": "7111011", "en": "Mediator", "ko": "중재자", "status": "reviewed"}
+{"key": "7111012", "en": "\"I have something here which could help you and your Ecobalance! But can you first help me with a little bottleneck ... \"", "ko": "\"여러모로, 특히 생태 균형에 도움이 될 만한 게 있습니다! 하지만 그 전에 사소한 물자 부족 문제부터 좀 도와주시겠습니까... \"", "status": "reviewed"}
+{"key": "7111013", "en": "Fulfill the following requirements in order avoid having the mission fail:", "ko": "임무 실패를 피하려면 다음 요구 사항을 충족하십시오:", "status": "reviewed"}
+{"key": "7111014", "en": "\"What are you doing? Didn't you understand my instructions? \"", "ko": "\"뭘 하는 겁니까? 제 지시를 이해하지 못한 겁니까? \"", "status": "reviewed"}
+{"key": "7111089", "en": "Reformed", "ko": "개과천선", "status": "reviewed"}
+{"key": "7111090", "en": "\"Global Trust and concern for something? Well, as long as it means deals this good for S.A.A.T. ... \"", "ko": "\"글로벌 트러스트가 뭔가를 배려한다고요? 뭐, S.A.A.T.에 이렇게 좋은 거래가 돌아온다면야... \"", "status": "reviewed"}
+{"key": "7111091", "en": "Know-how", "ko": "노하우", "status": "reviewed"}
+{"key": "7111092", "en": "\"Your people can also learn something from our course on the subject of ecological construction.\"", "ko": "\"생태 건축 강좌에서 그쪽 사람들도 배울 게 있을 겁니다.\"", "status": "reviewed"}
+{"key": "7111107", "en": "Detoxification", "ko": "해독", "status": "reviewed"}
+{"key": "7111108", "en": "\"I have something that will help your Ecobalance! But first you have to do me a favor! \"", "ko": "\"생태 균형에 도움이 될 만한 게 있습니다! 하지만 먼저 부탁 하나만 들어주셔야겠습니다! \"", "status": "reviewed"}
+{"key": "7111109", "en": "Dinner for two", "ko": "둘만의 저녁 식사", "status": "reviewed"}
+{"key": "7111110", "en": "\"If you invest in this research, the results will help you to eat healthier!\"", "ko": "\"이 연구에 투자하시면 그 결과로 더 건강하게 드실 수 있을 겁니다!\"", "status": "reviewed"}
+{"key": "7111111", "en": "Delivery problems", "ko": "배송 문제", "status": "reviewed"}
+{"key": "7111112", "en": "\"The Delivery service really needs improvement! My Goods have gone overboard and landed in the ocean - again! \"", "ko": "\"배송 서비스는 정말 개선이 필요합니다! 제 물품이 배 밖으로 떨어져 바다에 빠졌습니다. 또요! \"", "status": "reviewed"}
+{"key": "7111175", "en": "LCSubQuest1", "ko": null, "status": "keep"}
+{"key": "7111176", "en": "LCSubQuest2", "ko": null, "status": "keep"}
+{"key": "7111015", "en": "WinQuest", "ko": null, "status": "keep"}
+{"key": "7111016", "en": "[GUIDNAME 7111001]", "ko": null, "status": "keep"}
+{"key": "7111023", "en": "Respond to the latest market developments as quickly as possible and complete a total of 8 profitable deals on behalf of Global Trust.", "ko": "최신 시장 동향에 최대한 빨리 대응해 글로벌 트러스트의 이름으로 수익성 있는 거래를 총 8건 성사시키십시오.", "status": "reviewed"}
+{"key": "7111024", "en": "\"Crisis or not, you can rely on our analysts!\"", "ko": "\"위기든 아니든 저희 분석가들은 믿으셔도 됩니다!\"", "status": "reviewed"}
+{"key": "7111037", "en": "LoseQuest", "ko": null, "status": "keep"}
+{"key": "7111038", "en": "WinSubQuest", "ko": null, "status": "keep"}
+{"key": "7111039", "en": "LoseSubQuest", "ko": null, "status": "keep"}
+{"key": "7111040", "en": "Completed Deals: [QUEST_VICTORYCONDITION_PLAYERCOUNTER]", "ko": "성사된 거래: [QUEST_VICTORYCONDITION_PLAYERCOUNTER]", "status": "reviewed"}
+{"key": "7111041", "en": "Maximum [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MAX] missed Deals. (Currently: [QUEST_VICTORYCONDITION_PLAYERCOUNTER_CURVALUE 0 1])", "ko": "놓친 거래 최대 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MAX]건. (현재: [QUEST_VICTORYCONDITION_PLAYERCOUNTER_CURVALUE 0 1])", "status": "reviewed"}
+{"key": "7111113", "en": "[THIRDPARTY_SENDER_PLAYER] reminds you to keep an eye on current market developments.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 최신 시장 동향을 주시하라고 상기시킵니다.", "status": "reviewed"}
+{"key": "7111019", "en": "Fast Coal", "ko": "석탄으로 한몫", "status": "reviewed"}
+{"key": "7111020", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500005\" />[GUIDNAME 2500005] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500005\" />[GUIDNAME 2500005] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111021", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500005\" /> [GUIDNAME 2500005] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500005\" /> [GUIDNAME 2500005] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111022", "en": "\"The coal trade at present seems to be a safe business.\"", "ko": "\"지금은 석탄 무역이 안전한 사업인 것 같습니다.\"", "status": "reviewed"}
+{"key": "7111018", "en": "[GUIDNAME 7111019]", "ko": null, "status": "keep"}
+{"key": "7111017", "en": "[GUIDNAME 7111019]", "ko": null, "status": "keep"}
+{"key": "7111028", "en": "Oreless", "ko": "광석 가뭄", "status": "reviewed"}
+{"key": "7111029", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500008\" />[GUIDNAME 2500008] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500008\" />[GUIDNAME 2500008] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111030", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500008\" />[GUIDNAME 2500008] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500008\" />[GUIDNAME 2500008] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111032", "en": "\"There's an Iron ore shortage looming. We can't afford to miss an opportunity like this. \"", "ko": "\"철광석 품귀가 다가오고 있습니다. 이런 기회를 놓칠 수는 없습니다. \"", "status": "reviewed"}
+{"key": "7111035", "en": "[GUIDNAME 7111028]", "ko": null, "status": "keep"}
+{"key": "7111036", "en": "[GUIDNAME 7111028]", "ko": null, "status": "keep"}
+{"key": "7111048", "en": "Cemented", "ko": "굳히기", "status": "reviewed"}
+{"key": "7111049", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500016\" />[GUIDNAME 2500016] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500016\" />[GUIDNAME 2500016] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111050", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500016\" />[GUIDNAME 2500016] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500016\" />[GUIDNAME 2500016] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111051", "en": "\"Hurry! Don't give up now! \"", "ko": "\"서두르십시오! 지금 포기하면 안 됩니다! \"", "status": "reviewed"}
+{"key": "7111052", "en": "[GUIDNAME 7111048]", "ko": null, "status": "keep"}
+{"key": "7111053", "en": "[GUIDNAME 7111048]", "ko": null, "status": "keep"}
+{"key": "7111042", "en": "Fuel", "ko": "연료", "status": "reviewed"}
+{"key": "7111043", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500036\" />[GUIDNAME 2500036] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500036\" />[GUIDNAME 2500036] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111044", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500036\" />[GUIDNAME 2500036] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500036\" />[GUIDNAME 2500036] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111045", "en": "\"If you hurry, we can outdo the competition.\"", "ko": "\"서두르시면 경쟁사를 앞지를 수 있습니다.\"", "status": "reviewed"}
+{"key": "7111046", "en": "[GUIDNAME 7111042]", "ko": null, "status": "keep"}
+{"key": "7111047", "en": "[GUIDNAME 7111042]", "ko": null, "status": "keep"}
+{"key": "7111054", "en": "Steel moving", "ko": "쉼 없는 강철", "status": "reviewed"}
+{"key": "7111055", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500010\" />[GUIDNAME 2500010] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500010\" />[GUIDNAME 2500010] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111056", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500010\" />[GUIDNAME 2500010] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500010\" />[GUIDNAME 2500010] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111057", "en": "\"No time for a breather! Get those blast furnaces running! \"", "ko": "\"숨 돌릴 틈이 없습니다! 용광로를 가동하십시오! \"", "status": "reviewed"}
+{"key": "7111058", "en": "[GUIDNAME 7111054]", "ko": null, "status": "keep"}
+{"key": "7111059", "en": "[GUIDNAME 7111054]", "ko": null, "status": "keep"}
+{"key": "7111060", "en": "Truffle fever", "ko": "송로버섯 열풍", "status": "reviewed"}
+{"key": "7111061", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500021\" />[GUIDNAME 2500021] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500021\" />[GUIDNAME 2500021] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111062", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500021\" />[GUIDNAME 2500021] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500021\" />[GUIDNAME 2500021] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111063", "en": "\"Get the required amount! No matter what you have to do! \"", "ko": "\"필요한 양을 구하십시오! 무슨 수를 쓰든 상관없습니다! \"", "status": "reviewed"}
+{"key": "7111064", "en": "[GUIDNAME 7111060]", "ko": null, "status": "keep"}
+{"key": "7111065", "en": "[GUIDNAME 7111060]", "ko": null, "status": "keep"}
+{"key": "7111025", "en": "Reward", "ko": "보상", "status": "reviewed"}
+{"key": "7111026", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500024\" />[GUIDNAME 2500024] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500024\" />[GUIDNAME 2500024] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111027", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500024\" />[GUIDNAME 2500024] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500024\" />[GUIDNAME 2500024] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111031", "en": "\"If you land this deal, I'll hoist a glass with you!\"", "ko": "\"이 거래를 따내시면 함께 축배를 들겠습니다!\"", "status": "reviewed"}
+{"key": "7111033", "en": "[GUIDNAME 7111025]", "ko": null, "status": "keep"}
+{"key": "7111034", "en": "[GUIDNAME 7111025]", "ko": null, "status": "keep"}
+{"key": "7111114", "en": "Tough job", "ko": "무거운 임무", "status": "reviewed"}
+{"key": "7111115", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500063\" />[GUIDNAME 2500063] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500063\" />[GUIDNAME 2500063] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111116", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500063\" />[GUIDNAME 2500063] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500063\" />[GUIDNAME 2500063] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111117", "en": "\"Soon the Company's rescue will be in the bag!\"", "ko": "\"회사를 구하는 것도 이제 시간문제입니다!\"", "status": "reviewed"}
+{"key": "7111118", "en": "[GUIDNAME 7111114]", "ko": null, "status": "keep"}
+{"key": "7111119", "en": "[GUIDNAME 7111114]", "ko": null, "status": "keep"}
+{"key": "7111120", "en": "At the end of the tunnel", "ko": "터널의 끝", "status": "reviewed"}
+{"key": "7111121", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500027\" />[GUIDNAME 2500027] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500027\" />[GUIDNAME 2500027] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111122", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500027\" />[GUIDNAME 2500027] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500027\" />[GUIDNAME 2500027] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111123", "en": "\"Not much longer and Global Trust will shine like never before!\"", "ko": "\"머지않아 글로벌 트러스트가 그 어느 때보다 빛날 겁니다!\"", "status": "reviewed"}
+{"key": "7111124", "en": "[GUIDNAME 7111120]", "ko": null, "status": "keep"}
+{"key": "7111125", "en": "[GUIDNAME 7111120]", "ko": null, "status": "keep"}
+{"key": "7111126", "en": "Staying power", "ko": "끈기", "status": "reviewed"}
+{"key": "7111127", "en": "According to analysts, the price of <icon type=\"autosize\" guid=\"2500028\" />[GUIDNAME 2500028] will increase very soon. Prepare yourself!", "ko": "분석가들에 따르면 곧 <icon type=\"autosize\" guid=\"2500028\" />[GUIDNAME 2500028] 가격이 오를 것입니다. 대비하십시오!", "status": "reviewed"}
+{"key": "7111128", "en": "[THIRDPARTY_SENDER_PLAYER] informs you that <icon type=\"autosize\" guid=\"2500028\" />[GUIDNAME 2500028] will very soon be at a premium.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 곧 <icon type=\"autosize\" guid=\"2500028\" />[GUIDNAME 2500028] 값이 크게 뛸 것이라고 알립니다.", "status": "reviewed"}
+{"key": "7111129", "en": "\"Mobilize all your strength for this final Quest and Global Trust is saved!\"", "ko": "\"이 마지막 퀘스트에 모든 힘을 쏟으십시오. 그러면 글로벌 트러스트는 살아납니다!\"", "status": "reviewed"}
+{"key": "7111130", "en": "[GUIDNAME 7111126]", "ko": null, "status": "keep"}
+{"key": "7111131", "en": "[GUIDNAME 7111126]", "ko": null, "status": "keep"}
+{"key": "7111066", "en": "detrust_line_display_panel", "ko": null, "status": "keep"}
+{"key": "7111067", "en": "detrust_line_searchlight", "ko": null, "status": "keep"}
+{"key": "7111068", "en": "detrust_line_underground_shopping_tycoons_corner", "ko": null, "status": "keep"}
+{"key": "7111069", "en": "detrust_line_underground_shopping_tycoons_cross", "ko": null, "status": "keep"}
+{"key": "7111070", "en": "detrust_line_underground_shopping_tycoons_entrance", "ko": null, "status": "keep"}
+{"key": "7111071", "en": "detrust_line_underground_shopping_tycoons_straight", "ko": null, "status": "keep"}
+{"key": "7111072", "en": "detrust_line_waterfall", "ko": null, "status": "keep"}
+{"key": "7111073", "en": "detrust_line_carousel_display", "ko": null, "status": "keep"}
+{"key": "7111074", "en": "detrust_line_security_fence_tycoons_corner", "ko": null, "status": "keep"}
+{"key": "7111075", "en": "detrust_line_security_fence_tycoons_door", "ko": null, "status": "keep"}
+{"key": "7111076", "en": "detrust_line_security_fence_tycoons_straight", "ko": null, "status": "keep"}
+{"key": "7111077", "en": "detrust_line_statue", "ko": null, "status": "keep"}
+{"key": "7111078", "en": "town_center_variation_tycoons", "ko": null, "status": "keep"}
+{"key": "7111079", "en": "Security fence", "ko": "보안 울타리", "status": "reviewed"}
+{"key": "7111080", "en": "Shopping Mall", "ko": "쇼핑몰", "status": "reviewed"}
+{"key": "7111099", "en": "[GUIDNAME 7110000]", "ko": null, "status": "keep"}
+{"key": "7111100", "en": "Statistics buildings", "ko": "통계 건물", "status": "reviewed"}
+{"key": "7111156", "en": "[GUIDNAME 7110001]", "ko": null, "status": "keep"}
+{"key": "7111157", "en": "In order to use this building, you require the downloadable content [GUIDNAME 7111174]", "ko": "이 건물을 사용하려면 다운로드 콘텐츠 [GUIDNAME 7111174]가 필요합니다.", "status": "reviewed"}
+{"key": "7111158", "en": "In order to use this building, you first need the award [GUIDNAME 7111141]", "ko": "이 건물을 사용하려면 먼저 [GUIDNAME 7111141] 업적을 달성해야 합니다.", "status": "reviewed"}
+{"key": "7111081", "en": "<p><rewardname>[GUIDNAME 7110017]</rewardname></p><p>Global Trust design for the [GUIDNAME 7110000]. Operation and upgrades are the same.<br /><br />This package includes:<ul><li>[GUIDNAME 7110001]</li><li>[GUIDNAME 7111104]</li><li>[GUIDNAME 7111105]</li><li>[GUIDNAME 7111106]</li></ul></p><rewardfoot>[GUIDNAME 1206632]</rewardfoot>", "ko": "<p><rewardname>[GUIDNAME 7110017]</rewardname></p><p>[GUIDNAME 7110000]의 글로벌 트러스트 디자인입니다. 작동 방식과 업그레이드는 같습니다.<br /><br />포함 내용:<ul><li>[GUIDNAME 7110001]</li><li>[GUIDNAME 7111104]</li><li>[GUIDNAME 7111105]</li><li>[GUIDNAME 7111106]</li></ul></p><rewardfoot>[GUIDNAME 1206632]</rewardfoot>", "status": "reviewed"}
+{"key": "7111082", "en": "<p><rewardname>[GUIDNAME 7110018]</rewardname></p><p>Following the introduction of the Formers, Global Trust must now reposition themselves in the market. Support them in this task by concluding two new bonus missions.<br /><br />This package includes:<ul><li>Bonus mission: [GUIDNAME 7111002]</li><li> Bonus Mission: [GUIDNAME 7111016]</li></ul></p><rewardfoot></rewardfoot>", "ko": "<p><rewardname>[GUIDNAME 7110018]</rewardname></p><p>포머가 등장한 뒤 글로벌 트러스트는 시장에서 입지를 새로 다져야 합니다. 새 보너스 임무 두 개를 완료해 이를 도우십시오.<br /><br />포함 내용:<ul><li>보너스 임무: [GUIDNAME 7111002]</li><li> 보너스 임무: [GUIDNAME 7111016]</li></ul></p><rewardfoot></rewardfoot>", "status": "reviewed"}
+{"key": "7111083", "en": "<p><rewardname>[GUIDNAME 7110019]</rewardname></p><p>Decorative elements for the modern Ttycoon city <br /><br />This package includes:<ul> <li> [GUIDNAME 7110014]</li><li>4 Shopping Mall Elements </li><li> 3 Security fence Elements</li><li> [GUIDNAME 7110009]</li><li> [GUIDNAME 7110003] </li></ul></p><rewardfoot>[GUIDNAME 1206317]</rewardfoot>", "ko": "<p><rewardname>[GUIDNAME 7110019]</rewardname></p><p>현대적인 타이쿤 도시를 위한 장식물입니다. <br /><br />포함 내용:<ul> <li> [GUIDNAME 7110014]</li><li>쇼핑몰 요소 4종 </li><li> 보안 울타리 요소 3종</li><li> [GUIDNAME 7110009]</li><li> [GUIDNAME 7110003] </li></ul></p><rewardfoot>[GUIDNAME 1206317]</rewardfoot>", "status": "reviewed"}
+{"key": "7111084", "en": "<p><rewardname>[GUIDNAME 7110020]</rewardname></p><p>All of the \"Global Distrust\" World Event content at one special price.<br /><br /> This package includes:<ul><li>[GUIDNAME 7110017]</li></ul><ul><li>[GUIDNAME 7110018]</li></ul><ul><li>[GUIDNAME 7110019]</il></ul></p><rewardfoot></rewardfoot>", "ko": "<p><rewardname>[GUIDNAME 7110020]</rewardname></p><p>'글로벌 디스트러스트' 월드 이벤트의 모든 콘텐츠를 특별가로 만나 보십시오.<br /><br /> 포함 내용:<ul><li>[GUIDNAME 7110017]</li></ul><ul><li>[GUIDNAME 7110018]</li></ul><ul><li>[GUIDNAME 7110019]</il></ul></p><rewardfoot></rewardfoot>", "status": "reviewed"}
+{"key": "7111151", "en": "[GUIDNAME 7111101]", "ko": null, "status": "keep"}
+{"key": "7111152", "en": "[GUIDNAME 7111102]", "ko": null, "status": "keep"}
+{"key": "7111153", "en": "[GUIDNAME 7111103]", "ko": null, "status": "keep"}
+{"key": "7111155", "en": "<p><rewardname>[GUIDNAME 7110000]</rewardname></p><p>The Statistics Centre allows you detailed queries as to the status of all your Islands.</p><rewardfoot>[GUIDNAME 1206631]</rewardfoot>", "ko": "<p><rewardname>[GUIDNAME 7110000]</rewardname></p><p>통계 센터에서는 모든 섬의 상태를 자세히 조회할 수 있습니다.</p><rewardfoot>[GUIDNAME 1206631]</rewardfoot>", "status": "reviewed"}
+{"key": "7111174", "en": "\"Central Statistical\" Package", "ko": "\"중앙 통계국\" 패키지", "status": "reviewed"}
+{"key": "7111160", "en": "We need your support!", "ko": "지원이 필요합니다!", "status": "reviewed"}
+{"key": "7111161", "en": "<mailtext><p><table class=\"mailblock-blank\"><tr><td class=\"mailblock-headline\">[GUIDNAME 3058000]</td></tr><tr><td><table><tr><td><img src=\"data\\\\config\\\\gui\\\\Backgrounds\\\\Prototype\\\\world_event_frames\\\\world_event_03_mailimage.bkg\" /></td></tr><tr><td class=\"mailblock-text\"><p>[PLAYERNAME],</p><p>You have surely noticed what a surprising success the Formers have proven to be for the Eden Initiative.</p><p>Although has cost us Trading partners, Global Trust has weathered harder storms than this. With your help we will overcome this challenge! Our partners are placing more value on greener habits.</p><p>Your task is to prove that Global Trust can go with the times and respond to the world of commerce again and again. Don't disappoint me!</p></td></tr></table></td></tr></table></p><p>[GUIDNAME 1005764]</p></mailtext>", "ko": "<mailtext><p><table class=\"mailblock-blank\"><tr><td class=\"mailblock-headline\">[GUIDNAME 3058000]</td></tr><tr><td><table><tr><td><img src=\"data\\\\config\\\\gui\\\\Backgrounds\\\\Prototype\\\\world_event_frames\\\\world_event_03_mailimage.bkg\" /></td></tr><tr><td class=\"mailblock-text\"><p>[PLAYERNAME],</p><p>포머가 에덴 이니셔티브에 얼마나 뜻밖의 성공을 안겨 주었는지는 분명 알고 계실 겁니다.</p><p>그 때문에 무역 협력사를 잃기는 했지만, 글로벌 트러스트는 이보다 더한 폭풍도 견뎌 냈습니다. 도움만 있다면 이번 난관도 이겨 낼 겁니다! 협력사들은 더 친환경적인 방식을 중시하고 있습니다.</p><p>맡은 임무는 글로벌 트러스트가 시대에 발맞추어 상업 세계에 몇 번이고 대응할 수 있음을 증명하는 것입니다. 실망시키지 마십시오!</p></td></tr></table></td></tr></table></p><p>[GUIDNAME 1005764]</p></mailtext>", "status": "reviewed"}
+{"key": "7111162", "en": "Assessing your current performance", "ko": "현재 성과 평가", "status": "reviewed"}
+{"key": "7111163", "en": "<mailtext><p><table class=\"mailblock-blank\"><tr><td class=\"mailblock-headline\">[GUIDNAME 3058000]</td></tr><tr><td><table><tr><td><img src=\"data\\\\config\\\\gui\\\\Backgrounds\\\\Prototype\\\\world_event_frames\\\\world_event_03_mailimage.bkg\" /></td></tr><tr><td class=\"mailblock-text\"><p>[PLAYERNAME],</p><p>Good to know you have recognized the seriousness of the situation and acted accordingly!</p><p>I appreciate your hard work, but keep in mind that we have still much to do and we can not rest now.</p><p>Not all of partners have come back to us yet. We need to stand firm and show that they can accept our more reasonable offers without guilt.</p><p>I expect you to keep your nose to that grindstone!</p></td></tr></table></td></tr></table></p><p>[GUIDNAME 1005764]</p></mailtext>", "ko": "<mailtext><p><table class=\"mailblock-blank\"><tr><td class=\"mailblock-headline\">[GUIDNAME 3058000]</td></tr><tr><td><table><tr><td><img src=\"data\\\\config\\\\gui\\\\Backgrounds\\\\Prototype\\\\world_event_frames\\\\world_event_03_mailimage.bkg\" /></td></tr><tr><td class=\"mailblock-text\"><p>[PLAYERNAME],</p><p>상황의 심각성을 깨닫고 그에 맞게 행동했다니 다행입니다!</p><p>노고에 감사하지만, 아직 할 일이 많고 지금 쉴 수는 없다는 점을 명심하십시오.</p><p>모든 협력사가 아직 돌아온 것은 아닙니다. 굳건히 버티면서, 그들이 우리의 더 합리적인 제안을 거리낌 없이 받아들일 수 있다는 걸 보여 줘야 합니다.</p><p>앞으로도 쉬지 말고 매진하기를 기대하겠습니다!</p></td></tr></table></td></tr></table></p><p>[GUIDNAME 1005764]</p></mailtext>", "status": "reviewed"}
+{"key": "7111164", "en": "Assessing your current performance", "ko": "현재 성과 평가", "status": "reviewed"}
+{"key": "7111165", "en": "<mailtext><p><table class=\"mailblock-blank\"><tr><td class=\"mailblock-headline\">[GUIDNAME 3058000]</td></tr><tr><td><table><tr><td><img src=\"data\\\\config\\\\gui\\\\Backgrounds\\\\Prototype\\\\world_event_frames\\\\world_event_03_mailimage.bkg\" /></td></tr><tr><td class=\"mailblock-text\"><p>[PLAYERNAME]!</p><p>After all that I know about you, I expected more.</p><p>Your top priority should be to help Global Trust recover from this current slump. Not only does the welfare of the company depend your success, but also that of all the people who work for Global Trust.</p><p>I can understand that you apparently care nothing for the financial boni you would receive upon successful completion of the mission. But perhaps the people whose future is in your hands means something to you? I expect a quick report announcing your success!</p></td></tr></table></td></tr></table></p><p>[GUIDNAME 1005764]</p></mailtext>", "ko": "<mailtext><p><table class=\"mailblock-blank\"><tr><td class=\"mailblock-headline\">[GUIDNAME 3058000]</td></tr><tr><td><table><tr><td><img src=\"data\\\\config\\\\gui\\\\Backgrounds\\\\Prototype\\\\world_event_frames\\\\world_event_03_mailimage.bkg\" /></td></tr><tr><td class=\"mailblock-text\"><p>[PLAYERNAME]!</p><p>그간 보여 준 모습을 생각하면 더 많은 걸 기대했습니다.</p><p>최우선 과제는 글로벌 트러스트가 지금의 침체에서 벗어나도록 돕는 것이어야 합니다. 이 일의 성공에 회사의 안녕뿐 아니라 글로벌 트러스트에서 일하는 모든 사람의 안녕이 달려 있습니다.</p><p>임무를 성공적으로 마치면 받을 금전적 보너스에는 관심이 없는 모양이군요. 이해합니다. 하지만 미래를 맡긴 사람들이라면 조금은 신경이 쓰이지 않습니까? 성공을 알리는 보고를 곧 받기를 기대하겠습니다!</p></td></tr></table></td></tr></table></p><p>[GUIDNAME 1005764]</p></mailtext>", "status": "reviewed"}
+{"key": "7111166", "en": "Summary of your success.", "ko": "성공 요약.", "status": "reviewed"}
+{"key": "7111167", "en": "<mailtext><p><table class=\"mailblock-blank\"><tr><td class=\"mailblock-headline\">[GUIDNAME 3058000]</td></tr><tr><td><table><tr><td><img src=\"data\\\\config\\\\gui\\\\Backgrounds\\\\Prototype\\\\world_event_frames\\\\world_event_03_mailimage.bkg\" /></td></tr><tr><td class=\"mailblock-text\"><p>[PLAYERNAME],</p><p>I would like to thank you on behalf of all Global Trust! You have shown both the competition and our partners just why this company still exists: We always adapt to the market and its needs!</p><p>I'm sure that this will not be the last we hear of you!</p><table><tr><td class=\"mailblock-pointbar\"><table><tr><td class=\"mailblock-pointbar-left\">Result:</td><td class=\"mailblock-pointbar-right\">[total_points]</td></tr></table></td><td class=\"mailblock-pointbar-spacer\"></td><td class=\"mailblock-pointbar\"><table><tr><td class=\"mailblock-pointbar-left\">Your contribution:</td><td class=\"mailblock-pointbar-right\">[player_points]</td></tr></table></td></tr></table></td></tr></table></td></tr></table></p><p>[GUIDNAME 1005764]</p></mailtext>", "ko": "<mailtext><p><table class=\"mailblock-blank\"><tr><td class=\"mailblock-headline\">[GUIDNAME 3058000]</td></tr><tr><td><table><tr><td><img src=\"data\\\\config\\\\gui\\\\Backgrounds\\\\Prototype\\\\world_event_frames\\\\world_event_03_mailimage.bkg\" /></td></tr><tr><td class=\"mailblock-text\"><p>[PLAYERNAME],</p><p>글로벌 트러스트 전체를 대표해 감사드립니다! 경쟁사와 협력사 모두에게 이 회사가 왜 아직 건재한지 보여 주었습니다. 우리는 언제나 시장과 그 요구에 적응합니다!</p><p>앞으로도 분명 좋은 소식을 다시 듣게 될 겁니다!</p><table><tr><td class=\"mailblock-pointbar\"><table><tr><td class=\"mailblock-pointbar-left\">결과:</td><td class=\"mailblock-pointbar-right\">[total_points]</td></tr></table></td><td class=\"mailblock-pointbar-spacer\"></td><td class=\"mailblock-pointbar\"><table><tr><td class=\"mailblock-pointbar-left\">기여도:</td><td class=\"mailblock-pointbar-right\">[player_points]</td></tr></table></td></tr></table></td></tr></table></td></tr></table></p><p>[GUIDNAME 1005764]</p></mailtext>", "status": "reviewed"}
+{"key": "7111101", "en": "Data trap", "ko": "데이터 트랩", "status": "reviewed"}
+{"key": "7111102", "en": "Recovery cells", "ko": "회수 전지", "status": "reviewed"}
+{"key": "7111103", "en": "Energy renovation", "ko": "에너지 개량", "status": "reviewed"}
+{"key": "7111104", "en": "[GUIDNAME 7110001] - Data trap", "ko": "[GUIDNAME 7110001] - 데이터 트랩", "status": "reviewed"}
+{"key": "7111105", "en": "[GUIDNAME 7110001] - Recovery cells", "ko": "[GUIDNAME 7110001] - 회수 전지", "status": "reviewed"}
+{"key": "7111106", "en": "[GUIDNAME 7110001] - Energy renovation", "ko": "[GUIDNAME 7110001] - 에너지 개량", "status": "reviewed"}
+{"key": "7111154", "en": "<p><rewardname>[GUIDNAME 7111101]</rewardname></p><p>[GUIDNAME 7111159]<br />[GUIDNAME 7111170]</p><rewardfoot>[GUIDNAME 1206289]</rewardfoot>", "ko": null, "status": "keep"}
+{"key": "7111159", "en": "Improves all [GUIDNAME 7110001] type Buildings in this sector.", "ko": "이 섹터의 모든 [GUIDNAME 7110001] 유형 건물을 개선합니다.", "status": "reviewed"}
+{"key": "7111168", "en": "<p><rewardname>[GUIDNAME 7111102]</rewardname></p><p>[GUIDNAME 7111159]<br />[GUIDNAME 7111171]</p><rewardfoot>[GUIDNAME 1206289]</rewardfoot>", "ko": null, "status": "keep"}
+{"key": "7111169", "en": "<p><rewardname>[GUIDNAME 7111103]</rewardname></p><p>[GUIDNAME 7111159]<br />[GUIDNAME 7111172]</p><rewardfoot>[GUIDNAME 1206289]</rewardfoot>", "ko": null, "status": "keep"}
+{"key": "7111170", "en": "<icon type=\"autosize\" guid=\"2600002\" /> Maintenance costs reduced", "ko": "<icon type=\"autosize\" guid=\"2600002\" /> 유지비 감소", "status": "reviewed"}
+{"key": "7111171", "en": "<icon type=\"autosize\" guid=\"2600065\" /> Energy consumption reduced", "ko": "<icon type=\"autosize\" guid=\"2600065\" /> 에너지 소비 감소", "status": "reviewed"}
+{"key": "7111172", "en": "[GUIDNAME 7111170]<br>[GUIDNAME 7111171]", "ko": null, "status": "keep"}
+{"key": "7111132", "en": "There we go!", "ko": "해냈다!", "status": "reviewed"}
+{"key": "7111133", "en": "Green as steel", "ko": "강철처럼 푸르게", "status": "reviewed"}
+{"key": "7111134", "en": "Tycoon all the way through", "ko": "뼛속까지 타이쿤", "status": "reviewed"}
+{"key": "7111135", "en": "Autumn in the City", "ko": "도시의 가을", "status": "reviewed"}
+{"key": "7111136", "en": "Closing out sale! Sale! Everything must go!", "ko": "폐점 정리! 세일! 전부 처분!", "status": "reviewed"}
+{"key": "7111141", "en": "Bailout", "ko": "구제 금융", "status": "reviewed"}
+{"key": "7111142", "en": "The bonuses are guaranteed", "ko": "보너스는 따 놓은 당상", "status": "reviewed"}
+{"key": "7111143", "en": "Debt cut", "ko": "채무 탕감", "status": "reviewed"}
+{"key": "7111149", "en": "Flawless", "ko": "완벽", "status": "reviewed"}
+{"key": "7111137", "en": "Complete the single mission \"[GUIDNAME 7111000]\".", "ko": "단독 임무 \"[GUIDNAME 7111000]\"을 완료하십시오.", "status": "reviewed"}
+{"key": "7111138", "en": "[GUIDNAME 1117030] You have successfully completed the bonus mission \"[GUIDNAME 7111000]\".", "ko": "[GUIDNAME 1117030] 보너스 임무 \"[GUIDNAME 7111000]\"을 완료했습니다.", "status": "reviewed"}
+{"key": "7111139", "en": "[GUIDNAME 1117030] You have successfully completed the bonus mission \"[GUIDNAME 7111001]\".", "ko": "[GUIDNAME 1117030] 보너스 임무 \"[GUIDNAME 7111001]\"를 완료했습니다.", "status": "reviewed"}
+{"key": "7111140", "en": "Complete the single mission \"[GUIDNAME 7111001]\".", "ko": "단독 임무 \"[GUIDNAME 7111001]\"를 완료하십시오.", "status": "reviewed"}
+{"key": "7111144", "en": "Successfully complete \"[GUIDNAME 3058002]\" in the World Event \"[GUIDNAME 3058000]\".", "ko": "월드 이벤트 \"[GUIDNAME 3058000]\"에서 \"[GUIDNAME 3058002]\"을 완료하십시오.", "status": "reviewed"}
+{"key": "7111145", "en": "You completed \"[GUIDNAME 3058002]\" in the World Event \"[GUIDNAME 3058000]\".", "ko": "월드 이벤트 \"[GUIDNAME 3058000]\"에서 \"[GUIDNAME 3058002]\"을 완료했습니다.", "status": "reviewed"}
+{"key": "7111146", "en": "[GUIDNAME 1116810] You have built all of the Distrust buildings.", "ko": "[GUIDNAME 1116810] 디스트러스트 건물을 모두 지었습니다.", "status": "reviewed"}
+{"key": "7111147", "en": "[GUIDNAME 1117025] Thanks to you, autumn has arrived.", "ko": "[GUIDNAME 1117025] 노력 덕분에 가을이 찾아왔습니다.", "status": "reviewed"}
+{"key": "7111148", "en": "[GUIDNAME 1116809] You have opened the shopping season.", "ko": "[GUIDNAME 1116809] 쇼핑 시즌을 열었습니다.", "status": "reviewed"}
+{"key": "7111150", "en": "[GUIDNAME 1116809] You have built a [GUIDNAME 7110014] of the [GUIDNAME 2600026].", "ko": "[GUIDNAME 1116809] [GUIDNAME 2600026]의 [GUIDNAME 7110014]을 지었습니다.", "status": "reviewed"}
+{"key": "7111173", "en": "You completed \"[GUIDNAME 3058001]\" in the World Event \"[GUIDNAME 3058000]\".", "ko": "월드 이벤트 \"[GUIDNAME 3058000]\"에서 \"[GUIDNAME 3058001]\"를 완료했습니다.", "status": "reviewed"}

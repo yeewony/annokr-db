@@ -1,0 +1,13 @@
+{"key": "100581", "en": "Do you really want to exit \"Anno 2205\"?", "ko": "정말 \"Anno 2205\"를 종료하시겠습니까?", "status": "reviewed"}
+{"key": "100582", "en": "Exit Game", "ko": "게임 종료", "status": "reviewed"}
+{"key": "108574", "en": "Return to game", "ko": "게임으로 돌아가기", "status": "reviewed"}
+{"key": "116443", "en": "[LOGISTICICON_RESIDENCE 0][LOGISTICICON_RESIDENCE 1]", "ko": null, "status": "keep"}
+{"key": "116444", "en": "[LOGISTICICON_FACTORY 0][LOGISTICICON_FACTORY 1]", "ko": null, "status": "keep"}
+{"key": "119928", "en": "Error!", "ko": "오류!", "status": "reviewed"}
+{"key": "119929", "en": "Unknown Error.", "ko": "알 수 없는 오류.", "status": "reviewed"}
+{"key": "119985", "en": "Loading...", "ko": "불러오는 중...", "status": "reviewed"}
+{"key": "120749", "en": "Cancel Corporation Creation", "ko": "기업 생성 취소", "status": "reviewed"}
+{"key": "120750", "en": "Do you really want to cancel corporation creation?", "ko": "정말 기업 생성을 취소하시겠습니까?", "status": "reviewed"}
+{"key": "120788", "en": "Are you sure you want to apply default settings?", "ko": "기본 설정을 적용하시겠습니까?", "status": "reviewed"}
+{"key": "119986", "en": "New Owner", "ko": "새 소유주", "status": "reviewed"}
+{"key": "120789", "en": "Apply Default Settings", "ko": "기본 설정 적용", "status": "reviewed"}

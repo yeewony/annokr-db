@@ -1,0 +1,60 @@
+{"key": "12012825", "en": "\"I am A.D.A.M, your Artificial Data Amalgamation Messenger. My mainframe has been brought into orbit. Opening an astronaut training facility is advisable.\"", "ko": "\"저는 A.D.A.M., 인공 데이터 통합 전달자(Artificial Data Amalgamation Messenger)입니다. 제 메인프레임이 궤도로 옮겨졌습니다. 우주비행사 훈련 시설을 여는 것이 바람직합니다.\"", "status": "reviewed"}
+{"key": "12012826", "en": "\"My hardware is now safe from climate changes and terrorist attacks, but cannot operate without human experts. The first shuttle launch is your responsibility.\"", "ko": "\"이제 제 하드웨어는 기후 변화와 테러 공격으로부터 안전하지만, 인간 전문가 없이는 가동할 수 없습니다. 첫 셔틀 발사는 귀사의 책임입니다.\"", "status": "reviewed"}
+{"key": "12012827", "en": "\"Preparations for your arrival are complete. My physical representation is ready to greet you, please do not be put off by it.\"", "ko": "\"도착 준비가 끝났습니다. 제 물리적 형상이 맞이할 준비를 마쳤습니다. 부디 놀라지 마십시오.\"", "status": "reviewed"}
+{"key": "12012828", "en": "\"Expanding the station allows me to implement new technologies for you. I recommend connecting further workshops to my mainframe.\"", "ko": "\"정거장을 확장하면 새 기술을 구현해 드릴 수 있습니다. 작업장을 제 메인프레임에 더 연결할 것을 권고합니다.\"", "status": "reviewed"}
+{"key": "12012829", "en": "\"The staff are highly trained in their fields, but your corporate strategy decides where they direct their expertise. Consult the available technologies to make a decision.\"", "ko": "\"직원들은 각자 분야에서 고도로 훈련되었지만, 그 전문 지식을 어디에 쓸지는 귀사의 경영 전략이 결정합니다. 사용 가능한 기술을 살펴보고 결정하십시오.\"", "status": "reviewed"}
+{"key": "12012830", "en": "\"I can only focus on optimizing a limited amount of processes at a time. Please decide on a course of action.\"", "ko": "\"한 번에 최적화에 집중할 수 있는 과정의 수는 제한되어 있습니다. 행동 방침을 정해 주십시오.\"", "status": "reviewed"}
+{"key": "12012831", "en": "[NOTIFICATION_CHARACTER_NAME] will guide you through setting up your orbital station.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 궤도 정거장 구축을 안내합니다.", "status": "reviewed"}
+{"key": "12012832", "en": "[NOTIFICATION_CHARACTER_NAME] informs you that the station is ready for shuttle arrivals.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 정거장에서 셔틀을 받을 준비가 되었다고 알립니다.", "status": "reviewed"}
+{"key": "12012833", "en": "[NOTIFICATION_CHARACTER_NAME] has prepared your arrival.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 도착 준비를 마쳤습니다.", "status": "reviewed"}
+{"key": "12012834", "en": "[NOTIFICATION_CHARACTER_NAME] instructs you about expansion options.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 확장 방법을 알려 줍니다.", "status": "reviewed"}
+{"key": "12012835", "en": "[NOTIFICATION_CHARACTER_NAME] advises you to consult the Technology Nexus.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 기술 넥서스를 살펴보라고 조언합니다.", "status": "reviewed"}
+{"key": "12012836", "en": "[NOTIFICATION_CHARACTER_NAME] provides an overview.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 개요를 알려 줍니다.", "status": "reviewed"}
+{"key": "12012876", "en": "[NOTIFICATION_CHARACTER_NAME] prepares the next step.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 다음 단계를 준비합니다.", "status": "reviewed"}
+{"key": "12012877", "en": "[NOTIFICATION_CHARACTER_NAME] confirms a successful launch.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 발사 성공을 확인합니다.", "status": "reviewed"}
+{"key": "12012878", "en": "[NOTIFICATION_CHARACTER_NAME] welcomes you on the station.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 정거장에 온 것을 환영합니다.", "status": "reviewed"}
+{"key": "12012879", "en": "[NOTIFICATION_CHARACTER_NAME] integrates the new module.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 새 모듈을 통합합니다.", "status": "reviewed"}
+{"key": "12012880", "en": "[NOTIFICATION_CHARACTER_NAME]  awaits your decision.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 결정을 기다립니다.", "status": "reviewed"}
+{"key": "12012881", "en": "[NOTIFICATION_CHARACTER_NAME] has started implementation.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 구현을 시작했습니다.", "status": "reviewed"}
+{"key": "12012837", "en": "Build a Training Center in any Region", "ko": "아무 지역에나 훈련 센터를 건설하십시오", "status": "reviewed"}
+{"key": "12012839", "en": "Recruit and train Astronauts", "ko": "우주비행사를 모집하고 훈련시키십시오", "status": "reviewed"}
+{"key": "12012874", "en": "Launch the first shuttle to the Orbital Station", "ko": "궤도 정거장으로 첫 셔틀을 발사하십시오", "status": "reviewed"}
+{"key": "12012893", "en": "Build a Connector at the A.D.A.M. Mainframe", "ko": "A.D.A.M. 메인프레임에 연결부를 건설하십시오", "status": "reviewed"}
+{"key": "12012847", "en": "Construct any Orbital Workshop", "ko": "궤도 작업장을 아무거나 하나 건설하십시오", "status": "reviewed"}
+{"key": "12012873", "en": "Open the Technology Nexus", "ko": "기술 넥서스를 여십시오", "status": "reviewed"}
+{"key": "12012851", "en": "Select a Technology", "ko": "기술을 하나 선택하십시오", "status": "reviewed"}
+{"key": "12012892", "en": "Enter the [CONDITION_ACTIVE_SESSION_SESSION]", "ko": "[CONDITION_ACTIVE_SESSION_SESSION]에 들어가십시오", "status": "reviewed"}
+{"key": "12013548", "en": "Orbital Program", "ko": "궤도 프로그램", "status": "reviewed"}
+{"key": "12012882", "en": "Technologies", "ko": "기술", "status": "reviewed"}
+{"key": "12013061", "en": "\"A suggestion, perhaps? The temperature is still being risen on this hemisphere, I'd recommend rewarding your employees. Organizing and supplying a summer festival wouldn't go amiss.\"", "ko": "\"제안을 하나 드려도 되겠습니까? 이 반구는 아직 기온이 오르고 있으니, 직원들에게 보상을 해 주시기를 권합니다. 여름 축제를 열고 물자를 대 주신다면 나쁘지 않을 겁니다.\"", "status": "reviewed"}
+{"key": "12013062", "en": "\"Not only is this an opportunity to relax, but also to invite a few Global Union officials. If you could welcome them, I'll handle the rest with hammering out deals on near earth orbit and other issues...\"", "ko": "\"쉴 기회일 뿐 아니라 세계 연합 관리 몇 명을 초대할 기회이기도 합니다. 그분들을 맞아 주시면, 나머지는 제가 맡아 지구 근궤도 문제와 다른 현안들에 대한 협상을 마무리하겠습니다...\"", "status": "reviewed"}
+{"key": "12013063", "en": "\"As a finishing touch there's one more thing we need. There's a local tradition I'd like to see revived, even if the date can't be determined anymore. Just be careful not to have it stolen!\"", "ko": "\"마무리로 하나가 더 필요합니다. 이제는 날짜조차 알 수 없게 되었지만, 되살리고 싶은 지역 전통이 하나 있습니다. 도둑맞지 않도록 조심하기만 하십시오!\"", "status": "reviewed"}
+{"key": "12013064", "en": "Ornamental Maypole unlocked", "ko": "장식용 메이폴 잠금 해제", "status": "reviewed"}
+{"key": "12013065", "en": "[NOTIFICATION_CHARACTER_NAME] recommends the organisation of a corporate summer event.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 회사 여름 행사를 열자고 권합니다.", "status": "reviewed"}
+{"key": "12013066", "en": "[NOTIFICATION_CHARACTER_NAME] mentions dealings with Global Union representatives.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 세계 연합 대표들과의 협상을 언급합니다.", "status": "reviewed"}
+{"key": "12013067", "en": "[NOTIFICATION_CHARACTER_NAME] describes an old tradition.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 오래된 전통을 설명합니다.", "status": "reviewed"}
+{"key": "12013089", "en": "\"Suppose I would've gotten my hands on a celebrity architect's work, would you be interested? Help me out with some cargo and it's all yours. I know you can't resist a pretty trinket.\"", "ko": "\"유명 건축가의 작품을 제가 손에 넣었다고 치면, 관심 있으십니까? 화물 좀 도와주시면 전부 드리겠습니다. 예쁜 장식품이라면 못 참으시는 거 압니다.\"", "status": "reviewed"}
+{"key": "12013091", "en": "[NOTIFICATION_CHARACTER_NAME] offers you a unique blueprint.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 하나뿐인 설계도를 제안합니다.", "status": "reviewed"}
+{"key": "12013096", "en": "[NOTIFICATION_CHARACTER_NAME] hurriedly hands you the blueprints.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 서둘러 설계도를 건넵니다.", "status": "reviewed"}
+{"key": "12013103", "en": "[NOTIFICATION_CHARACTER_NAME] can't stay in one place with the blueprints.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 설계도를 들고 한곳에 머무를 수 없습니다.", "status": "reviewed"}
+{"key": "12013090", "en": "Ornamental Lilly Sculpture unlocked", "ko": "장식용 백합 조각상 잠금 해제", "status": "reviewed"}
+{"key": "12013098", "en": "\"How is anyone supposed to work in this heat! I ordered an entire ice cream shipment, but it's melting out at sea! Get it here asap and treat yourself to some ice cream when you're done.\"", "ko": "\"이렇게 더운데 누가 일을 하겠어! 아이스크림을 한 배 가득 주문했는데, 바다 위에서 녹고 있다고! 최대한 빨리 가져다주고, 일 끝나면 아이스크림 하나 먹고 가.\"", "status": "reviewed"}
+{"key": "12013101", "en": "[NOTIFICATION_CHARACTER_NAME] is distraught over his stranded ice cream.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 오도 가도 못하는 아이스크림 때문에 애가 탑니다.", "status": "reviewed"}
+{"key": "12013102", "en": "[NOTIFICATION_CHARACTER_NAME] urges you to treat yourself to some ice cream.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 아이스크림을 좀 먹어 보라고 권합니다.", "status": "reviewed"}
+{"key": "12013126", "en": "\"This heat is starting to dissolve my equipment and I'm about to follow. With some proper hardware coolers I can start working again, maybe even help you out a bit.\"", "ko": "\"더위에 장비가 녹아내리기 시작했고, 나도 곧 그렇게 될 것 같아. 제대로 된 하드웨어 냉각기만 있으면 다시 일할 수 있어. 어쩌면 너를 좀 도와줄 수도 있고.\"", "status": "reviewed"}
+{"key": "12013127", "en": "[NOTIFICATION_CHARACTER_NAME] complains about her data node overheating.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 데이터 노드가 과열된다고 투덜댑니다.", "status": "reviewed"}
+{"key": "12013128", "en": "[NOTIFICATION_CHARACTER_NAME] thanks you by breaching an account in your honor.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 보답으로 계좌 하나를 털어 줍니다.", "status": "reviewed"}
+{"key": "12013129", "en": "\"This is usually the time of year business is quietest. And frankly, we all could use a vacation. So why don't you take of advantage of this to garner a few favors?\"", "ko": "\"보통 이맘때가 일 년 중 사업이 가장 한가합니다. 솔직히 다들 휴가가 필요하죠. 그러니 이 기회에 호의를 좀 쌓아 두시면 어떻겠습니까?\"", "status": "reviewed"}
+{"key": "12013130", "en": "[NOTIFICATION_CHARACTER_NAME] advises you to play nice.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 원만하게 처신하라고 조언합니다.", "status": "reviewed"}
+{"key": "12013131", "en": "[NOTIFICATION_CHARACTER_NAME] appreciates your cooperation.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 협조에 감사합니다.", "status": "reviewed"}
+{"key": "12013145", "en": "Vote for any Big Five corporation in the Council", "ko": "평의회에서 빅 파이브 기업 아무 곳에나 투표하십시오", "status": "reviewed"}
+{"key": "12013146", "en": "Successfully transfer a patent to any Big Five corporation", "ko": "빅 파이브 기업 아무 곳에나 특허를 이전하십시오", "status": "reviewed"}
+{"key": "12013132", "en": "\"It sure is less cold than usual! But climate change is a thing of the past if you ask me. Even so, Doctor Killjoy wants ice floe samples. Something about ice layers and what went down in the 21st century?\"", "ko": "\"확실히 평소보다 덜 춥네요! 그래도 제가 보기엔 기후 변화는 이제 옛날 얘기예요. 그런데도 깐깐 박사님은 유빙 시료를 원해요. 얼음층이랑 21세기에 있었던 일에 대한 거라나 뭐라나?\"", "status": "reviewed"}
+{"key": "12013133", "en": "[NOTIFICATION_CHARACTER_NAME] has an assignment in the name of climate research.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 기후 연구를 위한 의뢰를 맡깁니다.", "status": "reviewed"}
+{"key": "12013134", "en": "[NOTIFICATION_CHARACTER_NAME] thanks you, but is doubtful about the results.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 고마워하지만, 결과에는 의구심을 품습니다.", "status": "reviewed"}
+{"key": "12013135", "en": "\"No doubt you've seen the amazing meteor showers lately? If you bring the meteorites to me, I'll pay you double their worth. Just, don't mention this to my superior, please?\"", "ko": "\"요즘 멋진 유성우를 보셨을 겁니다. 운석을 가져다주시면 값의 두 배를 쳐 드리겠습니다. 다만 상사께는 말씀하지 말아 주시겠습니까?\"", "status": "reviewed"}
+{"key": "12013136", "en": "[NOTIFICATION_CHARACTER_NAME] gushes about meteorites.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 운석 이야기에 열을 올립니다.", "status": "reviewed"}
+{"key": "12013137", "en": "[NOTIFICATION_CHARACTER_NAME] is delighted about the specimens.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 표본을 보고 크게 기뻐합니다.", "status": "reviewed"}
+{"key": "12013073", "en": "Step 1 out of 3", "ko": "3단계 중 1단계", "status": "reviewed"}
+{"key": "12013074", "en": "Step 2 out of 3", "ko": "3단계 중 2단계", "status": "reviewed"}
+{"key": "12013075", "en": "Step 3 out of 3", "ko": "3단계 중 3단계", "status": "reviewed"}

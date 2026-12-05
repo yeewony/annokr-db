@@ -1,0 +1,1782 @@
+{"key": "11", "en": "Cobblestone street", "ko": "포석 도로", "status": "reviewed"}
+{"key": "12", "en": "Südweg", "ko": "남방 도로", "status": "reviewed"}
+{"key": "13", "en": "Südsteinstraße", "ko": "남방 포석 도로", "status": "reviewed"}
+{"key": "20", "en": "Magnificent square", "ko": "웅장한 광장", "status": "reviewed"}
+{"key": "21", "en": "Princely square", "ko": "제후의 광장", "status": "reviewed"}
+{"key": "22", "en": "Oriental square", "ko": "동방 광장", "status": "reviewed"}
+{"key": "10", "en": "Dirt road", "ko": "비포장 도로", "status": "reviewed"}
+{"key": "23", "en": "Venetian plaza", "ko": "베네치아 광장", "status": "reviewed"}
+{"key": "40", "en": "Palm tree", "ko": "야자나무", "status": "reviewed"}
+{"key": "41", "en": "Fir", "ko": "솔", "status": "reviewed"}
+{"key": "42", "en": "Deciduous tree", "ko": "활엽수", "status": "reviewed"}
+{"key": "44", "en": "Tree", "ko": "나무", "status": "reviewed"}
+{"key": "90", "en": "Fir_Lumber", "ko": "Fir_Lumber", "status": "keep"}
+{"key": "91", "en": "Leaftree_Lumber", "ko": "Leaftree_Lumber", "status": "keep"}
+{"key": "92", "en": "Palmtree_Lumber", "ko": "Palmtree_Lumber", "status": "keep"}
+{"key": "387", "en": "CampaignFlowers", "ko": "CampaignFlowers", "status": "reviewed"}
+{"key": "388", "en": "CampaignBush", "ko": "CampaignBush", "status": "reviewed"}
+{"key": "505", "en": "Shipwreck", "ko": "난파선", "status": "reviewed"}
+{"key": "510", "en": "n_cataracts", "ko": "n_cataracts", "status": "keep"}
+{"key": "511", "en": "Holzbrücke", "ko": "나무다리", "status": "reviewed"}
+{"key": "512", "en": "Steinbrücke", "ko": "돌다리", "status": "reviewed"}
+{"key": "515", "en": "orient_stone_bridge", "ko": "orient_stone_bridge", "status": "keep"}
+{"key": "600", "en": "Resource deposit", "ko": "자원 매장지", "status": "reviewed"}
+{"key": "601", "en": "Reef", "ko": "암초", "status": "reviewed"}
+{"key": "602", "en": "Bear's cave", "ko": "곰 동굴", "status": "reviewed"}
+{"key": "603", "en": "River site", "ko": "강가", "status": "reviewed"}
+{"key": "604", "en": "Quartz deposit", "ko": "석영 매장지", "status": "reviewed"}
+{"key": "605", "en": "Stone deposit", "ko": "석재 매장지", "status": "reviewed"}
+{"key": "606", "en": "Minenpfad", "ko": "광산 길", "status": "reviewed"}
+{"key": "609", "en": "Resource deposit", "ko": "자원 매장지", "status": "reviewed"}
+{"key": "1007", "en": "Auftrag", "ko": "퀘스트", "status": "reviewed"}
+{"key": "1012", "en": "Reparieren", "ko": "수리", "status": "reviewed"}
+{"key": "1013", "en": "Stein", "ko": "석재", "status": "reviewed"}
+{"key": "1014", "en": "Quarz", "ko": "석영", "status": "reviewed"}
+{"key": "1016", "en": "Fisch", "ko": "생선", "status": "reviewed"}
+{"key": "1017", "en": "Salz", "ko": "소금", "status": "reviewed"}
+{"key": "1018", "en": "Perlen", "ko": "진주", "status": "reviewed"}
+{"key": "1019", "en": "Eisen", "ko": "철", "status": "reviewed"}
+{"key": "1020", "en": "Kohle", "ko": "석탄", "status": "reviewed"}
+{"key": "1021", "en": "Kupfer", "ko": "구리", "status": "reviewed"}
+{"key": "1022", "en": "Gold", "ko": "금", "status": "reviewed"}
+{"key": "1023", "en": "Sole", "ko": "염수", "status": "reviewed"}
+{"key": "1025", "en": "Pest", "ko": "역병", "status": "reviewed"}
+{"key": "1027", "en": "Feuer", "ko": "화재", "status": "reviewed"}
+{"key": "1028", "en": "Schatz", "ko": "보물", "status": "reviewed"}
+{"key": "1032", "en": "Belagerung", "ko": "포위", "status": "reviewed"}
+{"key": "1033", "en": "Übernahme", "ko": "점령", "status": "reviewed"}
+{"key": "1034", "en": "Explodiert", "ko": "폭발함", "status": "reviewed"}
+{"key": "1035", "en": "Neutral", "ko": "중립", "status": "reviewed"}
+{"key": "1036", "en": "Angriffsziel", "ko": "공격 목표", "status": "reviewed"}
+{"key": "1037", "en": "Beschuss", "ko": "포격", "status": "reviewed"}
+{"key": "1038", "en": "Angriff", "ko": "공격", "status": "reviewed"}
+{"key": "1039", "en": "Unterstützung", "ko": "지원", "status": "reviewed"}
+{"key": "1040", "en": "Unterminierung", "ko": "땅굴 공격", "status": "reviewed"}
+{"key": "1041", "en": "Cooldown", "ko": "대기시간", "status": "reviewed"}
+{"key": "1042", "en": "Agressives Verlegen", "ko": "공격적 이동", "status": "reviewed"}
+{"key": "1043", "en": "IslandStorageFull", "ko": "IslandStorageFull", "status": "reviewed"}
+{"key": "1044", "en": "Meeting place", "ko": "집결지", "status": "reviewed"}
+{"key": "1045", "en": "Kaperbrief", "ko": "사략 면허장", "status": "reviewed"}
+{"key": "1047", "en": "Stealth", "ko": "은신", "status": "reviewed"}
+{"key": "1048", "en": "Sandclock", "ko": "모래시계", "status": "reviewed"}
+{"key": "1100", "en": "Customizable resources", "ko": "사용자 지정 자원", "status": "reviewed"}
+{"key": "1102", "en": "Baumaterial sperren", "ko": "건축 자재 차단", "status": "reviewed"}
+{"key": "1121", "en": "Kiste klein", "ko": "작은 상자", "status": "reviewed"}
+{"key": "1152", "en": "Bilanz", "ko": "결산", "status": "reviewed"}
+{"key": "1160", "en": "Gold coins", "ko": "금화", "status": "reviewed"}
+{"key": "1161", "en": "Feature freigeschaltet", "ko": "기능 해금됨", "status": "reviewed"}
+{"key": "1162", "en": "Feature gesperrt", "ko": "기능 잠김", "status": "reviewed"}
+{"key": "1163", "en": "Mainquest", "ko": "메인 퀘스트", "status": "reviewed"}
+{"key": "1164", "en": "Sidequest", "ko": "사이드 퀘스트", "status": "reviewed"}
+{"key": "1165", "en": "Hilfsauftrag", "ko": "도움말 퀘스트", "status": "reviewed"}
+{"key": "1171", "en": "Reiter Orientgebäude", "ko": "동방 건물 탭", "status": "reviewed"}
+{"key": "1172", "en": "Militärpunkte", "ko": "군사 점수", "status": "reviewed"}
+{"key": "1106", "en": "Affected by sandstorm", "ko": "모래폭풍 영향 받음", "status": "reviewed"}
+{"key": "1174", "en": "Routenplanung: Eigenes Kontor", "ko": "경로 계획: 자기 창고", "status": "reviewed"}
+{"key": "1175", "en": "Routenplanung: Militärfilter", "ko": "경로 계획: 군사 필터", "status": "reviewed"}
+{"key": "1176", "en": "Routenplanung: Schifffilter", "ko": "경로 계획: 배 필터", "status": "reviewed"}
+{"key": "1177", "en": "Routenplanung: Kontorfilter", "ko": "경로 계획: 창고 필터", "status": "reviewed"}
+{"key": "1113", "en": "Questlog: Pfeil links", "ko": "퀘스트 일지: 왼쪽 화살표", "status": "reviewed"}
+{"key": "1114", "en": "Questlog: Pfeil rechts", "ko": "퀘스트 일지: 오른쪽 화살표", "status": "reviewed"}
+{"key": "1107", "en": "Steuereinnahmen", "ko": "세금 수입", "status": "reviewed"}
+{"key": "1108", "en": "Kontor: Itemreiter", "ko": "창고: 아이템 탭", "status": "reviewed"}
+{"key": "1101", "en": "Siegauftrag", "ko": "승리 퀘스트", "status": "reviewed"}
+{"key": "1109", "en": "Folgeauftrag", "ko": "후속 퀘스트", "status": "reviewed"}
+{"key": "1111", "en": "Gebäudekosten", "ko": "건물 비용", "status": "reviewed"}
+{"key": "1112", "en": "Schiffslimit", "ko": "배 한도", "status": "reviewed"}
+{"key": "1115", "en": "Militärlimit", "ko": "군사 한도", "status": "reviewed"}
+{"key": "1116", "en": "Objektliste: Städte", "ko": "객체 목록: 도시", "status": "reviewed"}
+{"key": "1117", "en": "Objektliste: Schiffe", "ko": "객체 목록: 배", "status": "reviewed"}
+{"key": "1119", "en": "Schiffsunterhaltskosten", "ko": "배 유지비", "status": "reviewed"}
+{"key": "1122", "en": "Armeeunterhaltskosten", "ko": "군대 유지비", "status": "reviewed"}
+{"key": "1124", "en": "Wenige Waren anbieten", "ko": "물품 조금 제공", "status": "reviewed"}
+{"key": "1128", "en": "Mittel Waren anbieten", "ko": "물품 보통 제공", "status": "reviewed"}
+{"key": "1129", "en": "Viele Waren anbieten", "ko": "물품 많이 제공", "status": "reviewed"}
+{"key": "1138", "en": "Ausgrabung läuft", "ko": "발굴 진행 중", "status": "reviewed"}
+{"key": "1139", "en": "Forschung läuft", "ko": "연구 진행 중", "status": "reviewed"}
+{"key": "1140", "en": "Turnier läuft", "ko": "마상 시합 진행 중", "status": "reviewed"}
+{"key": "1141", "en": "Kamelkarawane unterwegs", "ko": "낙타 대상 이동 중", "status": "reviewed"}
+{"key": "1142", "en": "Eselskarawane unterwegs", "ko": "당나귀 대상 이동 중", "status": "reviewed"}
+{"key": "1143", "en": "Alter Baum aktiv", "ko": "고목 활성", "status": "reviewed"}
+{"key": "1144", "en": "Wallfahrtsort aktiv", "ko": "순례지 활성", "status": "reviewed"}
+{"key": "1145", "en": "Akademie aktiv", "ko": "아카데미 활성", "status": "reviewed"}
+{"key": "1146", "en": "Alter Baum stillgelegt", "ko": "고목 비활성", "status": "reviewed"}
+{"key": "1147", "en": "Wallfahrtsort stillgelegt", "ko": "순례지 비활성", "status": "reviewed"}
+{"key": "1148", "en": "Akademie stillgelegt", "ko": "아카데미 비활성", "status": "reviewed"}
+{"key": "1149", "en": "Edelsteine", "ko": "보석", "status": "reviewed"}
+{"key": "1153", "en": "Verlademenge 1t", "ko": "적재량 1t", "status": "reviewed"}
+{"key": "1154", "en": "Verlademenge 10t", "ko": "적재량 10t", "status": "reviewed"}
+{"key": "1155", "en": "Verlademenge max", "ko": "적재량 최대", "status": "reviewed"}
+{"key": "1156", "en": "Honour", "ko": "명예", "status": "reviewed"}
+{"key": "1178", "en": "Clay soil", "ko": "점토 토양", "status": "reviewed"}
+{"key": "1179", "en": "Handelspreis", "ko": "거래 가격", "status": "reviewed"}
+{"key": "1180", "en": "Handelsmenge", "ko": "거래량", "status": "reviewed"}
+{"key": "1181", "en": "Trade reputation", "ko": "교역 평판", "status": "reviewed"}
+{"key": "1182", "en": "Handel aktiv", "ko": "교역 활성", "status": "reviewed"}
+{"key": "1183", "en": "Route aktiv", "ko": "경로 활성", "status": "reviewed"}
+{"key": "1184", "en": "Patrouille aktiv", "ko": "순찰 활성", "status": "reviewed"}
+{"key": "1185", "en": "Eskorte aktiv", "ko": "호위 활성", "status": "reviewed"}
+{"key": "1186", "en": "Korsaren Talent Stufe 1", "ko": "해적 재능 1단계", "status": "reviewed"}
+{"key": "1187", "en": "Korsaren Talent Stufe 2", "ko": "해적 재능 2단계", "status": "reviewed"}
+{"key": "1188", "en": "Okzident Talent Stufe 1", "ko": "서방 재능 1단계", "status": "reviewed"}
+{"key": "1189", "en": "Okzident Talent Stufe 2", "ko": "서방 재능 2단계", "status": "reviewed"}
+{"key": "1190", "en": "Orient Talent Stufe 1", "ko": "동방 재능 1단계", "status": "reviewed"}
+{"key": "1191", "en": "Orient Talent Stufe 2", "ko": "동방 재능 2단계", "status": "reviewed"}
+{"key": "1192", "en": "Ruf", "ko": "평판", "status": "reviewed"}
+{"key": "1193", "en": "Ansehen", "ko": "위신", "status": "reviewed"}
+{"key": "1194", "en": "Sammelpunkt setzen", "ko": "집결지 설정", "status": "reviewed"}
+{"key": "1195", "en": "Kontor: Passivhandel", "ko": "창고: 수동 교역", "status": "reviewed"}
+{"key": "1196", "en": "Itemkategorie: Saatgut", "ko": "아이템 분류: 씨앗", "status": "reviewed"}
+{"key": "1197", "en": "Itemkategorie: Geleitzoll", "ko": "아이템 분류: 호위 통행세", "status": "reviewed"}
+{"key": "1198", "en": "Itemkategorie: Bauplan", "ko": "아이템 분류: 건설 설계도", "status": "reviewed"}
+{"key": "1199", "en": "Itemkategorie: Diplomatische Bulle", "ko": "아이템 분류: 외교 칙서", "status": "reviewed"}
+{"key": "1200", "en": "Baumenü Reiter: Öffentliche Gebäude", "ko": null, "status": "skip"}
+{"key": "1201", "en": "Baumenü Reiter: Militär/Hafen", "ko": null, "status": "skip"}
+{"key": "1202", "en": "Baumenü Reiter: Ziergebäude", "ko": null, "status": "skip"}
+{"key": "1203", "en": "Baumenü Reiter: Produktion I", "ko": null, "status": "skip"}
+{"key": "1204", "en": "Baumenü Reiter: Produktion II", "ko": null, "status": "skip"}
+{"key": "1205", "en": "Bestätigung", "ko": "확인", "status": "reviewed"}
+{"key": "1206", "en": "Abbruch", "ko": "취소", "status": "reviewed"}
+{"key": "1207", "en": "Armeestatus: Kampf", "ko": "군대 상태: 전투", "status": "reviewed"}
+{"key": "1208", "en": "Armeestatus: Belagert", "ko": "군대 상태: 포위됨", "status": "reviewed"}
+{"key": "1209", "en": "Armeestatus: Rückzug", "ko": "군대 상태: 후퇴", "status": "reviewed"}
+{"key": "1210", "en": "Armeestatus: Angriff", "ko": "군대 상태: 공격", "status": "reviewed"}
+{"key": "1211", "en": "Armeestatus: Landungsboot", "ko": "군대 상태: 상륙정", "status": "reviewed"}
+{"key": "1212", "en": "Armeestatus: Tross", "ko": "군대 상태: 치중대", "status": "reviewed"}
+{"key": "1213", "en": "Armeestatus: Unbeschäftigt", "ko": "군대 상태: 대기", "status": "reviewed"}
+{"key": "1214", "en": "Schiffstatus: Im Kampf", "ko": "배 상태: 전투 중", "status": "reviewed"}
+{"key": "1215", "en": "Schiffstatus: Route", "ko": "배 상태: 경로", "status": "reviewed"}
+{"key": "1216", "en": "Schiffstatus: Expedition", "ko": "배 상태: 탐험", "status": "reviewed"}
+{"key": "1217", "en": "Schiffstatus: Unbeschäftigt", "ko": "배 상태: 대기", "status": "reviewed"}
+{"key": "1218", "en": "Schiffstatus: Eskorte", "ko": "배 상태: 호위", "status": "reviewed"}
+{"key": "1219", "en": "Schiffstatus: Patrouille", "ko": "배 상태: 순찰", "status": "reviewed"}
+{"key": "1220", "en": "Strategiekarte: Hafenmeisterei", "ko": "전략 지도: 항구 관리인 사무소", "status": "reviewed"}
+{"key": "1221", "en": "Bürgerrecht", "ko": "시민권", "status": "reviewed"}
+{"key": "1222", "en": "Handelsprivileg", "ko": "교역 특권", "status": "reviewed"}
+{"key": "1223", "en": "Adelstitel", "ko": "귀족 칭호", "status": "reviewed"}
+{"key": "1224", "en": "Gesandtenbrief", "ko": "사절 서신", "status": "reviewed"}
+{"key": "1225", "en": "Bettler verjagen", "ko": "거지 쫓아내기", "status": "reviewed"}
+{"key": "1226", "en": "Trefferpunkte", "ko": "내구도", "status": "reviewed"}
+{"key": "1227", "en": "Leere Ladekammer", "ko": "빈 화물칸", "status": "reviewed"}
+{"key": "1228", "en": "Angriffskraft", "ko": "공격력", "status": "reviewed"}
+{"key": "1229", "en": "Waren verladen", "ko": "물품 적재", "status": "reviewed"}
+{"key": "1230", "en": "Zeitanzeige", "ko": "시간 표시", "status": "reviewed"}
+{"key": "1231", "en": "Grüner Haken", "ko": "초록 체크 표시", "status": "reviewed"}
+{"key": "1232", "en": "Red Cross", "ko": "빨간 X 표시", "status": "reviewed"}
+{"key": "1233", "en": "Medaillen: Bronze", "ko": "메달: 동", "status": "reviewed"}
+{"key": "1234", "en": "Medaillen: Silber", "ko": "메달: 은", "status": "reviewed"}
+{"key": "1235", "en": "Medals: Gold", "ko": "메달: 금", "status": "reviewed"}
+{"key": "1236", "en": "Medaillen", "ko": "메달", "status": "reviewed"}
+{"key": "1237", "en": "Bonusinhalte", "ko": "보너스 콘텐츠", "status": "reviewed"}
+{"key": "1238", "en": "Erfolge", "ko": "업적", "status": "reviewed"}
+{"key": "1239", "en": "Geringer Tribut: Goldmünzen", "ko": null, "status": "skip"}
+{"key": "1240", "en": "Mittlerer Tribut: Goldmünzen", "ko": null, "status": "skip"}
+{"key": "1241", "en": "Hoher Tribut: Goldmünzen", "ko": null, "status": "skip"}
+{"key": "1242", "en": "Geringer Tribut: Ruhm", "ko": "적은 공물: 명예", "status": "reviewed"}
+{"key": "1243", "en": "Mittlerer Tribut: Ruhm", "ko": "중간 공물: 명예", "status": "reviewed"}
+{"key": "1244", "en": "Hoher Tribut: Ruhm", "ko": "많은 공물: 명예", "status": "reviewed"}
+{"key": "1245", "en": "Play", "ko": "재생", "status": "reviewed"}
+{"key": "1246", "en": "Pause", "ko": "일시정지", "status": "reviewed"}
+{"key": "1247", "en": "Screenshot", "ko": "스크린샷", "status": "reviewed"}
+{"key": "1248", "en": "Zeitlupe", "ko": "슬로모션", "status": "reviewed"}
+{"key": "1249", "en": "Zeitraffer", "ko": "빨리 감기", "status": "reviewed"}
+{"key": "1250", "en": "Button Maske Rund klein", "ko": "버튼 마스크 원형 소형", "status": "reviewed"}
+{"key": "1251", "en": "Button Maske Rund groß", "ko": null, "status": "skip"}
+{"key": "1252", "en": "Routenmenü: Schiff aktiv", "ko": null, "status": "skip"}
+{"key": "2800", "en": "AT_button_cancel_trade", "ko": "AT_button_cancel_trade", "status": "keep"}
+{"key": "2801", "en": "AT_button_confirm_trade_positive", "ko": "AT_button_confirm_trade_positive", "status": "keep"}
+{"key": "2802", "en": "AT_button_confirm_trade_negative", "ko": "AT_button_confirm_trade_negative", "status": "keep"}
+{"key": "2803", "en": "SE_place_imperial_cathedral", "ko": "SE_place_imperial_cathedral", "status": "keep"}
+{"key": "2804", "en": "SE_place_monumental_mosque", "ko": "SE_place_monumental_mosque", "status": "keep"}
+{"key": "2805", "en": "GW_merchant_fleet_trade", "ko": "GW_merchant_fleet_trade", "status": "keep"}
+{"key": "2806", "en": "IT_item_activate", "ko": "IT_item_activate", "status": "keep"}
+{"key": "2807", "en": "IT_item_click", "ko": "IT_item_click", "status": "keep"}
+{"key": "2808", "en": "IT_item_deactivate", "ko": "IT_item_deactivate", "status": "keep"}
+{"key": "2809", "en": "OW_cultivate", "ko": "OW_cultivate", "status": "keep"}
+{"key": "2810", "en": "OW_call_instant_pickup", "ko": "OW_call_instant_pickup", "status": "keep"}
+{"key": "2811", "en": "OW_production_stop", "ko": "OW_production_stop", "status": "keep"}
+{"key": "2812", "en": "OW_production_start", "ko": "OW_production_start", "status": "keep"}
+{"key": "2813", "en": "OW_ressources_renew_stone", "ko": "OW_ressources_renew_stone", "status": "keep"}
+{"key": "2814", "en": "OW_ressources_renew_bear", "ko": "OW_ressources_renew_bear", "status": "keep"}
+{"key": "2815", "en": "OW_ressources_renew_clam", "ko": "OW_ressources_renew_clam", "status": "keep"}
+{"key": "2816", "en": "PT_open_ware_selection_buy", "ko": "PT_open_ware_selection_buy", "status": "keep"}
+{"key": "2817", "en": "PT_open_ware_selection_sell", "ko": "PT_open_ware_selection_sell", "status": "keep"}
+{"key": "2818", "en": "PT_delete_ware_slot", "ko": "PT_delete_ware_slot", "status": "keep"}
+{"key": "2819", "en": "SI_open_ware_loading_menu", "ko": "SI_open_ware_loading_menu", "status": "keep"}
+{"key": "2820", "en": "SI_order_attack", "ko": "SI_order_attack", "status": "keep"}
+{"key": "2821", "en": "SI_order_move", "ko": "SI_order_move", "status": "keep"}
+{"key": "2822", "en": "SI_place_warehouse", "ko": "SI_place_warehouse", "status": "keep"}
+{"key": "2823", "en": "SI_unload_wares", "ko": "SI_unload_wares", "status": "keep"}
+{"key": "2824", "en": "SI_order_load_wares", "ko": "SI_order_load_wares", "status": "keep"}
+{"key": "2825", "en": "SE_dd_start_dragging", "ko": "SE_dd_start_dragging", "status": "keep"}
+{"key": "2826", "en": "SE_dd_drop_element_negative", "ko": "SE_dd_drop_element_negative", "status": "keep"}
+{"key": "2827", "en": "SE_dd_drop_element_positive", "ko": "SE_dd_drop_element_positive", "status": "keep"}
+{"key": "2828", "en": "SE_dropdownbox_open", "ko": "SE_dropdownbox_open", "status": "keep"}
+{"key": "2829", "en": "SE_dropdownbox_close", "ko": "SE_dropdownbox_close", "status": "keep"}
+{"key": "2830", "en": "SE_menu_close", "ko": "SE_menu_close", "status": "keep"}
+{"key": "2831", "en": "SE_new_civilization_level_reached", "ko": "SE_new_civilization_level_reached", "status": "keep"}
+{"key": "2832", "en": "SE_new_city_state_reached", "ko": "SE_new_city_state_reached", "status": "keep"}
+{"key": "2833", "en": "SE_metropolis_reached", "ko": "SE_metropolis_reached", "status": "keep"}
+{"key": "2834", "en": "SE_ship_select", "ko": "SE_ship_select", "status": "keep"}
+{"key": "2835", "en": "SE_ship_deselect", "ko": "SE_ship_deselect", "status": "keep"}
+{"key": "2836", "en": "RM_disable_ware_supply", "ko": "RM_disable_ware_supply", "status": "keep"}
+{"key": "2837", "en": "RM_enable_ware_supply", "ko": "RM_enable_ware_supply", "status": "keep"}
+{"key": "2838", "en": "CI_pipette_mode_start", "ko": "CI_pipette_mode_start", "status": "keep"}
+{"key": "2839", "en": "CI_pipette_mode_copy", "ko": "CI_pipette_mode_copy", "status": "keep"}
+{"key": "2840", "en": "CI_pipette_mode_negative", "ko": "CI_pipette_mode_negative", "status": "keep"}
+{"key": "2841", "en": "CI_raze_mode_start", "ko": "CI_raze_mode_start", "status": "keep"}
+{"key": "2842", "en": "CI_raze_mode_delete", "ko": "CI_raze_mode_delete", "status": "keep"}
+{"key": "2843", "en": "CI_raze_mode_negative", "ko": "CI_raze_mode_negative", "status": "keep"}
+{"key": "2844", "en": "MM_continuous_play_config", "ko": "MM_continuous_play_config", "status": "keep"}
+{"key": "2845", "en": "MM_start_game", "ko": "MM_start_game", "status": "keep"}
+{"key": "2846", "en": "SE_feature_unlock_master", "ko": "SE_feature_unlock_master", "status": "keep"}
+{"key": "2847", "en": "BM_place_marketplace", "ko": "BM_place_marketplace", "status": "keep"}
+{"key": "2848", "en": "BM_place_mosque", "ko": "BM_place_mosque", "status": "keep"}
+{"key": "2849", "en": "OW_place_farm_fields", "ko": "OW_place_farm_fields", "status": "keep"}
+{"key": "2850", "en": "CI_close_diplomacy_menu", "ko": "CI_close_diplomacy_menu", "status": "keep"}
+{"key": "2851", "en": "CI_open_diplomacy_menu", "ko": "CI_open_diplomacy_menu", "status": "keep"}
+{"key": "2852", "en": "CI_open_questlog", "ko": "CI_open_questlog", "status": "keep"}
+{"key": "2853", "en": "CI_open_strategy_map", "ko": "CI_open_strategy_map", "status": "keep"}
+{"key": "2854", "en": "GW_connect_neutral_building", "ko": "GW_connect_neutral_building", "status": "keep"}
+{"key": "2855", "en": "IT_add_fertility", "ko": "IT_add_fertility", "status": "keep"}
+{"key": "2856", "en": "IT_remove_fertility", "ko": "IT_remove_fertility", "status": "keep"}
+{"key": "2857", "en": "MM_generate_random_map", "ko": "MM_generate_random_map", "status": "keep"}
+{"key": "2858", "en": "MM_unlock_new_content", "ko": "MM_unlock_new_content", "status": "keep"}
+{"key": "2859", "en": "MI_assist", "ko": "MI_assist", "status": "keep"}
+{"key": "2860", "en": "MI_attack_melee", "ko": "MI_attack_melee", "status": "keep"}
+{"key": "2861", "en": "MI_attack_range", "ko": "MI_attack_range", "status": "keep"}
+{"key": "2862", "en": "MI_attack_sapper", "ko": "MI_attack_sapper", "status": "keep"}
+{"key": "2863", "en": "MI_cancel_order", "ko": "MI_cancel_order", "status": "keep"}
+{"key": "2864", "en": "MI_create_new_unit", "ko": "MI_create_new_unit", "status": "keep"}
+{"key": "2865", "en": "MI_order_impossible", "ko": "MI_order_impossible", "status": "keep"}
+{"key": "2866", "en": "MI_place_camp_ghost_negative", "ko": "MI_place_camp_ghost_negative", "status": "keep"}
+{"key": "2867", "en": "MI_place_camp_ghost_positive", "ko": "MI_place_camp_ghost_positive", "status": "keep"}
+{"key": "2868", "en": "MI_sappers_cloak", "ko": "MI_sappers_cloak", "status": "keep"}
+{"key": "2869", "en": "MI_sappers_decloak", "ko": "MI_sappers_decloak", "status": "keep"}
+{"key": "2870", "en": "MI_select_castle", "ko": "MI_select_castle", "status": "keep"}
+{"key": "2871", "en": "MI_select_melee_small", "ko": "MI_select_melee_small", "status": "keep"}
+{"key": "2872", "en": "MI_select_ranged", "ko": "MI_select_ranged", "status": "keep"}
+{"key": "2873", "en": "MI_select_sapper", "ko": "MI_select_sapper", "status": "keep"}
+{"key": "2874", "en": "MI_toggle_military_state", "ko": "MI_toggle_military_state", "status": "keep"}
+{"key": "2875", "en": "RM_tax_screw_taxes_decreased", "ko": "RM_tax_screw_taxes_decreased", "status": "keep"}
+{"key": "2876", "en": "RM_tax_screw_taxes_increased", "ko": "RM_tax_screw_taxes_increased", "status": "keep"}
+{"key": "2877", "en": "SE_found_quest_object", "ko": "SE_found_quest_object", "status": "keep"}
+{"key": "2878", "en": "SE_get_message_negative", "ko": "SE_get_message_negative", "status": "keep"}
+{"key": "2879", "en": "SE_get_message_positive", "ko": "SE_get_message_positive", "status": "keep"}
+{"key": "2880", "en": "SE_message_building_attacked", "ko": "SE_message_building_attacked", "status": "keep"}
+{"key": "2881", "en": "SE_message_enemy_conquered_castle", "ko": "SE_message_enemy_conquered_castle", "status": "keep"}
+{"key": "2882", "en": "SE_message_enemy_ships", "ko": "SE_message_enemy_ships", "status": "keep"}
+{"key": "2883", "en": "SE_message_hostile_beachhead", "ko": "SE_message_hostile_beachhead", "status": "keep"}
+{"key": "2884", "en": "SE_message_hostile_troops_landed", "ko": "SE_message_hostile_troops_landed", "status": "keep"}
+{"key": "2885", "en": "SE_message_new_ship", "ko": "SE_message_new_ship", "status": "keep"}
+{"key": "2886", "en": "SE_message_peace_declared", "ko": "SE_message_peace_declared", "status": "keep"}
+{"key": "2887", "en": "SE_message_player_conquered_castle", "ko": "SE_message_player_conquered_castle", "status": "keep"}
+{"key": "2888", "en": "SE_message_sappers_decloaked", "ko": "SE_message_sappers_decloaked", "status": "keep"}
+{"key": "2889", "en": "SE_message_ship_attacked", "ko": "SE_message_ship_attacked", "status": "keep"}
+{"key": "2890", "en": "SE_message_ship_destroyed", "ko": "SE_message_ship_destroyed", "status": "keep"}
+{"key": "2891", "en": "SE_message_war_declared", "ko": "SE_message_war_declared", "status": "keep"}
+{"key": "2892", "en": "SE_quest_failed", "ko": "SE_quest_failed", "status": "keep"}
+{"key": "2893", "en": "MI_select_melee_big", "ko": "MI_select_melee_big", "status": "keep"}
+{"key": "2894", "en": "SM_add_ship_to_route", "ko": "SM_add_ship_to_route", "status": "keep"}
+{"key": "2895", "en": "SM_add_warehouse_to_route", "ko": "SM_add_warehouse_to_route", "status": "keep"}
+{"key": "2896", "en": "SM_create_trade_route", "ko": "SM_create_trade_route", "status": "keep"}
+{"key": "2897", "en": "SM_delete_ship_from_route", "ko": "SM_delete_ship_from_route", "status": "keep"}
+{"key": "2898", "en": "SM_delete_trade_route", "ko": "SM_delete_trade_route", "status": "keep"}
+{"key": "2899", "en": "SM_remove_warehouse_from_route", "ko": "SM_remove_warehouse_from_route", "status": "keep"}
+{"key": "2250", "en": "SE_minimap_ping", "ko": "SE_minimap_ping", "status": "keep"}
+{"key": "2484", "en": "music_mission1_briefing", "ko": "music_mission1_briefing", "status": "keep"}
+{"key": "2485", "en": "music_mission2_briefing", "ko": "music_mission2_briefing", "status": "keep"}
+{"key": "2486", "en": "music_mission3_briefing", "ko": "music_mission3_briefing", "status": "keep"}
+{"key": "2487", "en": "music_mission4_briefing", "ko": "music_mission4_briefing", "status": "keep"}
+{"key": "2488", "en": "music_mission5_briefing", "ko": "music_mission5_briefing", "status": "keep"}
+{"key": "2489", "en": "music_mission6_briefing", "ko": "music_mission6_briefing", "status": "keep"}
+{"key": "2490", "en": "music_mission7_briefing", "ko": "music_mission7_briefing", "status": "keep"}
+{"key": "2491", "en": "music_mission8_briefing", "ko": "music_mission8_briefing", "status": "keep"}
+{"key": "2600", "en": "fire_sound_small", "ko": "fire_sound_small", "status": "keep"}
+{"key": "2601", "en": "fire_sound_medium", "ko": "fire_sound_medium", "status": "keep"}
+{"key": "2602", "en": "fire_sound_big", "ko": "fire_sound_big", "status": "keep"}
+{"key": "2603", "en": "production_windmill", "ko": "production_windmill", "status": "keep"}
+{"key": "2604", "en": "production_noria_small", "ko": "production_noria_small", "status": "keep"}
+{"key": "2605", "en": "production_noria_big", "ko": "production_noria_big", "status": "keep"}
+{"key": "2606", "en": "ship_move_small", "ko": "ship_move_small", "status": "keep"}
+{"key": "2607", "en": "ship_move_medium", "ko": "ship_move_medium", "status": "keep"}
+{"key": "2608", "en": "ship_move_big", "ko": "ship_move_big", "status": "keep"}
+{"key": "2609", "en": "ship_idle_small", "ko": "ship_idle_small", "status": "keep"}
+{"key": "2610", "en": "ship_idle_medium", "ko": "ship_idle_medium", "status": "keep"}
+{"key": "2611", "en": "ship_idle_big", "ko": "ship_idle_big", "status": "keep"}
+{"key": "2612", "en": "river_north", "ko": "river_north", "status": "keep"}
+{"key": "2613", "en": "river_south", "ko": "river_south", "status": "keep"}
+{"key": "2614", "en": "coast_north", "ko": "coast_north", "status": "keep"}
+{"key": "2615", "en": "coast_south", "ko": "coast_south", "status": "keep"}
+{"key": "2616", "en": "proctile_launch_stone", "ko": "proctile_launch_stone", "status": "keep"}
+{"key": "2617", "en": "projectile_impact_stone", "ko": "projectile_impact_stone", "status": "keep"}
+{"key": "2618", "en": "projectile_launch_cannon", "ko": "projectile_launch_cannon", "status": "keep"}
+{"key": "2619", "en": "projectile_impact_cannon", "ko": "projectile_impact_cannon", "status": "keep"}
+{"key": "2620", "en": "projectile_launch_ballista_arrow", "ko": "projectile_launch_ballista_arrow", "status": "keep"}
+{"key": "2621", "en": "projectile_impact_ballista_arrow", "ko": "projectile_impact_ballista_arrow", "status": "keep"}
+{"key": "2622", "en": "projectile_launch_arrow", "ko": "projectile_launch_arrow", "status": "keep"}
+{"key": "2623", "en": "projectile_impact_arrow", "ko": "projectile_impact_arrow", "status": "keep"}
+{"key": "2624", "en": "building_destroy_small", "ko": "building_destroy_small", "status": "keep"}
+{"key": "2625", "en": "building_destroy_medium", "ko": "building_destroy_medium", "status": "keep"}
+{"key": "2626", "en": "building_destroy_big", "ko": "building_destroy_big", "status": "keep"}
+{"key": "2627", "en": "ship_turn_small", "ko": "ship_turn_small", "status": "keep"}
+{"key": "2628", "en": "ship_turn_medium", "ko": "ship_turn_medium", "status": "keep"}
+{"key": "2629", "en": "ship_turn_big", "ko": "ship_turn_big", "status": "keep"}
+{"key": "2630", "en": "ship_sail_set", "ko": "ship_sail_set", "status": "keep"}
+{"key": "2631", "en": "ship_sail_lower", "ko": "ship_sail_lower", "status": "keep"}
+{"key": "2632", "en": "ship_sink_small", "ko": "ship_sink_small", "status": "keep"}
+{"key": "2633", "en": "ship_sink_medium", "ko": "ship_sink_medium", "status": "keep"}
+{"key": "2634", "en": "ship_sink_big", "ko": "ship_sink_big", "status": "keep"}
+{"key": "2635", "en": "production_tannery", "ko": "production_tannery", "status": "keep"}
+{"key": "2636", "en": "production_sugarmill", "ko": "production_sugarmill", "status": "keep"}
+{"key": "2637", "en": "production_papermill", "ko": "production_papermill", "status": "keep"}
+{"key": "2638", "en": "cataclysm_tornado", "ko": "cataclysm_tornado", "status": "keep"}
+{"key": "2639", "en": "gate_open", "ko": "gate_open", "status": "keep"}
+{"key": "2640", "en": "gate_close", "ko": "gate_close", "status": "keep"}
+{"key": "2641", "en": "tree_falling", "ko": "tree_falling", "status": "keep"}
+{"key": "2642", "en": "main_menu_atmo", "ko": "main_menu_atmo", "status": "keep"}
+{"key": "2700", "en": "crimson skies", "ko": "진홍빛 하늘", "status": "reviewed"}
+{"key": "2701", "en": "fury of the gods", "ko": "신들의 분노", "status": "reviewed"}
+{"key": "2702", "en": "slaughter them all", "ko": "모조리 베어라", "status": "reviewed"}
+{"key": "2703", "en": "to arms", "ko": "출전하라", "status": "reviewed"}
+{"key": "2704", "en": "reign of terror", "ko": "공포 정치", "status": "reviewed"}
+{"key": "2705", "en": "situation black death", "ko": "흑사병 사태", "status": "reviewed"}
+{"key": "2706", "en": "calm before the storm", "ko": "폭풍 전의 고요", "status": "reviewed"}
+{"key": "2707", "en": "thousand feet march", "ko": "천 개의 발걸음 행진", "status": "reviewed"}
+{"key": "2708", "en": "bow to the king", "ko": "왕께 경배를", "status": "reviewed"}
+{"key": "2709", "en": "behold the sultan", "ko": "술탄을 보라", "status": "reviewed"}
+{"key": "2710", "en": "the black death arrives", "ko": "흑사병이 온다", "status": "reviewed"}
+{"key": "2711", "en": "infestation", "ko": "창궐", "status": "reviewed"}
+{"key": "2712", "en": "dawn of war", "ko": "전쟁의 여명", "status": "reviewed"}
+{"key": "2713", "en": "battle hymn", "ko": "전투 찬가", "status": "reviewed"}
+{"key": "2714", "en": "daring flame", "ko": "대담한 불꽃", "status": "reviewed"}
+{"key": "2715", "en": "blaze", "ko": "화염", "status": "reviewed"}
+{"key": "2716", "en": "peril is coming", "ko": "위험이 다가온다", "status": "reviewed"}
+{"key": "2717", "en": "distaster at hand", "ko": "재앙이 눈앞에", "status": "reviewed"}
+{"key": "2718", "en": "ravange", "ko": "유린", "status": "reviewed"}
+{"key": "2719", "en": "raise a storm", "ko": "폭풍을 일으켜라", "status": "reviewed"}
+{"key": "2720", "en": "victorious", "ko": "승리", "status": "reviewed"}
+{"key": "2721", "en": "defeated", "ko": "패배", "status": "reviewed"}
+{"key": "2722", "en": "revenge (variation)", "ko": "복수 (변주)", "status": "reviewed"}
+{"key": "2723", "en": "when cultures meet (variation)", "ko": "문화가 만날 때 (변주)", "status": "reviewed"}
+{"key": "2724", "en": "oriental mysteries", "ko": "동방의 신비", "status": "reviewed"}
+{"key": "2725", "en": "the outpost", "ko": "전초 기지", "status": "reviewed"}
+{"key": "2726", "en": "the red corsair", "ko": "붉은 해적", "status": "reviewed"}
+{"key": "2727", "en": "the pilgrim", "ko": "순례자", "status": "reviewed"}
+{"key": "2728", "en": "the robber baron", "ko": "도적 남작", "status": "reviewed"}
+{"key": "2729", "en": "three witches", "ko": "세 마녀", "status": "reviewed"}
+{"key": "2730", "en": "caravan (loop)", "ko": "대상 (반복)", "status": "reviewed"}
+{"key": "2731", "en": "festival orient (loop)", "ko": "동방 축제 (반복)", "status": "reviewed"}
+{"key": "2732", "en": "for his glory", "ko": "그분의 영광을 위해", "status": "reviewed"}
+{"key": "2733", "en": "greedy times", "ko": "탐욕의 시대", "status": "reviewed"}
+{"key": "2734", "en": "next to the throne", "ko": "옥좌 곁에서", "status": "reviewed"}
+{"key": "2735", "en": "distant storm", "ko": "먼 폭풍", "status": "reviewed"}
+{"key": "2736", "en": "granny fairytales", "ko": "할머니의 옛이야기", "status": "reviewed"}
+{"key": "2737", "en": "chase the fox", "ko": "여우를 쫓아라", "status": "reviewed"}
+{"key": "2738", "en": "we are peasants", "ko": "우리는 농민", "status": "reviewed"}
+{"key": "2739", "en": "nature embrace", "ko": "자연의 품", "status": "reviewed"}
+{"key": "2740", "en": "windmills in green fields", "ko": "푸른 들판의 풍차", "status": "reviewed"}
+{"key": "2741", "en": "citygates", "ko": "도시 성문", "status": "reviewed"}
+{"key": "2742", "en": "townsmen", "ko": "도시 사람들", "status": "reviewed"}
+{"key": "2743", "en": "we are king", "ko": "우리가 왕이다", "status": "reviewed"}
+{"key": "2744", "en": "glory to out kin", "ko": "우리 혈족에 영광을", "status": "reviewed"}
+{"key": "2745", "en": "the world is ours", "ko": "세상은 우리 것", "status": "reviewed"}
+{"key": "2746", "en": "rich merchants", "ko": "부유한 상인들", "status": "reviewed"}
+{"key": "2747", "en": "hail the noblemen", "ko": "귀족 만세", "status": "reviewed"}
+{"key": "2748", "en": "ora et labora", "ko": "기도하고 일하라", "status": "reviewed"}
+{"key": "2749", "en": "golden shores", "ko": "황금빛 해안", "status": "reviewed"}
+{"key": "2750", "en": "moneycounters", "ko": "돈 세는 사람들", "status": "reviewed"}
+{"key": "2751", "en": "sands of dreams", "ko": "꿈의 모래", "status": "reviewed"}
+{"key": "2752", "en": "our hounered guests", "ko": "귀한 손님들", "status": "reviewed"}
+{"key": "2753", "en": "grandiose magnificence", "ko": "장대한 위용", "status": "reviewed"}
+{"key": "2754", "en": "monumental cathedral", "ko": "웅대한 대성당", "status": "reviewed"}
+{"key": "2755", "en": "monumental mosque", "ko": "웅대한 모스크", "status": "reviewed"}
+{"key": "2756", "en": "our daily bread", "ko": "일용할 빵", "status": "reviewed"}
+{"key": "2757", "en": "glittering waters", "ko": "반짝이는 물결", "status": "reviewed"}
+{"key": "2758", "en": "battle hymn", "ko": "전투 찬가", "status": "reviewed"}
+{"key": "2759", "en": "salt of earth", "ko": "세상의 소금", "status": "reviewed"}
+{"key": "2760", "en": "salt of earth (variation)", "ko": "세상의 소금 (변주)", "status": "reviewed"}
+{"key": "2761", "en": "vast and quiet", "ko": "광활한 고요", "status": "reviewed"}
+{"key": "2762", "en": "glittering waters (variation)", "ko": "반짝이는 물결 (변주)", "status": "reviewed"}
+{"key": "2763", "en": "sands of dreams (variation)", "ko": "꿈의 모래 (변주)", "status": "reviewed"}
+{"key": "2764", "en": "ora et labora (variation)", "ko": "기도하고 일하라 (변주)", "status": "reviewed"}
+{"key": "2765", "en": "kingdom come", "ko": "나라가 임하시며", "status": "reviewed"}
+{"key": "2766", "en": "crowned king", "ko": "왕관을 쓴 왕", "status": "reviewed"}
+{"key": "2767", "en": "crowned king (variation)", "ko": "왕관을 쓴 왕 (변주)", "status": "reviewed"}
+{"key": "2768", "en": "the orient sun", "ko": "동방의 태양", "status": "reviewed"}
+{"key": "2769", "en": "magic carpet ride", "ko": "마법 양탄자 여행", "status": "reviewed"}
+{"key": "2770", "en": "our  honored guest (variation)", "ko": "귀한 손님 (변주)", "status": "reviewed"}
+{"key": "2771", "en": "magic carpet ride (variation)", "ko": "마법 양탄자 여행 (변주)", "status": "reviewed"}
+{"key": "2772", "en": "without a care in the world", "ko": "근심 없는 세상", "status": "reviewed"}
+{"key": "2773", "en": "without a care in the world (variation)", "ko": "근심 없는 세상 (변주)", "status": "reviewed"}
+{"key": "2774", "en": "magic city", "ko": "마법의 도시", "status": "reviewed"}
+{"key": "2775", "en": "when cultures need (solo variation)", "ko": "문화가 만날 때 (독주 변주)", "status": "reviewed"}
+{"key": "2776", "en": "the outpost (variation)", "ko": "전초 기지 (변주)", "status": "reviewed"}
+{"key": "2777", "en": "orient sun (variation)", "ko": "동방의 태양 (변주)", "status": "reviewed"}
+{"key": "2778", "en": "our daily bread (variation)", "ko": "일용할 빵 (변주)", "status": "reviewed"}
+{"key": "2779", "en": "silence 1min", "ko": "정적 1분", "status": "reviewed"}
+{"key": "2780", "en": "silence 2min", "ko": "정적 2분", "status": "reviewed"}
+{"key": "2781", "en": "silence 30sec", "ko": "정적 30초", "status": "reviewed"}
+{"key": "2782", "en": "silence 3min", "ko": "정적 3분", "status": "reviewed"}
+{"key": "2783", "en": "foreign_shores", "ko": "foreign_shores", "status": "keep"}
+{"key": "2784", "en": "when cultures meet", "ko": "문화가 만날 때", "status": "reviewed"}
+{"key": "2785", "en": "fields of excavation", "ko": "발굴의 들판", "status": "reviewed"}
+{"key": "2786", "en": "orient academy", "ko": "동방 아카데미", "status": "reviewed"}
+{"key": "2787", "en": "monastry", "ko": "수도원", "status": "reviewed"}
+{"key": "2788", "en": "mission08 outro", "ko": "임무 08 아웃트로", "status": "reviewed"}
+{"key": "10000", "en": "Marktkarren", "ko": "시장 수레", "status": "reviewed"}
+{"key": "10010", "en": "Geselle", "ko": "직인", "status": "reviewed"}
+{"key": "10020", "en": "Sackträger", "ko": "자루꾼", "status": "reviewed"}
+{"key": "10030", "en": "Warenschlepper", "ko": "짐꾼", "status": "reviewed"}
+{"key": "10031", "en": "Warenschlepper", "ko": "짐꾼", "status": "reviewed"}
+{"key": "10040", "en": "Gildenmeister", "ko": "길드장", "status": "reviewed"}
+{"key": "10510", "en": "Mostbäuerin", "ko": "사과주 농부", "status": "reviewed"}
+{"key": "10520", "en": "Hanfbäuerin", "ko": "대마 농부", "status": "reviewed"}
+{"key": "10540", "en": "Holzfäller", "ko": "벌목꾼", "status": "reviewed"}
+{"key": "10550", "en": "Fischer", "ko": "어부", "status": "reviewed"}
+{"key": "10560", "en": "Ziegenhirte", "ko": "염소지기", "status": "reviewed"}
+{"key": "10700", "en": "Tongrubenarbeiter", "ko": "점토 채굴꾼", "status": "reviewed"}
+{"key": "10800", "en": "Weberin", "ko": "직조공", "status": "reviewed"}
+{"key": "10801", "en": "Mandelpflückerin", "ko": "아몬드 따는 일꾼", "status": "reviewed"}
+{"key": "10802", "en": "Weizenbauer", "ko": "밀 농부", "status": "reviewed"}
+{"key": "10803", "en": "Mönch", "ko": "수도사", "status": "reviewed"}
+{"key": "10804", "en": "Köhler", "ko": "숯쟁이", "status": "reviewed"}
+{"key": "10805", "en": "Gerber", "ko": "무두장이", "status": "reviewed"}
+{"key": "10807", "en": "Glasmacher", "ko": "유리공", "status": "reviewed"}
+{"key": "10808", "en": "Rinderzüchter", "ko": "소 사육사", "status": "reviewed"}
+{"key": "10809", "en": "Zimmermann", "ko": "목수", "status": "reviewed"}
+{"key": "10811", "en": "Schweinezüchter", "ko": "돼지 사육사", "status": "reviewed"}
+{"key": "10812", "en": "Zuckerrohrarbeiter", "ko": "사탕수수 일꾼", "status": "reviewed"}
+{"key": "10813", "en": "Winzer", "ko": "포도 농부", "status": "reviewed"}
+{"key": "10814", "en": "Pelztierjäger", "ko": "덫사냥꾼", "status": "reviewed"}
+{"key": "10815", "en": "Perlentaucher mit Boot", "ko": "배를 탄 진주잡이", "status": "reviewed"}
+{"key": "10832", "en": "chandler", "ko": "양초공", "status": "reviewed"}
+{"key": "10833", "en": "furrier", "ko": "모피공", "status": "reviewed"}
+{"key": "10834", "en": "roaster", "ko": "로스팅공", "status": "reviewed"}
+{"key": "10835", "en": "sugarmill_worker", "ko": "sugarmill_worker", "status": "keep"}
+{"key": "10836", "en": "confectioner", "ko": "과자 장인", "status": "reviewed"}
+{"key": "10837", "en": "optician", "ko": "안경공", "status": "reviewed"}
+{"key": "10838", "en": "smith", "ko": "대장장이", "status": "reviewed"}
+{"key": "10839", "en": "Market cart", "ko": "시장 수레", "status": "reviewed"}
+{"key": "10840", "en": "barrel_cooperage_worker", "ko": "barrel_cooperage_worker", "status": "keep"}
+{"key": "10841", "en": "typesetter", "ko": "식자공", "status": "reviewed"}
+{"key": "10842", "en": "metalworks_smith", "ko": "metalworks_smith", "status": "keep"}
+{"key": "10843", "en": "mosaicworker", "ko": "모자이크공", "status": "reviewed"}
+{"key": "11000", "en": "Small army", "ko": "소규모 군대", "status": "reviewed"}
+{"key": "11001", "en": "Large army", "ko": "대규모 군대", "status": "reviewed"}
+{"key": "11002", "en": "Miner", "ko": "광부", "status": "reviewed"}
+{"key": "11003", "en": "Trebuchet", "ko": "투석기", "status": "reviewed"}
+{"key": "11004", "en": "Cannon", "ko": "대포", "status": "reviewed"}
+{"key": "11100", "en": "Small transport boat", "ko": "소형 수송선", "status": "reviewed"}
+{"key": "11101", "en": "Large transport boat", "ko": "대형 수송선", "status": "reviewed"}
+{"key": "11102", "en": "Sapper transport boat", "ko": "광부 수송선", "status": "reviewed"}
+{"key": "11103", "en": "Trebuchet transport boat", "ko": "투석기 수송선", "status": "reviewed"}
+{"key": "11104", "en": "Cannon transport boat", "ko": "대포 수송선", "status": "reviewed"}
+{"key": "11005", "en": "Trebuchet", "ko": "투석기", "status": "reviewed"}
+{"key": "11006", "en": "Tross des kleinen Feldlagers", "ko": "소형 야영지 치중대", "status": "reviewed"}
+{"key": "11007", "en": "Tross des großen Feldlagers", "ko": null, "status": "skip"}
+{"key": "11008", "en": "Tross des Trebuchet", "ko": "투석기 치중대", "status": "reviewed"}
+{"key": "11009", "en": "Standard Soldier Sword", "ko": "일반 병사 (검)", "status": "reviewed"}
+{"key": "11504", "en": "Oriental army", "ko": "동방 군대", "status": "reviewed"}
+{"key": "11505", "en": "Oriental transport boat", "ko": "동방 수송선", "status": "reviewed"}
+{"key": "11506", "en": "Assassin", "ko": "암살자", "status": "reviewed"}
+{"key": "11507", "en": "Assassin transport boat", "ko": "암살자 수송선", "status": "reviewed"}
+{"key": "11508", "en": "Robber baron transport boat", "ko": "도적 남작 수송선", "status": "reviewed"}
+{"key": "11509", "en": "Robber baron", "ko": "도적 남작", "status": "reviewed"}
+{"key": "11010", "en": "Standard Soldier Spear", "ko": "일반 병사 (창)", "status": "reviewed"}
+{"key": "11011", "en": "Standardsoldat Armbrust", "ko": "일반 병사 (석궁)", "status": "reviewed"}
+{"key": "11012", "en": "Mounted Military Leader ", "ko": "기마 군사 지휘관 ", "status": "reviewed"}
+{"key": "11013", "en": "Spezialeinheit Streitkolben", "ko": "특수 부대 (철퇴)", "status": "reviewed"}
+{"key": "11014", "en": "Spezialeinheit Hammer", "ko": "특수 부대 (망치)", "status": "reviewed"}
+{"key": "11015", "en": "Spezialeinheit Spitzhacke", "ko": "특수 부대 (곡괭이)", "status": "reviewed"}
+{"key": "11016", "en": "Spezialeinheit Schaufel", "ko": "특수 부대 (삽)", "status": "reviewed"}
+{"key": "11017", "en": "Military Leader afoot", "ko": "도보 군사 지휘관", "status": "reviewed"}
+{"key": "11018", "en": "Spezialeinheit Trebuchet", "ko": "특수 부대 (투석기)", "status": "reviewed"}
+{"key": "11020", "en": "Army baggage train trailer, Small encampment", "ko": "군대 치중대 수레, 소형 야영지", "status": "reviewed"}
+{"key": "11019", "en": "Kanone", "ko": "대포", "status": "reviewed"}
+{"key": "11021", "en": "Army baggage train trailer, Large encampment", "ko": "군대 치중대 수레, 대형 야영지", "status": "reviewed"}
+{"key": "11022", "en": "Army baggage train trailer for Trebuchet", "ko": "투석기용 군대 치중대 수레", "status": "reviewed"}
+{"key": "11023", "en": "Tross des orientalischen Feldlagers", "ko": "동방 야영지 치중대", "status": "reviewed"}
+{"key": "11024", "en": "Tross der Kanone", "ko": "대포 치중대", "status": "reviewed"}
+{"key": "11025", "en": "Army baggage train trailer, Oriental encampment", "ko": "군대 치중대 수레, 동방 야영지", "status": "reviewed"}
+{"key": "11026", "en": "Army baggage train trailer for Cannon", "ko": "대포용 군대 치중대 수레", "status": "reviewed"}
+{"key": "11027", "en": "Standardsoldat Orient Schwert", "ko": "동방 일반 병사 (검)", "status": "reviewed"}
+{"key": "11028", "en": "Standardsoldat Orient Speer", "ko": "동방 일반 병사 (창)", "status": "reviewed"}
+{"key": "11029", "en": "Standardsoldat Orient Armbrust", "ko": "동방 일반 병사 (석궁)", "status": "reviewed"}
+{"key": "11030", "en": "Militärischer Anführer Orient zu Pferd", "ko": null, "status": "skip"}
+{"key": "11031", "en": "Spezialeinheit Orient Streitkolben", "ko": "동방 특수 부대 (철퇴)", "status": "reviewed"}
+{"key": "11032", "en": "Spezialeinheit Orient Hammer", "ko": "동방 특수 부대 (망치)", "status": "reviewed"}
+{"key": "11033", "en": "Spezialeinheit Orient Spitzhacke", "ko": "동방 특수 부대 (곡괭이)", "status": "reviewed"}
+{"key": "11034", "en": "Spezialeinheit Orient Schaufel", "ko": "동방 특수 부대 (삽)", "status": "reviewed"}
+{"key": "11035", "en": "Militärischer Anführer Orient zu Fuß", "ko": null, "status": "skip"}
+{"key": "11036", "en": "Spezialeinheit Kanone", "ko": "특수 부대 (대포)", "status": "reviewed"}
+{"key": "11510", "en": "outlaw_leader", "ko": "outlaw_leader", "status": "keep"}
+{"key": "11511", "en": "outlaw_club", "ko": "outlaw_club", "status": "keep"}
+{"key": "11512", "en": "outlaw_fork", "ko": "outlaw_fork", "status": "keep"}
+{"key": "11513", "en": "outlaw_crossbow", "ko": "outlaw_crossbow", "status": "keep"}
+{"key": "11514", "en": "mounted_mercenary", "ko": "mounted_mercenary", "status": "keep"}
+{"key": "11515", "en": "mercenary_crossbow", "ko": "mercenary_crossbow", "status": "keep"}
+{"key": "11516", "en": "mercenary_flag", "ko": "mercenary_flag", "status": "keep"}
+{"key": "11517", "en": "mercenary_spear", "ko": "mercenary_spear", "status": "keep"}
+{"key": "11518", "en": "mercenary_sword", "ko": "mercenary_sword", "status": "keep"}
+{"key": "11519", "en": "assassin_dagger", "ko": "assassin_dagger", "status": "keep"}
+{"key": "11520", "en": "assassin_crossbow", "ko": "assassin_crossbow", "status": "keep"}
+{"key": "11521", "en": "mounted_assassin", "ko": "mounted_assassin", "status": "keep"}
+{"key": "11522", "en": "Bandit", "ko": "산적", "status": "reviewed"}
+{"key": "11523", "en": "Bandit", "ko": "산적", "status": "reviewed"}
+{"key": "11524", "en": "Bandit", "ko": "산적", "status": "reviewed"}
+{"key": "11525", "en": "mercenary_hammer", "ko": "mercenary_hammer", "status": "keep"}
+{"key": "11526", "en": "mercenary_pickax", "ko": "mercenary_pickax", "status": "keep"}
+{"key": "11527", "en": "mercenary_shovel", "ko": "mercenary_shovel", "status": "keep"}
+{"key": "11528", "en": "assassin_hammer", "ko": "assassin_hammer", "status": "keep"}
+{"key": "11529", "en": "assassin_pickax", "ko": "assassin_pickax", "status": "keep"}
+{"key": "11530", "en": "assassin_shovel", "ko": "assassin_shovel", "status": "keep"}
+{"key": "12010", "en": "Bürger", "ko": "시민", "status": "reviewed"}
+{"key": "12020", "en": "Patrizier", "ko": "상류층", "status": "reviewed"}
+{"key": "12220", "en": "Nomade", "ko": "유목민", "status": "reviewed"}
+{"key": "12500", "en": "Priester", "ko": "사제", "status": "reviewed"}
+{"key": "12520", "en": "Bauchtänzerin", "ko": "벨리 댄서", "status": "reviewed"}
+{"key": "12530", "en": "Feuerschlucker", "ko": "불 먹는 곡예사", "status": "reviewed"}
+{"key": "12542", "en": "Bürgerin", "ko": "시민(여)", "status": "reviewed"}
+{"key": "12547", "en": "Kistenschlepper", "ko": "상자 짐꾼", "status": "reviewed"}
+{"key": "12550", "en": "Beduine", "ko": "베두인", "status": "reviewed"}
+{"key": "12555", "en": "Castaway", "ko": "조난자", "status": "reviewed"}
+{"key": "12557", "en": "Patrizier", "ko": "상류층", "status": "reviewed"}
+{"key": "12558", "en": "Patrizierin", "ko": "상류층(여)", "status": "reviewed"}
+{"key": "12564", "en": "Bettlerin", "ko": "거지(여)", "status": "reviewed"}
+{"key": "12566", "en": "Erzbischof", "ko": "대주교", "status": "reviewed"}
+{"key": "12567", "en": "Aufständischer", "ko": "폭도", "status": "reviewed"}
+{"key": "12568", "en": "Feuerknecht", "ko": "소방수", "status": "reviewed"}
+{"key": "12570", "en": "Turnierritter", "ko": "마상 시합 기사", "status": "reviewed"}
+{"key": "12577", "en": "Hexe", "ko": "마녀", "status": "reviewed"}
+{"key": "12578", "en": "Abt", "ko": "원장", "status": "reviewed"}
+{"key": "12579", "en": "Ordensschwester", "ko": "수녀", "status": "reviewed"}
+{"key": "12580", "en": "Zimmermann", "ko": "목수", "status": "reviewed"}
+{"key": "12583", "en": "Berittener Händler", "ko": "기마 상인", "status": "reviewed"}
+{"key": "12584", "en": "Pestarzt", "ko": "역병 의사", "status": "reviewed"}
+{"key": "12585", "en": "Narr", "ko": "광대", "status": "reviewed"}
+{"key": "12587", "en": "Nonne", "ko": "수녀", "status": "reviewed"}
+{"key": "12589", "en": "Spy", "ko": "첩자", "status": "reviewed"}
+{"key": "12595", "en": "Alchemist", "ko": "연금술사", "status": "reviewed"}
+{"key": "12614", "en": "nomad_male", "ko": "nomad_male", "status": "keep"}
+{"key": "12615", "en": "nomad_female", "ko": "nomad_female", "status": "keep"}
+{"key": "12616", "en": "drunk_citizen", "ko": "drunk_citizen", "status": "keep"}
+{"key": "12617", "en": "drunk_patrician", "ko": "drunk_patrician", "status": "keep"}
+{"key": "12618", "en": "drunk_nobleman", "ko": "drunk_nobleman", "status": "keep"}
+{"key": "12619", "en": "female_worker_north", "ko": "female_worker_north", "status": "keep"}
+{"key": "12620", "en": "female_worker_south", "ko": "female_worker_south", "status": "keep"}
+{"key": "12621", "en": "common_worker_north", "ko": "common_worker_north", "status": "keep"}
+{"key": "12622", "en": "corsair", "ko": "해적", "status": "reviewed"}
+{"key": "12623", "en": "emperor", "ko": "황제", "status": "reviewed"}
+{"key": "12624", "en": "sultan", "ko": "술탄", "status": "reviewed"}
+{"key": "12625", "en": "witch_cart", "ko": "witch_cart", "status": "keep"}
+{"key": "12626", "en": "common_worker_south", "ko": "common_worker_south", "status": "keep"}
+{"key": "12627", "en": "librarian", "ko": "사서", "status": "reviewed"}
+{"key": "12628", "en": "imam", "ko": "이맘", "status": "reviewed"}
+{"key": "12629", "en": "alchemist_helper1", "ko": "alchemist_helper1", "status": "keep"}
+{"key": "12630", "en": "alchemist_helper2", "ko": "alchemist_helper2", "status": "keep"}
+{"key": "12632", "en": "weightlifter", "ko": "장사", "status": "reviewed"}
+{"key": "12633", "en": "juggler", "ko": "곡예사", "status": "reviewed"}
+{"key": "12634", "en": "drummer", "ko": "북잡이", "status": "reviewed"}
+{"key": "12635", "en": "gypsy", "ko": "집시", "status": "reviewed"}
+{"key": "12636", "en": "jugglerbear", "ko": "곡예 곰", "status": "reviewed"}
+{"key": "12637", "en": "bathhouse_guest", "ko": "bathhouse_guest", "status": "keep"}
+{"key": "12639", "en": "peasent_boy", "ko": "peasent_boy", "status": "keep"}
+{"key": "12640", "en": "peasent_girl", "ko": "peasent_girl", "status": "keep"}
+{"key": "12641", "en": "drunk_master_builder", "ko": "drunk_master_builder", "status": "keep"}
+{"key": "12642", "en": "courtlady", "ko": "궁정 귀부인", "status": "reviewed"}
+{"key": "12643", "en": "shipyard_worker_feedback_north", "ko": "shipyard_worker_feedback_north", "status": "keep"}
+{"key": "12644", "en": "shipyard_worker_feedback_south", "ko": "shipyard_worker_feedback_south", "status": "keep"}
+{"key": "12645", "en": "fisherman_land", "ko": "fisherman_land", "status": "keep"}
+{"key": "12646", "en": "herald", "ko": "전령관", "status": "reviewed"}
+{"key": "12554", "en": "Jester", "ko": "광대", "status": "reviewed"}
+{"key": "12602", "en": "Alchemist", "ko": "연금술사", "status": "reviewed"}
+{"key": "12605", "en": "Belly dancer", "ko": "벨리 댄서", "status": "reviewed"}
+{"key": "12606", "en": "Monk", "ko": "수도사", "status": "reviewed"}
+{"key": "12607", "en": "Corsair", "ko": "해적", "status": "reviewed"}
+{"key": "12608", "en": "Witch", "ko": "마녀", "status": "reviewed"}
+{"key": "12609", "en": "Assassin", "ko": "암살자", "status": "reviewed"}
+{"key": "12610", "en": "Juggler", "ko": "곡예사", "status": "reviewed"}
+{"key": "12611", "en": "Nun", "ko": "수녀", "status": "reviewed"}
+{"key": "12612", "en": "Knight", "ko": "기사", "status": "reviewed"}
+{"key": "12613", "en": "Oriental warrior", "ko": "동방 전사", "status": "reviewed"}
+{"key": "12631", "en": "Alchemist", "ko": "연금술사", "status": "reviewed"}
+{"key": "15010", "en": "Caravel", "ko": "캐러벨", "status": "reviewed"}
+{"key": "15900", "en": "Flotsam", "ko": "표류물", "status": "reviewed"}
+{"key": "15901", "en": "Dummy_Ship", "ko": "Dummy_Ship", "status": "keep"}
+{"key": "15012", "en": "Trading fleet Ship", "ko": "무역 함대 배", "status": "reviewed"}
+{"key": "15908", "en": "Enemy Warship", "ko": "적 전함", "status": "reviewed"}
+{"key": "15909", "en": "Enemy Trading ship", "ko": "적 무역선", "status": "reviewed"}
+{"key": "15910", "en": "Large Oriental trading ship", "ko": "대형 동방 무역선", "status": "reviewed"}
+{"key": "15911", "en": "Large Oriental warship", "ko": "대형 동방 전함", "status": "reviewed"}
+{"key": "15912", "en": "Flagship", "ko": "기함", "status": "reviewed"}
+{"key": "15913", "en": "Small trading ship", "ko": "소형 무역선", "status": "reviewed"}
+{"key": "15914", "en": "Large trading ship", "ko": "대형 무역선", "status": "reviewed"}
+{"key": "15915", "en": "Small warship", "ko": "소형 전함", "status": "reviewed"}
+{"key": "15916", "en": "Large warship", "ko": "대형 전함", "status": "reviewed"}
+{"key": "15917", "en": "Corsair ship", "ko": "해적선", "status": "reviewed"}
+{"key": "15918", "en": "Escort ship", "ko": "호위선", "status": "reviewed"}
+{"key": "15919", "en": "Enemy Warship", "ko": "적 전함", "status": "reviewed"}
+{"key": "15920", "en": "Enemy Warship", "ko": "적 전함", "status": "reviewed"}
+{"key": "15921", "en": "Enemy Trading ship", "ko": "적 무역선", "status": "reviewed"}
+{"key": "15922", "en": "Enemy Trading ship", "ko": "적 무역선", "status": "reviewed"}
+{"key": "15923", "en": "Gold ship", "ko": "황금 기함", "status": "reviewed"}
+{"key": "15924", "en": "Coffin ship", "ko": "관선", "status": "reviewed"}
+{"key": "15925", "en": "Escort ship", "ko": "호위선", "status": "reviewed"}
+{"key": "15926", "en": "Warship", "ko": "전함", "status": "reviewed"}
+{"key": "15927", "en": "Warship", "ko": "전함", "status": "reviewed"}
+{"key": "15928", "en": "Warship", "ko": "전함", "status": "reviewed"}
+{"key": "15929", "en": "Trading ship", "ko": "무역선", "status": "reviewed"}
+{"key": "15930", "en": "Trading ship", "ko": "무역선", "status": "reviewed"}
+{"key": "15931", "en": "Trading ship", "ko": "무역선", "status": "reviewed"}
+{"key": "15932", "en": "Corsair ship", "ko": "해적선", "status": "reviewed"}
+{"key": "15933", "en": "Corsair ship", "ko": "해적선", "status": "reviewed"}
+{"key": "15934", "en": "Coffin ship", "ko": "관선", "status": "reviewed"}
+{"key": "15935", "en": "Coffin ship", "ko": "관선", "status": "reviewed"}
+{"key": "15936", "en": "Escort ship", "ko": "호위선", "status": "reviewed"}
+{"key": "15937", "en": "Escort ship", "ko": "호위선", "status": "reviewed"}
+{"key": "15938", "en": "Cursed Ship", "ko": "저주받은 배", "status": "reviewed"}
+{"key": "15939", "en": "Oriental trading fleet I", "ko": "동방 무역 함대 I", "status": "reviewed"}
+{"key": "15940", "en": "Oriental trading fleet II", "ko": "동방 무역 함대 II", "status": "reviewed"}
+{"key": "15941", "en": "Oriental trading fleet III", "ko": "동방 무역 함대 III", "status": "reviewed"}
+{"key": "15942", "en": "Oriental trading fleet IV", "ko": "동방 무역 함대 IV", "status": "reviewed"}
+{"key": "15943", "en": "Imperial trading fleet I", "ko": "제국 무역 함대 I", "status": "reviewed"}
+{"key": "15944", "en": "Imperial trading fleet II", "ko": "제국 무역 함대 II", "status": "reviewed"}
+{"key": "15945", "en": "Imperial trading fleet III", "ko": "제국 무역 함대 III", "status": "reviewed"}
+{"key": "15946", "en": "Imperial trading fleet IV", "ko": "제국 무역 함대 IV", "status": "reviewed"}
+{"key": "15947", "en": "Corsair trading fleet I", "ko": "해적 무역 함대 I", "status": "reviewed"}
+{"key": "15948", "en": "Corsair trading fleet II", "ko": "해적 무역 함대 II", "status": "reviewed"}
+{"key": "15949", "en": "Corsair trading fleet III", "ko": "해적 무역 함대 III", "status": "reviewed"}
+{"key": "15950", "en": "Corsair trading fleet IV", "ko": "해적 무역 함대 IV", "status": "reviewed"}
+{"key": "15951", "en": "Silver ship", "ko": "은빛 기함", "status": "reviewed"}
+{"key": "15952", "en": "Corsair ship", "ko": "해적선", "status": "reviewed"}
+{"key": "15953", "en": "Corsair ship", "ko": "해적선", "status": "reviewed"}
+{"key": "16000", "en": "Ziege", "ko": "염소", "status": "reviewed"}
+{"key": "16010", "en": "Fisch", "ko": "물고기", "status": "reviewed"}
+{"key": "16200", "en": "Huhn", "ko": "닭", "status": "reviewed"}
+{"key": "16210", "en": "Hund", "ko": "개", "status": "reviewed"}
+{"key": "16500", "en": "Hirsch", "ko": "사슴", "status": "reviewed"}
+{"key": "16520", "en": "Elch", "ko": "엘크", "status": "reviewed"}
+{"key": "16530", "en": "Fuchs", "ko": "여우", "status": "reviewed"}
+{"key": "16540", "en": "Esel", "ko": "당나귀", "status": "reviewed"}
+{"key": "16550", "en": "Kamel", "ko": "낙타", "status": "reviewed"}
+{"key": "16600", "en": "Taube", "ko": "비둘기", "status": "reviewed"}
+{"key": "16610", "en": "Möwe", "ko": "갈매기", "status": "reviewed"}
+{"key": "16620", "en": "Turmschwalbe", "ko": "칼새", "status": "reviewed"}
+{"key": "16630", "en": "Geier", "ko": "독수리", "status": "reviewed"}
+{"key": "16636", "en": "Schwein", "ko": "돼지", "status": "reviewed"}
+{"key": "16659", "en": "Ziege", "ko": "염소", "status": "reviewed"}
+{"key": "17000", "en": "Small provisions package", "ko": "소형 보급품 꾸러미", "status": "reviewed"}
+{"key": "17001", "en": "Medium provisions package", "ko": "중형 보급품 꾸러미", "status": "reviewed"}
+{"key": "17002", "en": "Large provisions package", "ko": "대형 보급품 꾸러미", "status": "reviewed"}
+{"key": "17003", "en": "Oriental provisions package", "ko": "동방 보급품 꾸러미", "status": "reviewed"}
+{"key": "30000", "en": "Spice farm", "ko": "향신료 농장", "status": "reviewed"}
+{"key": "30010", "en": "Cider farm", "ko": "사과주 농장", "status": "reviewed"}
+{"key": "30020", "en": "Hemp plantation", "ko": "대마 농장", "status": "reviewed"}
+{"key": "30030", "en": "Salt lake", "ko": "소금 호수", "status": "reviewed"}
+{"key": "30040", "en": "Lumberjack's hut", "ko": "벌목꾼 오두막", "status": "reviewed"}
+{"key": "30050", "en": "Fisherman's hut", "ko": "어부 오두막", "status": "reviewed"}
+{"key": "30060", "en": "Goat farm", "ko": "염소 농장", "status": "reviewed"}
+{"key": "30061", "en": "Almond plantation", "ko": "아몬드 농장", "status": "reviewed"}
+{"key": "30062", "en": "Crop farm", "ko": "곡물 농장", "status": "reviewed"}
+{"key": "30063", "en": "Monastery garden", "ko": "수도원 약초원", "status": "reviewed"}
+{"key": "30064", "en": "Cattle farm", "ko": "소 농장", "status": "reviewed"}
+{"key": "30065", "en": "Charcoal burner's hut", "ko": "숯 굽는 오두막", "status": "reviewed"}
+{"key": "30066", "en": "Pig farm", "ko": "돼지 농장", "status": "reviewed"}
+{"key": "30067", "en": "Vineyard", "ko": "포도원", "status": "reviewed"}
+{"key": "30068", "en": "Coffee plantation", "ko": "커피 농장", "status": "reviewed"}
+{"key": "30069", "en": "Trapper's lodge", "ko": "덫사냥꾼 오두막", "status": "reviewed"}
+{"key": "30070", "en": "Sawmill", "ko": "제재소", "status": "reviewed"}
+{"key": "30071", "en": "Sugar cane plantation", "ko": "사탕수수 농장", "status": "reviewed"}
+{"key": "30072", "en": "Silk plantation", "ko": "비단 농장", "status": "reviewed"}
+{"key": "30073", "en": "Apiary", "ko": "양봉장", "status": "reviewed"}
+{"key": "30074", "en": "Rose nursery", "ko": "장미 농원", "status": "reviewed"}
+{"key": "30075", "en": "Indigo farm", "ko": "인디고 농장", "status": "reviewed"}
+{"key": "30076", "en": "Pearl fisher's hut", "ko": "진주잡이 오두막", "status": "reviewed"}
+{"key": "30077", "en": "Paper mill", "ko": "종이 제작소", "status": "reviewed"}
+{"key": "30078", "en": "Date plantation", "ko": "대추야자 농장", "status": "reviewed"}
+{"key": "30500", "en": "Spice field", "ko": "향신료 밭", "status": "reviewed"}
+{"key": "30510", "en": "Orchard", "ko": "과수원", "status": "reviewed"}
+{"key": "30520", "en": "Hemp field", "ko": "대마 밭", "status": "reviewed"}
+{"key": "30523", "en": "Almond field", "ko": "아몬드 밭", "status": "reviewed"}
+{"key": "30526", "en": "Crop field", "ko": "곡물 밭", "status": "reviewed"}
+{"key": "30527", "en": "Herb field", "ko": "약초 밭", "status": "reviewed"}
+{"key": "30528", "en": "Vineyard", "ko": "포도원", "status": "reviewed"}
+{"key": "30529", "en": "Coffee field", "ko": "커피 밭", "status": "reviewed"}
+{"key": "30530", "en": "Sugar cane field", "ko": "사탕수수 밭", "status": "reviewed"}
+{"key": "30531", "en": "Silk field", "ko": "비단 밭", "status": "reviewed"}
+{"key": "30532", "en": "Beehive", "ko": "벌통", "status": "reviewed"}
+{"key": "30533", "en": "Indigo field", "ko": "인디고 밭", "status": "reviewed"}
+{"key": "30534", "en": "Rose field", "ko": "장미 밭", "status": "reviewed"}
+{"key": "30544", "en": "Goat pen", "ko": "염소 우리", "status": "reviewed"}
+{"key": "30545", "en": "Cattle pen", "ko": "소 우리", "status": "reviewed"}
+{"key": "30546", "en": "Pig pen", "ko": "돼지 우리", "status": "reviewed"}
+{"key": "30547", "en": "Date field", "ko": "대추야자 밭", "status": "reviewed"}
+{"key": "31000", "en": "Clay pit", "ko": "점토 채굴장", "status": "reviewed"}
+{"key": "31501", "en": "Quartz quarry", "ko": "석영 채석장", "status": "reviewed"}
+{"key": "31502", "en": "Stonemason's hut", "ko": "석공 오두막", "status": "reviewed"}
+{"key": "31503", "en": "Ore mine", "ko": "철광산", "status": "reviewed"}
+{"key": "31504", "en": "Salt mine", "ko": "소금 광산", "status": "reviewed"}
+{"key": "31506", "en": "Coal mine", "ko": "석탄 광산", "status": "reviewed"}
+{"key": "31507", "en": "Copper mine", "ko": "구리 광산", "status": "reviewed"}
+{"key": "31508", "en": "Gold mine", "ko": "금광", "status": "reviewed"}
+{"key": "32000", "en": "Weaver's hut", "ko": "직조공 오두막", "status": "reviewed"}
+{"key": "32010", "en": "Saltery", "ko": "염장소", "status": "reviewed"}
+{"key": "32011", "en": "Toolmaker's workshop", "ko": "도구 공방", "status": "reviewed"}
+{"key": "32013", "en": "Mosaic workshop", "ko": "모자이크 공방", "status": "reviewed"}
+{"key": "32014", "en": "Mill", "ko": "제분소", "status": "reviewed"}
+{"key": "32015", "en": "Bakery", "ko": "빵집", "status": "reviewed"}
+{"key": "32016", "en": "Monastery brewery", "ko": "수도원 양조장", "status": "reviewed"}
+{"key": "32017", "en": "Tannery", "ko": "무두질 공방", "status": "reviewed"}
+{"key": "32018", "en": "Tailor's shop", "ko": "재단소", "status": "reviewed"}
+{"key": "32019", "en": "Pottery", "ko": "도기 공방", "status": "reviewed"}
+{"key": "32020", "en": "Iron smelter", "ko": "제철소", "status": "reviewed"}
+{"key": "32021", "en": "Ropeyard", "ko": "밧줄 공방", "status": "reviewed"}
+{"key": "32022", "en": "Weapon smithy", "ko": "무기 대장간", "status": "reviewed"}
+{"key": "32023", "en": "Salt works", "ko": "소금 제조소", "status": "reviewed"}
+{"key": "32024", "en": "Butcher's shop", "ko": "정육점", "status": "reviewed"}
+{"key": "32025", "en": "Barrel cooperage", "ko": "통 제작소", "status": "reviewed"}
+{"key": "32026", "en": "Wine press", "ko": "포도주 압착장", "status": "reviewed"}
+{"key": "32027", "en": "Roasting house", "ko": "커피 로스팅 공방", "status": "reviewed"}
+{"key": "32028", "en": "Furrier's workshop", "ko": "모피 공방", "status": "reviewed"}
+{"key": "32029", "en": "War machines workshop", "ko": "공성 병기 공방", "status": "reviewed"}
+{"key": "32030", "en": "Sugar mill", "ko": "제당소", "status": "reviewed"}
+{"key": "32031", "en": "Confectioner's workshop", "ko": "과자 공방", "status": "reviewed"}
+{"key": "32032", "en": "Silk weaving mill", "ko": "비단 직조소", "status": "reviewed"}
+{"key": "32033", "en": "Cannon foundry", "ko": "대포 주조소", "status": "reviewed"}
+{"key": "32034", "en": "Forest glassworks", "ko": "숲 유리 공방", "status": "reviewed"}
+{"key": "32035", "en": "Copper smelter", "ko": "구리 제련소", "status": "reviewed"}
+{"key": "32036", "en": "Optician's workshop", "ko": "안경 공방", "status": "reviewed"}
+{"key": "32037", "en": "Candlemaker's workshop", "ko": "양초 공방", "status": "reviewed"}
+{"key": "32038", "en": "Redsmith's Workshop", "ko": "황동 공방", "status": "reviewed"}
+{"key": "32039", "en": "Perfumery", "ko": "향수 공방", "status": "reviewed"}
+{"key": "32040", "en": "Carpet workshop", "ko": "양탄자 공방", "status": "reviewed"}
+{"key": "32041", "en": "Gold smelter", "ko": "금 제련소", "status": "reviewed"}
+{"key": "32042", "en": "Pearl workshop", "ko": "진주 공방", "status": "reviewed"}
+{"key": "32043", "en": "Printing house", "ko": "인쇄소", "status": "reviewed"}
+{"key": "32044", "en": "Glass smelter", "ko": "유리 용해로", "status": "reviewed"}
+{"key": "33000", "en": "Derelict Peasant house", "ko": "버려진 농민 주택", "status": "reviewed"}
+{"key": "33010", "en": "Peasant house", "ko": "농민 주택", "status": "reviewed"}
+{"key": "33020", "en": "Citizen house", "ko": "시민 주택", "status": "reviewed"}
+{"key": "33030", "en": "Patrician house", "ko": "상류층 주택", "status": "reviewed"}
+{"key": "33040", "en": "Nobleman house", "ko": "귀족 주택", "status": "reviewed"}
+{"key": "33050", "en": "Derelict Nomad house", "ko": "버려진 유목민 주택", "status": "reviewed"}
+{"key": "33060", "en": "Envoy house", "ko": "사절 주택", "status": "reviewed"}
+{"key": "33500", "en": "Zelt", "ko": "천막", "status": "reviewed"}
+{"key": "33920", "en": "Oriental gate", "ko": "동방 성문", "status": "reviewed"}
+{"key": "33956", "en": "Gate", "ko": "성문", "status": "reviewed"}
+{"key": "33957", "en": "Gate", "ko": "성문", "status": "reviewed"}
+{"key": "33959", "en": "Oriental gate", "ko": "동방 성문", "status": "reviewed"}
+{"key": "33055", "en": "Nomad house", "ko": "유목민 주택", "status": "reviewed"}
+{"key": "34000", "en": "Marketplace", "ko": "시장", "status": "reviewed"}
+{"key": "34010", "en": "Tavern", "ko": "주점", "status": "reviewed"}
+{"key": "34020", "en": "Chapel", "ko": "예배당", "status": "reviewed"}
+{"key": "34021", "en": "Small noria", "ko": "소형 노리아", "status": "reviewed"}
+{"key": "34022", "en": "Bath house", "ko": "목욕탕", "status": "reviewed"}
+{"key": "34023", "en": "Coffee house", "ko": "커피하우스", "status": "reviewed"}
+{"key": "34024", "en": "Church", "ko": "교회", "status": "reviewed"}
+{"key": "34025", "en": "Cathedral", "ko": "대성당", "status": "reviewed"}
+{"key": "34026", "en": "Imperial cathedral foundation", "ko": "제국 대성당 기초", "status": "reviewed"}
+{"key": "34027", "en": "Debtor's prison", "ko": "채무자 감옥", "status": "reviewed"}
+{"key": "34028", "en": "Bailiwick", "ko": "관청", "status": "reviewed"}
+{"key": "34029", "en": "Tournament arena", "ko": "마상 시합장", "status": "reviewed"}
+{"key": "34030", "en": "Pleasure garden", "ko": "유원 정원", "status": "reviewed"}
+{"key": "34031", "en": "Large noria", "ko": "대형 노리아", "status": "reviewed"}
+{"key": "34032", "en": "Carpenter's house", "ko": "목수 작업장", "status": "reviewed"}
+{"key": "34033", "en": "Fire station", "ko": "소방서", "status": "reviewed"}
+{"key": "34034", "en": "Surgery", "ko": "진료소", "status": "reviewed"}
+{"key": "34035", "en": "Guild house", "ko": "길드 회관", "status": "reviewed"}
+{"key": "34036", "en": "Alms house", "ko": "구빈원", "status": "reviewed"}
+{"key": "34037", "en": "Mendicant order", "ko": "탁발 수도회", "status": "reviewed"}
+{"key": "34038", "en": "Imperial cathedral nave", "ko": "제국 대성당 본당", "status": "reviewed"}
+{"key": "34039", "en": "Imperial cathedral timberwork", "ko": "제국 대성당 목조부", "status": "reviewed"}
+{"key": "34040", "en": "Imperial cathedral", "ko": "제국 대성당", "status": "reviewed"}
+{"key": "34041", "en": "Sultan's mosque foundation", "ko": "술탄의 모스크 기초", "status": "reviewed"}
+{"key": "34042", "en": "Sultan's mosque Stonework", "ko": "술탄의 모스크 석조부", "status": "reviewed"}
+{"key": "34043", "en": "Sultan's mosque cupola", "ko": "술탄의 모스크 돔", "status": "reviewed"}
+{"key": "34044", "en": "Sultan's mosque", "ko": "술탄의 모스크", "status": "reviewed"}
+{"key": "35000", "en": "Small warehouse", "ko": "소형 창고", "status": "reviewed"}
+{"key": "35010", "en": "Medium warehouse", "ko": "중형 창고", "status": "reviewed"}
+{"key": "35020", "en": "Large warehouse", "ko": "대형 창고", "status": "reviewed"}
+{"key": "35100", "en": "Small market building", "ko": "소형 시장 건물", "status": "reviewed"}
+{"key": "35110", "en": "Medium market building", "ko": "중형 시장 건물", "status": "reviewed"}
+{"key": "35120", "en": "Large market building", "ko": "대형 시장 건물", "status": "reviewed"}
+{"key": "35200", "en": "Occidental harbour island", "ko": "서방 항구 섬", "status": "reviewed"}
+{"key": "35210", "en": "Occident harbour building", "ko": "서방 항구 건물", "status": "reviewed"}
+{"key": "35300", "en": "Oriental harbour island", "ko": "동방 항구 섬", "status": "reviewed"}
+{"key": "35310", "en": "Orient harbour building", "ko": "동방 항구 건물", "status": "reviewed"}
+{"key": "35320", "en": "Caravanserai", "ko": "카라반세라이", "status": "reviewed"}
+{"key": "35322", "en": "Robber baron castle", "ko": "도적 남작의 성", "status": "reviewed"}
+{"key": "35323", "en": "Excavation site", "ko": "발굴지", "status": "reviewed"}
+{"key": "35324", "en": "Corsair lair", "ko": "해적 소굴", "status": "reviewed"}
+{"key": "35325", "en": "Corsair harbour building", "ko": "해적 항구 건물", "status": "reviewed"}
+{"key": "35326", "en": "Juggler's wagon", "ko": "곡예사 마차", "status": "reviewed"}
+{"key": "35328", "en": "Mountain monastery", "ko": "산악 수도원", "status": "reviewed"}
+{"key": "35329", "en": "Academy of Wisdom", "ko": "지혜의 아카데미", "status": "reviewed"}
+{"key": "35330", "en": "Old tree", "ko": "고목", "status": "reviewed"}
+{"key": "35331", "en": "Alchemist's tower", "ko": "연금술사의 탑", "status": "reviewed"}
+{"key": "35332", "en": "Mosque", "ko": "모스크", "status": "reviewed"}
+{"key": "35335", "en": "Place of pilgrimage", "ko": "순례지", "status": "reviewed"}
+{"key": "35336", "en": "Bazaar", "ko": "바자르", "status": "reviewed"}
+{"key": "35339", "en": "Assassins' fortress", "ko": "암살자 요새", "status": "reviewed"}
+{"key": "35341", "en": "Oriental market building", "ko": "동방 시장 건물", "status": "reviewed"}
+{"key": "35342", "en": "Sultan's residence", "ko": "술탄의 거처", "status": "reviewed"}
+{"key": "35343", "en": "Imperial residence", "ko": "황제의 거처", "status": "reviewed"}
+{"key": "35344", "en": "Oriental warehouse", "ko": "동방 창고", "status": "reviewed"}
+{"key": "36000", "en": "Picture of the Virgin Mary", "ko": "성모상", "status": "reviewed"}
+{"key": "36002", "en": "Oriental fountain", "ko": "동방 분수", "status": "reviewed"}
+{"key": "36004", "en": "Flagpole", "ko": "깃대", "status": "reviewed"}
+{"key": "36005", "en": "Maypole", "ko": "오월제 기둥", "status": "reviewed"}
+{"key": "36006", "en": "Pond", "ko": "연못", "status": "reviewed"}
+{"key": "36007", "en": "Palm", "ko": "야자", "status": "reviewed"}
+{"key": "36008", "en": "Cypress", "ko": "사이프러스", "status": "reviewed"}
+{"key": "36009", "en": "Village fountain", "ko": "마을 분수", "status": "reviewed"}
+{"key": "36010", "en": "Fountain", "ko": "분수", "status": "reviewed"}
+{"key": "36011", "en": "Large statue", "ko": "대형 조각상", "status": "reviewed"}
+{"key": "36012", "en": "Small Market stall", "ko": "소형 시장 노점", "status": "reviewed"}
+{"key": "36013", "en": "Medium Market stall", "ko": "중형 시장 노점", "status": "reviewed"}
+{"key": "36014", "en": "Cemetery", "ko": "묘지", "status": "reviewed"}
+{"key": "36016", "en": "Pillory", "ko": "칼씌우개", "status": "reviewed"}
+{"key": "36017", "en": "Juggler camp", "ko": "곡예사 야영지", "status": "reviewed"}
+{"key": "36019", "en": "Banner pole", "ko": "깃발 기둥", "status": "reviewed"}
+{"key": "36020", "en": "Gold statue", "ko": "금 조각상", "status": "reviewed"}
+{"key": "36023", "en": "Medium Bazaar tent", "ko": "중형 바자르 천막", "status": "reviewed"}
+{"key": "36022", "en": "Small Bazaar tent", "ko": "소형 바자르 천막", "status": "reviewed"}
+{"key": "36024", "en": "Oriental statue", "ko": "동방 조각상", "status": "reviewed"}
+{"key": "36025", "en": "Oriental juggler camp", "ko": "동방 곡예사 야영지", "status": "reviewed"}
+{"key": "36026", "en": "Harbour statue", "ko": "항구 조각상", "status": "reviewed"}
+{"key": "37055", "en": "Well south", "ko": "남방 우물", "status": "reviewed"}
+{"key": "37057", "en": "PropStatue01", "ko": "PropStatue01", "status": "keep"}
+{"key": "37058", "en": "PropStatue02", "ko": "PropStatue02", "status": "keep"}
+{"key": "37059", "en": "PropStatue03", "ko": "PropStatue03", "status": "keep"}
+{"key": "37060", "en": "PropStatue04", "ko": "PropStatue04", "status": "keep"}
+{"key": "37061", "en": "PropFlagpole", "ko": "PropFlagpole", "status": "reviewed"}
+{"key": "37062", "en": "PropMaypole", "ko": "PropMaypole", "status": "reviewed"}
+{"key": "37063", "en": "PropBannerpole", "ko": "PropBannerpole", "status": "reviewed"}
+{"key": "37064", "en": "PropDecorationPalm", "ko": "PropDecorationPalm", "status": "reviewed"}
+{"key": "37065", "en": "PropDecorationCypres", "ko": "PropDecorationCypres", "status": "reviewed"}
+{"key": "37066", "en": "PropPond", "ko": "PropPond", "status": "reviewed"}
+{"key": "37067", "en": "PropFountain01", "ko": "PropFountain01", "status": "keep"}
+{"key": "37068", "en": "PropFountain02", "ko": "PropFountain02", "status": "keep"}
+{"key": "37069", "en": "PropFountain03", "ko": "PropFountain03", "status": "keep"}
+{"key": "37070", "en": "PropMarketstand01", "ko": "PropMarketstand01", "status": "keep"}
+{"key": "37071", "en": "PropMarketstand02", "ko": "PropMarketstand02", "status": "keep"}
+{"key": "37072", "en": "PropMarketstand03", "ko": "PropMarketstand03", "status": "keep"}
+{"key": "37073", "en": "PropMarketstand04", "ko": "PropMarketstand04", "status": "keep"}
+{"key": "37074", "en": "PropGraveyard", "ko": "PropGraveyard", "status": "reviewed"}
+{"key": "37075", "en": "PropPillory", "ko": "PropPillory", "status": "reviewed"}
+{"key": "37076", "en": "PropJugglerCamp", "ko": "PropJugglerCamp", "status": "reviewed"}
+{"key": "37077", "en": "PropOrientJugglerCamp", "ko": "PropOrientJugglerCamp", "status": "reviewed"}
+{"key": "37078", "en": "Ruined Tower", "ko": "무너진 탑", "status": "reviewed"}
+{"key": "37079", "en": "CampaignCrater", "ko": "CampaignCrater", "status": "reviewed"}
+{"key": "37080", "en": "CampaignPropBuildings", "ko": "CampaignPropBuildings", "status": "reviewed"}
+{"key": "37081", "en": "Mole Goods North", "ko": "방파제 물품 (북)", "status": "reviewed"}
+{"key": "37082", "en": "shipwreck_swimming", "ko": "shipwreck_swimming", "status": "keep"}
+{"key": "37083", "en": "Assassins' fortress tower", "ko": "암살자 요새 탑", "status": "reviewed"}
+{"key": "37084", "en": "dummy_christian", "ko": "dummy_christian", "status": "keep"}
+{"key": "37085", "en": "[AUTOSIZE_ICONGUID 8747] Easter nest", "ko": "[AUTOSIZE_ICONGUID 8747] 부활절 둥지", "status": "reviewed"}
+{"key": "38000", "en": "Keep", "ko": "성채", "status": "reviewed"}
+{"key": "38010", "en": "Castle", "ko": "성", "status": "reviewed"}
+{"key": "38020", "en": "Small military camp", "ko": "소형 군사 기지", "status": "reviewed"}
+{"key": "38021", "en": "Small shipyard", "ko": "소형 조선소", "status": "reviewed"}
+{"key": "38022", "en": "Large shipyard", "ko": "대형 조선소", "status": "reviewed"}
+{"key": "38023", "en": "Oriental shipyard", "ko": "동방 조선소", "status": "reviewed"}
+{"key": "38024", "en": "Oriental fort", "ko": "동방 요새", "status": "reviewed"}
+{"key": "38025", "en": "Big military camp", "ko": "대형 군사 기지", "status": "reviewed"}
+{"key": "38027", "en": "Miner position", "ko": "광부 진지", "status": "reviewed"}
+{"key": "38028", "en": "Cannon position", "ko": "대포 진지", "status": "reviewed"}
+{"key": "38030", "en": "Trebuchet position", "ko": "투석기 진지", "status": "reviewed"}
+{"key": "38032", "en": "Watchtower", "ko": "감시탑", "status": "reviewed"}
+{"key": "38033", "en": "Gatehouse", "ko": "성문 탑", "status": "reviewed"}
+{"key": "38034", "en": "Fortified tower", "ko": "강화 탑", "status": "reviewed"}
+{"key": "38035", "en": "Fortified gatehouse", "ko": "강화 성문 탑", "status": "reviewed"}
+{"key": "38036", "en": "Provision house", "ko": "보급품 저장고", "status": "reviewed"}
+{"key": "38039", "en": "Hedge gate", "ko": "산울타리 문", "status": "reviewed"}
+{"key": "38532", "en": "Oriental encampment", "ko": "동방 야영지", "status": "reviewed"}
+{"key": "38533", "en": "Assassins' camp", "ko": "암살자 야영지", "status": "reviewed"}
+{"key": "38534", "en": "Robber baron camp", "ko": "도적 남작 야영지", "status": "reviewed"}
+{"key": "38535", "en": "Small bandit camp", "ko": "소형 산적 야영지", "status": "reviewed"}
+{"key": "38536", "en": "Medium Bandit camp", "ko": "중형 산적 야영지", "status": "reviewed"}
+{"key": "38537", "en": "Large Bandit camp", "ko": "대형 산적 야영지", "status": "reviewed"}
+{"key": "38520", "en": "Small encampment", "ko": "소형 야영지", "status": "reviewed"}
+{"key": "38525", "en": "Large encampment", "ko": "대형 야영지", "status": "reviewed"}
+{"key": "38526", "en": "Oriental encampment", "ko": "동방 야영지", "status": "reviewed"}
+{"key": "38527", "en": "Miner position", "ko": "광부 진지", "status": "reviewed"}
+{"key": "38528", "en": "Cannon position", "ko": "대포 진지", "status": "reviewed"}
+{"key": "38530", "en": "Trebuchet position", "ko": "투석기 진지", "status": "reviewed"}
+{"key": "38531", "en": "Assassin camp", "ko": "암살자 야영지", "status": "reviewed"}
+{"key": "38529", "en": "Robber baron camp", "ko": "도적 남작 야영지", "status": "reviewed"}
+{"key": "39000", "en": "Harbour", "ko": "항구", "status": "reviewed"}
+{"key": "39002", "en": "Small Storehouse", "ko": "소형 저장고", "status": "reviewed"}
+{"key": "39003", "en": "Derrick", "ko": "기중기", "status": "reviewed"}
+{"key": "39014", "en": "Repair crane", "ko": "수리 크레인", "status": "reviewed"}
+{"key": "39015", "en": "Harbour Defence tower", "ko": "항구 방어탑", "status": "reviewed"}
+{"key": "39016", "en": "Crane", "ko": "크레인", "status": "reviewed"}
+{"key": "39017", "en": "Harbour master's office", "ko": "항구 관리인 사무소", "status": "reviewed"}
+{"key": "39018", "en": "Pier", "ko": "부두", "status": "reviewed"}
+{"key": "39019", "en": "Historic warehouses foundation", "ko": "역사적 창고 기초", "status": "reviewed"}
+{"key": "39020", "en": "Large storehouse", "ko": "대형 저장고", "status": "reviewed"}
+{"key": "39021", "en": "Historic warehouses masonry", "ko": "역사적 창고 석조부", "status": "reviewed"}
+{"key": "39023", "en": "Historic warehouse", "ko": "역사적 창고", "status": "reviewed"}
+{"key": "39500", "en": "City wall", "ko": "도시 성벽", "status": "reviewed"}
+{"key": "39501", "en": "Quay wall", "ko": "안벽", "status": "reviewed"}
+{"key": "39502", "en": "Hedge", "ko": "산울타리", "status": "reviewed"}
+{"key": "50001", "en": "Wood", "ko": "목재", "status": "reviewed"}
+{"key": "50002", "en": "Tools", "ko": "도구", "status": "reviewed"}
+{"key": "50003", "en": "Stone", "ko": "석재", "status": "reviewed"}
+{"key": "50004", "en": "Glass", "ko": "유리", "status": "reviewed"}
+{"key": "50005", "en": "Mosaic", "ko": "모자이크", "status": "reviewed"}
+{"key": "50007", "en": "Spices", "ko": "향신료", "status": "reviewed"}
+{"key": "50008", "en": "Fish", "ko": "생선", "status": "reviewed"}
+{"key": "50009", "en": "Meat", "ko": "고기", "status": "reviewed"}
+{"key": "50010", "en": "Bread", "ko": "빵", "status": "reviewed"}
+{"key": "50011", "en": "Marzipan", "ko": "마지팬", "status": "reviewed"}
+{"key": "50012", "en": "Cider", "ko": "사과주", "status": "reviewed"}
+{"key": "50013", "en": "Beer", "ko": "맥주", "status": "reviewed"}
+{"key": "50014", "en": "Wine", "ko": "포도주", "status": "reviewed"}
+{"key": "50015", "en": "Milk", "ko": "우유", "status": "reviewed"}
+{"key": "50016", "en": "Coffee", "ko": "커피", "status": "reviewed"}
+{"key": "50017", "en": "Linen garments", "ko": "리넨 옷", "status": "reviewed"}
+{"key": "50018", "en": "Leather jerkins", "ko": "가죽 조끼", "status": "reviewed"}
+{"key": "50019", "en": "Fur coats", "ko": "모피 코트", "status": "reviewed"}
+{"key": "50020", "en": "Brocade robes", "ko": "브로케이드 예복", "status": "reviewed"}
+{"key": "50021", "en": "Dates", "ko": "대추야자", "status": "reviewed"}
+{"key": "50022", "en": "Books", "ko": "책", "status": "reviewed"}
+{"key": "50023", "en": "Glasses", "ko": "안경", "status": "reviewed"}
+{"key": "50024", "en": "Carpets", "ko": "양탄자", "status": "reviewed"}
+{"key": "50025", "en": "Candlestick", "ko": "촛대", "status": "reviewed"}
+{"key": "50026", "en": "Pearl necklaces", "ko": "진주 목걸이", "status": "reviewed"}
+{"key": "50027", "en": "Perfume", "ko": "향수", "status": "reviewed"}
+{"key": "50029", "en": "Iron ore", "ko": "철광석", "status": "reviewed"}
+{"key": "50030", "en": "Iron", "ko": "철", "status": "reviewed"}
+{"key": "50031", "en": "Coal", "ko": "석탄", "status": "reviewed"}
+{"key": "50032", "en": "Clay", "ko": "점토", "status": "reviewed"}
+{"key": "50033", "en": "Quartz", "ko": "석영", "status": "reviewed"}
+{"key": "50035", "en": "Salt", "ko": "소금", "status": "reviewed"}
+{"key": "50036", "en": "Brine", "ko": "염수", "status": "reviewed"}
+{"key": "50037", "en": "Cattle", "ko": "소", "status": "reviewed"}
+{"key": "50038", "en": "Wheat", "ko": "밀", "status": "reviewed"}
+{"key": "50039", "en": "Flour", "ko": "밀가루", "status": "reviewed"}
+{"key": "50040", "en": "Almonds", "ko": "아몬드", "status": "reviewed"}
+{"key": "50041", "en": "Sugar cane", "ko": "사탕수수", "status": "reviewed"}
+{"key": "50042", "en": "Sugar", "ko": "설탕", "status": "reviewed"}
+{"key": "50043", "en": "Herbs", "ko": "약초", "status": "reviewed"}
+{"key": "50044", "en": "Barrels", "ko": "통", "status": "reviewed"}
+{"key": "50045", "en": "Grapes", "ko": "포도", "status": "reviewed"}
+{"key": "50046", "en": "Coffee beans", "ko": "커피콩", "status": "reviewed"}
+{"key": "50047", "en": "Hemp", "ko": "대마", "status": "reviewed"}
+{"key": "50048", "en": "Animal hides", "ko": "동물 가죽", "status": "reviewed"}
+{"key": "50049", "en": "Potash", "ko": "탄산칼륨", "status": "reviewed"}
+{"key": "50050", "en": "Furs", "ko": "모피", "status": "reviewed"}
+{"key": "50051", "en": "Gold", "ko": "금", "status": "reviewed"}
+{"key": "50052", "en": "Silk", "ko": "비단", "status": "reviewed"}
+{"key": "50053", "en": "Paper", "ko": "종이", "status": "reviewed"}
+{"key": "50054", "en": "Copper ore", "ko": "구리 광석", "status": "reviewed"}
+{"key": "50055", "en": "Brass", "ko": "황동", "status": "reviewed"}
+{"key": "50056", "en": "Indigo", "ko": "인디고", "status": "reviewed"}
+{"key": "50057", "en": "Beeswax", "ko": "밀랍", "status": "reviewed"}
+{"key": "50058", "en": "Candles", "ko": "양초", "status": "reviewed"}
+{"key": "50059", "en": "Gold ore", "ko": "금광석", "status": "reviewed"}
+{"key": "50060", "en": "Pearls", "ko": "진주", "status": "reviewed"}
+{"key": "50061", "en": "Rose oil", "ko": "장미유", "status": "reviewed"}
+{"key": "50062", "en": "Ropes", "ko": "밧줄", "status": "reviewed"}
+{"key": "50063", "en": "Weapons", "ko": "무기", "status": "reviewed"}
+{"key": "50064", "en": "War machines", "ko": "공성 병기", "status": "reviewed"}
+{"key": "50065", "en": "Cannons", "ko": "대포", "status": "reviewed"}
+{"key": "50066", "en": "Provisions", "ko": "보급품", "status": "reviewed"}
+{"key": "51000", "en": "Food", "ko": "식량", "status": "reviewed"}
+{"key": "51001", "en": "Drink", "ko": "음료", "status": "reviewed"}
+{"key": "51002", "en": "Clothing", "ko": "의복", "status": "reviewed"}
+{"key": "51003", "en": "Property", "ko": "재산", "status": "reviewed"}
+{"key": "51004", "en": "Company", "ko": "사교", "status": "reviewed"}
+{"key": "51005", "en": "Faith", "ko": "신앙", "status": "reviewed"}
+{"key": "51006", "en": "Security", "ko": "안전", "status": "reviewed"}
+{"key": "51007", "en": "Amusement", "ko": "오락", "status": "reviewed"}
+{"key": "51008", "en": "Property", "ko": "재산", "status": "reviewed"}
+{"key": "51009", "en": "Faith", "ko": "신앙", "status": "reviewed"}
+{"key": "51010", "en": "Drink", "ko": "음료", "status": "reviewed"}
+{"key": "51011", "en": "Amusement", "ko": "오락", "status": "reviewed"}
+{"key": "51900", "en": "Faction", "ko": "세력", "status": "reviewed"}
+{"key": "51901", "en": "Peasants", "ko": "농민", "status": "reviewed"}
+{"key": "51902", "en": "Citizen", "ko": "시민", "status": "reviewed"}
+{"key": "51903", "en": "Patrician", "ko": "상류층", "status": "reviewed"}
+{"key": "51904", "en": "Nobleman", "ko": "귀족", "status": "reviewed"}
+{"key": "51905", "en": "Public buildings", "ko": "공공건물", "status": "reviewed"}
+{"key": "51906", "en": "Military", "ko": "군사", "status": "reviewed"}
+{"key": "51907", "en": "production1", "ko": "production1", "status": "keep"}
+{"key": "51908", "en": "production2", "ko": "production2", "status": "keep"}
+{"key": "51909", "en": "Nomads", "ko": "유목민", "status": "reviewed"}
+{"key": "51910", "en": "Envoys", "ko": "사절", "status": "reviewed"}
+{"key": "51911", "en": "Beggar", "ko": "거지", "status": "reviewed"}
+{"key": "52002", "en": "Brine deposit", "ko": "염수 매장지", "status": "reviewed"}
+{"key": "52003", "en": "Coal deposit", "ko": "석탄 매장지", "status": "reviewed"}
+{"key": "52004", "en": "Copper deposit", "ko": "구리 매장지", "status": "reviewed"}
+{"key": "52005", "en": "Iron deposit", "ko": "철 매장지", "status": "reviewed"}
+{"key": "52006", "en": "Gold deposit", "ko": "금 매장지", "status": "reviewed"}
+{"key": "52500", "en": "Organise provincial Tournament", "ko": "지방 마상 시합 개최", "status": "reviewed"}
+{"key": "52501", "en": "Organise grand Tournament", "ko": "대규모 마상 시합 개최", "status": "reviewed"}
+{"key": "52502", "en": "Organise spectacular Tournament", "ko": "화려한 마상 시합 개최", "status": "reviewed"}
+{"key": "53008", "en": "[AUTOSIZE_ICONGUID 53008] Fire", "ko": "[AUTOSIZE_ICONGUID 53008] 화재", "status": "reviewed"}
+{"key": "53016", "en": "[AUTOSIZE_ICONGUID 53016] Plague", "ko": "[AUTOSIZE_ICONGUID 53016] 역병", "status": "reviewed"}
+{"key": "53017", "en": "[AUTOSIZE_ICONGUID 53017] Sooting", "ko": "[AUTOSIZE_ICONGUID 53017] 그을음", "status": "reviewed"}
+{"key": "53018", "en": "[AUTOSIZE_ICONGUID 53018] Enemy Units", "ko": "[AUTOSIZE_ICONGUID 53018] 적 유닛", "status": "reviewed"}
+{"key": "53019", "en": "[AUTOSIZE_ICONGUID 53019] Cultivation", "ko": "[AUTOSIZE_ICONGUID 53019] 경작", "status": "reviewed"}
+{"key": "53020", "en": "[AUTOSIZE_ICONGUID 53020] House ready to advance", "ko": "[AUTOSIZE_ICONGUID 53020] 승격 준비된 주택", "status": "reviewed"}
+{"key": "53021", "en": "[AUTOSIZE_ICONGUID 53021] Provisions", "ko": "[AUTOSIZE_ICONGUID 53021] 보급품", "status": "reviewed"}
+{"key": "53022", "en": "[AUTOSIZE_ICONGUID 53022] Sandstorm", "ko": "[AUTOSIZE_ICONGUID 53022] 모래폭풍", "status": "reviewed"}
+{"key": "53023", "en": "[AUTOSIZE_ICONGUID 53023] Sandstorm", "ko": "[AUTOSIZE_ICONGUID 53023] 모래폭풍", "status": "reviewed"}
+{"key": "1512", "en": "Eskorte", "ko": "호위", "status": "reviewed"}
+{"key": "1513", "en": "Handel", "ko": "교역", "status": "reviewed"}
+{"key": "1522", "en": "Military miner special attack", "ko": "군사 광부 특수 공격", "status": "reviewed"}
+{"key": "1530", "en": "Patrol", "ko": "순찰", "status": "reviewed"}
+{"key": "1531", "en": "escort_start", "ko": "escort_start", "status": "keep"}
+{"key": "1533", "en": "Shipyard assembly point", "ko": "조선소 집결지", "status": "reviewed"}
+{"key": "1534", "en": "warehouse trade", "ko": "창고 교역", "status": "reviewed"}
+{"key": "8001", "en": "Soldier sextant", "ko": "병사의 육분의", "status": "reviewed"}
+{"key": "8002", "en": "Extended cargo hold", "ko": "확장 화물칸", "status": "reviewed"}
+{"key": "8004", "en": "Improved fire", "ko": "개량된 화공", "status": "reviewed"}
+{"key": "8005", "en": "Wooden milking stool", "ko": "나무 젖 짜기 의자", "status": "reviewed"}
+{"key": "8007", "en": "Map", "ko": "지도", "status": "reviewed"}
+{"key": "8008", "en": "Sailing close-hauled", "ko": "역풍 항해", "status": "reviewed"}
+{"key": "8009", "en": "Improved Sailcloth", "ko": "개량 돛천", "status": "reviewed"}
+{"key": "8010", "en": "Improved Sailcloth", "ko": "개량 돛천", "status": "reviewed"}
+{"key": "8011", "en": "Top quality Sailcloth", "ko": "최고급 돛천", "status": "reviewed"}
+{"key": "8012", "en": "Almond seeds", "ko": "아몬드 씨앗", "status": "reviewed"}
+{"key": "8013", "en": "Extended Storage space", "ko": "확장 저장 공간", "status": "reviewed"}
+{"key": "8014", "en": "Close-meshed Fishing net", "ko": "촘촘한 어망", "status": "reviewed"}
+{"key": "8015", "en": "Hemp seeds", "ko": "대마 씨앗", "status": "reviewed"}
+{"key": "8016", "en": "Sharpened double axe", "ko": "벼린 양날 도끼", "status": "reviewed"}
+{"key": "8017", "en": "Jester", "ko": "광대", "status": "reviewed"}
+{"key": "8018", "en": "Gift", "ko": "선물", "status": "reviewed"}
+{"key": "8019", "en": "Wooden Loom", "ko": "나무 베틀", "status": "reviewed"}
+{"key": "8026", "en": "Craft master's Signet ring", "ko": "장인의 인장 반지", "status": "reviewed"}
+{"key": "8030", "en": "Castaway", "ko": "조난자", "status": "reviewed"}
+{"key": "8031", "en": "Flotsam", "ko": "표류물", "status": "reviewed"}
+{"key": "8032", "en": "Tipsy Crew", "ko": "얼큰한 선원들", "status": "reviewed"}
+{"key": "8033", "en": "Clay seeds", "ko": "점토 씨앗", "status": "reviewed"}
+{"key": "8035", "en": "Signet ring of the Oriental guilds", "ko": "동방 길드의 인장 반지", "status": "reviewed"}
+{"key": "8038", "en": "Pilgrim's foot Reliquary", "ko": "순례자 발 성유물함", "status": "reviewed"}
+{"key": "8039", "en": "Spy", "ko": "첩자", "status": "reviewed"}
+{"key": "8041", "en": "Wheat seeds", "ko": "밀 씨앗", "status": "reviewed"}
+{"key": "8042", "en": "Small Powder keg", "ko": "소형 화약통", "status": "reviewed"}
+{"key": "8044", "en": "Grape seeds", "ko": "포도 씨앗", "status": "reviewed"}
+{"key": "8045", "en": "Rose seeds", "ko": "장미 씨앗", "status": "reviewed"}
+{"key": "8046", "en": "Bee seeds", "ko": "벌 씨앗", "status": "reviewed"}
+{"key": "8047", "en": "Coffee seeds", "ko": "커피 씨앗", "status": "reviewed"}
+{"key": "8048", "en": "Indigo seeds", "ko": "인디고 씨앗", "status": "reviewed"}
+{"key": "8049", "en": "Silkworm seeds", "ko": "누에 씨앗", "status": "reviewed"}
+{"key": "8050", "en": "Sugar cane seeds", "ko": "사탕수수 씨앗", "status": "reviewed"}
+{"key": "8051", "en": "Yellowing Treasure map", "ko": "누렇게 바랜 보물 지도", "status": "reviewed"}
+{"key": "8052", "en": "Drunken Crew", "ko": "술 취한 선원들", "status": "reviewed"}
+{"key": "8053", "en": "Flag", "ko": "깃발", "status": "reviewed"}
+{"key": "8054", "en": "Sooty Letter of marque", "ko": "그을린 사략 면허장", "status": "reviewed"}
+{"key": "8055", "en": "Sealed Letter of marque", "ko": "봉인된 사략 면허장", "status": "reviewed"}
+{"key": "8056", "en": "The Sultanate's Letter of marque", "ko": "술탄국의 사략 면허장", "status": "reviewed"}
+{"key": "8057", "en": "Imperial Letter of marque", "ko": "제국의 사략 면허장", "status": "reviewed"}
+{"key": "8060", "en": "Passable Ship's carpenter", "ko": "쓸 만한 배 목수", "status": "reviewed"}
+{"key": "8074", "en": "White flag with holes in it", "ko": "구멍 난 백기", "status": "reviewed"}
+{"key": "8076", "en": "Straw bales drizzled with Pitch", "ko": "역청 뿌린 짚단", "status": "reviewed"}
+{"key": "8078", "en": "Customs goods: Tools", "ko": "관세 물품: 도구", "status": "reviewed"}
+{"key": "8079", "en": "Lead Trade edict", "ko": "납 무역 칙령", "status": "reviewed"}
+{"key": "8080", "en": "Playful dolphin", "ko": "장난스러운 돌고래", "status": "reviewed"}
+{"key": "8081", "en": "Construction plan for Church", "ko": "건설 설계도: 교회", "status": "reviewed"}
+{"key": "8082", "en": "Spice seeds", "ko": "향신료 씨앗", "status": "reviewed"}
+{"key": "8083", "en": "Herb seeds", "ko": "약초 씨앗", "status": "reviewed"}
+{"key": "8084", "en": "Cider seeds", "ko": "사과주 씨앗", "status": "reviewed"}
+{"key": "8085", "en": "Construction plan for Small noria", "ko": "건설 설계도: 소형 노리아", "status": "reviewed"}
+{"key": "8086", "en": "Construction plan for Noria", "ko": "건설 설계도: 노리아", "status": "reviewed"}
+{"key": "8087", "en": "Construction plan for Coal mine", "ko": "건설 설계도: 석탄 광산", "status": "reviewed"}
+{"key": "8088", "en": "Construction plan for Imperial cathedral foundation", "ko": "건설 설계도: 제국 대성당 기초", "status": "reviewed"}
+{"key": "8089", "en": "Construction plan for Sultan's mosque foundation", "ko": "건설 설계도: 술탄의 모스크 기초", "status": "reviewed"}
+{"key": "8090", "en": "Construction plan for Large shipyard", "ko": "건설 설계도: 대형 조선소", "status": "reviewed"}
+{"key": "8091", "en": "Construction plan for Oriental shipyard", "ko": "건설 설계도: 동방 조선소", "status": "reviewed"}
+{"key": "8092", "en": "Construction plan for Tournament arena", "ko": "건설 설계도: 마상 시합장", "status": "reviewed"}
+{"key": "8093", "en": "Construction plan for Carpenter's house", "ko": "건설 설계도: 목수 작업장", "status": "reviewed"}
+{"key": "8094", "en": "Construction plan for Fire station", "ko": "건설 설계도: 소방서", "status": "reviewed"}
+{"key": "8095", "en": "Construction plan for Surgery", "ko": "건설 설계도: 진료소", "status": "reviewed"}
+{"key": "8097", "en": "Construction plan for Harbour tower", "ko": "건설 설계도: 항구 방어탑", "status": "reviewed"}
+{"key": "8098", "en": "Construction plan for Watchtower", "ko": "건설 설계도: 감시탑", "status": "reviewed"}
+{"key": "8099", "en": "Construction plan for Fortified tower", "ko": "건설 설계도: 강화 탑", "status": "reviewed"}
+{"key": "8100", "en": "Construction plan for Fortified gatehouse", "ko": "건설 설계도: 강화 성문 탑", "status": "reviewed"}
+{"key": "8101", "en": "Construction plan for War machines workshop", "ko": "건설 설계도: 공성 병기 공방", "status": "reviewed"}
+{"key": "8105", "en": "Construction plan for Provision storehouse", "ko": "건설 설계도: 보급품 저장고", "status": "reviewed"}
+{"key": "8106", "en": "Date seeds", "ko": "대추야자 씨앗", "status": "reviewed"}
+{"key": "8107", "en": "Map of a foreign realm", "ko": "이국 왕국의 지도", "status": "reviewed"}
+{"key": "8108", "en": "Captain Henry Valiant", "ko": "헨리 밸리언트 선장", "status": "reviewed"}
+{"key": "8112", "en": "Map of a remote Island", "ko": "외딴섬의 지도", "status": "reviewed"}
+{"key": "8113", "en": "Tools production item", "ko": "도구 생산 아이템", "status": "reviewed"}
+{"key": "8114", "en": "Customs goods: Wood", "ko": "관세 물품: 목재", "status": "reviewed"}
+{"key": "8115", "en": "Customs goods: Cider", "ko": "관세 물품: 사과주", "status": "reviewed"}
+{"key": "8116", "en": "Customs goods: Gold coins", "ko": "관세 물품: 금화", "status": "reviewed"}
+{"key": "8117", "en": "Silver Trade edict", "ko": "은 무역 칙령", "status": "reviewed"}
+{"key": "8118", "en": "Gold Trade edict", "ko": "금 무역 칙령", "status": "reviewed"}
+{"key": "8119", "en": "Gold Peace edict", "ko": "금 평화 칙령", "status": "reviewed"}
+{"key": "8120", "en": "Silver Peace edict", "ko": "은 평화 칙령", "status": "reviewed"}
+{"key": "8121", "en": "Lead Peace edict", "ko": "납 평화 칙령", "status": "reviewed"}
+{"key": "8122", "en": "Lead Alliance edict", "ko": "납 동맹 칙령", "status": "reviewed"}
+{"key": "8123", "en": "Silver Alliance edict", "ko": "은 동맹 칙령", "status": "reviewed"}
+{"key": "8124", "en": "Gold Alliance edict", "ko": "금 동맹 칙령", "status": "reviewed"}
+{"key": "8125", "en": "High-explosive Powder keg", "ko": "고폭 화약통", "status": "reviewed"}
+{"key": "8126", "en": "Insane Powder keg", "ko": "미친 화약통", "status": "reviewed"}
+{"key": "8127", "en": "Undamaged White flag", "ko": "온전한 백기", "status": "reviewed"}
+{"key": "8128", "en": "Highly visible White flag", "ko": "눈에 잘 띄는 백기", "status": "reviewed"}
+{"key": "8129", "en": "Radiant White flag", "ko": "빛나는 백기", "status": "reviewed"}
+{"key": "8130", "en": "Normal Boarding crew", "ko": "일반 나포 선원", "status": "reviewed"}
+{"key": "8131", "en": "Normal Boarding crew", "ko": "일반 나포 선원", "status": "reviewed"}
+{"key": "8132", "en": "Sealed Expedition map", "ko": "봉인된 탐험 지도", "status": "reviewed"}
+{"key": "8134", "en": "Swordfish as swift as an arrow", "ko": "화살처럼 빠른 황새치", "status": "reviewed"}
+{"key": "8135", "en": "Colossal killer whale", "ko": "거대한 범고래", "status": "reviewed"}
+{"key": "8136", "en": "Captain Claude Homebird", "ko": "클로드 홈버드 선장", "status": "reviewed"}
+{"key": "8137", "en": "MilitaryTestItem", "ko": "MilitaryTestItem", "status": "reviewed"}
+{"key": "8138", "en": "Customs goods: Fish", "ko": "관세 물품: 생선", "status": "reviewed"}
+{"key": "8139", "en": "Customs goods: Salted meat", "ko": "관세 물품: 절인 고기", "status": "reviewed"}
+{"key": "8140", "en": "Customs goods: Bread", "ko": "관세 물품: 빵", "status": "reviewed"}
+{"key": "8141", "en": "Customs goods: Marzipan", "ko": "관세 물품: 마지팬", "status": "reviewed"}
+{"key": "8142", "en": "Customs goods: Milk", "ko": "관세 물품: 우유", "status": "reviewed"}
+{"key": "8143", "en": "Customs goods: Beer", "ko": "관세 물품: 맥주", "status": "reviewed"}
+{"key": "8144", "en": "Customs goods: Wine", "ko": "관세 물품: 포도주", "status": "reviewed"}
+{"key": "8145", "en": "Customs goods: Coffee", "ko": "관세 물품: 커피", "status": "reviewed"}
+{"key": "8146", "en": "Customs goods: Linen garments", "ko": "관세 물품: 리넨 옷", "status": "reviewed"}
+{"key": "8147", "en": "Customs goods: Leather jerkins", "ko": "관세 물품: 가죽 조끼", "status": "reviewed"}
+{"key": "8148", "en": "Customs goods: Fur coats", "ko": "관세 물품: 모피 코트", "status": "reviewed"}
+{"key": "8149", "en": "Customs goods: Brocade robes", "ko": "관세 물품: 브로케이드 예복", "status": "reviewed"}
+{"key": "8150", "en": "Customs goods: Glasses", "ko": "관세 물품: 안경", "status": "reviewed"}
+{"key": "8151", "en": "Customs goods: Books", "ko": "관세 물품: 책", "status": "reviewed"}
+{"key": "8152", "en": "Customs goods: Candlesticks", "ko": "관세 물품: 촛대", "status": "reviewed"}
+{"key": "8153", "en": "Customs goods: Perfume", "ko": "관세 물품: 향수", "status": "reviewed"}
+{"key": "8154", "en": "Customs goods: Carpets", "ko": "관세 물품: 양탄자", "status": "reviewed"}
+{"key": "8155", "en": "Customs goods: Pearl necklaces", "ko": "관세 물품: 진주 목걸이", "status": "reviewed"}
+{"key": "8156", "en": "Customs goods: Stone", "ko": "관세 물품: 석재", "status": "reviewed"}
+{"key": "8157", "en": "Customs goods: Glass", "ko": "관세 물품: 유리", "status": "reviewed"}
+{"key": "8158", "en": "Customs goods: Dates", "ko": "관세 물품: 대추야자", "status": "reviewed"}
+{"key": "8159", "en": "Customs goods: Mosaic", "ko": "관세 물품: 모자이크", "status": "reviewed"}
+{"key": "8160", "en": "Customs goods: Ropes", "ko": "관세 물품: 밧줄", "status": "reviewed"}
+{"key": "8161", "en": "Customs goods: Weapons", "ko": "관세 물품: 무기", "status": "reviewed"}
+{"key": "8162", "en": "Customs goods: War machines", "ko": "관세 물품: 공성 병기", "status": "reviewed"}
+{"key": "8163", "en": "Customs goods: Cannons", "ko": "관세 물품: 대포", "status": "reviewed"}
+{"key": "8164", "en": "Customs goods: Coffee", "ko": "관세 물품: 커피", "status": "reviewed"}
+{"key": "8165", "en": "Spacious Cargo holds", "ko": "넓은 화물칸", "status": "reviewed"}
+{"key": "8166", "en": "Massive Cargo holds", "ko": "거대한 화물칸", "status": "reviewed"}
+{"key": "8167", "en": "Simple replacement Sail", "ko": "간단한 예비 돛", "status": "reviewed"}
+{"key": "8168", "en": "Tear-proof replacement Sail", "ko": "잘 찢어지지 않는 예비 돛", "status": "reviewed"}
+{"key": "8169", "en": "High-grade replacement Sail", "ko": "고급 예비 돛", "status": "reviewed"}
+{"key": "8170", "en": "Solid fire", "ko": "견실한 화공", "status": "reviewed"}
+{"key": "8171", "en": "Heavy fire", "ko": "강력한 화공", "status": "reviewed"}
+{"key": "8172", "en": "Deadly fire", "ko": "치명적 화공", "status": "reviewed"}
+{"key": "8173", "en": "Ornate Sextant", "ko": "화려한 육분의", "status": "reviewed"}
+{"key": "8174", "en": "Legendary Sextant", "ko": "전설의 육분의", "status": "reviewed"}
+{"key": "8175", "en": "Reinforced planks", "ko": "보강 널빤지", "status": "reviewed"}
+{"key": "8176", "en": "Studded planks", "ko": "징 박은 널빤지", "status": "reviewed"}
+{"key": "8177", "en": "Hardened planks", "ko": "단단한 널빤지", "status": "reviewed"}
+{"key": "8181", "en": "Increased reload rate", "ko": "재장전 속도 증가", "status": "reviewed"}
+{"key": "8182", "en": "Fast reload rate", "ko": "빠른 재장전", "status": "reviewed"}
+{"key": "8183", "en": "Routine reload", "ko": "숙련된 재장전", "status": "reviewed"}
+{"key": "8184", "en": "Capable Sailor", "ko": "유능한 선원", "status": "reviewed"}
+{"key": "8185", "en": "Talkative Ship's parson", "ko": "수다스러운 선상 사제", "status": "reviewed"}
+{"key": "8186", "en": "Hearty Ship's cook", "ko": "인심 좋은 배 요리사", "status": "reviewed"}
+{"key": "8187", "en": "Alert Watch sailor", "ko": "기민한 망꾼", "status": "reviewed"}
+{"key": "8188", "en": "Wiry Helmsman", "ko": "다부진 조타수", "status": "reviewed"}
+{"key": "8189", "en": "Seasoned Sailor", "ko": "노련한 선원", "status": "reviewed"}
+{"key": "8190", "en": "Frugal Bos'un", "ko": "알뜰한 갑판장", "status": "reviewed"}
+{"key": "8191", "en": "Vigilant Captain", "ko": "경계심 많은 선장", "status": "reviewed"}
+{"key": "8192", "en": "Gnarled old sea dog", "ko": "울퉁불퉁한 늙은 뱃사람", "status": "reviewed"}
+{"key": "8193", "en": "Dutiful Cannoneer", "ko": "충실한 포수", "status": "reviewed"}
+{"key": "8194", "en": "Hard-bitten Mate", "ko": "강인한 항해사", "status": "reviewed"}
+{"key": "8195", "en": "Adept Sailor", "ko": "숙련된 선원", "status": "reviewed"}
+{"key": "8196", "en": "Nimble-fingered Mate", "ko": "손재주 좋은 항해사", "status": "reviewed"}
+{"key": "8197", "en": "Loud Ship's watch", "ko": "목청 큰 망꾼", "status": "reviewed"}
+{"key": "8198", "en": "Reliable Captain of the Fleet", "ko": "믿음직한 함대 선장", "status": "reviewed"}
+{"key": "8199", "en": "Experienced Captain", "ko": "경험 많은 선장", "status": "reviewed"}
+{"key": "8200", "en": "Brisk Helmsman", "ko": "날쌘 조타수", "status": "reviewed"}
+{"key": "8201", "en": "Battle-scarred Commander", "ko": "역전의 사령관", "status": "reviewed"}
+{"key": "8202", "en": "Experienced Ship's Carpenter", "ko": "경험 많은 배 목수", "status": "reviewed"}
+{"key": "8203", "en": "Broad-shouldered Ship's Carpenter", "ko": "어깨 넓은 배 목수", "status": "reviewed"}
+{"key": "8204", "en": "Excellent Ship's Carpenter", "ko": "뛰어난 배 목수", "status": "reviewed"}
+{"key": "8205", "en": "Rosary of the holy penitent", "ko": "거룩한 참회자의 묵주", "status": "reviewed"}
+{"key": "8206", "en": "Sacrosanct Relic shrine of the Apostle", "ko": "사도의 신성한 성유물함", "status": "reviewed"}
+{"key": "8207", "en": "Gambler's loaded dice", "ko": "도박꾼의 조작된 주사위", "status": "reviewed"}
+{"key": "8208", "en": "The Minstrel's dulcet Harp", "ko": "음유시인의 감미로운 하프", "status": "reviewed"}
+{"key": "8209", "en": "The toper's glorious cups", "ko": "술꾼의 영광의 잔", "status": "reviewed"}
+{"key": "8210", "en": "The Emperor's Seal", "ko": "황제의 옥새", "status": "reviewed"}
+{"key": "8211", "en": "Holy Hammer of Justice", "ko": "정의의 성스러운 망치", "status": "reviewed"}
+{"key": "8216", "en": "Signet ring of the Oriental master builder", "ko": "동방 건축 장인의 인장 반지", "status": "reviewed"}
+{"key": "8217", "en": "Signet ring of the Hanseatic League master builder", "ko": "한자 동맹 건축 장인의 인장 반지", "status": "reviewed"}
+{"key": "8218", "en": "Signet ring of the Cathedral master builder", "ko": "대성당 건축 장인의 인장 반지", "status": "reviewed"}
+{"key": "8219", "en": "Signet ring of the Harbour master", "ko": "항구 관리인의 인장 반지", "status": "reviewed"}
+{"key": "8220", "en": "Signet ring of the General", "ko": "장군의 인장 반지", "status": "reviewed"}
+{"key": "8226", "en": "Certified Decree of the Hanseatic League Master builder", "ko": "한자 동맹 건축 장인의 공인 포고령", "status": "reviewed"}
+{"key": "8227", "en": "Imperial decree of the Imperial cathedral Master builder", "ko": "제국 대성당 건축 장인의 제국 포고령", "status": "reviewed"}
+{"key": "8228", "en": "Abundant Storage space", "ko": "넉넉한 저장 공간", "status": "reviewed"}
+{"key": "8237", "en": "Excellent Hanseatic League Master builder", "ko": "뛰어난 한자 동맹 건축 장인", "status": "reviewed"}
+{"key": "8239", "en": "Genial Oriental master builder", "ko": "상냥한 동방 건축 장인", "status": "reviewed"}
+{"key": "8240", "en": "Imperial Cathedral master builder", "ko": "제국 대성당 건축 장인", "status": "reviewed"}
+{"key": "8242", "en": "Reinforced Fortifications", "ko": "보강된 방어 시설", "status": "reviewed"}
+{"key": "8243", "en": "Magnificent Fortifications", "ko": "웅장한 방어 시설", "status": "reviewed"}
+{"key": "8244", "en": "Sharpened Sword", "ko": "벼린 검", "status": "reviewed"}
+{"key": "8245", "en": "Hardened Shortsword", "ko": "단련된 단검", "status": "reviewed"}
+{"key": "8246", "en": "Ornate Broadsword", "ko": "화려한 대검", "status": "reviewed"}
+{"key": "8255", "en": "Increased reload rate", "ko": "재장전 속도 증가", "status": "reviewed"}
+{"key": "8256", "en": "Fast reload rate", "ko": "빠른 재장전", "status": "reviewed"}
+{"key": "8257", "en": "Lightning-fast reload rate", "ko": "번개 같은 재장전", "status": "reviewed"}
+{"key": "8259", "en": "Brave Mercenary", "ko": "용감한 용병", "status": "reviewed"}
+{"key": "8260", "en": "Relentless Assistant gunner", "ko": "끈질긴 부포수", "status": "reviewed"}
+{"key": "8261", "en": "Defiant Tower guard", "ko": "불굴의 탑 경비병", "status": "reviewed"}
+{"key": "8262", "en": "Valiant Lord steward", "ko": "용맹한 성주 대리", "status": "reviewed"}
+{"key": "8265", "en": "Formidable Knight", "ko": "가공할 기사", "status": "reviewed"}
+{"key": "8269", "en": "Lord Ludwig the Crazed", "ko": "미치광이 루트비히 경", "status": "reviewed"}
+{"key": "8272", "en": "General Hadrian the Cruel", "ko": "잔혹한 하드리아누스 장군", "status": "reviewed"}
+{"key": "8281", "en": "Gold City key", "ko": "도시의 금 열쇠", "status": "reviewed"}
+{"key": "8282", "en": "The Merchant's seal", "ko": "상인의 인장", "status": "reviewed"}
+{"key": "8283", "en": "Imperial decree", "ko": "제국 포고령", "status": "reviewed"}
+{"key": "8284", "en": "The Scholars' Abacus", "ko": "학자들의 주판", "status": "reviewed"}
+{"key": "8285", "en": "Wood-burning stove", "ko": "목재 장작 난로", "status": "reviewed"}
+{"key": "8286", "en": "Sharp Butcher's knife", "ko": "날카로운 정육용 칼", "status": "reviewed"}
+{"key": "8287", "en": "Wooden spoon", "ko": "나무 숟가락", "status": "reviewed"}
+{"key": "8288", "en": "Well-fed Craft master", "ko": "배부른 장인", "status": "reviewed"}
+{"key": "8289", "en": "Wooden Cider press", "ko": "나무 사과주 압착기", "status": "reviewed"}
+{"key": "8291", "en": "Large Wine press", "ko": "대형 포도주 압착기", "status": "reviewed"}
+{"key": "8292", "en": "Copper Vat", "ko": "구리 솥", "status": "reviewed"}
+{"key": "8293", "en": "Iron Roast pan", "ko": "철 로스팅 팬", "status": "reviewed"}
+{"key": "8294", "en": "Craft master who likes a drop", "ko": "술 좋아하는 장인", "status": "reviewed"}
+{"key": "8295", "en": "Wooden Tanning vat", "ko": "나무 무두질 통", "status": "reviewed"}
+{"key": "8296", "en": "Sharp Furrier's knife", "ko": "날카로운 모피 칼", "status": "reviewed"}
+{"key": "8297", "en": "Glass hand spindle", "ko": "유리 손물레", "status": "reviewed"}
+{"key": "8298", "en": "Dandified Craft master", "ko": "멋 부린 장인", "status": "reviewed"}
+{"key": "8299", "en": "Hardened sharpening stone", "ko": "단단한 숫돌", "status": "reviewed"}
+{"key": "8300", "en": "Moveable type", "ko": "활자", "status": "reviewed"}
+{"key": "8301", "en": "Delicate Pincers", "ko": "섬세한 집게", "status": "reviewed"}
+{"key": "8302", "en": "Glass Phials", "ko": "유리 약병", "status": "reviewed"}
+{"key": "8303", "en": "Iron knotting needle", "ko": "철 매듭 바늘", "status": "reviewed"}
+{"key": "8304", "en": "Small Forging hammer", "ko": "작은 단조 망치", "status": "reviewed"}
+{"key": "8305", "en": "Wealthy Craft master", "ko": "부유한 장인", "status": "reviewed"}
+{"key": "8306", "en": "Massive anvil", "ko": "육중한 모루", "status": "reviewed"}
+{"key": "8307", "en": "Hardened Pickaxe", "ko": "단단한 곡괭이", "status": "reviewed"}
+{"key": "8308", "en": "Large crucible", "ko": "대형 도가니", "status": "reviewed"}
+{"key": "8309", "en": "Large furnace", "ko": "대형 용광로", "status": "reviewed"}
+{"key": "8310", "en": "Diligent Guild master", "ko": "부지런한 길드장", "status": "reviewed"}
+{"key": "8311", "en": "Ropemaker's wheel", "ko": "밧줄 꼬는 바퀴", "status": "reviewed"}
+{"key": "8312", "en": "Large Forging tongs", "ko": "대형 단조 집게", "status": "reviewed"}
+{"key": "8313", "en": "Long iron nail", "ko": "긴 철못", "status": "reviewed"}
+{"key": "8314", "en": "Stone Foundry mould", "ko": "석재 주조 틀", "status": "reviewed"}
+{"key": "8315", "en": "Armed Craft master", "ko": "무장한 장인", "status": "reviewed"}
+{"key": "8316", "en": "Vast Storage space", "ko": "광대한 저장 공간", "status": "reviewed"}
+{"key": "8324", "en": "Small Powder keg", "ko": "소형 화약통", "status": "reviewed"}
+{"key": "8325", "en": "Small Powder keg", "ko": "소형 화약통", "status": "reviewed"}
+{"key": "8326", "en": "Plugged Powder keg", "ko": "마개 막은 화약통", "status": "reviewed"}
+{"key": "8327", "en": "Plugged Powder keg", "ko": "마개 막은 화약통", "status": "reviewed"}
+{"key": "8328", "en": "Plugged Powder keg", "ko": "마개 막은 화약통", "status": "reviewed"}
+{"key": "8329", "en": "High-explosive Powder keg", "ko": "고폭 화약통", "status": "reviewed"}
+{"key": "8339", "en": "Treasure map shrouded in secrecy", "ko": "비밀에 싸인 보물 지도", "status": "reviewed"}
+{"key": "8340", "en": "A very mysterious Treasure map", "ko": "아주 수상한 보물 지도", "status": "reviewed"}
+{"key": "8341", "en": "Hand-written Treasure map", "ko": "손으로 그린 보물 지도", "status": "reviewed"}
+{"key": "8343", "en": "Tattered Map", "ko": "너덜너덜한 지도", "status": "reviewed"}
+{"key": "8344", "en": "Torn Marine chart", "ko": "찢어진 해도", "status": "reviewed"}
+{"key": "8345", "en": "Brave Boarding crew", "ko": "용감한 나포 선원", "status": "reviewed"}
+{"key": "8346", "en": "Brave Boarding crew", "ko": "용감한 나포 선원", "status": "reviewed"}
+{"key": "8347", "en": "Brave Boarding crew", "ko": "용감한 나포 선원", "status": "reviewed"}
+{"key": "8348", "en": "Infamous Boarding crew", "ko": "악명 높은 나포 선원", "status": "reviewed"}
+{"key": "8349", "en": "Infamous Boarding crew", "ko": "악명 높은 나포 선원", "status": "reviewed"}
+{"key": "8350", "en": "Bloodthirsty Boarding crew", "ko": "피에 굶주린 나포 선원", "status": "reviewed"}
+{"key": "8352", "en": "Stout Customs officer", "ko": "건장한 세관원", "status": "reviewed"}
+{"key": "8353", "en": "Portly oriental Customs officer", "ko": "뚱뚱한 동방 세관원", "status": "reviewed"}
+{"key": "8355", "en": "Cheery oriental Customs officer", "ko": "쾌활한 동방 세관원", "status": "reviewed"}
+{"key": "8356", "en": "Refined Customs officer", "ko": "세련된 세관원", "status": "reviewed"}
+{"key": "8357", "en": "Dapper Customs officer", "ko": "말쑥한 세관원", "status": "reviewed"}
+{"key": "8358", "en": "Assiduous oriental Customs officer", "ko": "성실한 동방 세관원", "status": "reviewed"}
+{"key": "8376", "en": "Ferocious Corsair highwayman", "ko": "사나운 해적 노상강도", "status": "reviewed"}
+{"key": "8380", "en": "Straw bales soaked in Pitch", "ko": "역청에 적신 짚단", "status": "reviewed"}
+{"key": "8381", "en": "Straw bales dripping with Pitch", "ko": "역청이 뚝뚝 떨어지는 짚단", "status": "reviewed"}
+{"key": "8382", "en": "Drunken Crew", "ko": "술 취한 선원들", "status": "reviewed"}
+{"key": "8383", "en": "Dead drunk Crew", "ko": "곤드레만드레 취한 선원들", "status": "reviewed"}
+{"key": "8384", "en": "DummyDocument", "ko": "DummyDocument", "status": "reviewed"}
+{"key": "8385", "en": "Document01", "ko": "Document01", "status": "keep"}
+{"key": "8386", "en": "Document02", "ko": "Document02", "status": "keep"}
+{"key": "8387", "en": "Document03", "ko": "Document03", "status": "keep"}
+{"key": "8388", "en": "Document04", "ko": "Document04", "status": "keep"}
+{"key": "8389", "en": "Document05", "ko": "Document05", "status": "keep"}
+{"key": "8390", "en": "Document06", "ko": "Document06", "status": "keep"}
+{"key": "8391", "en": "Document07", "ko": "Document07", "status": "keep"}
+{"key": "8392", "en": "Document08", "ko": "Document08", "status": "keep"}
+{"key": "8393", "en": "Document09", "ko": "Document09", "status": "keep"}
+{"key": "8394", "en": "Document10", "ko": "Document10", "status": "keep"}
+{"key": "8395", "en": "Customs goods: Spices", "ko": "관세 물품: 향신료", "status": "reviewed"}
+{"key": "8398", "en": "Lord's Signet ring", "ko": "영주의 인장 반지", "status": "reviewed"}
+{"key": "8399", "en": "Princely decree of the Oriental master builder", "ko": "동방 건축 장인의 제후 포고령", "status": "reviewed"}
+{"key": "8400", "en": "Warranted decree of the Fleet Master builder", "ko": "함대 건축 장인의 보증 포고령", "status": "reviewed"}
+{"key": "8401", "en": "Lightning-fast reload rate", "ko": "번개 같은 재장전", "status": "reviewed"}
+{"key": "8402", "en": "Monk", "ko": "수도사", "status": "reviewed"}
+{"key": "8403", "en": "Corsair", "ko": "해적", "status": "reviewed"}
+{"key": "8404", "en": "Witch", "ko": "마녀", "status": "reviewed"}
+{"key": "8405", "en": "Assassin", "ko": "암살자", "status": "reviewed"}
+{"key": "8406", "en": "Alchemist", "ko": "연금술사", "status": "reviewed"}
+{"key": "8407", "en": "Juggler", "ko": "곡예사", "status": "reviewed"}
+{"key": "8408", "en": "Knight", "ko": "기사", "status": "reviewed"}
+{"key": "8409", "en": "Oriental warrior", "ko": "동방 전사", "status": "reviewed"}
+{"key": "8410", "en": "Corsair flag", "ko": "해적 깃발", "status": "reviewed"}
+{"key": "8411", "en": "Treasure", "ko": "보물", "status": "reviewed"}
+{"key": "8413", "en": "Belly dancer", "ko": "벨리 댄서", "status": "reviewed"}
+{"key": "8414", "en": "Nun", "ko": "수녀", "status": "reviewed"}
+{"key": "8433", "en": "Cemetery Construction plan", "ko": "건설 설계도: 묘지", "status": "reviewed"}
+{"key": "8435", "en": "Construction plan for Juggler camp", "ko": "건설 설계도: 곡예사 야영지", "status": "reviewed"}
+{"key": "8436", "en": "Construction plan for oriental Juggler camp", "ko": "건설 설계도: 동방 곡예사 야영지", "status": "reviewed"}
+{"key": "8437", "en": "Escort certificate", "ko": "호위 증명서", "status": "reviewed"}
+{"key": "8438", "en": "Banned Books", "ko": "금지된 책", "status": "reviewed"}
+{"key": "8439", "en": "Treasure", "ko": "보물", "status": "reviewed"}
+{"key": "8440", "en": "Architectural sketches", "ko": "건축 스케치", "status": "reviewed"}
+{"key": "8441", "en": "Secret document", "ko": "비밀 문서", "status": "reviewed"}
+{"key": "8442", "en": "Chess pieces", "ko": "체스 말", "status": "reviewed"}
+{"key": "8443", "en": "Treasure", "ko": "보물", "status": "reviewed"}
+{"key": "8444", "en": "Seal", "ko": "인장", "status": "reviewed"}
+{"key": "8445", "en": "Chessboard", "ko": "체스판", "status": "reviewed"}
+{"key": "8446", "en": "Bear cub", "ko": "새끼 곰", "status": "reviewed"}
+{"key": "8447", "en": "Sextant", "ko": "육분의", "status": "reviewed"}
+{"key": "8448", "en": "Splendid gift for a guest", "ko": "손님을 위한 멋진 선물", "status": "reviewed"}
+{"key": "8449", "en": "Noble appreciation", "ko": "고귀한 감사", "status": "reviewed"}
+{"key": "8450", "en": "Princely attention", "ko": "제후의 배려", "status": "reviewed"}
+{"key": "8451", "en": "Imperial tribute", "ko": "제국 공물", "status": "reviewed"}
+{"key": "8452", "en": "Letter of recommendation from the Imperial advisor", "ko": "제국 고문의 추천장", "status": "reviewed"}
+{"key": "8453", "en": "Miracle water", "ko": "기적의 물", "status": "reviewed"}
+{"key": "8454", "en": "The way to eternal life", "ko": "영생으로 가는 길", "status": "reviewed"}
+{"key": "8455", "en": "Secret substance", "ko": "비밀 물질", "status": "reviewed"}
+{"key": "8456", "en": "Belly dancer's Map", "ko": "벨리 댄서의 지도", "status": "reviewed"}
+{"key": "8457", "en": "Large Wicker basket", "ko": "커다란 고리버들 바구니", "status": "reviewed"}
+{"key": "8458", "en": "Iron rake", "ko": "철 갈퀴", "status": "reviewed"}
+{"key": "8460", "en": "Hardened Ship's mate", "ko": "단련된 항해사", "status": "reviewed"}
+{"key": "8461", "en": "One-eyed Ship's Carpenter", "ko": "외눈박이 배 목수", "status": "reviewed"}
+{"key": "8462", "en": "Hot-tempered Helmsman", "ko": "다혈질 조타수", "status": "reviewed"}
+{"key": "8463", "en": "Hunch-backed Corsair", "ko": "곱사등이 해적", "status": "reviewed"}
+{"key": "8464", "en": "One-legged Pirate", "ko": "외다리 해적", "status": "reviewed"}
+{"key": "8465", "en": "Scar-faced Captain", "ko": "흉터 난 선장", "status": "reviewed"}
+{"key": "8466", "en": "Swashbuckling Helmsman", "ko": "호방한 조타수", "status": "reviewed"}
+{"key": "8467", "en": "Hot-tempered Mate", "ko": "다혈질 항해사", "status": "reviewed"}
+{"key": "8468", "en": "One-armed Captain", "ko": "외팔이 선장", "status": "reviewed"}
+{"key": "8469", "en": "Deaf Cannoneer", "ko": "귀먹은 포수", "status": "reviewed"}
+{"key": "8470", "en": "Foul-smelling Helmsman", "ko": "악취 나는 조타수", "status": "reviewed"}
+{"key": "8471", "en": "Crazy Ship's cook", "ko": "미친 배 요리사", "status": "reviewed"}
+{"key": "8472", "en": "Morose Ship's watch", "ko": "침울한 망꾼", "status": "reviewed"}
+{"key": "8473", "en": "Sharp-sighted Rigger", "ko": "눈 밝은 삭구 담당", "status": "reviewed"}
+{"key": "8474", "en": "Bloodthirsty Buccaneer", "ko": "피에 굶주린 약탈자", "status": "reviewed"}
+{"key": "8475", "en": "Scowling Captain", "ko": "인상 쓴 선장", "status": "reviewed"}
+{"key": "8476", "en": "Devious Buccaneer", "ko": "교활한 약탈자", "status": "reviewed"}
+{"key": "8477", "en": "Snarling Pirate", "ko": "으르렁대는 해적", "status": "reviewed"}
+{"key": "8478", "en": "The accursed Knife-wielder", "ko": "저주받은 칼잡이", "status": "reviewed"}
+{"key": "8479", "en": "Map of a lost Knight", "ko": "실종된 기사의 지도", "status": "reviewed"}
+{"key": "8480", "en": "Blood-spattered Map", "ko": "피 튀긴 지도", "status": "reviewed"}
+{"key": "8481", "en": "Tattered Map", "ko": "너덜너덜한 지도", "status": "reviewed"}
+{"key": "8506", "en": "Toll: Beer", "ko": "통행세: 맥주", "status": "reviewed"}
+{"key": "8507", "en": "Toll: Pearl necklaces", "ko": "통행세: 진주 목걸이", "status": "reviewed"}
+{"key": "8508", "en": "Toll: Ropes", "ko": "통행세: 밧줄", "status": "reviewed"}
+{"key": "8509", "en": "Toll: Weapons", "ko": "통행세: 무기", "status": "reviewed"}
+{"key": "8510", "en": "Toll: War machines", "ko": "통행세: 공성 병기", "status": "reviewed"}
+{"key": "8511", "en": "Toll: Cannons", "ko": "통행세: 대포", "status": "reviewed"}
+{"key": "8512", "en": "Avaricious Corsair Highwayman", "ko": "탐욕스러운 해적 노상강도", "status": "reviewed"}
+{"key": "8515", "en": "Treasure map of a dead Nobleman", "ko": "죽은 귀족의 보물 지도", "status": "reviewed"}
+{"key": "8516", "en": "Marine chart covered in algae", "ko": "해초로 뒤덮인 해도", "status": "reviewed"}
+{"key": "8517", "en": "Redbeard the Vindictive", "ko": "앙심 깊은 붉은수염", "status": "reviewed"}
+{"key": "8519", "en": "Spindle with Sailor's yearn", "ko": "선원의 실이 감긴 물레가락", "status": "reviewed"}
+{"key": "8520", "en": "Map to exile", "ko": "유배지로 가는 지도", "status": "reviewed"}
+{"key": "8521", "en": "Treasure map shrouded in secrecy", "ko": "비밀에 싸인 보물 지도", "status": "reviewed"}
+{"key": "8522", "en": "Way to the Assassins' fortress", "ko": "암살자 요새로 가는 길", "status": "reviewed"}
+{"key": "8523", "en": "Report", "ko": "보고서", "status": "reviewed"}
+{"key": "8524", "en": "The Captain's wooden leg", "ko": "선장의 나무 의족", "status": "reviewed"}
+{"key": "8525", "en": "Wig full of lice", "ko": "이투성이 가발", "status": "reviewed"}
+{"key": "8526", "en": "Empty Rum barrel", "ko": "빈 럼주 통", "status": "reviewed"}
+{"key": "8527", "en": "Illegible message in a bottle", "ko": "읽을 수 없는 병 속 편지", "status": "reviewed"}
+{"key": "8528", "en": "Picture of a Belly dancer", "ko": "벨리 댄서 그림", "status": "reviewed"}
+{"key": "8529", "en": "Galley boy's ladle", "ko": "주방 소년의 국자", "status": "reviewed"}
+{"key": "8530", "en": "Horrific shark bite", "ko": "끔찍한 상어 이빨 자국", "status": "reviewed"}
+{"key": "8531", "en": "Half a wheel", "ko": "반쪽 바퀴", "status": "reviewed"}
+{"key": "8532", "en": "Frivolous figurehead", "ko": "경박한 뱃머리 조각상", "status": "reviewed"}
+{"key": "8533", "en": "Lazy Mate's hammock", "ko": "게으른 항해사의 해먹", "status": "reviewed"}
+{"key": "8534", "en": "Destroyed Ship in a bottle", "ko": "부서진 병 속 배", "status": "reviewed"}
+{"key": "8535", "en": "The Emperor's golden orb", "ko": "황제의 황금 보주", "status": "reviewed"}
+{"key": "8536", "en": "Additional Market carts", "ko": "추가 시장 수레", "status": "reviewed"}
+{"key": "8537", "en": "Additional Market carts", "ko": "추가 시장 수레", "status": "reviewed"}
+{"key": "8541", "en": "Palm leaf of the holy Martyr", "ko": "거룩한 순교자의 종려 잎", "status": "reviewed"}
+{"key": "8542", "en": "Golden Tabernacle of devotion", "ko": "헌신의 황금 감실", "status": "reviewed"}
+{"key": "8543", "en": "Divine Prophet's Stone", "ko": "신성한 예언자의 돌", "status": "reviewed"}
+{"key": "8544", "en": "Nobleman", "ko": "귀족", "status": "reviewed"}
+{"key": "8545", "en": "Massive Fortification", "ko": "견고한 방어 시설", "status": "reviewed"}
+{"key": "8547", "en": "Iron-clad full Armour", "ko": "철갑 전신 갑옷", "status": "reviewed"}
+{"key": "8549", "en": "Heavy Chain mail", "ko": "무거운 사슬 갑옷", "status": "reviewed"}
+{"key": "8550", "en": "Improved fire", "ko": "개량된 화공", "status": "reviewed"}
+{"key": "8551", "en": "Massive fire", "ko": "대규모 화공", "status": "reviewed"}
+{"key": "8552", "en": "Piercing fire", "ko": "관통 화공", "status": "reviewed"}
+{"key": "8553", "en": "Devastating fire", "ko": "파괴적 화공", "status": "reviewed"}
+{"key": "8554", "en": "Increased reload rate", "ko": "재장전 속도 증가", "status": "reviewed"}
+{"key": "8555", "en": "Fast reload rate", "ko": "빠른 재장전", "status": "reviewed"}
+{"key": "8556", "en": "Lightning-fast reload rate", "ko": "번개 같은 재장전", "status": "reviewed"}
+{"key": "8557", "en": "Ornate imperial Armour for giving hope", "ko": "희망을 주는 화려한 제국 갑옷", "status": "reviewed"}
+{"key": "8558", "en": "Stubborn Reeve", "ko": "고집 센 관리관", "status": "reviewed"}
+{"key": "8559", "en": "Cheerful Customs officer", "ko": "쾌활한 세관원", "status": "reviewed"}
+{"key": "8560", "en": "Remedy", "ko": "치료제", "status": "reviewed"}
+{"key": "8561", "en": "Secret message", "ko": "비밀 전언", "status": "reviewed"}
+{"key": "8562", "en": "Notice", "ko": "공고문", "status": "reviewed"}
+{"key": "8563", "en": "Book", "ko": "책", "status": "reviewed"}
+{"key": "8564", "en": "Documents", "ko": "문서", "status": "reviewed"}
+{"key": "8565", "en": "Heavy Tome", "ko": "두꺼운 책", "status": "reviewed"}
+{"key": "8566", "en": "Volume One", "ko": "제1권", "status": "reviewed"}
+{"key": "8567", "en": "Zealous Customs officer", "ko": "열성적인 세관원", "status": "reviewed"}
+{"key": "8568", "en": "Imperial Longsword of the Regency", "ko": "섭정의 제국 장검", "status": "reviewed"}
+{"key": "8570", "en": "Personal letter", "ko": "개인 서신", "status": "reviewed"}
+{"key": "8571", "en": "Regalia", "ko": "왕권 표장", "status": "reviewed"}
+{"key": "8572", "en": "Lost Treasure of the Orient", "ko": "동방의 잃어버린 보물", "status": "reviewed"}
+{"key": "8573", "en": "Diplomat", "ko": "외교관", "status": "reviewed"}
+{"key": "8574", "en": "Chronicler", "ko": "연대기 작가", "status": "reviewed"}
+{"key": "8575", "en": "Defamation", "ko": "중상모략", "status": "reviewed"}
+{"key": "8576", "en": "Forged Coat of arms", "ko": "위조된 문장", "status": "reviewed"}
+{"key": "8577", "en": "Advisor", "ko": "조언자", "status": "reviewed"}
+{"key": "8578", "en": "Artist", "ko": "화가", "status": "reviewed"}
+{"key": "8579", "en": "Hardy gunner", "ko": "강인한 포수", "status": "reviewed"}
+{"key": "8580", "en": "Bold seaman", "ko": "대담한 선원", "status": "reviewed"}
+{"key": "8581", "en": "Fearless Helmsman", "ko": "겁 없는 조타수", "status": "reviewed"}
+{"key": "8583", "en": "Alert Ship's watch", "ko": "기민한 망꾼", "status": "reviewed"}
+{"key": "8584", "en": "Trigger-happy Captain", "ko": "쏘기 좋아하는 선장", "status": "reviewed"}
+{"key": "8587", "en": "Heroic Captain", "ko": "영웅적인 선장", "status": "reviewed"}
+{"key": "8588", "en": "Rasul the dreadful Sailor", "ko": "무시무시한 선원 라술", "status": "reviewed"}
+{"key": "8589", "en": "Good-natured Sailor", "ko": "온순한 선원", "status": "reviewed"}
+{"key": "8591", "en": "Austere Crow's nest watch", "ko": "엄격한 돛대 망꾼", "status": "reviewed"}
+{"key": "8594", "en": "Hard-working Seafarer", "ko": "부지런한 뱃사람", "status": "reviewed"}
+{"key": "8595", "en": "Valiant Captain", "ko": "용맹한 선장", "status": "reviewed"}
+{"key": "8597", "en": "Dignified Captain", "ko": "위엄 있는 선장", "status": "reviewed"}
+{"key": "8600", "en": "Unerring Marksman", "ko": "백발백중 사수", "status": "reviewed"}
+{"key": "8601", "en": "Vigilant Sentry", "ko": "경계심 많은 보초", "status": "reviewed"}
+{"key": "8602", "en": "Astute Court sentry", "ko": "눈치 빠른 궁정 보초", "status": "reviewed"}
+{"key": "8603", "en": "Noble Sword master", "ko": "고결한 검술 사범", "status": "reviewed"}
+{"key": "8604", "en": "Roguish Bedouin prince", "ko": "장난꾸러기 베두인 왕자", "status": "reviewed"}
+{"key": "8605", "en": "Emir Khan the Fearless", "ko": "두려움 없는 에미르 칸", "status": "reviewed"}
+{"key": "8607", "en": "Portly Ship's cook", "ko": "뚱뚱한 배 요리사", "status": "reviewed"}
+{"key": "8608", "en": "Cheerful Helmsman", "ko": "쾌활한 조타수", "status": "reviewed"}
+{"key": "8609", "en": "Skilful Ship's mate", "ko": "솜씨 좋은 항해사", "status": "reviewed"}
+{"key": "8610", "en": "Seasoned Helmsman", "ko": "노련한 조타수", "status": "reviewed"}
+{"key": "8611", "en": "Aadil the noble Seafarer", "ko": "고결한 뱃사람 아딜", "status": "reviewed"}
+{"key": "8612", "en": "Thick-skinned Seaman", "ko": "낯가죽 두꺼운 선원", "status": "reviewed"}
+{"key": "8613", "en": "Gallant Commander", "ko": "용감한 사령관", "status": "reviewed"}
+{"key": "8614", "en": "Dignified Fleet captain", "ko": "위엄 있는 함대 선장", "status": "reviewed"}
+{"key": "8615", "en": "General Abdullah the Heroic", "ko": "영웅 압둘라 장군", "status": "reviewed"}
+{"key": "8616", "en": "Proud warrior", "ko": "자랑스러운 전사", "status": "reviewed"}
+{"key": "8617", "en": "Broken jug", "ko": "깨진 주전자", "status": "reviewed"}
+{"key": "8618", "en": "Clay pottery shard", "ko": "점토 도기 조각", "status": "reviewed"}
+{"key": "8619", "en": "Piece of an antique vase", "ko": "고대 꽃병 조각", "status": "reviewed"}
+{"key": "8620", "en": "Smashed Relic", "ko": "부서진 성유물", "status": "reviewed"}
+{"key": "8621", "en": "Piece of a goblet", "ko": "술잔 조각", "status": "reviewed"}
+{"key": "8622", "en": "Smashed bust", "ko": "부서진 흉상", "status": "reviewed"}
+{"key": "8623", "en": "Fragment of an antique Statue", "ko": "고대 조각상 파편", "status": "reviewed"}
+{"key": "8624", "en": "Smashed Artefact", "ko": "부서진 유물", "status": "reviewed"}
+{"key": "8625", "en": "Fragments of pottery", "ko": "도기 파편", "status": "reviewed"}
+{"key": "8626", "en": "Parts of a skeleton", "ko": "해골 일부", "status": "reviewed"}
+{"key": "8627", "en": "Rusty thumb screws", "ko": "녹슨 엄지 죄기 고문구", "status": "reviewed"}
+{"key": "8628", "en": "Iron maiden", "ko": "철의 처녀", "status": "reviewed"}
+{"key": "8629", "en": "Parchment with blood stains", "ko": "핏자국 묻은 양피지", "status": "reviewed"}
+{"key": "8630", "en": "Blood-red robes", "ko": "핏빛 예복", "status": "reviewed"}
+{"key": "8631", "en": "Soaking wet prayer book", "ko": "흠뻑 젖은 기도 책", "status": "reviewed"}
+{"key": "8632", "en": "Curious list", "ko": "이상한 목록", "status": "reviewed"}
+{"key": "8633", "en": "Despairing love-letter", "ko": "절망적인 연애편지", "status": "reviewed"}
+{"key": "8634", "en": "Quill dipped in poison", "ko": "독을 묻힌 깃펜", "status": "reviewed"}
+{"key": "8635", "en": "Used wedding veil", "ko": "쓰던 면사포", "status": "reviewed"}
+{"key": "8636", "en": "False eyelashes", "ko": "인조 속눈썹", "status": "reviewed"}
+{"key": "8637", "en": "Shattered hand mirror", "ko": "깨진 손거울", "status": "reviewed"}
+{"key": "8638", "en": "Baronessa in oil on canvas", "ko": "남작 부인 유화 초상", "status": "reviewed"}
+{"key": "8639", "en": "The large Alchemist's cure for wrinkles", "ko": "연금술사의 대단한 주름 치료제", "status": "reviewed"}
+{"key": "8640", "en": "Corked vial of smelling salts", "ko": "코르크 막은 각성제 병", "status": "reviewed"}
+{"key": "8641", "en": "Filigree tweezers", "ko": "세공 족집게", "status": "reviewed"}
+{"key": "8642", "en": "Complex worded Trade agreement", "ko": "복잡하게 쓰인 무역 협정서", "status": "reviewed"}
+{"key": "8643", "en": "Closely written Balance sheet book", "ko": "빽빽하게 적힌 대차대조표 책", "status": "reviewed"}
+{"key": "8644", "en": "Binding Adhesion contract", "ko": "구속력 있는 부합 계약서", "status": "reviewed"}
+{"key": "8645", "en": "The last shirt", "ko": "마지막 셔츠", "status": "reviewed"}
+{"key": "8646", "en": "Soaking wet petition", "ko": "흠뻑 젖은 청원서", "status": "reviewed"}
+{"key": "8647", "en": "Calibrated weighing scales", "ko": "검정된 저울", "status": "reviewed"}
+{"key": "8648", "en": "Wooden cubit pole", "ko": "나무 큐빗 자", "status": "reviewed"}
+{"key": "8649", "en": "Simple abacus", "ko": "간단한 주판", "status": "reviewed"}
+{"key": "8650", "en": "Falsified Customs document", "ko": "위조된 세관 문서", "status": "reviewed"}
+{"key": "8651", "en": "Leather diary", "ko": "가죽 일기장", "status": "reviewed"}
+{"key": "8652", "en": "Sopping wet blackmail letter", "ko": "흠뻑 젖은 협박 편지", "status": "reviewed"}
+{"key": "8653", "en": "Compromising letter", "ko": "평판을 해칠 편지", "status": "reviewed"}
+{"key": "8654", "en": "Black cowls", "ko": "검은 두건", "status": "reviewed"}
+{"key": "8656", "en": "Collection of falsified Seals", "ko": "위조 인장 모음", "status": "reviewed"}
+{"key": "8655", "en": "Discarded inciting speech", "ko": "버려진 선동 연설문", "status": "reviewed"}
+{"key": "8657", "en": "Yellowed IOU", "ko": "누렇게 바랜 차용증", "status": "reviewed"}
+{"key": "8658", "en": "Dented armour", "ko": "찌그러진 갑옷", "status": "reviewed"}
+{"key": "8659", "en": "Worn out rosary", "ko": "닳은 묵주", "status": "reviewed"}
+{"key": "8660", "en": "Jagged Sword", "ko": "들쭉날쭉한 검", "status": "reviewed"}
+{"key": "8661", "en": "Visionary drawing", "ko": "환상의 그림", "status": "reviewed"}
+{"key": "8662", "en": "Picture of the martyr", "ko": "순교자의 그림", "status": "reviewed"}
+{"key": "8663", "en": "Revolutionary tract", "ko": "혁명 소책자", "status": "reviewed"}
+{"key": "8664", "en": "Black wig", "ko": "검은 가발", "status": "reviewed"}
+{"key": "8665", "en": "Saturated clothes", "ko": "흠뻑 젖은 의복", "status": "reviewed"}
+{"key": "8666", "en": "A handful of rose petals", "ko": "장미 꽃잎 한 줌", "status": "reviewed"}
+{"key": "8667", "en": "Ambiguous miniature", "ko": "애매한 세밀화", "status": "reviewed"}
+{"key": "8668", "en": "Intimate diary", "ko": "은밀한 일기장", "status": "reviewed"}
+{"key": "8669", "en": "Lace-trimmed cloth", "ko": "레이스 달린 천", "status": "reviewed"}
+{"key": "8670", "en": "A bunch of skeleton keys", "ko": "만능 열쇠 꾸러미", "status": "reviewed"}
+{"key": "8671", "en": "Empty perfume bottle", "ko": "빈 향수병", "status": "reviewed"}
+{"key": "8672", "en": "Passionate love letter", "ko": "열렬한 연애편지", "status": "reviewed"}
+{"key": "8673", "en": "Golden spoon", "ko": "황금 숟가락", "status": "reviewed"}
+{"key": "8674", "en": "Heavy hunting trophy", "ko": "묵직한 사냥 전리품", "status": "reviewed"}
+{"key": "8675", "en": "Filigree beard scissors", "ko": "세공 수염 가위", "status": "reviewed"}
+{"key": "8676", "en": "Yellowing farewell letter", "ko": "누렇게 바랜 이별 편지", "status": "reviewed"}
+{"key": "8677", "en": "Engraved Brooch", "ko": "조각된 브로치", "status": "reviewed"}
+{"key": "8678", "en": "Shattered comb", "ko": "부서진 빗", "status": "reviewed"}
+{"key": "8679", "en": "The Ambassador's insignia", "ko": "대사의 휘장", "status": "reviewed"}
+{"key": "8680", "en": "Well-thumbed bible", "ko": "손때 묻은 성경", "status": "reviewed"}
+{"key": "8681", "en": "Golden lock of hair", "ko": "금빛 머리 타래", "status": "reviewed"}
+{"key": "8682", "en": "Will with many pages", "ko": "여러 장짜리 유언장", "status": "reviewed"}
+{"key": "8683", "en": "Food-stained ruff", "ko": "음식 얼룩진 주름 깃", "status": "reviewed"}
+{"key": "8684", "en": "Mouldy tincture", "ko": "곰팡이 핀 팅크", "status": "reviewed"}
+{"key": "8685", "en": "Chronicle of the Order", "ko": "수도회 연대기", "status": "reviewed"}
+{"key": "8686", "en": "Smashed eyeglasses", "ko": "깨진 안경", "status": "reviewed"}
+{"key": "8687", "en": "Silver crucifix", "ko": "은 십자가", "status": "reviewed"}
+{"key": "8688", "en": "Soaking wet habits", "ko": "흠뻑 젖은 수도복", "status": "reviewed"}
+{"key": "8689", "en": "Fermented Herb elixir", "ko": "발효된 약초 영약", "status": "reviewed"}
+{"key": "8690", "en": "Wet collection bag", "ko": "젖은 헌금 주머니", "status": "reviewed"}
+{"key": "8691", "en": "Bound encyclopedia of Herbs", "ko": "제본된 약초 백과사전", "status": "reviewed"}
+{"key": "8692", "en": "Broken flute", "ko": "부러진 피리", "status": "reviewed"}
+{"key": "8693", "en": "Snapped off peacock's feather", "ko": "부러진 공작 깃털", "status": "reviewed"}
+{"key": "8694", "en": "Tattered notepaper", "ko": "너덜너덜한 쪽지", "status": "reviewed"}
+{"key": "8695", "en": "Out of tune Lute", "ko": "음이 나간 류트", "status": "reviewed"}
+{"key": "8696", "en": "Dandyish hat", "ko": "멋쟁이 모자", "status": "reviewed"}
+{"key": "8697", "en": "Leif's collected love poetry", "ko": "레이프의 연애시 모음집", "status": "reviewed"}
+{"key": "8698", "en": "Love lament on 7 staves", "ko": "일곱 줄 악보에 적힌 사랑의 비가", "status": "reviewed"}
+{"key": "8699", "en": "Mended tights", "ko": "기운 타이츠", "status": "reviewed"}
+{"key": "8700", "en": "Elaborate shawm", "ko": "정교한 숌", "status": "reviewed"}
+{"key": "8701", "en": "Rusty iron gloves", "ko": "녹슨 철 장갑", "status": "reviewed"}
+{"key": "8702", "en": "Embroidered night cap", "ko": "수놓은 잠옷 모자", "status": "reviewed"}
+{"key": "8703", "en": "Ornate birdcage", "ko": "화려한 새장", "status": "reviewed"}
+{"key": "8704", "en": "Lace-trimmed petticoat", "ko": "레이스 달린 속치마", "status": "reviewed"}
+{"key": "8705", "en": "Wooden castanets", "ko": "나무 캐스터네츠", "status": "reviewed"}
+{"key": "8706", "en": "Philosophical writings", "ko": "철학 저술", "status": "reviewed"}
+{"key": "8707", "en": "Half a heart charm", "ko": "반쪽 하트 부적", "status": "reviewed"}
+{"key": "8708", "en": "Self-portrait in oils", "ko": "유화로 그린 자기 초상화", "status": "reviewed"}
+{"key": "8709", "en": "Simple cane", "ko": "평범한 지팡이", "status": "reviewed"}
+{"key": "8710", "en": "Fragrant Lavender bags", "ko": "향긋한 라벤더 주머니", "status": "reviewed"}
+{"key": "8711", "en": "Simple rope ladder", "ko": "간단한 밧줄 사다리", "status": "reviewed"}
+{"key": "8712", "en": "Mouldy bread", "ko": "곰팡이 핀 빵", "status": "reviewed"}
+{"key": "8713", "en": "Broken crossbow bolt", "ko": "부러진 석궁 화살", "status": "reviewed"}
+{"key": "8714", "en": "Tattered banner", "ko": "해진 깃발", "status": "reviewed"}
+{"key": "8715", "en": "Bloody bandage", "ko": "피 묻은 붕대", "status": "reviewed"}
+{"key": "8716", "en": "Framed insect collection", "ko": "액자에 든 곤충 표본", "status": "reviewed"}
+{"key": "8717", "en": "Public agitation", "ko": "대중 선동", "status": "reviewed"}
+{"key": "8718", "en": "Noble cincture", "ko": "고귀한 허리띠", "status": "reviewed"}
+{"key": "8719", "en": "Poison phial", "ko": "독약병", "status": "reviewed"}
+{"key": "8720", "en": "Stuffed cat", "ko": "고양이 박제", "status": "reviewed"}
+{"key": "8721", "en": "Small bottle of holy water", "ko": "작은 성수병", "status": "reviewed"}
+{"key": "8722", "en": "Leather flagellum", "ko": "가죽 채찍", "status": "reviewed"}
+{"key": "8723", "en": "Cat o' nine tails", "ko": "아홉 갈래 채찍", "status": "reviewed"}
+{"key": "8724", "en": "Container with unction", "ko": "성유 그릇", "status": "reviewed"}
+{"key": "8725", "en": "Dented holy water dispenser", "ko": "찌그러진 성수반", "status": "reviewed"}
+{"key": "8726", "en": "Bottle of Donkey milk", "ko": "당나귀 우유 한 병", "status": "reviewed"}
+{"key": "8727", "en": "Large Charcoal stack", "ko": "커다란 숯더미", "status": "reviewed"}
+{"key": "8728", "en": "Hardened pickaxe", "ko": "단단한 곡괭이", "status": "reviewed"}
+{"key": "8730", "en": "Imperial Geologist", "ko": "제국 지질학자", "status": "reviewed"}
+{"key": "8731", "en": "Large mine car", "ko": "대형 광차", "status": "reviewed"}
+{"key": "8745", "en": "Master Mariner's Chart", "ko": "명항해사의 해도", "status": "reviewed"}
+{"key": "8747", "en": "Easter nest", "ko": "부활절 둥지", "status": "reviewed"}
+{"key": "3000", "en": "Jester", "ko": "광대", "status": "reviewed"}
+{"key": "4025", "en": "ambient_camel", "ko": "ambient_camel", "status": "keep"}
+{"key": "4026", "en": "ambient_water_buffalo", "ko": "ambient_water_buffalo", "status": "keep"}
+{"key": "4027", "en": "ambient_hyaena", "ko": "ambient_hyaena", "status": "keep"}
+{"key": "4028", "en": "ambient_ostrich", "ko": "ambient_ostrich", "status": "keep"}
+{"key": "4029", "en": "ambient_swift", "ko": "ambient_swift", "status": "keep"}
+{"key": "4030", "en": "ambient_plague", "ko": "ambient_plague", "status": "keep"}
+{"key": "4031", "en": "ambient_metropole", "ko": "ambient_metropole", "status": "keep"}
+{"key": "4032", "en": "ambient_player_harbour_small", "ko": "ambient_player_harbour_small", "status": "keep"}
+{"key": "4033", "en": "ambient_player_harbour_big", "ko": "ambient_player_harbour_big", "status": "keep"}
+{"key": "4034", "en": "ambient_south_oasis", "ko": "ambient_south_oasis", "status": "keep"}
+{"key": "4035", "en": "ambient_cattlefarm", "ko": "ambient_cattlefarm", "status": "keep"}
+{"key": "4036", "en": "ambient_dome_building1", "ko": "ambient_dome_building1", "status": "keep"}
+{"key": "4037", "en": "ambient_dome", "ko": "ambient_dome", "status": "keep"}
+{"key": "4038", "en": "ambient_mosque_building1", "ko": "ambient_mosque_building1", "status": "keep"}
+{"key": "4039", "en": "ambient_goat", "ko": "ambient_goat", "status": "keep"}
+{"key": "4040", "en": "ambient_chicken", "ko": "ambient_chicken", "status": "keep"}
+{"key": "4041", "en": "ambient_riot", "ko": "ambient_riot", "status": "keep"}
+{"key": "4042", "en": "ambient_panic", "ko": "ambient_panic", "status": "keep"}
+{"key": "4043", "en": "ambient_demonstration", "ko": "ambient_demonstration", "status": "keep"}
+{"key": "4044", "en": "ambient_dome_building0", "ko": "ambient_dome_building0", "status": "keep"}
+{"key": "4045", "en": "ambient_dome_building2", "ko": "ambient_dome_building2", "status": "keep"}
+{"key": "4046", "en": "ambient_mines", "ko": "ambient_mines", "status": "keep"}
+{"key": "4047", "en": "ambient_south_city", "ko": "ambient_south_city", "status": "keep"}
+{"key": "4048", "en": "ambient_fire", "ko": "ambient_fire", "status": "keep"}
+{"key": "4049", "en": "ambient_caravan_oxident", "ko": "ambient_caravan_oxident", "status": "keep"}
+{"key": "4050", "en": "ambient_sandstorm", "ko": "ambient_sandstorm", "status": "keep"}
+{"key": "4051", "en": "ambient_apiary", "ko": "ambient_apiary", "status": "keep"}
+{"key": "4052", "en": "ambient_deer", "ko": "ambient_deer", "status": "keep"}
+{"key": "4053", "en": "ambient_thunder", "ko": "ambient_thunder", "status": "keep"}
+{"key": "4054", "en": "ambient_church", "ko": "ambient_church", "status": "keep"}
+{"key": "4055", "en": "ambient_mosque_building0", "ko": "ambient_mosque_building0", "status": "keep"}
+{"key": "4056", "en": "ambient_mosque_building2", "ko": "ambient_mosque_building2", "status": "keep"}
+{"key": "4057", "en": "ambient_oldtree", "ko": "ambient_oldtree", "status": "keep"}
+{"key": "4058", "en": "ambient_tornado", "ko": "ambient_tornado", "status": "keep"}
+{"key": "4059", "en": "ambient_far", "ko": "ambient_far", "status": "keep"}
+{"key": "4060", "en": "ambient_test01", "ko": "ambient_test01", "status": "keep"}
+{"key": "4061", "en": "ambient_monastry", "ko": "ambient_monastry", "status": "keep"}
+{"key": "4062", "en": "ambient_tournament", "ko": "ambient_tournament", "status": "keep"}
+{"key": "4063", "en": "ambient_corsair_harbour", "ko": "ambient_corsair_harbour", "status": "keep"}
+{"key": "4064", "en": "ambient_assassinsfortress", "ko": "ambient_assassinsfortress", "status": "keep"}
+{"key": "4065", "en": "ambient_corsair_harbour", "ko": "ambient_corsair_harbour", "status": "keep"}
+{"key": "4066", "en": "ambient_excavationsite", "ko": "ambient_excavationsite", "status": "keep"}
+{"key": "4067", "en": "ambient_blackcastle", "ko": "ambient_blackcastle", "status": "keep"}
+{"key": "4068", "en": "ambient_pilgrimage", "ko": "ambient_pilgrimage", "status": "keep"}
+{"key": "4069", "en": "ambient_bathhouse", "ko": "ambient_bathhouse", "status": "keep"}
+{"key": "4070", "en": "ambient_alchemist", "ko": "ambient_alchemist", "status": "keep"}
+{"key": "4071", "en": "ambient_pigfarm", "ko": "ambient_pigfarm", "status": "keep"}
+{"key": "4072", "en": "ambient_south_village", "ko": "ambient_south_village", "status": "keep"}
+{"key": "4073", "en": "ambient_south_city", "ko": "ambient_south_city", "status": "keep"}
+{"key": "4074", "en": "ambient_north_village_big", "ko": "ambient_north_village_big", "status": "keep"}
+{"key": "6002", "en": "Gildenmeister", "ko": "길드장", "status": "reviewed"}
+{"key": "6003", "en": "Baumeister", "ko": "건축 장인", "status": "reviewed"}
+{"key": "60000", "en": "Visitor from the Orient", "ko": "동방의 방문객", "status": "reviewed"}
+{"key": "60001", "en": "Guest of the Bedouins", "ko": "베두인의 손님", "status": "reviewed"}
+{"key": "60002", "en": "The Sheik's Ally", "ko": "셰이크의 동맹", "status": "reviewed"}
+{"key": "60003", "en": "The Caliph's favourite", "ko": "칼리프의 총신", "status": "reviewed"}
+{"key": "60004", "en": "The Grand vizier's advisor", "ko": "대재상의 고문", "status": "reviewed"}
+{"key": "60017", "en": "Erweiterter Handelskontrakt", "ko": "확장 무역 계약", "status": "reviewed"}
+{"key": "60018", "en": "Extended Trade treaty", "ko": "확장 무역 조약", "status": "reviewed"}
+{"key": "60019", "en": "Extended Trade treaty", "ko": "확장 무역 조약", "status": "reviewed"}
+{"key": "60020", "en": "Extended Trade treaty", "ko": "확장 무역 조약", "status": "reviewed"}
+{"key": "60021", "en": "Schätze des Orients", "ko": null, "status": "skip"}
+{"key": "60022", "en": "Treasure of the Orient", "ko": "동방의 보물", "status": "reviewed"}
+{"key": "60023", "en": "Treasure of the Orient", "ko": "동방의 보물", "status": "reviewed"}
+{"key": "60024", "en": "Treasure of the Orient", "ko": "동방의 보물", "status": "reviewed"}
+{"key": "60039", "en": "Versorgungsflotte des Großwesirs", "ko": null, "status": "skip"}
+{"key": "60040", "en": "The Grand vizier's Merchant fleet", "ko": "대재상의 상인 함대", "status": "reviewed"}
+{"key": "60041", "en": "The Grand vizier's Merchant fleet", "ko": "대재상의 상인 함대", "status": "reviewed"}
+{"key": "60042", "en": "The Grand vizier's Merchant fleet", "ko": "대재상의 상인 함대", "status": "reviewed"}
+{"key": "60043", "en": "The Sultan's naval forces", "ko": "술탄의 해군", "status": "reviewed"}
+{"key": "60044", "en": "The Sultan's naval forces", "ko": "술탄의 해군", "status": "reviewed"}
+{"key": "60045", "en": "The Sultan's naval forces", "ko": "술탄의 해군", "status": "reviewed"}
+{"key": "60049", "en": "The Sultan's confidante", "ko": "술탄의 심복", "status": "reviewed"}
+{"key": "60050", "en": "Oriental buildings VII", "ko": "동방 건물 VII", "status": "reviewed"}
+{"key": "60051", "en": "Oriental buildings VIII", "ko": "동방 건물 VIII", "status": "reviewed"}
+{"key": "60070", "en": "The Saracen art of War", "ko": "사라센의 병법", "status": "reviewed"}
+{"key": "60071", "en": "The Saracen art of War", "ko": "사라센의 병법", "status": "reviewed"}
+{"key": "60072", "en": "The Saracen art of War", "ko": "사라센의 병법", "status": "reviewed"}
+{"key": "60036", "en": "Diplomatic tact", "ko": "외교 수완", "status": "reviewed"}
+{"key": "60037", "en": "Diplomatic tact", "ko": "외교 수완", "status": "reviewed"}
+{"key": "60038", "en": "Diplomatic tact", "ko": "외교 수완", "status": "reviewed"}
+{"key": "60079", "en": "Oriental Shipbuilding", "ko": "동방 조선술", "status": "reviewed"}
+{"key": "60080", "en": "Oriental Shipbuilding", "ko": "동방 조선술", "status": "reviewed"}
+{"key": "60081", "en": "Oriental Shipbuilding", "ko": "동방 조선술", "status": "reviewed"}
+{"key": "60086", "en": "Stranger", "ko": "이방인", "status": "reviewed"}
+{"key": "60087", "en": "The Nomads' secret", "ko": "유목민의 비밀", "status": "reviewed"}
+{"key": "60088", "en": "The Nomads' secret", "ko": "유목민의 비밀", "status": "reviewed"}
+{"key": "60089", "en": "The Nomads' secret", "ko": "유목민의 비밀", "status": "reviewed"}
+{"key": "60090", "en": "The Envoys' favour", "ko": "사절의 호의", "status": "reviewed"}
+{"key": "60091", "en": "The Envoys' favour", "ko": "사절의 호의", "status": "reviewed"}
+{"key": "60092", "en": "The Envoys' favour", "ko": "사절의 호의", "status": "reviewed"}
+{"key": "60005", "en": "The Emperor's Trade edict ", "ko": "황제의 무역 칙령 ", "status": "reviewed"}
+{"key": "60006", "en": "The Emperor's Trade edict", "ko": "황제의 무역 칙령", "status": "reviewed"}
+{"key": "60007", "en": "The Emperor's Trade edict", "ko": "황제의 무역 칙령", "status": "reviewed"}
+{"key": "60008", "en": "The Emperor's Trade edict", "ko": "황제의 무역 칙령", "status": "reviewed"}
+{"key": "60009", "en": "Treasures of the Occident", "ko": "서방의 보물", "status": "reviewed"}
+{"key": "60010", "en": "Treasures of the Occident", "ko": "서방의 보물", "status": "reviewed"}
+{"key": "60011", "en": "Treasures of the Occident", "ko": "서방의 보물", "status": "reviewed"}
+{"key": "60012", "en": "Treasures of the Occident", "ko": "서방의 보물", "status": "reviewed"}
+{"key": "60029", "en": "Imperial Merchant fleet", "ko": "제국 상인 함대", "status": "reviewed"}
+{"key": "60030", "en": "Imperial Merchant fleet", "ko": "제국 상인 함대", "status": "reviewed"}
+{"key": "60031", "en": "Imperial Merchant fleet", "ko": "제국 상인 함대", "status": "reviewed"}
+{"key": "60032", "en": "Imperial Merchant fleet", "ko": "제국 상인 함대", "status": "reviewed"}
+{"key": "60033", "en": "Royal armada", "ko": "왕실 대함대", "status": "reviewed"}
+{"key": "60034", "en": "Royal armada", "ko": "왕실 대함대", "status": "reviewed"}
+{"key": "60035", "en": "Royal armada", "ko": "왕실 대함대", "status": "reviewed"}
+{"key": "60052", "en": "Imperial arsenal", "ko": "제국 병기창", "status": "reviewed"}
+{"key": "60053", "en": "Imperial arsenal", "ko": "제국 병기창", "status": "reviewed"}
+{"key": "60054", "en": "Imperial arsenal", "ko": "제국 병기창", "status": "reviewed"}
+{"key": "60064", "en": "Court architecture", "ko": "궁정 건축", "status": "reviewed"}
+{"key": "60065", "en": "Court architecture", "ko": "궁정 건축", "status": "reviewed"}
+{"key": "60066", "en": "Court architecture", "ko": "궁정 건축", "status": "reviewed"}
+{"key": "60046", "en": "The Regent's Seal", "ko": "섭정의 인장", "status": "reviewed"}
+{"key": "60047", "en": "The Regent's Seal", "ko": "섭정의 인장", "status": "reviewed"}
+{"key": "60048", "en": "The Regent's Seal", "ko": "섭정의 인장", "status": "reviewed"}
+{"key": "60073", "en": "Imperial War technology", "ko": "제국 전쟁 공학", "status": "reviewed"}
+{"key": "60074", "en": "Imperial War technology", "ko": "제국 전쟁 공학", "status": "reviewed"}
+{"key": "60075", "en": "Imperial War technology", "ko": "제국 전쟁 공학", "status": "reviewed"}
+{"key": "60076", "en": "Occidental Shipbuilding", "ko": "서방 조선술", "status": "reviewed"}
+{"key": "60077", "en": "Occidental Shipbuilding", "ko": "서방 조선술", "status": "reviewed"}
+{"key": "60078", "en": "Occidental Shipbuilding", "ko": "서방 조선술", "status": "reviewed"}
+{"key": "60085", "en": "Speicherstadt Achievement", "ko": "슈파이허슈타트 업적", "status": "reviewed"}
+{"key": "60025", "en": "Caravanserai_Products0", "ko": "Caravanserai_Products0", "status": "keep"}
+{"key": "60026", "en": "Caravanserai_Products1", "ko": "Caravanserai_Products1", "status": "keep"}
+{"key": "60027", "en": "Caravanserai_Products2", "ko": "Caravanserai_Products2", "status": "keep"}
+{"key": "60028", "en": "Caravanserai_Products3", "ko": "Caravanserai_Products3", "status": "keep"}
+{"key": "60055", "en": "Unconditional loyalty", "ko": "무조건적인 충성", "status": "reviewed"}
+{"key": "60056", "en": "Unconditional loyalty", "ko": "무조건적인 충성", "status": "reviewed"}
+{"key": "60057", "en": "Unconditional loyalty", "ko": "무조건적인 충성", "status": "reviewed"}
+{"key": "60013", "en": "Secret Goods storage", "ko": "비밀 물품 창고", "status": "reviewed"}
+{"key": "60014", "en": "Secret Goods storage", "ko": "비밀 물품 창고", "status": "reviewed"}
+{"key": "60015", "en": "Secret Goods storage", "ko": "비밀 물품 창고", "status": "reviewed"}
+{"key": "60016", "en": "Hassan bin Sahid's Strongroom", "ko": "하산 빈 사히드의 보물실", "status": "reviewed"}
+{"key": "60058", "en": "Hassan bin Sahid's Strongroom", "ko": "하산 빈 사히드의 보물실", "status": "reviewed"}
+{"key": "60059", "en": "Hassan bin Sahid's Strongroom", "ko": "하산 빈 사히드의 보물실", "status": "reviewed"}
+{"key": "60060", "en": "Tacit agreement", "ko": "암묵적 합의", "status": "reviewed"}
+{"key": "60061", "en": "Tacit agreement", "ko": "암묵적 합의", "status": "reviewed"}
+{"key": "60062", "en": "Tacit agreement", "ko": "암묵적 합의", "status": "reviewed"}
+{"key": "60067", "en": "Dishonest methods", "ko": "부정한 수단", "status": "reviewed"}
+{"key": "60068", "en": "Dishonest methods", "ko": "부정한 수단", "status": "reviewed"}
+{"key": "60069", "en": "Dishonest methods", "ko": "부정한 수단", "status": "reviewed"}
+{"key": "60082", "en": "Binding handshake", "ko": "굳은 악수", "status": "reviewed"}
+{"key": "60083", "en": "Binding handshake", "ko": "굳은 악수", "status": "reviewed"}
+{"key": "60084", "en": "Binding handshake", "ko": "굳은 악수", "status": "reviewed"}
+{"key": "60093", "en": "Beggar Prince", "ko": "거지 왕자", "status": "reviewed"}
+{"key": "60094", "en": "Beggar Prince", "ko": "거지 왕자", "status": "reviewed"}
+{"key": "60095", "en": "Beggar Prince", "ko": "거지 왕자", "status": "reviewed"}
+{"key": "5240", "en": "Twister_Visual", "ko": "Twister_Visual", "status": "keep"}
+{"key": "5241", "en": "Thunderstorm_Visual", "ko": "Thunderstorm_Visual", "status": "keep"}
+{"key": "5242", "en": "Sandstorm_Visual", "ko": "Sandstorm_Visual", "status": "keep"}
+{"key": "5801", "en": "Orient harbour", "ko": "동방 항구", "status": "reviewed"}
+{"key": "5802", "en": "Occident harbour", "ko": "서방 항구", "status": "reviewed"}
+{"key": "5803", "en": "Orient Harbour Building", "ko": "동방 항구 건물", "status": "reviewed"}
+{"key": "5804", "en": "Occident Harbour Building", "ko": "서방 항구 건물", "status": "reviewed"}
+{"key": "5806", "en": "Flotsam", "ko": "표류물", "status": "reviewed"}
+{"key": "5807", "en": "Shipwreck", "ko": "난파선", "status": "reviewed"}
+{"key": "5808", "en": "Cargo crates", "ko": "화물 상자", "status": "reviewed"}
+{"key": "5809", "en": "Cardinal", "ko": "추기경", "status": "reviewed"}
+{"key": "5810", "en": "Youth", "ko": "청년", "status": "reviewed"}
+{"key": "5811", "en": "Nomad", "ko": "유목민", "status": "reviewed"}
+{"key": "5812", "en": "Large warehouse", "ko": "대형 창고", "status": "reviewed"}
+{"key": "53200", "en": "Oriental Shipbuilding", "ko": "동방 조선술", "status": "reviewed"}
+{"key": "53201", "en": "Oriental Shipbuilding", "ko": "동방 조선술", "status": "reviewed"}
+{"key": "53202", "en": "Oriental Shipbuilding", "ko": "동방 조선술", "status": "reviewed"}
+{"key": "53203", "en": "The Saracen art of War", "ko": "사라센의 병법", "status": "reviewed"}
+{"key": "53204", "en": "The Saracen art of War", "ko": "사라센의 병법", "status": "reviewed"}
+{"key": "53205", "en": "The Saracen art of War", "ko": "사라센의 병법", "status": "reviewed"}
+{"key": "53206", "en": "Kaiserliches Arsenal", "ko": "제국 병기창", "status": "reviewed"}
+{"key": "53207", "en": "Kaiserliches Arsenal", "ko": "제국 병기창", "status": "reviewed"}
+{"key": "53208", "en": "Kaiserliches Arsenal", "ko": "제국 병기창", "status": "reviewed"}
+{"key": "53209", "en": "Diplomatisches Feingefühl", "ko": "외교적 수완", "status": "reviewed"}
+{"key": "53213", "en": "Diplomatisches Feingefühl", "ko": "외교적 수완", "status": "reviewed"}
+{"key": "53214", "en": "Diplomatisches Feingefühl", "ko": "외교적 수완", "status": "reviewed"}
+{"key": "53236", "en": "The Nomads' secret", "ko": "유목민의 비밀", "status": "reviewed"}
+{"key": "53237", "en": "The Nomads' secret", "ko": "유목민의 비밀", "status": "reviewed"}
+{"key": "53238", "en": "The Nomads' secret", "ko": "유목민의 비밀", "status": "reviewed"}
+{"key": "53239", "en": "Gunst der Gesandten", "ko": "사절의 호의", "status": "reviewed"}
+{"key": "53240", "en": "Gunst der Gesandten", "ko": "사절의 호의", "status": "reviewed"}
+{"key": "53241", "en": "Gunst der Gesandten", "ko": "사절의 호의", "status": "reviewed"}
+{"key": "53210", "en": "Court architecture", "ko": "궁정 건축", "status": "reviewed"}
+{"key": "53211", "en": "Court architecture", "ko": "궁정 건축", "status": "reviewed"}
+{"key": "53212", "en": "Court architecture", "ko": "궁정 건축", "status": "reviewed"}
+{"key": "53215", "en": "Siegel des Regenten", "ko": "섭정의 인장", "status": "reviewed"}
+{"key": "53216", "en": "Siegel des Regenten", "ko": "섭정의 인장", "status": "reviewed"}
+{"key": "53217", "en": "Siegel des Regenten", "ko": "섭정의 인장", "status": "reviewed"}
+{"key": "53226", "en": "Imperial War technology", "ko": "제국 전쟁 공학", "status": "reviewed"}
+{"key": "53227", "en": "Imperial War technology", "ko": "제국 전쟁 공학", "status": "reviewed"}
+{"key": "53228", "en": "Imperial War technology", "ko": "제국 전쟁 공학", "status": "reviewed"}
+{"key": "53229", "en": "Occidental Shipbuilding", "ko": "서방 조선술", "status": "reviewed"}
+{"key": "53230", "en": "Occidental Shipbuilding", "ko": "서방 조선술", "status": "reviewed"}
+{"key": "53231", "en": "Occidental Shipbuilding", "ko": "서방 조선술", "status": "reviewed"}
+{"key": "53235", "en": "Historic warehouses", "ko": "역사적 창고", "status": "reviewed"}
+{"key": "53220", "en": "Unconditional loyalty", "ko": "무조건적인 충성", "status": "reviewed"}
+{"key": "53221", "en": "Unconditional loyalty", "ko": "무조건적인 충성", "status": "reviewed"}
+{"key": "53222", "en": "Unconditional loyalty", "ko": "무조건적인 충성", "status": "reviewed"}
+{"key": "53223", "en": "Dishonest methods", "ko": "부정한 수단", "status": "reviewed"}
+{"key": "53224", "en": "Dishonest methods", "ko": "부정한 수단", "status": "reviewed"}
+{"key": "53225", "en": "Dishonest methods", "ko": "부정한 수단", "status": "reviewed"}
+{"key": "53232", "en": "Verbindlicher Handschlag", "ko": "굳은 악수", "status": "reviewed"}
+{"key": "53233", "en": "Verbindlicher Handschlag", "ko": "굳은 악수", "status": "reviewed"}
+{"key": "53234", "en": "Verbindlicher Handschlag", "ko": "굳은 악수", "status": "reviewed"}
+{"key": "53242", "en": "Bettlerprinz", "ko": "거지 왕자", "status": "reviewed"}
+{"key": "53243", "en": "Bettlerprinz", "ko": "거지 왕자", "status": "reviewed"}
+{"key": "53244", "en": "Bettlerprinz", "ko": "거지 왕자", "status": "reviewed"}
+{"key": "7131", "en": "Forest", "ko": "숲", "status": "reviewed"}
+{"key": "7132", "en": "Coast", "ko": "해안", "status": "reviewed"}
+{"key": "7133", "en": "Fertile soil", "ko": "비옥한 땅", "status": "reviewed"}
+{"key": "7142", "en": "Water", "ko": "물", "status": "reviewed"}

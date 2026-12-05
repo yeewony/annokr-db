@@ -1,0 +1,8 @@
+{"key": "80000000", "en": "Wie beurteilst Du Deinen momentanen Spielspaß?", "ko": null, "status": "skip"}
+{"key": "80000001", "en": "Wie gut kommst Du momentan mit Deinen Finanzen zurecht?", "ko": "현재 재정 관리는 얼마나 잘되고 있습니까?", "status": "reviewed"}
+{"key": "80000002", "en": "Wie gut kommst Du mit der Steuerung des Spiels zurecht?", "ko": null, "status": "skip"}
+{"key": "80000003", "en": "Wie gut findest Du von Dir benötigte Informationen im Spiel wieder?", "ko": null, "status": "skip"}
+{"key": "80000004", "en": "Wie gut gefallen Dir die Meldungen der Computerspieler?", "ko": null, "status": "skip"}
+{"key": "80000005", "en": "Wie gut gefällt Dir die Interaktion mit den Computerspielern?", "ko": null, "status": "skip"}
+{"key": "80000006", "en": "Wie gut kommst Du mit dem Einrichten von Handelsrouten zurecht?", "ko": "무역 경로 설정은 얼마나 잘 다루고 있습니까?", "status": "reviewed"}
+{"key": "80000007", "en": "Du hast bisher noch keine Handelsroute eingerichtet. Gibt es einen Grund dafür?", "ko": null, "status": "skip"}

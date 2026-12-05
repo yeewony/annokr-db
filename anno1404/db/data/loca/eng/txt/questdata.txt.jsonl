@@ -1,0 +1,323 @@
+{"key": "500797", "en": "Select the Ship to be escorted to start the Escort.[CR]Time remaining: [QUEST_ESCORTWAITINGTIME]", "ko": "호위할 선박을 선택하면 호위가 시작됩니다.[CR]남은 시간: [QUEST_ESCORTWAITINGTIME]", "status": "reviewed"}
+{"key": "500552", "en": "Recover [QUEST_AMOUNT] [QUEST_NUMBER] items of Flotsam and take them to the [QUEST_SENDER]'s Warehouse.", "ko": "표류물 [QUEST_NUMBER] [QUEST_AMOUNT]개를 건져 [QUEST_SENDER]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500549", "en": "Rescue [CR][QUEST_AMOUNT] [QUEST_NUMBER] and take the survivors to [QUEST_SENDER]'s Warehouse", "ko": "[CR][QUEST_NUMBER] [QUEST_AMOUNT]명을 구조하여 생존자들을 [QUEST_SENDER]의 창고로 데려가십시오", "status": "reviewed"}
+{"key": "500541", "en": "Destroy the enemy Fleet and take the Proof to [QUEST_SENDER]'s Warehouse.", "ko": "적 함대를 파괴하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500540", "en": "Escort a Ship out of this region and take the Proof to [QUEST_SENDER]'s Warehouse.", "ko": "선박 한 척을 이 해역 밖으로 호위하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500763", "en": "Escort at least [QUEST_MINSURVIVORS] from [QUEST_AMOUNT] Ships out of this region and take the Proof to [QUEST_SENDER]'s Warehouse.", "ko": "선박 [QUEST_AMOUNT]척 중 최소 [QUEST_MINSURVIVORS]척을 이 해역 밖으로 호위하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500764", "en": "Map the Islands marked and deliver the Map to [QUEST_SENDER]'s Warehouse. To create each Map, you require on board: [CR][QUEST_MAPWARES]", "ko": "표시된 섬을 측량하고 지도를 [QUEST_SENDER]의 창고로 전달하십시오. 지도 하나를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500543", "en": "Map the [QUEST_AMOUNT] Islands marked and deliver the Maps to [QUEST_SENDER]'s Warehouse. To create each Map, you require on board: [CR][QUEST_MAPWARES]", "ko": "표시된 섬 [QUEST_AMOUNT]곳을 측량하고 지도를 [QUEST_SENDER]의 창고로 전달하십시오. 지도 하나를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500544", "en": "Sink the [QUEST_AMOUNT] Corsair ships and take the Flags to [QUEST_SENDER]'s Warehouse.", "ko": "해적선 [QUEST_AMOUNT]척을 격침하고 깃발을 [QUEST_SENDER]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500582", "en": "Find [QUEST_AMOUNT] [QUEST_NUMBER] for [QUEST_SENDER]. Send out a Search party to [QUEST_ISLANDCOUNT] Islands. Each time you send a Search party out, you require on board:[CR][QUEST_MAPWARES]", "ko": "[QUEST_SENDER]을(를) 위해 [QUEST_NUMBER]을(를) 찾으십시오(목표 [QUEST_AMOUNT]). 섬 [QUEST_ISLANDCOUNT]곳에 수색대를 보내십시오. 수색대를 보낼 때마다 배에 다음이 필요합니다:[CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500545", "en": "Deliver the following to [QUEST_SENDER]'s Warehouse: [CR][QUEST_GETWARES]", "ko": "[QUEST_SENDER]의 창고로 다음을 전달하십시오: [CR][QUEST_GETWARES]", "status": "reviewed"}
+{"key": "500548", "en": "Sink the fleeing Ship and take the Proof to [QUEST_SENDER]'s Warehouse.", "ko": "도주하는 선박을 격침하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500539", "en": "End the Blockade in front of [QUEST_CITY] and deliver the Proof to [QUEST_SENDER]'s Warehouse.", "ko": "[QUEST_CITY] 앞바다의 봉쇄를 끝내고 증거를 [QUEST_SENDER]의 창고로 전달하십시오.", "status": "reviewed"}
+{"key": "500591", "en": "Ships are marked on the Map. Sink [QUEST_AMOUNT] [QUEST_NUMBER] and take the Proof to  [QUEST_SENDER]'s Warehouse.", "ko": "선박들이 지도에 표시되어 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500575", "en": "Someone is wanted in your City [QUEST_CITY]. Take: [QUEST_AMOUNT] [QUEST_NUMBER] to [QUEST_SENDER]'s Warehouse", "ko": "당신의 도시 [QUEST_CITY]에서 누군가를 찾고 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]명을 [QUEST_SENDER]의 창고로 데려가십시오", "status": "reviewed"}
+{"key": "500542", "en": "Deliver the following Goods to the Ship at Sea: [CR][QUEST_GETWARES]", "ko": "바다에 있는 선박에 다음 물품을 전달하십시오: [CR][QUEST_GETWARES]", "status": "reviewed"}
+{"key": "500795", "en": "Destroy at least [QUEST_AMOUNT] of [QUEST_ENEMY]'s Warships, and take the Proof to [QUEST_SENDER]'s Warehouse.", "ko": "[QUEST_ENEMY]의 전함을 최소 [QUEST_AMOUNT]척 파괴하고 증거를 [QUEST_SENDER]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500798", "en": "[QUEST_SENDER] is in dire distress! [QUEST_ENEMY] has sent out Warships which are poised to attack at any time.[CR] [CR]Hurry to [QUEST_SENDER]'s aid and destroy [QUEST_ENEMY]'s Ships![CR] [CR][QUEST_SENDER] is counting on your support!", "ko": "[QUEST_SENDER]이(가) 큰 곤경에 처했습니다! [QUEST_ENEMY]이(가) 언제든 공격할 태세인 전함들을 보냈습니다.[CR] [CR]서둘러 [QUEST_SENDER]을(를) 돕고 [QUEST_ENEMY]의 선박을 파괴하십시오![CR] [CR][QUEST_SENDER]이(가) 당신의 지원을 믿고 있습니다!", "status": "reviewed"}
+{"key": "500746", "en": "Use a Ship to look for a suitable location on the Islands marked for [QUEST_SENDER]'s projects. To create each Map you require on board: [CR][QUEST_MAPWARES]", "ko": "배를 이용해 표시된 섬에서 [QUEST_SENDER]의 사업에 알맞은 장소를 찾으십시오. 지도 하나를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500747", "en": "Use a Ship to explore the following Islands and report back to [QUEST_SENDER]. To create a report, you require on board: [CR][QUEST_MAPWARES]", "ko": "배를 이용해 다음 섬들을 탐사하고 [QUEST_SENDER]에게 보고하십시오. 보고서를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500748", "en": "Use a Ship to deliver Relief supplies to the Islands marked. The Relief supply for each Island consists of: [CR][QUEST_MAPWARES]", "ko": "배를 이용해 표시된 섬에 구호 물자를 전달하십시오. 섬마다 구호 물자는 다음과 같습니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500749", "en": "Use a Ship to look for the precious Relic on the Islands marked and take it to [QUEST_SENDER]. Each time you send a Search party out, you require on board:[CR][QUEST_MAPWARES]", "ko": "배를 이용해 표시된 섬에서 귀중한 성유물을 찾아 [QUEST_SENDER]에게 가져가십시오. 수색대를 보낼 때마다 배에 다음이 필요합니다:[CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500750", "en": "Use a Ship to transport all the passengers to the Islands marked and take some Proof to [QUEST_SENDER]. For each Island you require on board: [CR][QUEST_MAPWARES]", "ko": "배를 이용해 승객 모두를 표시된 섬으로 실어 나르고 증거를 [QUEST_SENDER]에게 가져가십시오. 섬마다 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500740", "en": "Use your Ship to maroon the Warriors on one of the Islands marked and take the Proof to [QUEST_SENDER].", "ko": "배를 이용해 전사들을 표시된 섬 중 하나에 내버려 두고 증거를 [QUEST_SENDER]에게 가져가십시오.", "status": "reviewed"}
+{"key": "500741", "en": "Pick the trained Assassins up from the Islands marked and take them all to [QUEST_SENDER].", "ko": "표시된 섬에서 훈련받은 암살자들을 태워 모두 [QUEST_SENDER]에게 데려가십시오.", "status": "reviewed"}
+{"key": "500794", "en": "Sail a Ship to [QUEST_SENDER]'s Warehouse.", "ko": "배를 몰고 [QUEST_SENDER]의 창고로 가십시오.", "status": "reviewed"}
+{"key": "500546", "en": "Begeben Sie sich mit einem Ihrer Schiffe auf die Suche nach [QUEST_AMOUNT] [QUEST_NUMBER]. An Bord benötigen Sie dafür: [CR][QUEST_MAPWARES] pro Schatz", "ko": null, "status": "skip"}
+{"key": "500550", "en": "Schmuggeln Sie Folgendes zu [QUEST_SENDER]s Kontor und lassen Sie sich beim Transport nicht erwischen:[QUEST_GETWARES]", "ko": null, "status": "skip"}
+{"key": "500551", "en": "Bezwingen Sie das Seeungeheuer und und bringen Sie einen Beweis zum Kontor von [QUEST_SENDER].", "ko": null, "status": "skip"}
+{"key": "500632", "en": "Schmuggeln Sie [QUEST_GETWARES] zu [QUEST_SENDER] und lassen Sie sich beim Transport nicht erwischen.", "ko": null, "status": "skip"}
+{"key": "500633", "en": "Bezwingen Sie das Seeungeheuer und und bringen Sie einen Beweis zu [QUEST_SENDER].", "ko": null, "status": "skip"}
+{"key": "500728", "en": "Salvage [QUEST_AMOUNT] [QUEST_NUMBER] Flotsam and take them to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "표류물 [QUEST_NUMBER] [QUEST_AMOUNT]개를 건져 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500720", "en": "Destroy the enemy Fleet and take the Proof to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "적 함대를 파괴하고 증거를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500718", "en": "Rescue [QUEST_AMOUNT] [QUEST_NUMBER] and take the survivors to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "[QUEST_NUMBER] [QUEST_AMOUNT]명을 구조하여 생존자들을 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 데려가십시오.", "status": "reviewed"}
+{"key": "500719", "en": "Escort a Ship out of this region and take the Proof to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "선박 한 척을 이 해역 밖으로 호위하고 증거를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500769", "en": "Escort at least [QUEST_MINSURVIVORS] from [QUEST_AMOUNT] Ships out of this region and take the Proof to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "선박 [QUEST_AMOUNT]척 중 최소 [QUEST_MINSURVIVORS]척을 이 해역 밖으로 호위하고 증거를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500770", "en": "Map the Islands marked and take the Map to your Warehouse in [QUEST_EXECUTIONCITY]. To create each Map, you require on board: [CR][QUEST_MAPWARES]", "ko": "표시된 섬을 측량하고 지도를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오. 지도 하나를 만들려면 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500722", "en": "Map the [QUEST_AMOUNT] Islands marked and take the Maps to your Warehouse in [QUEST_EXECUTIONCITY]. Per Island, you require on board: [CR][QUEST_MAPWARES]", "ko": "표시된 섬 [QUEST_AMOUNT]곳을 측량하고 지도를 [QUEST_EXECUTIONCITY]에 있는 당신의 창고로 가져가십시오. 섬마다 배에 다음이 필요합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500723", "en": "Sink [QUEST_AMOUNT] [QUEST_NUMBER] and take the Flags to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "[QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 깃발을 [QUEST_EXECUTIONCITY]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500724", "en": "Send out a Search party to [QUEST_ISLANDCOUNT] Islands to find [QUEST_AMOUNT] [QUEST_NUMBER], and take them to your Warehouse in [QUEST_EXECUTIONCITY]. Each time you send a Search party out, you require on board:[CR][QUEST_MAPWARES]", "ko": "섬 [QUEST_ISLANDCOUNT]곳에 수색대를 보내 [QUEST_NUMBER]을(를) 찾고(목표 [QUEST_AMOUNT]) [QUEST_EXECUTIONCITY]의 창고로 가져가십시오. 수색대를 보낼 때마다 다음 물품을 배에 실어야 합니다:[CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500717", "en": "Make the following available in your Warehouse in [QUEST_EXECUTIONCITY]:[CR][QUEST_GETWARES]", "ko": "[QUEST_EXECUTIONCITY]의 창고에 다음 물품을 준비하십시오:[CR][QUEST_GETWARES]", "status": "reviewed"}
+{"key": "500727", "en": "Sink the fleeing Ship and take the Proof to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "도주하는 배를 격침하고 증거물을 [QUEST_EXECUTIONCITY]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500773", "en": "End the Blockade at [QUEST_EXECUTIONCITY] and deliver the Proof to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "[QUEST_EXECUTIONCITY]의 봉쇄를 풀고 증거물을 [QUEST_EXECUTIONCITY]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500725", "en": "Ships are marked on the Map. Sink [QUEST_AMOUNT] [QUEST_NUMBER] and take the Proof to your Warehouse in [QUEST_EXECUTIONCITY].", "ko": "배들이 지도에 표시되어 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 증거물을 [QUEST_EXECUTIONCITY]의 창고로 가져가십시오.", "status": "reviewed"}
+{"key": "500729", "en": "There is a wanted person in your City [QUEST_CITY]. Take: [QUEST_AMOUNT] [QUEST_NUMBER] to your Warehouse in [QUEST_EXECUTIONCITY]", "ko": "당신의 도시 [QUEST_CITY]에 수배자가 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]명을 [QUEST_EXECUTIONCITY]의 창고로 데려가십시오.", "status": "reviewed"}
+{"key": "500634", "en": "Salvage [QUEST_AMOUNT] [QUEST_NUMBER] items of Flotsam and bring them to [QUEST_SENDER].", "ko": "표류물 [QUEST_NUMBER] [QUEST_AMOUNT]개를 건져 [QUEST_SENDER]에게 가져가십시오.", "status": "reviewed"}
+{"key": "500631", "en": "Rescue [QUEST_AMOUNT] [QUEST_NUMBER] and take the survivors to [QUEST_SENDER].", "ko": "[QUEST_NUMBER] [QUEST_AMOUNT]명을 구조하여 생존자들을 [QUEST_SENDER]에게 데려가십시오.", "status": "reviewed"}
+{"key": "500626", "en": "Sink the enemy Fleet and take the Proof to [QUEST_SENDER].", "ko": "적 함대를 격침하고 증거물을 [QUEST_SENDER]에게 가져가십시오.", "status": "reviewed"}
+{"key": "500625", "en": "Escort a Ship out of this region and take the Proof to [QUEST_SENDER].", "ko": "배 한 척을 이 해역 밖으로 호위하고 증거물을 [QUEST_SENDER]에게 가져가십시오.", "status": "reviewed"}
+{"key": "500774", "en": "Escort at least [QUEST_MINSURVIVORS] from [QUEST_AMOUNT] Ships out of this region and take the Proof to [QUEST_SENDER].", "ko": "배 [QUEST_AMOUNT]척 중 최소 [QUEST_MINSURVIVORS]척을 이 해역 밖으로 호위하고 증거물을 [QUEST_SENDER]에게 가져가십시오.", "status": "reviewed"}
+{"key": "500775", "en": "Map the Islands marked and take the Map to [QUEST_SENDER]. To create each Map, you require on board: [CR][QUEST_MAPWARES]", "ko": "표시된 섬들의 지도를 작성하여 [QUEST_SENDER]에게 가져가십시오. 지도를 하나 만들 때마다 다음 물품을 배에 실어야 합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500627", "en": "Map the [QUEST_AMOUNT] Islands marked and take the Maps to [QUEST_SENDER].  Per Island, you require on board: [CR][QUEST_MAPWARES]", "ko": "표시된 섬 [QUEST_AMOUNT]곳의 지도를 작성하여 [QUEST_SENDER]에게 가져가십시오. 섬 하나마다 다음 물품을 배에 실어야 합니다: [CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500628", "en": "Sink [QUEST_AMOUNT] [QUEST_NUMBER] and take the Flags to [QUEST_SENDER].", "ko": "[QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 깃발을 [QUEST_SENDER]에게 가져가십시오.", "status": "reviewed"}
+{"key": "500629", "en": "Find [QUEST_AMOUNT] [QUEST_NUMBER] for [QUEST_SENDER]. Send out a Search party to [QUEST_ISLANDCOUNT] Islands. Each time you send a Search party out, you require on board:[CR][QUEST_MAPWARES]", "ko": "[QUEST_SENDER]을(를) 위해 [QUEST_NUMBER]을(를) 찾으십시오(목표 [QUEST_AMOUNT]). 수색대를 섬 [QUEST_ISLANDCOUNT]곳에 보내십시오. 수색대를 보낼 때마다 다음 물품을 배에 실어야 합니다:[CR][QUEST_MAPWARES]", "status": "reviewed"}
+{"key": "500623", "en": "Deliver the following to [QUEST_SENDER]:[CR][QUEST_GETWARES]", "ko": "[QUEST_SENDER]에게 다음 물품을 전달하십시오:[CR][QUEST_GETWARES]", "status": "reviewed"}
+{"key": "500630", "en": "Sink the fleeing Ship and take the Proof to [QUEST_SENDER].", "ko": "도주하는 배를 격침하고 증거물을 [QUEST_SENDER]에게 가져가십시오.", "status": "reviewed"}
+{"key": "500624", "en": "End the Blockade in front of [QUEST_CITY] and deliver the Proof to [QUEST_SENDER].", "ko": "[QUEST_CITY] 앞바다의 봉쇄를 풀고 증거물을 [QUEST_SENDER]에게 전달하십시오.", "status": "reviewed"}
+{"key": "500637", "en": "Ships are marked on the Map. Sink [QUEST_AMOUNT] [QUEST_NUMBER] and take the Proof to [QUEST_SENDER].", "ko": "배들이 지도에 표시되어 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]척을 격침하고 증거물을 [QUEST_SENDER]에게 가져가십시오.", "status": "reviewed"}
+{"key": "500635", "en": "[QUEST_SENDER] is looking for someone. Take [QUEST_AMOUNT] [QUEST_NUMBER] to your Warehouse in [QUEST_CITY]", "ko": "[QUEST_SENDER]이(가) 누군가를 찾고 있습니다. [QUEST_NUMBER] [QUEST_AMOUNT]명을 [QUEST_CITY]의 창고로 데려가십시오.", "status": "reviewed"}
+{"key": "500532", "en": "Castaway", "ko": "조난자", "status": "reviewed"}
+{"key": "500555", "en": "Castaways", "ko": "조난자", "status": "reviewed"}
+{"key": "500556", "en": "Crate", "ko": "상자", "status": "reviewed"}
+{"key": "500562", "en": "Juggler", "ko": "곡예사", "status": "reviewed"}
+{"key": "500566", "en": "Assassins", "ko": "암살자", "status": "reviewed"}
+{"key": "500564", "en": "Knight", "ko": "기사", "status": "reviewed"}
+{"key": "500567", "en": "Alchemists", "ko": "연금술사", "status": "reviewed"}
+{"key": "500570", "en": "Oriental warrior", "ko": "동방 전사", "status": "reviewed"}
+{"key": "500571", "en": "Monks", "ko": "수도사", "status": "reviewed"}
+{"key": "500569", "en": "Oriental warriors", "ko": "동방 전사", "status": "reviewed"}
+{"key": "500568", "en": "Alchemists", "ko": "연금술사", "status": "reviewed"}
+{"key": "500563", "en": "Knights", "ko": "기사", "status": "reviewed"}
+{"key": "500573", "en": "Jesters", "ko": "광대", "status": "reviewed"}
+{"key": "500574", "en": "Spies", "ko": "첩자", "status": "reviewed"}
+{"key": "500572", "en": "Witches", "ko": "마녀", "status": "reviewed"}
+{"key": "500557", "en": "Crates", "ko": "상자", "status": "reviewed"}
+{"key": "500565", "en": "Assassins", "ko": "암살자", "status": "reviewed"}
+{"key": "500558", "en": "Belly dancers", "ko": "벨리 댄서", "status": "reviewed"}
+{"key": "500559", "en": "Corsairs", "ko": "해적", "status": "reviewed"}
+{"key": "500560", "en": "Corsairs", "ko": "해적", "status": "reviewed"}
+{"key": "500561", "en": "Jugglers", "ko": "곡예사", "status": "reviewed"}
+{"key": "500608", "en": "Belly dancer", "ko": "벨리 댄서", "status": "reviewed"}
+{"key": "500609", "en": "Witch", "ko": "마녀", "status": "reviewed"}
+{"key": "500610", "en": "Monk", "ko": "수도사", "status": "reviewed"}
+{"key": "500611", "en": "Jesters", "ko": "광대", "status": "reviewed"}
+{"key": "500612", "en": "Nuns", "ko": "수녀", "status": "reviewed"}
+{"key": "500613", "en": "Nuns", "ko": "수녀", "status": "reviewed"}
+{"key": "500614", "en": "Spy", "ko": "첩자", "status": "reviewed"}
+{"key": "500615", "en": "Treasures", "ko": "보물", "status": "reviewed"}
+{"key": "500616", "en": "Treasure", "ko": "보물", "status": "reviewed"}
+{"key": "500765", "en": "missing person", "ko": "실종자", "status": "reviewed"}
+{"key": "500766", "en": "missing persons", "ko": "실종자", "status": "reviewed"}
+{"key": "500767", "en": "Corsair ship", "ko": "해적선", "status": "reviewed"}
+{"key": "500768", "en": "Corsair ships", "ko": "해적선", "status": "reviewed"}
+{"key": "500776", "en": "Trading ship", "ko": "무역선", "status": "reviewed"}
+{"key": "500777", "en": "Trading ships", "ko": "무역선", "status": "reviewed"}
+{"key": "500778", "en": "Warship", "ko": "전함", "status": "reviewed"}
+{"key": "500779", "en": "Warships", "ko": "전함", "status": "reviewed"}
+{"key": "500581", "en": "Accumulate Wealth totalling at least [QUEST_AMOUNT] Gold coins.", "ko": "금화 [QUEST_AMOUNT]닢 이상의 재산을 모으십시오.", "status": "reviewed"}
+{"key": "500583", "en": "Build [QUEST_AMOUNT] [QUEST_BUILDINGTYPE].", "ko": "[QUEST_BUILDINGTYPE]을(를) [QUEST_AMOUNT]채 건설하십시오.", "status": "reviewed"}
+{"key": "500584", "en": "Reach a total Population of [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0] Inhabitants.", "ko": "총인구를 주민 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]명까지 늘리십시오.", "status": "reviewed"}
+{"key": "500585", "en": "Reach at least:[CR][QUEST_GETRESIDENTSPERLEVEL].", "ko": "최소한 다음을 달성하십시오:[CR][QUEST_GETRESIDENTSPERLEVEL].", "status": "reviewed"}
+{"key": "500586", "en": "Attain Wealth totalling [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0] Gold coins.", "ko": "총 금화 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]닢의 재산을 달성하십시오.", "status": "reviewed"}
+{"key": "500587", "en": "Attain [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0] Honour.", "ko": "명예 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]을(를) 달성하십시오.", "status": "reviewed"}
+{"key": "500789", "en": "[QUEST_PLAYERCOUNTER]", "ko": "[QUEST_PLAYERCOUNTER]", "status": "keep"}
+{"key": "500838", "en": "Command an Army made up of the following Troops:[CR][QUEST_WINCONDITION_OBJECTS]", "ko": "다음 병력으로 구성된 군대를 지휘하십시오:[CR][QUEST_WINCONDITION_OBJECTS]", "status": "reviewed"}
+{"key": "500839", "en": "Command a Fleet made up of the following Ships:[CR][QUEST_WINCONDITION_OBJECTS]", "ko": "다음 배들로 구성된 함대를 지휘하십시오:[CR][QUEST_WINCONDITION_OBJECTS]", "status": "reviewed"}
+{"key": "500840", "en": "Attain the following Achievement: [QUEST_WINCONDITION_OBJECTS]", "ko": "다음 업적을 달성하십시오: [QUEST_WINCONDITION_OBJECTS]", "status": "reviewed"}
+{"key": "500841", "en": "Complete at least [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0] Quests for any one of your Quest-givers.[QUEST_VICTORYCONDITION_PLAYERCOUNTER 0] ", "ko": "퀘스트 의뢰인 한 명을 위해 퀘스트를 최소 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]개 완료하십시오.[QUEST_VICTORYCONDITION_PLAYERCOUNTER 0]", "status": "reviewed"}
+{"key": "500842", "en": "Make sure that [QUEST_GETRESIDENTSPERLEVEL] live in your City.", "ko": "도시에 [QUEST_GETRESIDENTSPERLEVEL]이(가) 살도록 하십시오.", "status": "reviewed"}
+{"key": "500843", "en": "Sink [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0] Corsair ships.[CR][QUEST_VICTORYCONDITION_PLAYERCOUNTER 0] ", "ko": "해적선 [QUEST_VICTORYCONDITION_PLAYERCOUNTER_MIN 0]척을 격침하십시오.[CR][QUEST_VICTORYCONDITION_PLAYERCOUNTER 0]", "status": "reviewed"}
+{"key": "500844", "en": "Accommodate at least [QUEST_GETRESIDENTSPERLEVEL] in Hospices.", "ko": "구빈원에 최소 [QUEST_GETRESIDENTSPERLEVEL]을(를) 수용하십시오.", "status": "reviewed"}
+{"key": "500857", "en": " [CR][AUTOSIZE_ICONGUID 179025] Build an Imperial cathedral.[CR] [CR][AUTOSIZE_ICONGUID 179026] Build a Sultan's mosque.", "ko": " [CR][AUTOSIZE_ICONGUID 179025] 제국 대성당을 건설하십시오.[CR] [CR][AUTOSIZE_ICONGUID 179026] 술탄의 모스크를 건설하십시오.", "status": "reviewed"}
+{"key": "500780", "en": " [CR][AUTOSIZE_ICONGUID 179027] Accumulate Gold coins:", "ko": " [CR][AUTOSIZE_ICONGUID 179027] 금화 모으기:", "status": "reviewed"}
+{"key": "500781", "en": " [CR][AUTOSIZE_ICONGUID 179028] Settle Inhabitants:", "ko": " [CR][AUTOSIZE_ICONGUID 179028] 주민 정착시키기:", "status": "reviewed"}
+{"key": "500782", "en": " [CR][AUTOSIZE_ICONGUID 179029] Complete Quests:", "ko": " [CR][AUTOSIZE_ICONGUID 179029] 퀘스트 완료하기:", "status": "reviewed"}
+{"key": "500783", "en": " [CR][AUTOSIZE_ICONGUID 179030] Sink Ships:", "ko": " [CR][AUTOSIZE_ICONGUID 179030] 배 격침하기:", "status": "reviewed"}
+{"key": "500784", "en": " [CR][AUTOSIZE_ICONGUID 179031] Settle Envoys:", "ko": " [CR][AUTOSIZE_ICONGUID 179031] 사절 정착시키기:", "status": "reviewed"}
+{"key": "500785", "en": " [CR][AUTOSIZE_ICONGUID 179032] Settle Noblemen:", "ko": " [CR][AUTOSIZE_ICONGUID 179032] 귀족 정착시키기:", "status": "reviewed"}
+{"key": "500786", "en": " [CR][AUTOSIZE_ICONGUID 179043] Complete Emperor's Quests:", "ko": " [CR][AUTOSIZE_ICONGUID 179043] 황제의 퀘스트 완료하기:", "status": "reviewed"}
+{"key": "500787", "en": " [CR][AUTOSIZE_ICONGUID 179042] Complete Sultan's Quests:", "ko": " [CR][AUTOSIZE_ICONGUID 179042] 술탄의 퀘스트 완료하기:", "status": "reviewed"}
+{"key": "500788", "en": " [CR][AUTOSIZE_ICONGUID 179033] Complete Metropolis Quests:", "ko": " [CR][AUTOSIZE_ICONGUID 179033] 대도시 퀘스트 완료하기:", "status": "reviewed"}
+{"key": "500790", "en": " [CR][AUTOSIZE_ICONGUID 38000] Build Armies:", "ko": " [CR][AUTOSIZE_ICONGUID 38000] 군대 편성하기:", "status": "reviewed"}
+{"key": "500791", "en": " [CR][AUTOSIZE_ICONGUID 15917] Destroy Corsair ships:", "ko": " [CR][AUTOSIZE_ICONGUID 15917] 해적선 파괴하기:", "status": "reviewed"}
+{"key": "500792", "en": " [CR][AUTOSIZE_ICONGUID 38022] Build Ships:", "ko": " [CR][AUTOSIZE_ICONGUID 38022] 배 건조하기:", "status": "reviewed"}
+{"key": "500793", "en": " [CR][AUTOSIZE_ICONGUID 1156] Accrue Honour:", "ko": " [CR][AUTOSIZE_ICONGUID 1156] 명예 쌓기:", "status": "reviewed"}
+{"key": "500799", "en": " [CR][AUTOSIZE_ICONGUID 179030] Destroy Ships:", "ko": " [CR][AUTOSIZE_ICONGUID 179030] 배 파괴하기:", "status": "reviewed"}
+{"key": "500870", "en": " [CR][AUTOSIZE_ICONGUID 179024] Earn all Attainments", "ko": " [CR][AUTOSIZE_ICONGUID 179024] 모든 성과 달성하기", "status": "reviewed"}
+{"key": "500580", "en": "Baronessa Constanza Zanchi_FOLGE", "ko": "Baronessa Constanza Zanchi_FOLGE", "status": "reviewed"}
+{"key": "500592", "en": "Kaiser_SPEZIAL", "ko": "Kaiser_SPEZIAL", "status": "keep"}
+{"key": "500593", "en": "Alchemist_FUNCTION_Failed", "ko": "Alchemist_FUNCTION_Failed", "status": "keep"}
+{"key": "500594", "en": "Alchemist_FUNCTION_Few", "ko": "Alchemist_FUNCTION_Few", "status": "keep"}
+{"key": "500595", "en": "Alchemist_FUNCTION_Normal", "ko": "Alchemist_FUNCTION_Normal", "status": "keep"}
+{"key": "500596", "en": "Alchemist_FUNCTION_Many", "ko": "Alchemist_FUNCTION_Many", "status": "keep"}
+{"key": "500597", "en": "Grabungsstätte_FUNCTION_Failed", "ko": null, "status": "skip"}
+{"key": "500598", "en": "Grabungsstätte_FUNCTION_Few", "ko": null, "status": "skip"}
+{"key": "500600", "en": "Grabungsstätte_FUNCTION_Many", "ko": null, "status": "skip"}
+{"key": "500601", "en": "Grabungsstätte_FUNCTION_Normal", "ko": null, "status": "skip"}
+{"key": "500617", "en": "NorthburghItemPoolSeeds", "ko": "NorthburghItemPoolSeeds", "status": "reviewed"}
+{"key": "500618", "en": "AlZahirItemPoolSeeds", "ko": "AlZahirItemPoolSeeds", "status": "reviewed"}
+{"key": "500619", "en": "NorthburghItemPoolDiverse", "ko": "NorthburghItemPoolDiverse", "status": "reviewed"}
+{"key": "500620", "en": "NorthburgItemPoolAction", "ko": "NorthburgItemPoolAction", "status": "reviewed"}
+{"key": "500621", "en": "AlZahirItemPooldiverse", "ko": "AlZahirItemPooldiverse", "status": "reviewed"}
+{"key": "500622", "en": "AlZahirItemPoolSpecial", "ko": "AlZahirItemPoolSpecial", "status": "reviewed"}
+{"key": "500638", "en": "NorthburghSellShipPool", "ko": "NorthburghSellShipPool", "status": "reviewed"}
+{"key": "500639", "en": "Korsar_NORMAL", "ko": "Korsar_NORMAL", "status": "keep"}
+{"key": "500640", "en": "Korsar_SPEZIAL", "ko": "Korsar_SPEZIAL", "status": "keep"}
+{"key": "500641", "en": "Northburgh_Waren_Pool", "ko": "Northburgh_Waren_Pool", "status": "keep"}
+{"key": "500642", "en": "Al Zahir_Waren_Pool", "ko": "Al Zahir_Waren_Pool", "status": "reviewed"}
+{"key": "500643", "en": "Northburgh_Schiffs_Pool_Normal", "ko": "Northburgh_Schiffs_Pool_Normal", "status": "keep"}
+{"key": "500644", "en": "Hildegard_Waren_Pool", "ko": "Hildegard_Waren_Pool", "status": "keep"}
+{"key": "500645", "en": "Hildegard_Schiffs_Pool", "ko": "Hildegard_Schiffs_Pool", "status": "keep"}
+{"key": "500646", "en": "Wilhelm_Waren_Pool", "ko": "Wilhelm_Waren_Pool", "status": "keep"}
+{"key": "500647", "en": "Wilhelm_Schiffs_Pool", "ko": "Wilhelm_Schiffs_Pool", "status": "keep"}
+{"key": "500648", "en": "Leif_Waren_Pool", "ko": "Leif_Waren_Pool", "status": "keep"}
+{"key": "500649", "en": "Leif_Schiffs_Pool", "ko": "Leif_Schiffs_Pool", "status": "keep"}
+{"key": "500650", "en": "Gavin_Waren_Pool", "ko": "Gavin_Waren_Pool", "status": "keep"}
+{"key": "500651", "en": "Gavin_Schiffs_Pool", "ko": "Gavin_Schiffs_Pool", "status": "keep"}
+{"key": "500652", "en": "Helena_Waren_Pool", "ko": "Helena_Waren_Pool", "status": "keep"}
+{"key": "500653", "en": "Helena_Schiffs_Pool", "ko": "Helena_Schiffs_Pool", "status": "keep"}
+{"key": "500654", "en": "Constanza_Waren_Pool", "ko": "Constanza_Waren_Pool", "status": "keep"}
+{"key": "500655", "en": "Constanza_Schiffs_Pool", "ko": "Constanza_Schiffs_Pool", "status": "keep"}
+{"key": "500656", "en": "Giovanni_Waren_Pool", "ko": "Giovanni_Waren_Pool", "status": "keep"}
+{"key": "500657", "en": "Giovanni_Schiffs_Pool", "ko": "Giovanni_Schiffs_Pool", "status": "keep"}
+{"key": "500658", "en": "Guy_Waren_Pool", "ko": "Guy_Waren_Pool", "status": "keep"}
+{"key": "500659", "en": "Guy_Schiffs_Pool", "ko": "Guy_Schiffs_Pool", "status": "keep"}
+{"key": "500660", "en": "Marie_Waren_Pool", "ko": "Marie_Waren_Pool", "status": "keep"}
+{"key": "500661", "en": "Marie_Schiffs_Pool", "ko": "Marie_Schiffs_Pool", "status": "keep"}
+{"key": "500662", "en": "Lucius_Waren_Pool", "ko": "Lucius_Waren_Pool", "status": "keep"}
+{"key": "500663", "en": "Lucius_Schiffs_Pool", "ko": "Lucius_Schiffs_Pool", "status": "keep"}
+{"key": "500664", "en": "Korsaren_Waren_Pool", "ko": "Korsaren_Waren_Pool", "status": "keep"}
+{"key": "500665", "en": "Korsaren_Schiffs_Pool", "ko": "Korsaren_Schiffs_Pool", "status": "keep"}
+{"key": "500666", "en": "AlZahir_Schiffs_Pool_Normal", "ko": "AlZahir_Schiffs_Pool_Normal", "status": "keep"}
+{"key": "500667", "en": "Akademie_Waren_Pool", "ko": "Akademie_Waren_Pool", "status": "keep"}
+{"key": "500668", "en": "Wallfahrtsort_Waren_Pool", "ko": "Wallfahrtsort_Waren_Pool", "status": "keep"}
+{"key": "500669", "en": "Hexen_Waren_Pool", "ko": "Hexen_Waren_Pool", "status": "keep"}
+{"key": "500670", "en": "Raubritter_Waren_Pool", "ko": "Raubritter_Waren_Pool", "status": "keep"}
+{"key": "500671", "en": "Assassinen_Waren_Pool", "ko": "Assassinen_Waren_Pool", "status": "keep"}
+{"key": "500672", "en": "Alchemist_Waren_Pool", "ko": "Alchemist_Waren_Pool", "status": "keep"}
+{"key": "500673", "en": "Grabungsstätte_Waren_Pool", "ko": null, "status": "skip"}
+{"key": "500674", "en": "Karawanserei_Waren_Pool", "ko": "Karawanserei_Waren_Pool", "status": "keep"}
+{"key": "500675", "en": "Bergkloster_Waren_Pool", "ko": "Bergkloster_Waren_Pool", "status": "keep"}
+{"key": "500676", "en": "Hildegard_Item_Pool_Normal", "ko": "Hildegard_Item_Pool_Normal", "status": "keep"}
+{"key": "500677", "en": "Leif_Item_Pool_Normal", "ko": "Leif_Item_Pool_Normal", "status": "keep"}
+{"key": "500678", "en": "Wilhelm_Item_Pool_Normal", "ko": "Wilhelm_Item_Pool_Normal", "status": "keep"}
+{"key": "500679", "en": "Gavin_Item_Pool_Normal", "ko": "Gavin_Item_Pool_Normal", "status": "keep"}
+{"key": "500680", "en": "Helena_Item_Pool_Normal", "ko": "Helena_Item_Pool_Normal", "status": "keep"}
+{"key": "500681", "en": "Constanza_Item_Pool_Normal", "ko": "Constanza_Item_Pool_Normal", "status": "keep"}
+{"key": "500682", "en": "Giovanni_Item_Pool_Normal", "ko": "Giovanni_Item_Pool_Normal", "status": "keep"}
+{"key": "500683", "en": "Guy_Item_Pool_Normal", "ko": "Guy_Item_Pool_Normal", "status": "keep"}
+{"key": "500684", "en": "Marie_Item_Pool_Normal", "ko": "Marie_Item_Pool_Normal", "status": "keep"}
+{"key": "500685", "en": "Lucius_Item_Pool_Normal", "ko": "Lucius_Item_Pool_Normal", "status": "keep"}
+{"key": "500686", "en": "Northburgh_Item_Pool_Normal", "ko": "Northburgh_Item_Pool_Normal", "status": "keep"}
+{"key": "500687", "en": "Al Zahir_Item_Pool_Normal", "ko": "Al Zahir_Item_Pool_Normal", "status": "reviewed"}
+{"key": "500688", "en": "Korsaren_Item_Pool_Normal", "ko": "Korsaren_Item_Pool_Normal", "status": "keep"}
+{"key": "500689", "en": "Sultan_Waren_Pool", "ko": "Sultan_Waren_Pool", "status": "keep"}
+{"key": "500690", "en": "Sultan_Schiffs_Pool", "ko": "Sultan_Schiffs_Pool", "status": "keep"}
+{"key": "500691", "en": "Sultan_Item_Pool", "ko": "Sultan_Item_Pool", "status": "keep"}
+{"key": "500692", "en": "Kaiser_Waren_Pool", "ko": "Kaiser_Waren_Pool", "status": "keep"}
+{"key": "500693", "en": "Kaiser_Item_Pool", "ko": "Kaiser_Item_Pool", "status": "keep"}
+{"key": "500694", "en": "Kaiser_Schiffs_Pool", "ko": "Kaiser_Schiffs_Pool", "status": "keep"}
+{"key": "500695", "en": "Akademie_Item_Pool", "ko": "Akademie_Item_Pool", "status": "keep"}
+{"key": "500696", "en": "Wallfahrtsort_Item_Pool", "ko": "Wallfahrtsort_Item_Pool", "status": "keep"}
+{"key": "500697", "en": "Bergkloster_Item_Pool", "ko": "Bergkloster_Item_Pool", "status": "keep"}
+{"key": "500698", "en": "Karawanserei_Item_Pool", "ko": "Karawanserei_Item_Pool", "status": "keep"}
+{"key": "500699", "en": "Raubritter_Item_Pool", "ko": "Raubritter_Item_Pool", "status": "keep"}
+{"key": "500700", "en": "Assassinen_Item_Pool", "ko": "Assassinen_Item_Pool", "status": "keep"}
+{"key": "500701", "en": "Hexen_Item_Pool", "ko": "Hexen_Item_Pool", "status": "keep"}
+{"key": "500702", "en": "Grabungsstätte_Item_Pool", "ko": null, "status": "skip"}
+{"key": "500703", "en": "Alchemist_Item_Pool", "ko": "Alchemist_Item_Pool", "status": "keep"}
+{"key": "500704", "en": "Alchemistenturm_SPEZIAL", "ko": "Alchemistenturm_SPEZIAL", "status": "keep"}
+{"key": "500705", "en": "Alter Baum_SPEZIAL", "ko": "Alter Baum_SPEZIAL", "status": "reviewed"}
+{"key": "500706", "en": "Assassinenfestung_SPEZIAL", "ko": "Assassinenfestung_SPEZIAL", "status": "keep"}
+{"key": "500707", "en": "Bergkloster_SPEZIAL", "ko": "Bergkloster_SPEZIAL", "status": "keep"}
+{"key": "500708", "en": "Karawanserei_SPEZIAL", "ko": "Karawanserei_SPEZIAL", "status": "keep"}
+{"key": "500709", "en": "Grabungsstätte_SPEZIAL", "ko": "Grabungsstätte_SPEZIAL", "status": "reviewed"}
+{"key": "500710", "en": "Raubritter_SPEZIAL", "ko": "Raubritter_SPEZIAL", "status": "keep"}
+{"key": "500711", "en": "Wallfahrtsort_SPEZIAL", "ko": "Wallfahrtsort_SPEZIAL", "status": "keep"}
+{"key": "500712", "en": "Akademie_SPEZIAL", "ko": "Akademie_SPEZIAL", "status": "keep"}
+{"key": "500713", "en": "StartItems_Schiffe_NORMAL", "ko": "StartItems_Schiffe_NORMAL", "status": "keep"}
+{"key": "500714", "en": "StartItems_Schiffe_SPEZIAL", "ko": "StartItems_Schiffe_SPEZIAL", "status": "keep"}
+{"key": "500715", "en": "StartItems_Kontor_NORMAL", "ko": "StartItems_Kontor_NORMAL", "status": "keep"}
+{"key": "500716", "en": "StartItems_Kontor_SPEZIAL", "ko": "StartItems_Kontor_SPEZIAL", "status": "keep"}
+{"key": "500730", "en": "Expedition_NORMAL", "ko": "Expedition_NORMAL", "status": "keep"}
+{"key": "500731", "en": "Expedition_Item_Pool", "ko": "Expedition_Item_Pool", "status": "keep"}
+{"key": "500732", "en": "Expedition_Waren_Pool", "ko": "Expedition_Waren_Pool", "status": "keep"}
+{"key": "500733", "en": "Expedition_SPEZIAL", "ko": "Expedition_SPEZIAL", "status": "keep"}
+{"key": "500734", "en": "Bewohner_NORMAL_OKZIDENT", "ko": "Bewohner_NORMAL_OKZIDENT", "status": "keep"}
+{"key": "500735", "en": "Bewohner_Waren_Pool_Okzident", "ko": "Bewohner_Waren_Pool_Okzident", "status": "keep"}
+{"key": "500736", "en": "Bewohner_Item_Pool_Okzident", "ko": "Bewohner_Item_Pool_Okzident", "status": "keep"}
+{"key": "500737", "en": "Reward_Pool_Waren_Beta", "ko": "Reward_Pool_Waren_Beta", "status": "keep"}
+{"key": "500738", "en": "Reward_NI_Beta", "ko": "Reward_NI_Beta", "status": "keep"}
+{"key": "500739", "en": "NorthburghItemPoolAnsehen", "ko": "NorthburghItemPoolAnsehen", "status": "reviewed"}
+{"key": "500742", "en": "Northburgh_Item_Pool_Spezial", "ko": "Northburgh_Item_Pool_Spezial", "status": "keep"}
+{"key": "500743", "en": "Northburgh_Schiffs_Pool_Spezial", "ko": "Northburgh_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500744", "en": "Al Zahir_Item_Pool_Spezial", "ko": "Al Zahir_Item_Pool_Spezial", "status": "reviewed"}
+{"key": "500745", "en": "AlZahir_Schiffs_Pool_Spezial", "ko": "AlZahir_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500751", "en": "Marie_Item_Pool_Spezial", "ko": "Marie_Item_Pool_Spezial", "status": "keep"}
+{"key": "500752", "en": "Lucius_Item_Pool_Spezial", "ko": "Lucius_Item_Pool_Spezial", "status": "keep"}
+{"key": "500753", "en": "Constanza_Item_Pool_Spezial", "ko": "Constanza_Item_Pool_Spezial", "status": "keep"}
+{"key": "500754", "en": "Guy_Item_Pool_Spezial", "ko": "Guy_Item_Pool_Spezial", "status": "keep"}
+{"key": "500755", "en": "Giovanni_Item_Pool_Spezial", "ko": "Giovanni_Item_Pool_Spezial", "status": "keep"}
+{"key": "500756", "en": "Helena_Item_Pool_Spezial", "ko": "Helena_Item_Pool_Spezial", "status": "keep"}
+{"key": "500757", "en": "Gavin_Item_Pool_Spezial", "ko": "Gavin_Item_Pool_Spezial", "status": "keep"}
+{"key": "500758", "en": "Wilhelm_Item_Pool_Spezial", "ko": "Wilhelm_Item_Pool_Spezial", "status": "keep"}
+{"key": "500759", "en": "Hildegard_Item_Pool_Spezial", "ko": "Hildegard_Item_Pool_Spezial", "status": "keep"}
+{"key": "500760", "en": "Leif_Item_Pool_Spezial", "ko": "Leif_Item_Pool_Spezial", "status": "keep"}
+{"key": "500761", "en": "Korsaren_Item_Pool_Spezial", "ko": "Korsaren_Item_Pool_Spezial", "status": "keep"}
+{"key": "500762", "en": "CorsairItemPoolDiverseNEU", "ko": "CorsairItemPoolDiverseNEU", "status": "reviewed"}
+{"key": "500796", "en": "CorsairSpawnShipPoolHard", "ko": "CorsairSpawnShipPoolHard", "status": "reviewed"}
+{"key": "500800", "en": "Bewohner_Waren_Pool_Orient", "ko": "Bewohner_Waren_Pool_Orient", "status": "keep"}
+{"key": "500801", "en": "Bewohner_NORMAL_ORIENT", "ko": "Bewohner_NORMAL_ORIENT", "status": "keep"}
+{"key": "500802", "en": "Marie d'Artois_DELUXE", "ko": "Marie d'Artois_DELUXE", "status": "reviewed"}
+{"key": "500803", "en": "Kardinal Lucius_DELUXE", "ko": "Kardinal Lucius_DELUXE", "status": "reviewed"}
+{"key": "500804", "en": "Guy Forcas_DELUXE", "ko": "Guy Forcas_DELUXE", "status": "reviewed"}
+{"key": "500805", "en": "Leif Jorgensen_DELUXE", "ko": "Leif Jorgensen_DELUXE", "status": "reviewed"}
+{"key": "500806", "en": "Willem van der Mark_DELUXE", "ko": "Willem van der Mark_DELUXE", "status": "reviewed"}
+{"key": "500807", "en": "Baronessa Constanza Zanchi_DELUXE", "ko": "Baronessa Constanza Zanchi_DELUXE", "status": "reviewed"}
+{"key": "500808", "en": "Giovanni di Mercante_DELUXE", "ko": "Giovanni di Mercante_DELUXE", "status": "reviewed"}
+{"key": "500809", "en": "Helena Flores_DELUXE", "ko": "Helena Flores_DELUXE", "status": "reviewed"}
+{"key": "500810", "en": "Sir Gavin Langton_DELUXE", "ko": "Sir Gavin Langton_DELUXE", "status": "reviewed"}
+{"key": "500811", "en": "Hildegard von Lewenstein_DELUXE", "ko": "Hildegard von Lewenstein_DELUXE", "status": "reviewed"}
+{"key": "500812", "en": "Lord Richard Northburgh_DELUXE", "ko": "Lord Richard Northburgh_DELUXE", "status": "reviewed"}
+{"key": "500813", "en": "Al Zahir_DELUXE", "ko": "Al Zahir_DELUXE", "status": "reviewed"}
+{"key": "500814", "en": "Sultan_DELUXE", "ko": "Sultan_DELUXE", "status": "keep"}
+{"key": "500815", "en": "Kaiser_DELUXE", "ko": "Kaiser_DELUXE", "status": "keep"}
+{"key": "500816", "en": "Korsar_DELUXE", "ko": "Korsar_DELUXE", "status": "keep"}
+{"key": "500817", "en": "Alchemistenturm_DELUXE", "ko": "Alchemistenturm_DELUXE", "status": "keep"}
+{"key": "500818", "en": "Alter Baum_DELUXE", "ko": "Alter Baum_DELUXE", "status": "reviewed"}
+{"key": "500819", "en": "Assassinenfestung_DELUXE", "ko": "Assassinenfestung_DELUXE", "status": "keep"}
+{"key": "500820", "en": "Bergkloster_DELUXE", "ko": "Bergkloster_DELUXE", "status": "keep"}
+{"key": "500821", "en": "Karawanserei_DELUXE", "ko": "Karawanserei_DELUXE", "status": "keep"}
+{"key": "500822", "en": "Grabungsstätte_DELUXE", "ko": "Grabungsstätte_DELUXE", "status": "reviewed"}
+{"key": "500823", "en": "Raubritter_DELUXE", "ko": "Raubritter_DELUXE", "status": "keep"}
+{"key": "500824", "en": "Wallfahrtsort_DELUXE", "ko": "Wallfahrtsort_DELUXE", "status": "keep"}
+{"key": "500825", "en": "Akademie_DELUXE", "ko": "Akademie_DELUXE", "status": "keep"}
+{"key": "500826", "en": "Korsaren_Schiffs_Pool_Spezial", "ko": "Korsaren_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500827", "en": "CorsairSpawnShipPoolMedium", "ko": "CorsairSpawnShipPoolMedium", "status": "reviewed"}
+{"key": "500828", "en": "Marie_Schiffs_Pool_Spezial", "ko": "Marie_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500829", "en": "Lucius_Schiffs_Pool_Spezial", "ko": "Lucius_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500830", "en": "Guy_Schiffs_Pool_Spezial", "ko": "Guy_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500831", "en": "Constanza_Schiffs_Pool_Spezial", "ko": "Constanza_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500832", "en": "Giovanni_Schiffs_Pool_Spezial", "ko": "Giovanni_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500833", "en": "Helena_Schiffs_Pool_Spezial", "ko": "Helena_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500834", "en": "Gavin_Schiffs_Pool_Spezial", "ko": "Gavin_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500835", "en": "Wilhelm_Schiffs_Pool_Spezial", "ko": "Wilhelm_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500836", "en": "Hildegard_Schiffs_Pool_Spezial", "ko": "Hildegard_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500837", "en": "Leif_Schiffs_Pool_Spezial", "ko": "Leif_Schiffs_Pool_Spezial", "status": "keep"}
+{"key": "500845", "en": "NorthburghItemPoolKaiser", "ko": "NorthburghItemPoolKaiser", "status": "reviewed"}
+{"key": "500846", "en": "AlZahirItemPoolSultan", "ko": "AlZahirItemPoolSultan", "status": "reviewed"}
+{"key": "500847", "en": "Marie_Ship_Drop_Pool", "ko": "Marie_Ship_Drop_Pool", "status": "keep"}
+{"key": "500848", "en": "Lucius_Ship_Drop_Pool", "ko": "Lucius_Ship_Drop_Pool", "status": "keep"}
+{"key": "500849", "en": "Guy_Ship_Drop_Pool", "ko": "Guy_Ship_Drop_Pool", "status": "keep"}
+{"key": "500850", "en": "Baronessa_Ship_Drop_Pool", "ko": "Baronessa_Ship_Drop_Pool", "status": "keep"}
+{"key": "500851", "en": "Giovanni_Ship_Drop_Pool", "ko": "Giovanni_Ship_Drop_Pool", "status": "keep"}
+{"key": "500852", "en": "Helena_Ship_Drop_Pool", "ko": "Helena_Ship_Drop_Pool", "status": "keep"}
+{"key": "500853", "en": "Gavin_Ship_Drop_Pool", "ko": "Gavin_Ship_Drop_Pool", "status": "keep"}
+{"key": "500854", "en": "Wilhelm_Ship_Drop_Pool", "ko": "Wilhelm_Ship_Drop_Pool", "status": "keep"}
+{"key": "500855", "en": "Hildegard_Ship_Drop_Pool", "ko": "Hildegard_Ship_Drop_Pool", "status": "keep"}
+{"key": "500856", "en": "Leif_Ship_Drop_Pool", "ko": "Leif_Ship_Drop_Pool", "status": "keep"}
+{"key": "500858", "en": "Kaiser_Item_Pool_Spezial", "ko": "Kaiser_Item_Pool_Spezial", "status": "keep"}
+{"key": "500859", "en": "Sultan_Item_Pool_Spezial", "ko": "Sultan_Item_Pool_Spezial", "status": "keep"}
+{"key": "500860", "en": "Bewohner_Item_Pool_Orient", "ko": "Bewohner_Item_Pool_Orient", "status": "keep"}
+{"key": "500861", "en": "Raubritter_Item_Pool_Spezial", "ko": "Raubritter_Item_Pool_Spezial", "status": "keep"}
+{"key": "500862", "en": "Assassinen_Item_Pool_Spezial", "ko": "Assassinen_Item_Pool_Spezial", "status": "keep"}
+{"key": "500863", "en": "Bergkloster_Item_Pool_Spezial", "ko": "Bergkloster_Item_Pool_Spezial", "status": "keep"}
+{"key": "500864", "en": "Karawanserei_Item_Pool_Spezial", "ko": "Karawanserei_Item_Pool_Spezial", "status": "keep"}
+{"key": "500865", "en": "Wallfahrtsort_Item_Pool_Spezial", "ko": "Wallfahrtsort_Item_Pool_Spezial", "status": "keep"}
+{"key": "500866", "en": "Hexen_Item_Pool_Spezial", "ko": "Hexen_Item_Pool_Spezial", "status": "keep"}
+{"key": "500867", "en": "Grabungsstätte_Item_Pool_Spezial", "ko": null, "status": "skip"}
+{"key": "500868", "en": "Akademie_Item_Pool_Spezial", "ko": "Akademie_Item_Pool_Spezial", "status": "keep"}
+{"key": "500869", "en": "Alchemist_Item_Pool_Spezial", "ko": "Alchemist_Item_Pool_Spezial", "status": "keep"}
+{"key": "500871", "en": "Sultan_NOWARESGOLD", "ko": "Sultan_NOWARESGOLD", "status": "keep"}
+{"key": "500872", "en": "Kaiser_NOWARESGOLD", "ko": "Kaiser_NOWARESGOLD", "status": "keep"}
+{"key": "500034", "en": "Holzfällerhütte", "ko": "벌목꾼 오두막", "status": "reviewed"}
+{"key": "500038", "en": "Webstube", "ko": "직조실", "status": "reviewed"}
+{"key": "500040", "en": "Gemüsehof", "ko": "채소 농장", "status": "reviewed"}
+{"key": "500042", "en": "Noria", "ko": "노리아", "status": "reviewed"}
+{"key": "500072", "en": "Ziegen", "ko": "염소", "status": "reviewed"}
+{"key": "500123", "en": "Mandelhain", "ko": "아몬드 농장", "status": "reviewed"}
+{"key": "500131", "en": "Hanfplantage", "ko": "대마 농장", "status": "reviewed"}
+{"key": "505515", "en": "EconomyTest 01", "ko": "EconomyTest 01", "status": "reviewed"}
+{"key": "505516", "en": "EconomyTest 02", "ko": "EconomyTest 02", "status": "reviewed"}
+{"key": "505517", "en": "Was? Für diese Schlampe erledigst du Aufträge und für mich nicht ? Du hast sie ja wohl nicht mehr alle", "ko": null, "status": "skip"}

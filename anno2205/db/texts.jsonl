@@ -1,0 +1,9 @@
+{"key": "118332", "en": "Connection to the Uplay PC client lost, shutting down.", "ko": "유플레이 PC 클라이언트와 연결이 끊어져 종료합니다.", "status": "reviewed"}
+{"key": "118333", "en": "Account is in use elsewhere, shutting down.", "ko": "다른 곳에서 계정을 사용 중이므로 종료합니다.", "status": "reviewed"}
+{"key": "118334", "en": "Ownership for this product has been revoked, shutting down.", "ko": "이 제품의 소유권이 취소되어 종료합니다.", "status": "reviewed"}
+{"key": "119939", "en": "The internal corporation identifier is invalid.", "ko": "내부 기업 식별자가 올바르지 않습니다.", "status": "reviewed"}
+{"key": "119940", "en": "Your corporation is bankrupt and can't be loaded anymore.", "ko": "기업이 파산하여 더 이상 불러올 수 없습니다.", "status": "reviewed"}
+{"key": "119941", "en": "Could not find your corporation", "ko": "기업을 찾을 수 없습니다", "status": "reviewed"}
+{"key": "120171", "en": "Test", "ko": "Test", "status": "reviewed"}
+{"key": "121042", "en": "Test Line 1", "ko": "Test Line 1", "status": "reviewed"}
+{"key": "121043", "en": "Test Line 2", "ko": "Test Line 2", "status": "reviewed"}

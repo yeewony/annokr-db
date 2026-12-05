@@ -1,0 +1,280 @@
+{"key": "102494", "en": "Free [CONDITION_COLLECTQUEST_OBJECT_NAME].", "ko": "구출하십시오: [CONDITION_COLLECTQUEST_OBJECT_NAME].", "status": "reviewed"}
+{"key": "102532", "en": "Find [CONDITION_COLLECTQUEST_OBJECT_NAME] in the Temperate region.", "ko": "온대 지역에서 찾으십시오: [CONDITION_COLLECTQUEST_OBJECT_NAME].", "status": "reviewed"}
+{"key": "102492", "en": "Find [CONDITION_COLLECTQUEST_OBJECT_NAME] in the Arctic region.", "ko": "북극 지역에서 찾으십시오: [CONDITION_COLLECTQUEST_OBJECT_NAME].", "status": "reviewed"}
+{"key": "102649", "en": "Select a residential building.", "ko": "주거용 건물을 선택하십시오.", "status": "reviewed"}
+{"key": "100767", "en": "NO LOCA We lost contact to the monitoring buoys used in our oceanographical experiments.", "ko": null, "status": "keep"}
+{"key": "100768", "en": "NO LOCA Our research ship ran aground and we are trapped inside.", "ko": null, "status": "keep"}
+{"key": "100769", "en": "NO LOCA Our communication satellites crashed in this area, but we cannot locate them.", "ko": null, "status": "keep"}
+{"key": "100770", "en": "NO LOCA A sinking cruise liner radios SOS.", "ko": null, "status": "keep"}
+{"key": "102518", "en": "Lunar Licensing Program", "ko": "달 라이선스 프로그램", "status": "reviewed"}
+{"key": "103058", "en": "Phase 1", "ko": "1단계", "status": "reviewed"}
+{"key": "103059", "en": "Phase 2", "ko": "2단계", "status": "reviewed"}
+{"key": "103247", "en": "Phase 3", "ko": "3단계", "status": "reviewed"}
+{"key": "103248", "en": "Phase 4", "ko": "4단계", "status": "reviewed"}
+{"key": "102842", "en": "Our boat broke down and we can't reach the shore. Please tow us to the next distribution center so we can get it repaired.", "ko": "배가 고장 나서 해안에 닿을 수가 없습니다. 수리할 수 있게 가까운 배급 센터까지 예인해 주십시오.", "status": "reviewed"}
+{"key": "102848", "en": "Thanks for helping us out. Take this as a token of our gratitude.", "ko": "도와주셔서 감사합니다. 감사의 표시로 이걸 받아 주십시오.", "status": "reviewed"}
+{"key": "102849", "en": "Please tow the ship to the distribution center. We really need help.", "ko": "배를 배급 센터까지 예인해 주십시오. 정말 도움이 필요합니다.", "status": "reviewed"}
+{"key": "102851", "en": "This is were we need to go.", "ko": "여기로 가야 합니다.", "status": "reviewed"}
+{"key": "102788", "en": "I'm glad you found me. My robot went totally out of control and ran off with me.", "ko": "찾아 주셔서 다행입니다. 제 로봇이 완전히 통제를 벗어나서 저를 데리고 달아났거든요.", "status": "reviewed"}
+{"key": "102471", "en": "\"Don't forget, your factories need energy to operate.\"", "ko": "\"공장을 가동하려면 에너지가 필요하다는 걸 잊지 마십시오.\"", "status": "reviewed"}
+{"key": "117878", "en": "[NOTIFICATION_CHARACTER_NAME] advises you to build power plants.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 발전소를 건설하라고 조언합니다.", "status": "reviewed"}
+{"key": "117881", "en": "[NOTIFICATION_CHARACTER_NAME] informs you that you now provide enough energy for your industry.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이제 산업에 필요한 에너지를 충분히 공급하고 있다고 알려 줍니다.", "status": "reviewed"}
+{"key": "117886", "en": "Reach a positive energy balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "에너지 수지를 흑자로 만드십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "102472", "en": "\"You don't provide enough energy. Your production is no longer running smoothly.\"", "ko": "\"에너지가 부족합니다. 생산이 더 이상 원활하게 돌아가지 않습니다.\"", "status": "reviewed"}
+{"key": "117879", "en": "[NOTIFICATION_CHARACTER_NAME] warns you that your productivity is reduced due to a shortage of energy.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 에너지 부족으로 생산성이 떨어졌다고 경고합니다.", "status": "reviewed"}
+{"key": "117882", "en": "[NOTIFICATION_CHARACTER_NAME] is glad to see that you have solved the energy problem.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 에너지 문제가 해결되어 기뻐합니다.", "status": "reviewed"}
+{"key": "102483", "en": "\"You are lacking the workforce to run your factories at full output. Increase your population.\"", "ko": "\"공장을 최대로 가동할 노동력이 부족합니다. 인구를 늘리십시오.\"", "status": "reviewed"}
+{"key": "117880", "en": "[NOTIFICATION_CHARACTER_NAME] informs you that without enough workforce your production is impeded.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 노동력이 충분하지 않으면 생산에 지장이 생긴다고 알려 줍니다.", "status": "reviewed"}
+{"key": "117883", "en": "[NOTIFICATION_CHARACTER_NAME] notes you now have sufficient workforce to run your factories.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이제 공장을 가동할 노동력이 충분하다고 알려 줍니다.", "status": "reviewed"}
+{"key": "117888", "en": "Attain a positive workforce balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "노동력 수지를 흑자로 만드십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "117889", "en": "[CONDITION_PROFILE_COUNTER_VALUE_CURRENT]", "ko": null, "status": "keep"}
+{"key": "120205", "en": "\"The more people work for you, the more revenue your corporation will generate.\"", "ko": "\"일하는 사람이 많을수록 기업의 수익도 늘어납니다.\"", "status": "reviewed"}
+{"key": "120206", "en": "[NOTIFICATION_CHARACTER_NAME] fears that a negative credit balance will impede your progress.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 크레딧 수지가 적자가 되면 발전에 지장이 생길까 걱정합니다.", "status": "reviewed"}
+{"key": "120207", "en": "[NOTIFICATION_CHARACTER_NAME] congratulates you on getting your company finances back on track.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 회사 재정이 정상 궤도로 돌아온 것을 축하합니다.", "status": "reviewed"}
+{"key": "120208", "en": "Reach a positive credit balance [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "크레딧 수지를 흑자로 만드십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "120663", "en": "\"Add automated modules to factories to reduce their energy, logistics or workforce cost.\"", "ko": "\"공장에 자동화 모듈을 추가하면 에너지, 물류, 노동력 비용이 줄어듭니다.\"", "status": "reviewed"}
+{"key": "120664", "en": "[NOTIFICATION_CHARACTER_NAME] recommends you upgrade your factories.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 공장을 업그레이드하라고 권합니다.", "status": "reviewed"}
+{"key": "120665", "en": "[NOTIFICATION_CHARACTER_NAME] is pleased with your upgraded factory.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 업그레이드된 공장에 만족합니다.", "status": "reviewed"}
+{"key": "120695", "en": "\"Modules greatly improve the productivity of a factory.\"", "ko": "\"모듈은 공장의 생산성을 크게 높입니다.\"", "status": "reviewed"}
+{"key": "120673", "en": "Select a factory and spend [GUIDNAME 2001399] to build a module.", "ko": "공장을 선택하고 [GUIDNAME 2001399]을 소비해 모듈을 건설하십시오.", "status": "reviewed"}
+{"key": "120692", "en": "Select a factory and spend [GUIDNAME 6000480] to build a production module.", "ko": "공장을 선택하고 [GUIDNAME 6000480]을 소비해 생산 모듈을 건설하십시오.", "status": "reviewed"}
+{"key": "120693", "en": "Select a factory and spend [GUIDNAME 6000482] to build a production module.", "ko": "공장을 선택하고 [GUIDNAME 6000482]을 소비해 생산 모듈을 건설하십시오.", "status": "reviewed"}
+{"key": "120694", "en": "Select a factory and spend [GUIDNAME 6000484] to build a production module.", "ko": "공장을 선택하고 [GUIDNAME 6000484]을 소비해 생산 모듈을 건설하십시오.", "status": "reviewed"}
+{"key": "120717", "en": "\"To quickly promote employees, press [KEYBINDING session.upgradeSelected(1)] with a residence selected, or use the upgrade tool ([KEYBINDING game.startMouseMode(2001775)]).\"", "ko": "\"직원을 빠르게 승격하려면 주택을 선택한 상태에서 [KEYBINDING session.upgradeSelected(1)] 키를 누르거나 업그레이드 도구([KEYBINDING game.startMouseMode(2001775)])를 사용하십시오.\"", "status": "reviewed"}
+{"key": "120718", "en": "[NOTIFICATION_CHARACTER_NAME] offers advice on managing promotions.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 승격 관리에 관해 조언합니다.", "status": "reviewed"}
+{"key": "120719", "en": "[NOTIFICATION_CHARACTER_NAME] admires your readiness of mind.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 기민한 판단에 감탄합니다.", "status": "reviewed"}
+{"key": "120720", "en": "Promote more Workers to Operators", "ko": "노동자를 운영자로 더 승격하십시오", "status": "reviewed"}
+{"key": "120721", "en": "\"Logistic shortcomings will shut down the factories farthest away from a [GUIDNAME 1000123].\"", "ko": "\"물류가 부족하면 [GUIDNAME 1000123]에서 가장 먼 공장부터 가동이 멈춥니다.\"", "status": "reviewed"}
+{"key": "120722", "en": "[NOTIFICATION_CHARACTER_NAME] notices that some factories suffer from logistic shortages.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 일부 공장이 물류 부족을 겪고 있음을 알아챕니다.", "status": "reviewed"}
+{"key": "120723", "en": "[NOTIFICATION_CHARACTER_NAME] is glad to see your remote factories resuming production.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 멀리 있는 공장들이 생산을 재개해 기뻐합니다.", "status": "reviewed"}
+{"key": "120724", "en": "Build and connect [GUIDNAME 1000123]", "ko": "[GUIDNAME 1000123]를 건설하고 연결하십시오", "status": "reviewed"}
+{"key": "120726", "en": "\"Your corporation won't reach its full potential without expanding via bridges.\"", "ko": "\"다리로 확장하지 않으면 기업은 잠재력을 다 발휘할 수 없습니다.\"", "status": "reviewed"}
+{"key": "120727", "en": "[NOTIFICATION_CHARACTER_NAME] notices your ever-shrinking construction area.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 건설 공간이 점점 줄어드는 것을 알아챕니다.", "status": "reviewed"}
+{"key": "120728", "en": "[NOTIFICATION_CHARACTER_NAME] congratulates you on expanding your construction area.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 건설 공간 확장을 축하합니다.", "status": "reviewed"}
+{"key": "120729", "en": "Use Superalloys from the Arctic to construct a bridge", "ko": "북극의 초합금으로 다리를 건설하십시오", "status": "reviewed"}
+{"key": "120731", "en": "\"When you're running out of building sites, expand to a new island.\"", "ko": "\"건설 부지가 바닥나면 새 섬으로 확장하십시오.\"", "status": "reviewed"}
+{"key": "120732", "en": "[NOTIFICATION_CHARACTER_NAME] notices you don't have building sites available.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 쓸 수 있는 건설 부지가 없음을 알아챕니다.", "status": "reviewed"}
+{"key": "120733", "en": "[NOTIFICATION_CHARACTER_NAME] congratulates you on accessing more building sites.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 건설 부지 확보를 축하합니다.", "status": "reviewed"}
+{"key": "120734", "en": "Use your Command Ship to claim a new island", "ko": "지휘함으로 새 섬을 차지하십시오", "status": "reviewed"}
+{"key": "118252", "en": "\"At its core, Anno 2205 is an Economy Builder. Your task is to supply your ever-growing populace with goods and services\"", "ko": "\"Anno 2205는 본질적으로 경제 건설 게임입니다. 할 일은 끊임없이 늘어나는 주민에게 물품과 서비스를 공급하는 것입니다\"", "status": "reviewed"}
+{"key": "118253", "en": "[NOTIFICATION_CHARACTER_NAME] offers some additional help.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 도움말을 몇 가지 더 알려 줍니다.", "status": "reviewed"}
+{"key": "118262", "en": "Build residences and factories from the construction menu.", "ko": "건설 메뉴에서 주택과 공장을 건설하십시오.", "status": "reviewed"}
+{"key": "118341", "en": "While building residences, hold your mouse button to fill an area with several of them.", "ko": "주택을 건설할 때 마우스 버튼을 누른 채로 끌면 한 구역을 여러 채로 채울 수 있습니다.", "status": "reviewed"}
+{"key": "120224", "en": "Use the middle mouse button or ([KEYBINDING game.changeRotation(1)]) and ([KEYBINDING game.changeRotation(-1)]) to rotate buildings.", "ko": "마우스 가운데 버튼이나 ([KEYBINDING game.changeRotation(1)]), ([KEYBINDING game.changeRotation(-1)]) 키로 건물을 회전하십시오.", "status": "reviewed"}
+{"key": "118269", "en": "\"Keep constructing both residences and factories. Remember: More people require more goods.\"", "ko": "\"주택과 공장을 계속 함께 건설하십시오. 기억하십시오. 사람이 늘면 필요한 물품도 늘어납니다.\"", "status": "reviewed"}
+{"key": "118270", "en": "Check your goods balances in the goods overview ([KEYBINDING ui.toggleCentralStorage()]). Aim for balances of 0 to 1.", "ko": "물품 개요([KEYBINDING ui.toggleCentralStorage()])에서 물품 수지를 확인하십시오. 수지는 0에서 1 사이를 목표로 하십시오.", "status": "reviewed"}
+{"key": "118342", "en": "Build additional Rice Farms to fully satisfy your employees.", "ko": "벼농장을 더 건설해 직원들을 완전히 만족시키십시오.", "status": "reviewed"}
+{"key": "120225", "en": "Check the satisfaction of your employees by clicking on a residence. You will find the promote button in that menu, too.", "ko": "주택을 클릭해 직원들의 만족도를 확인하십시오. 승격 버튼도 그 메뉴에 있습니다.", "status": "reviewed"}
+{"key": "118308", "en": "\"There are several balances to keep an eye on. The most important one is always your credit balance.\"", "ko": "\"신경 써야 할 수지가 여럿 있습니다. 가장 중요한 것은 언제나 크레딧 수지입니다.\"", "status": "reviewed"}
+{"key": "118309", "en": "Build Windparks to generate energy. Place them apart from each other for optimal productivity.", "ko": "풍력 단지를 건설해 에너지를 생산하십시오. 생산성을 최대로 높이려면 서로 떨어뜨려 배치하십시오.", "status": "reviewed"}
+{"key": "118343", "en": "Build Transportation Centers near factories to supply them with Logistics.", "ko": "공장 근처에 교통 센터를 건설해 물류를 공급하십시오.", "status": "reviewed"}
+{"key": "120226", "en": "Not everyone can be promoted. Keep building residences to create a Worker base for your Operators.", "ko": "모두가 승격될 수는 없습니다. 주택을 계속 건설해 운영자를 받쳐 줄 노동자 기반을 만드십시오.", "status": "reviewed"}
+{"key": "120230", "en": "\"The economy in your other sectors will keep running while you are out coping with a military crisis.\"", "ko": "\"군사 위기에 대처하느라 자리를 비운 동안에도 다른 섹터의 경제는 계속 돌아갑니다.\"", "status": "reviewed"}
+{"key": "120229", "en": "Use [KEYBINDING session.selectNextObject(False)] to select all ships at once.", "ko": "[KEYBINDING session.selectNextObject(False)] 키로 모든 함선을 한꺼번에 선택하십시오.", "status": "reviewed"}
+{"key": "120228", "en": "Press the right mouse button to order selected ships to move and attack.", "ko": "마우스 오른쪽 버튼을 눌러 선택한 함선에 이동과 공격을 명령하십시오.", "status": "reviewed"}
+{"key": "120227", "en": "Collect fuel tanks and ammunition to get access to special actions. Initiate those from your bottom bar.", "ko": "연료 탱크와 탄약을 모으면 특수 행동을 쓸 수 있습니다. 특수 행동은 아래쪽 막대에서 실행하십시오.", "status": "reviewed"}
+{"key": "120231", "en": "\"The spaceport stores goods from all islands in a sector and ships them to others with transport ships.\"", "ko": "\"우주항은 섹터 안 모든 섬의 물품을 보관하고 수송선으로 다른 섹터에 보냅니다.\"", "status": "reviewed"}
+{"key": "120232", "en": "To upgrade several buildings at once, use the shortcut [KEYBINDING session.upgradeSelected(1)], or hold your mouse button and draw an area in upgrade mode ([KEYBINDING game.startMouseMode(2001775)]).", "ko": "여러 건물을 한꺼번에 업그레이드하려면 [KEYBINDING session.upgradeSelected(1)] 단축키를 쓰거나, 업그레이드 모드([KEYBINDING game.startMouseMode(2001775)])에서 마우스 버튼을 누른 채로 구역을 그리십시오.", "status": "reviewed"}
+{"key": "120233", "en": "Overproduction from positive production balances is put in storage. Check the goods in the goods overview ([KEYBINDING ui.toggleCentralStorage()]) to see how much is stored.", "ko": "생산 수지가 흑자일 때 남는 생산량은 저장고에 보관됩니다. 물품 개요([KEYBINDING ui.toggleCentralStorage()])에서 물품이 얼마나 보관되어 있는지 확인하십시오.", "status": "reviewed"}
+{"key": "120234", "en": "The storage provides you a reserve of goods for bad times, and can be accessed to fulfill assignments.", "ko": "저장고는 어려운 시기에 대비한 물품 비축분이 되며, 의뢰를 완수하는 데 꺼내 쓸 수 있습니다.", "status": "reviewed"}
+{"key": "120235", "en": "\"The Lunar Licensing Program provides you with a free sector in every region. To get more, pay off the competition.\"", "ko": "\"달 라이선스 프로그램은 지역마다 섹터 하나를 무료로 제공합니다. 더 얻으려면 경쟁자에게 값을 치르십시오.\"", "status": "reviewed"}
+{"key": "120236", "en": "All of your sectors keep producing and consuming even while you are not visiting them.", "ko": "들르지 않는 동안에도 모든 섹터는 계속 생산하고 소비합니다.", "status": "reviewed"}
+{"key": "120237", "en": "Each region houses unique types of employees with their own needs.", "ko": "지역마다 고유한 직원 유형이 살며, 각자 욕구가 다릅니다.", "status": "reviewed"}
+{"key": "120238", "en": "Don't build more factories than your revenue can support. Aim for balances of 0 to 1.", "ko": "수익이 감당할 수 있는 것보다 많은 공장을 짓지 마십시오. 수지는 0에서 1 사이를 목표로 하십시오.", "status": "reviewed"}
+{"key": "120239", "en": "\"Use your command ship to build warehouses and complete assignments from the trading post.\"", "ko": "\"지휘함으로 창고를 건설하고 교역소의 의뢰를 완수하십시오.\"", "status": "reviewed"}
+{"key": "120240", "en": "Click on the minimap to focus the camera on a location.", "ko": "미니맵을 클릭하면 카메라가 그 위치로 이동합니다.", "status": "reviewed"}
+{"key": "120241", "en": "Use [KEYBINDING session.selectNextObject(False)] to select your command ship. Right click to move.", "ko": "[KEYBINDING session.selectNextObject(False)] 키로 지휘함을 선택하십시오. 오른쪽 클릭으로 이동합니다.", "status": "reviewed"}
+{"key": "120242", "en": "Every island has a single warehouse building site. Claim it to gain access to the entire construction area.", "ko": "섬마다 창고 건설 부지가 하나씩 있습니다. 그곳을 차지하면 섬 전체 건설 구역을 쓸 수 있습니다.", "status": "reviewed"}
+{"key": "120243", "en": "\"It's okay to only partially satisfy your employees. Especially in the beginning.\"", "ko": "\"직원들을 일부만 만족시켜도 괜찮습니다. 특히 초반에는 더욱 그렇습니다.\"", "status": "reviewed"}
+{"key": "120244", "en": "Heat is given off in a radius. The more accurately you place your factories, the more homes can be placed in that radius.", "ko": "열은 반경 안으로 퍼집니다. 공장을 정확하게 배치할수록 그 반경 안에 더 많은 주택을 지을 수 있습니다.", "status": "reviewed"}
+{"key": "120245", "en": "Every sector contains a trading post where you can purchase construction materials or gain assignments.", "ko": "섹터마다 교역소가 있어 건설 자재를 사거나 의뢰를 받을 수 있습니다.", "status": "reviewed"}
+{"key": "120246", "en": "Relocate rather than demolish! Use the move mode from the bottom left infobar or press ([KEYBINDING game.startMouseMode(2001042)]), then click on the building you want to move.", "ko": "철거하지 말고 이전하십시오! 왼쪽 아래 정보 표시줄에서 이전 모드를 쓰거나 ([KEYBINDING game.startMouseMode(2001042)]) 키를 누른 다음, 옮길 건물을 클릭하십시오.", "status": "reviewed"}
+{"key": "120247", "en": "\"Check the settings for a full list of shortcuts and other ways to customize the game.\"", "ko": "\"단축키 전체 목록과 다른 게임 설정 방법은 설정에서 확인하십시오.\"", "status": "reviewed"}
+{"key": "120248", "en": "Copy rather than search the construction menu! Use the copy mode in the bottom left infobar or press ([KEYBINDING game.startMouseMode(2001043)]), then click on the building you want to copy.", "ko": "건설 메뉴를 뒤지지 말고 복사하십시오! 왼쪽 아래 정보 표시줄에서 복사 모드를 쓰거나 ([KEYBINDING game.startMouseMode(2001043)]) 키를 누른 다음, 복사할 건물을 클릭하십시오.", "status": "reviewed"}
+{"key": "120249", "en": "Activate the right-click menu in the gameplay settings for quicker access to important functions.", "ko": "게임 플레이 설정에서 오른쪽 클릭 메뉴를 켜면 주요 기능에 더 빨리 접근할 수 있습니다.", "status": "reviewed"}
+{"key": "120250", "en": "Buy construction materials from the trading posts in every sector... if you have spare credits.", "ko": "모든 섹터의 교역소에서 건설 자재를 살 수 있습니다... 크레딧에 여유가 있다면 말입니다.", "status": "reviewed"}
+{"key": "120251", "en": "\"Upgrading existing factories with modules is more efficient than building new ones.\"", "ko": "\"기존 공장을 모듈로 업그레이드하는 편이 새로 짓는 것보다 효율적입니다.\"", "status": "reviewed"}
+{"key": "120252", "en": "The crisis sectors are optional. You can continue building your economy to progress.", "ko": "위기 섹터는 선택 사항입니다. 경제를 계속 키워도 진행할 수 있습니다.", "status": "reviewed"}
+{"key": "120253", "en": "All factories can be upgraded with modules. Click on a factory and build them from the menu in the bottom row.", "ko": "모든 공장은 모듈로 업그레이드할 수 있습니다. 공장을 클릭하고 아래쪽 줄의 메뉴에서 모듈을 건설하십시오.", "status": "reviewed"}
+{"key": "120254", "en": "Modules have to be placed adjacent to their factory or other modules belonging to it.", "ko": "모듈은 해당 공장이나 그 공장에 딸린 다른 모듈에 붙여 배치해야 합니다.", "status": "reviewed"}
+{"key": "120255", "en": "\"Avoid rampant overproduction. Having positive production balances is nice, but it can ruin your credit balance.\"", "ko": "\"과잉 생산을 피하십시오. 생산 수지가 흑자인 건 좋지만, 크레딧 수지를 망칠 수 있습니다.\"", "status": "reviewed"}
+{"key": "120256", "en": "Clients from other corporations gather around trading posts to offer you assignments.", "ko": "다른 기업의 의뢰인들이 교역소 주변에 모여 의뢰를 제안합니다.", "status": "reviewed"}
+{"key": "120257", "en": "Accept assignments and use your command ship to complete them for respectable rewards.", "ko": "의뢰를 수락하고 지휘함으로 완수하면 상당한 보상을 받습니다.", "status": "reviewed"}
+{"key": "120258", "en": "Every sector has a unique sector project. Find and attempt it to gain permanent benefits.", "ko": "섹터마다 고유한 섹터 프로젝트가 있습니다. 찾아서 도전하면 영구적인 혜택을 얻습니다.", "status": "reviewed"}
+{"key": "120259", "en": "\"Routes are essential to satisfy your employees' needs across all sectors and regions.\"", "ko": "\"모든 섹터와 지역에서 직원들의 욕구를 채우려면 수송 경로가 꼭 필요합니다.\"", "status": "reviewed"}
+{"key": "120260", "en": "Create routes via the bottom left button on the strategy map.", "ko": "전략 지도 왼쪽 아래 버튼으로 수송 경로를 만드십시오.", "status": "reviewed"}
+{"key": "120261", "en": "Routes ship a part of the production balance of the selected good from one sector to another.", "ko": "수송 경로는 선택한 물품의 생산 수지 일부를 한 섹터에서 다른 섹터로 보냅니다.", "status": "reviewed"}
+{"key": "120262", "en": "Production deficits of a good affect all linked sectors.", "ko": "어떤 물품의 생산 적자는 연결된 모든 섹터에 영향을 줍니다.", "status": "reviewed"}
+{"key": "120263", "en": "\"With your Superalloys production up and running, you can connect islands via bridges to access new areas.\"", "ko": "\"초합금 생산이 가동되었으니, 이제 다리로 섬을 연결해 새로운 땅으로 나아갈 수 있습니다.\"", "status": "reviewed"}
+{"key": "120264", "en": "Routes cost credits to maintain depending on the size of the transporters, so watch your credits balance.", "ko": "경로에는 수송선 크기에 따라 크레딧 유지비가 들므로 크레딧 수지를 잘 지켜보십시오.", "status": "reviewed"}
+{"key": "120265", "en": "Clicking on the \"[GUIDNAME 116757]\" button on the strategy map displays a route list where you can edit or delete them.", "ko": "전략 지도에서 \"[GUIDNAME 116757]\" 버튼을 클릭하면 경로 목록이 표시되며, 여기서 경로를 편집하거나 삭제할 수 있습니다.", "status": "reviewed"}
+{"key": "120266", "en": "While having opened the route list, click on a sector to show only routes to and from that sector.", "ko": "경로 목록을 연 상태에서 섹터를 클릭하면 그 섹터를 오가는 경로만 표시됩니다.", "status": "reviewed"}
+{"key": "120267", "en": "\"The world market is a powerful tool to make immense profit. Or to go bankrupt in a short time.\"", "ko": "\"세계 시장은 막대한 이익을 낼 수 있는 강력한 도구입니다. 아니면 순식간에 파산할 수도 있지요.\"", "status": "reviewed"}
+{"key": "120268", "en": "Buy goods from the world market by clicking on the space station and creating a route from it.", "ko": "우주 정거장을 클릭하고 그곳에서 출발하는 경로를 만들어 세계 시장에서 물품을 구매하십시오.", "status": "reviewed"}
+{"key": "120269", "en": "Create a route to the space station to sell the overproduction of a good for profit, but watch the route cost.", "ko": "우주 정거장으로 가는 경로를 만들어 남는 물품을 팔아 이익을 내십시오. 단, 경로 비용에 주의하십시오.", "status": "reviewed"}
+{"key": "120270", "en": "Use the filter buttons in the strategy map to get an overview of your sectors' statistics.", "ko": "전략 지도의 필터 버튼을 사용해 섹터별 통계를 한눈에 확인하십시오.", "status": "reviewed"}
+{"key": "120271", "en": "\"Employees of higher levels provide higher gains and more workforce to keep up with the rising demands of your economy.\"", "ko": "\"상위 계층 직원은 더 많은 수익과 노동력을 제공하므로, 늘어나는 경제 수요를 따라잡을 수 있습니다.\"", "status": "reviewed"}
+{"key": "120272", "en": "Check available promotions per level in the \"Employee Promotion\" menu near the minimap.", "ko": "미니맵 옆의 \"직원 승격\" 메뉴에서 계층별로 가능한 승격을 확인하십시오.", "status": "reviewed"}
+{"key": "120273", "en": "You can use that menu to manually promote the employees in residences or to automate the process.", "ko": "이 메뉴에서 주택의 직원을 직접 승격하거나 과정을 자동화할 수 있습니다.", "status": "reviewed"}
+{"key": "120274", "en": "Automatic promotion will regularly consume construction materials. It can be set differently for every sector.", "ko": "자동 승격은 주기적으로 건설 자재를 소모합니다. 섹터마다 따로 설정할 수 있습니다.", "status": "reviewed"}
+{"key": "120275", "en": "\"Every now and then hidden resource caches can be found on your islands. Be observant and collect their contents.\"", "ko": "\"이따금 섬에서 숨겨진 자원 보관함이 발견됩니다. 잘 살펴보고 그 안의 내용물을 챙기십시오.\"", "status": "reviewed"}
+{"key": "120276", "en": "By uncovering conflicts in endangered sectors, you can find missions to undertake at any time.", "ko": "위험에 처한 섹터의 분쟁을 찾아내면 언제든 수행할 수 있는 임무를 발견할 수 있습니다.", "status": "reviewed"}
+{"key": "120277", "en": "Reaching a new corporation level will grant you credits and rare materials.", "ko": "새 기업 등급에 도달하면 크레딧과 희귀 자원을 받습니다.", "status": "reviewed"}
+{"key": "120278", "en": "Crisis sectors contain storage buildings. Destroy them for additional rare materials.", "ko": "위기 섹터에는 저장 건물이 있습니다. 이를 파괴하면 희귀 자원을 추가로 얻습니다.", "status": "reviewed"}
+{"key": "120279", "en": "\"Pausing factories is a good way to bridge temporary shortages.\"", "ko": "\"공장을 일시 중지하는 것은 일시적인 부족을 넘기기에 좋은 방법입니다.\"", "status": "reviewed"}
+{"key": "120280", "en": "To get workforce in a sector, you have to settle employees in it.", "ko": "섹터에서 노동력을 얻으려면 그곳에 직원을 정착시켜야 합니다.", "status": "reviewed"}
+{"key": "120281", "en": "Pause production in any factory menu to reduce that factory's maintenance cost.", "ko": "공장 메뉴에서 생산을 일시 중지하면 그 공장의 유지비가 줄어듭니다.", "status": "reviewed"}
+{"key": "120282", "en": "Supply buildings cannot be paused, so place them cautiously.", "ko": "공급 건물은 일시 중지할 수 없으니 신중하게 배치하십시오.", "status": "reviewed"}
+{"key": "120283", "en": "\"You can buy up your rivals' sectors if your corporation level surpasses theirs.\"", "ko": "\"기업 등급이 경쟁사보다 높으면 경쟁사의 섹터를 사들일 수 있습니다.\"", "status": "reviewed"}
+{"key": "120284", "en": "Gain additional sectors by advancing the Lunar Licensing Program or purchase them from rival corporations.", "ko": "달 라이선스 프로그램을 진행하거나 경쟁 기업에게서 사들여 섹터를 추가로 얻으십시오.", "status": "reviewed"}
+{"key": "120285", "en": "Check the current corporation ranking by clicking on your corporate logo in the top right corner.", "ko": "오른쪽 위의 기업 로고를 클릭해 현재 기업 순위를 확인하십시오.", "status": "reviewed"}
+{"key": "120286", "en": "The distribution of sectors among the Big Five changes with every game.", "ko": "빅 파이브 사이의 섹터 분배는 게임마다 달라집니다.", "status": "reviewed"}
+{"key": "120287", "en": "\"Lunar craters provide some protection from radiation and easy access to the resource-rich stratas of moon rock.\"", "ko": "\"달 크레이터는 방사선을 어느 정도 막아 주고, 자원이 풍부한 달 암석층에 쉽게 접근할 수 있게 해 줍니다.\"", "status": "reviewed"}
+{"key": "120288", "en": "The moon rover acts like a command ship for all purposes.", "ko": "달 로버는 모든 면에서 지휘함과 같은 역할을 합니다.", "status": "reviewed"}
+{"key": "120289", "en": "All buildings on the moon need to be completely within the radius of a Shield Generator.", "ko": "달의 모든 건물은 보호막 발생기의 반경 안에 완전히 들어가야 합니다.", "status": "reviewed"}
+{"key": "120290", "en": "Remember to use modules to upgrade your factories, especially those on building sites.", "ko": "모듈로 공장, 특히 건설 부지에 있는 공장을 업그레이드하는 것을 잊지 마십시오.", "status": "reviewed"}
+{"key": "120291", "en": "\"Unfulfilled employee needs in a sector are shown as icons on the strategy map and the top right corner in the sector view.\"", "ko": "\"섹터에서 충족되지 않은 직원 욕구는 전략 지도와 섹터 화면 오른쪽 위에 아이콘으로 표시됩니다.\"", "status": "reviewed"}
+{"key": "120292", "en": "Fine-tune your economy with small modules that reduce your factories' maintenance cost.", "ko": "공장 유지비를 줄여 주는 소형 모듈로 경제를 세밀하게 조정하십시오.", "status": "reviewed"}
+{"key": "120293", "en": "Attaching maintenance modules to high-end, upgraded factories yields the best results.", "ko": "업그레이드한 고급 공장에 유지비 모듈을 붙이면 효과가 가장 큽니다.", "status": "reviewed"}
+{"key": "120294", "en": "Maintenance modules cost Iridium to build. Luckily, this rare material can be found in any region.", "ko": "유지비 모듈을 지으려면 이리듐이 필요합니다. 다행히 이 희귀 자원은 어느 지역에서나 찾을 수 있습니다.", "status": "reviewed"}
+{"key": "120295", "en": "\"Is the crisis too difficult to solve for now? Increase your corporation level to obtain more battleships.\"", "ko": "\"지금은 위기를 해결하기가 너무 어렵습니까? 기업 등급을 올려 전투함을 더 얻으십시오.\"", "status": "reviewed"}
+{"key": "120296", "en": "Look for hidden assignments in a crisis sector to gain additional rewards.", "ko": "위기 섹터에서 숨겨진 의뢰를 찾아 추가 보상을 얻으십시오.", "status": "reviewed"}
+{"key": "120297", "en": "Check how many employees you need for your next corporation level in the top right menu.", "ko": "오른쪽 위 메뉴에서 다음 기업 등급까지 직원이 얼마나 필요한지 확인하십시오.", "status": "reviewed"}
+{"key": "120298", "en": "Even on the moon, you can find trading posts, clients and sector projects.", "ko": "달에서도 교역소, 의뢰인, 섹터 프로젝트를 찾을 수 있습니다.", "status": "reviewed"}
+{"key": "120299", "en": "\"To gain rare materials peacefully, complete assignments or buy them at trading posts.\"", "ko": "\"희귀 자원을 평화롭게 얻으려면 의뢰를 완수하거나 교역소에서 구매하십시오.\"", "status": "reviewed"}
+{"key": "120300", "en": "Try completing crisis sectors on higher difficulty levels to gain exponentially larger rewards.", "ko": "더 높은 난이도로 위기 섹터를 완료해 기하급수적으로 큰 보상을 얻어 보십시오.", "status": "reviewed"}
+{"key": "120301", "en": "Gain Graphene and Petrochemicals by completing missions in temperate and Arctic crisis sectors respectively.", "ko": "온대와 북극 위기 섹터에서 임무를 완료하면 각각 그래핀과 석유화학 제품을 얻을 수 있습니다.", "status": "reviewed"}
+{"key": "120302", "en": "You can demolish modules to regain the rare materials used in their construction.", "ko": "모듈을 철거하면 건설에 쓴 희귀 자원을 돌려받을 수 있습니다.", "status": "reviewed"}
+{"key": "120303", "en": "\"Moon colonization can be very costly, so keep increasing your gains in the temperate sectors.\"", "ko": "\"달 식민지 건설에는 비용이 많이 들 수 있으니, 온대 섹터의 수익을 계속 늘리십시오.\"", "status": "reviewed"}
+{"key": "120304", "en": "Use routes with the world market to purchase goods or sell yours for profit.", "ko": "세계 시장과 연결된 경로로 물품을 구매하거나 물품을 팔아 이익을 내십시오.", "status": "reviewed"}
+{"key": "120305", "en": "Increase your corporation level to be allowed more routes to the world market.", "ko": "기업 등급을 올리면 세계 시장으로 가는 경로를 더 많이 만들 수 있습니다.", "status": "reviewed"}
+{"key": "120306", "en": "Remember to set up warehouses with your command ship or build bridges to extend your construction area.", "ko": "지휘함으로 창고를 세우거나 다리를 지어 건설 구역을 넓히는 것을 잊지 마십시오.", "status": "reviewed"}
+{"key": "120307", "en": "\"High-end production chains require intermediate goods from different regions.\"", "ko": "\"고급 생산 사슬에는 여러 지역에서 나오는 중간 물품이 필요합니다.\"", "status": "reviewed"}
+{"key": "120308", "en": "Improve your Arctic economy to gain access to [GUIDNAME 1001166] blueprints.", "ko": "북극 경제를 발전시켜 [GUIDNAME 1001166] 설계도를 얻으십시오.", "status": "reviewed"}
+{"key": "120309", "en": "Upgrade your spaceports in every sector for a more efficient transfer route network.", "ko": "모든 섹터의 우주항을 업그레이드해 수송 경로망을 더 효율적으로 만드십시오.", "status": "reviewed"}
+{"key": "120310", "en": "A \"[GUIDNAME 1001229]\" allows transfer on Earth, an \"[GUIDNAME 1001231]\" adds a launch pad for Moon shuttles.", "ko": "\"[GUIDNAME 1001229]\"은 지구 안에서의 수송을 가능하게 하고, \"[GUIDNAME 1001231]\"은 달 셔틀용 발사대를 추가합니다.", "status": "reviewed"}
+{"key": "120311", "en": "\"There's a person in the Council offering rare materials if you're willing to sell your vote.\"", "ko": "\"평의회의 누군가가 귀하의 표를 사는 대가로 희귀 자원을 주겠다고 합니다.\"", "status": "reviewed"}
+{"key": "120312", "en": "The \"[GUIDNAME 1001232]\" enables you to transfer energy between all sectors containing such a spaceport.", "ko": "\"[GUIDNAME 1001232]\"이 있으면 이 우주항이 있는 모든 섹터 사이에서 에너지를 전송할 수 있습니다.", "status": "reviewed"}
+{"key": "120313", "en": "Complete crisis sectors or assignments to acquire the necessary rare materials.", "ko": "위기 섹터나 의뢰를 완료해 필요한 희귀 자원을 얻으십시오.", "status": "reviewed"}
+{"key": "120314", "en": "If you have a rare material shortage, demolish modules to regain the materials used to build them.", "ko": "희귀 자원이 부족하면 모듈을 철거해 건설에 쓴 자원을 돌려받으십시오.", "status": "reviewed"}
+{"key": "120315", "en": "\"Given out by the Council, the improved branded modules replace your regular ones in the factory menu until they run out of stock.\"", "ko": "\"평의회가 나눠 주는 개량형 브랜드 모듈은 재고가 떨어질 때까지 공장 메뉴에서 일반 모듈을 대신합니다.\"", "status": "reviewed"}
+{"key": "120316", "en": "Acquire some outstanding branded modules by voting at the Council on the space station.", "ko": "우주 정거장의 평의회에서 투표해 뛰어난 브랜드 모듈을 얻으십시오.", "status": "reviewed"}
+{"key": "120317", "en": "Vote at the Council to get better prices and reduced construction costs for the buildings you need.", "ko": "평의회에서 투표해 더 나은 가격과 필요한 건물의 건설 비용 할인을 얻으십시오.", "status": "reviewed"}
+{"key": "120318", "en": "Accept bribes for quick profit, or stick with the corporation that gives you the best economic benefits.", "ko": "뇌물을 받아 빠르게 이익을 보거나, 경제적 혜택이 가장 큰 기업을 꾸준히 지지하십시오.", "status": "reviewed"}
+{"key": "120319", "en": "\"Use the routes overview on the strategy map to optimize all of your routes.\"", "ko": "\"전략 지도의 경로 개요로 모든 경로를 최적화하십시오.\"", "status": "reviewed"}
+{"key": "120320", "en": "Supply your sectors with lunar fusion energy and get rid of dispensable power plants.", "ko": "달의 핵융합 에너지를 섹터에 공급하고 필요 없는 발전소를 없애십시오.", "status": "reviewed"}
+{"key": "120321", "en": "Energy routes have no upkeep cost and can transfer large amounts at once.", "ko": "에너지 경로는 유지비가 없고 한 번에 많은 양을 보낼 수 있습니다.", "status": "reviewed"}
+{"key": "120322", "en": "High-end production chains require intermediate goods from different regions.", "ko": "고급 생산 사슬에는 여러 지역에서 나오는 중간 물품이 필요합니다.", "status": "reviewed"}
+{"key": "120323", "en": "\"Congratulations, you completed the Lunar Licensing Program. But there's still a lot to do.\"", "ko": "\"축하합니다. 달 라이선스 프로그램을 완료하셨습니다. 하지만 아직 할 일이 많습니다.\"", "status": "reviewed"}
+{"key": "120324", "en": "The Big Five will continue to grow alongside you. Check their levels in the top right corporation profile menu.", "ko": "빅 파이브도 함께 계속 성장합니다. 오른쪽 위의 기업 프로필 메뉴에서 그들의 등급을 확인하십시오.", "status": "reviewed"}
+{"key": "120325", "en": "That menu also contains an overview on achievements you can unlock for new corporate logos and other rewards.", "ko": "이 메뉴에는 새 기업 로고와 그 밖의 보상을 얻을 수 있는 업적 개요도 있습니다.", "status": "reviewed"}
+{"key": "120326", "en": "Check the Blueprints overview to see which buildings have not been unlocked yet.", "ko": "설계도 개요에서 아직 잠금 해제되지 않은 건물을 확인하십시오.", "status": "reviewed"}
+{"key": "120327", "en": "\"How big can you become? There is no limit on corporation levels.\"", "ko": "\"얼마나 크게 성장할 수 있겠습니까? 기업 등급에는 한계가 없습니다.\"", "status": "reviewed"}
+{"key": "120328", "en": "Keep expanding and optimizing the building layouts of your settlements. See how many employees you can get.", "ko": "정착지의 건물 배치를 계속 넓히고 최적화하십시오. 직원을 얼마나 모을 수 있는지 시험해 보십시오.", "status": "reviewed"}
+{"key": "120329", "en": "Use the \"Anno 2205 - Asteroid Miner\" app on your mobile device to come by additional rare materials.", "ko": "모바일 기기의 \"Anno 2205 - Asteroid Miner\" 앱을 사용해 희귀 자원을 추가로 얻으십시오.", "status": "reviewed"}
+{"key": "120330", "en": "Beautify your cities with ornamental buildings... and show the world you can afford it.", "ko": "장식 건물로 도시를 꾸미십시오... 그리고 그럴 여유가 있다는 걸 세상에 보여 주십시오.", "status": "reviewed"}
+{"key": "102985", "en": "Object attached.", "ko": "물체 부착됨.", "status": "reviewed"}
+{"key": "102600", "en": "[NOTIFICATION_CHARACTER_NAME] announces that the Global Union is providing you financial support.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 세계 연합이 재정 지원을 해 준다고 알립니다.", "status": "reviewed"}
+{"key": "108487", "en": "[NOTIFICATION_CHARACTER_NAME] warns you that your credit balance is in the red.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 크레딧 수지가 적자라고 경고합니다.", "status": "reviewed"}
+{"key": "108488", "en": "[NOTIFICATION_CHARACTER_NAME] is relieved to see that your account balance isn't dropping any further.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 잔고가 더 이상 줄지 않아 안도합니다.", "status": "reviewed"}
+{"key": "108490", "en": "[NOTIFICATION_CHARACTER_NAME] is astonished by how you managed to regain a positive account balance.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 잔고를 다시 흑자로 돌려놓은 솜씨에 놀라워합니다.", "status": "reviewed"}
+{"key": "108489", "en": "[NOTIFICATION_CHARACTER_NAME] has become aware that you are once again threatened with bankruptcy.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 또다시 파산 위기에 처했다는 사실을 알아챘습니다.", "status": "reviewed"}
+{"key": "108668", "en": "Client", "ko": "의뢰인", "status": "reviewed"}
+{"key": "108669", "en": "Assignment Object", "ko": "의뢰 대상", "status": "reviewed"}
+{"key": "108670", "en": "Tracking Drone", "ko": "추적 드론", "status": "reviewed"}
+{"key": "108671", "en": "Attack Drone", "ko": "공격 드론", "status": "reviewed"}
+{"key": "108948", "en": "Draggable Object", "ko": "견인 가능 물체", "status": "reviewed"}
+{"key": "108949", "en": "Destructible Object", "ko": "파괴 가능 물체", "status": "reviewed"}
+{"key": "108950", "en": "Collectable Object", "ko": "수집 가능 물체", "status": "reviewed"}
+{"key": "116593", "en": "Sector Project Supervisor", "ko": "섹터 프로젝트 책임자", "status": "reviewed"}
+{"key": "116594", "en": "Trader", "ko": "상인", "status": "reviewed"}
+{"key": "116595", "en": "Outpost", "ko": "전초기지", "status": "reviewed"}
+{"key": "116823", "en": "Mission Client", "ko": "임무 의뢰인", "status": "reviewed"}
+{"key": "120425", "en": "Opponent", "ko": "적", "status": "reviewed"}
+{"key": "116697", "en": "[NOTIFICATION_CHARACTER_NAME] shows you the command ship next to the unfinished spaceport.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 미완성 우주항 옆의 지휘함을 보여 줍니다.", "status": "reviewed"}
+{"key": "114562", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you that your command ship is at anchor near the spaceport.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 지휘함이 우주항 근처에 정박해 있다고 다시 알려 줍니다.", "status": "reviewed"}
+{"key": "115436", "en": "[NOTIFICATION_CHARACTER_NAME] explains your command ship’s controls. Right-click to move it.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 지휘함 조작법을 설명합니다. 오른쪽 클릭하면 이동합니다.", "status": "reviewed"}
+{"key": "116694", "en": "[NOTIFICATION_CHARACTER_NAME] invites you to enter a trade relationship with him.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 거래 관계를 맺자고 제안합니다.", "status": "reviewed"}
+{"key": "114595", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you that you are free to trade with him if you need specific goods.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 특정 물품이 필요하면 언제든 거래할 수 있다고 다시 알려 줍니다.", "status": "reviewed"}
+{"key": "116695", "en": "[NOTIFICATION_CHARACTER_NAME] welcomes you as a new trading partner.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 새 거래 상대를 환영합니다.", "status": "reviewed"}
+{"key": "114609", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you that you are free to trade with him if you need specific goods.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 특정 물품이 필요하면 언제든 거래할 수 있다고 다시 알려 줍니다.", "status": "reviewed"}
+{"key": "116696", "en": "[NOTIFICATION_CHARACTER_NAME] invites you to enter a trade relationship with her.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 거래 관계를 맺자고 제안합니다.", "status": "reviewed"}
+{"key": "114610", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you that you are free to trade with her if you need specific goods.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 특정 물품이 필요하면 언제든 거래할 수 있다고 다시 알려 줍니다.", "status": "reviewed"}
+{"key": "116698", "en": "[NOTIFICATION_CHARACTER_NAME] invites you to his dockyard in a nearby sector. You can improve your fleet there.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 근처 섹터에 있는 자기 조선소로 초대합니다. 그곳에서 함대를 강화할 수 있습니다.", "status": "reviewed"}
+{"key": "114612", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you that you can expand and enhance your fleet at the docks.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 도크에서 함대를 늘리고 강화할 수 있다고 다시 알려 줍니다.", "status": "reviewed"}
+{"key": "116703", "en": "[NOTIFICATION_CHARACTER_NAME] informs you about modules. Use them to upgrade your factories.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 모듈에 대해 알려 줍니다. 모듈로 공장을 업그레이드하십시오.", "status": "reviewed"}
+{"key": "114614", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you that you can enhance your factories with modules.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 모듈로 공장을 강화할 수 있다고 다시 알려 줍니다.", "status": "reviewed"}
+{"key": "116704", "en": "[NOTIFICATION_CHARACTER_NAME] explains that modules are a handy way to enhance the productivity of your buildings.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 모듈은 건물의 생산성을 높이는 편리한 수단이라고 설명합니다.", "status": "reviewed"}
+{"key": "115416", "en": "[NOTIFICATION_CHARACTER_NAME] offers to join forces with you in a joint project.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 공동 프로젝트에서 힘을 합치자고 제안합니다.", "status": "reviewed"}
+{"key": "116630", "en": "[NOTIFICATION_CHARACTER_NAME] offers you to join forces in a joint project in this sector.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이 섹터의 공동 프로젝트에서 힘을 합치자고 제안합니다.", "status": "reviewed"}
+{"key": "116631", "en": "[NOTIFICATION_CHARACTER_NAME] keeps goods and materials for sale at the local trading center.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 현지 교역 센터에서 물품과 자재를 판매하고 있습니다.", "status": "reviewed"}
+{"key": "116705", "en": "[NOTIFICATION_CHARACTER_NAME] thinks that helping others is a great way to help yourself.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 남을 돕는 것이 곧 자신을 돕는 좋은 방법이라고 생각합니다.", "status": "reviewed"}
+{"key": "116706", "en": "[NOTIFICATION_CHARACTER_NAME] forwards some requests to you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 요청 몇 건을 전달합니다.", "status": "reviewed"}
+{"key": "116707", "en": "[NOTIFICATION_CHARACTER_NAME] has some Assignments coming in for you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 맡길 의뢰가 몇 건 들어와 있습니다.", "status": "reviewed"}
+{"key": "116714", "en": "[NOTIFICATION_CHARACTER_NAME] explains that some islands can only be accessed via bridges.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 일부 섬은 다리로만 갈 수 있다고 설명합니다.", "status": "reviewed"}
+{"key": "116908", "en": "[NOTIFICATION_CHARACTER_NAME] reckons helping others is a great way to help yourself.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 남을 돕는 것이 곧 자신을 돕는 좋은 방법이라고 여깁니다.", "status": "reviewed"}
+{"key": "117117", "en": "[NOTIFICATION_CHARACTER_NAME] informs you that you can now establish routes to or from the space station to continuously buy or sell goods.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이제 우주 정거장을 오가는 경로를 만들어 물품을 계속 사고팔 수 있다고 알려 줍니다.", "status": "reviewed"}
+{"key": "117121", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you that you can establish routes to or from the space station to continuously buy or sell goods.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 우주 정거장을 오가는 경로를 만들어 물품을 계속 사고팔 수 있다고 다시 알려 줍니다.", "status": "reviewed"}
+{"key": "117123", "en": "[NOTIFICATION_CHARACTER_NAME] wonders if you might be interested in buying or selling some goods now.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 지금 물품을 사고팔 생각이 있는지 궁금해합니다.", "status": "reviewed"}
+{"key": "117986", "en": "[NOTIFICATION_CHARACTER_NAME] informs you that you can build a bridge in this sector.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이 섹터에 다리를 지을 수 있다고 알려 줍니다.", "status": "reviewed"}
+{"key": "120204", "en": "[NOTIFICATION_CHARACTER_NAME] informs you that you can also move buildings and don't have to demolish them.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 건물을 철거하지 않고 이전할 수도 있다고 알려 줍니다.", "status": "reviewed"}
+{"key": "120741", "en": "[NOTIFICATION_CHARACTER_NAME] suggests you check out the convenient promotion menu.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 편리한 승격 메뉴를 확인해 보라고 권합니다.", "status": "reviewed"}
+{"key": "121422", "en": "1 out of 2", "ko": "2단계 중 1단계", "status": "reviewed"}
+{"key": "121423", "en": "2 out of 2", "ko": "2단계 중 2단계", "status": "reviewed"}
+{"key": "121424", "en": "1 out of 3", "ko": "3단계 중 1단계", "status": "reviewed"}
+{"key": "121425", "en": "2 out of 3", "ko": "3단계 중 2단계", "status": "reviewed"}
+{"key": "121426", "en": "3 out of 3", "ko": "3단계 중 3단계", "status": "reviewed"}
+{"key": "121427", "en": "1 out of 4", "ko": "4단계 중 1단계", "status": "reviewed"}
+{"key": "121428", "en": "2 out of 4", "ko": "4단계 중 2단계", "status": "reviewed"}
+{"key": "121429", "en": "3 out of 4", "ko": "4단계 중 3단계", "status": "reviewed"}
+{"key": "121430", "en": "4 out of 4", "ko": "4단계 중 4단계", "status": "reviewed"}
+{"key": "122048", "en": "Optional Assignment - Find", "ko": "선택 의뢰 - 찾기", "status": "reviewed"}
+{"key": "122049", "en": "Optional Assignment - Collect", "ko": "선택 의뢰 - 수집", "status": "reviewed"}
+{"key": "122050", "en": "Optional Assignment - Deliver", "ko": "선택 의뢰 - 배달", "status": "reviewed"}
+{"key": "122051", "en": "Optional Assignment - Tow", "ko": "선택 의뢰 - 견인", "status": "reviewed"}
+{"key": "122052", "en": "Optional Assignment - Destroy", "ko": "선택 의뢰 - 파괴", "status": "reviewed"}
+{"key": "122053", "en": "Optional Assignment - Track", "ko": "선택 의뢰 - 추적", "status": "reviewed"}
+{"key": "122054", "en": "Optional Assignment - Collect Covertly", "ko": "선택 의뢰 - 몰래 수집", "status": "reviewed"}
+{"key": "122055", "en": "Optional Assignment - Deliver Covertly", "ko": "선택 의뢰 - 몰래 배달", "status": "reviewed"}
+{"key": "122056", "en": "Optional Assignment - Tow Covertly", "ko": "선택 의뢰 - 몰래 견인", "status": "reviewed"}
+{"key": "122057", "en": "Optional Assignment - Destroy Covertly", "ko": "선택 의뢰 - 몰래 파괴", "status": "reviewed"}
+{"key": "122058", "en": "Optional Assignment - Distribute", "ko": "선택 의뢰 - 분배", "status": "reviewed"}
+{"key": "122059", "en": "Optional Assignment - Escort", "ko": "선택 의뢰 - 호위", "status": "reviewed"}
+{"key": "117800", "en": "Lunar Licensing Program", "ko": "달 라이선스 프로그램", "status": "reviewed"}
+{"key": "117801", "en": "Sector Project", "ko": "섹터 프로젝트", "status": "reviewed"}
+{"key": "117802", "en": "Tutorial", "ko": "튜토리얼", "status": "reviewed"}
+{"key": "117803", "en": "Optional Assignment", "ko": "선택 의뢰", "status": "reviewed"}
+{"key": "117804", "en": "Mission Assignment", "ko": "임무 의뢰", "status": "reviewed"}
+{"key": "117805", "en": "Optional Assignment", "ko": "선택 의뢰", "status": "reviewed"}
+{"key": "121399", "en": "Calamity", "ko": "재난", "status": "reviewed"}
+{"key": "121421", "en": "Counter Measure", "ko": "대응책", "status": "reviewed"}
+{"key": "122167", "en": "Introduction", "ko": "소개", "status": "reviewed"}
+{"key": "117960", "en": "[NOTIFICATION_CHARACTER_NAME] welcomes you to your new building grounds.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 새 부지에 온 것을 환영합니다.", "status": "reviewed"}
+{"key": "117961", "en": "[NOTIFICATION_CHARACTER_NAME] introduces herself as a member of the Global Union.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 자신을 세계 연합 소속이라고 소개합니다.", "status": "reviewed"}
+{"key": "117962", "en": "[NOTIFICATION_CHARACTER_NAME] instructs you to operate a space port here.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이곳에서 우주항을 가동하라고 지시합니다.", "status": "reviewed"}
+{"key": "120147", "en": "\"Customs have been a pain, they won't let my house plants through to the moon! I guess encasing them in resin first is decorative, too.\"", "ko": "\"세관 때문에 골치 아팠어요. 제 화분을 달로 못 가져가게 하잖아요! 먼저 수지로 굳혀 두면 그것도 장식이 되겠죠.\"", "status": "reviewed"}
+{"key": "120148", "en": "\"Many of us have family up on the moon now, including me. Can you pick up the parcels to make sure they're not lost in transit?\"", "ko": "\"이제 달에 가족이 있는 사람이 많아요. 저도 그렇고요. 소포가 운송 중에 없어지지 않게 챙겨 주실 수 있어요?\"", "status": "reviewed"}
+{"key": "120149", "en": "\"Peparations for our first Culinary Art Fair are well under way! We strive to show how people around the world and beyond eat.\"", "ko": "\"첫 요리 예술 박람회 준비가 한창이에요! 세계 곳곳과 그 너머의 사람들이 어떻게 먹는지 보여 주려고요.\"", "status": "reviewed"}
+{"key": "120150", "en": "\"I can't believe we won the raffle! A fancy dinner on a cruise, it doesn't get more romantic than that! We do need a ride, though...\"", "ko": "\"추첨에 당첨되다니 믿기지 않아요! 유람선에서 근사한 저녁이라니, 이보다 로맨틱할 순 없죠! 그런데 타고 갈 게 필요해요...\"", "status": "reviewed"}
+{"key": "120151", "en": "\"Look around you, everyone's wearing high collars this season. And we're the main supplier, just check the order list.\"", "ko": "\"주위를 둘러보세요. 이번 시즌엔 다들 하이칼라를 입죠. 그리고 주 공급처가 바로 우리입니다. 주문 목록을 보시면 압니다.\"", "status": "reviewed"}
+{"key": "120152", "en": "\"I am the sponsor of the animal repopulation efforts in this area. Your contribution would send a strong signal! We need various species.\"", "ko": "\"저는 이 지역 동물 개체 복원 사업의 후원자입니다. 기여해 주신다면 강력한 신호가 될 겁니다! 다양한 종이 필요합니다.\"", "status": "reviewed"}
+{"key": "120153", "en": "\"Some don't understand why my three-star restaurant doesn't serve meat. Well, I call this a lifestyle. Interested in being my supplier?\"", "ko": "\"제 3스타 레스토랑에서 고기를 내지 않는 걸 이해 못 하는 사람들도 있죠. 저는 이걸 라이프스타일이라고 부릅니다. 제 공급자가 되어 보시겠어요?\"", "status": "reviewed"}
+{"key": "120154", "en": "\"Care to join me on a tour to appreciate the skyline? This city flourished thanks to us, after all.\"", "ko": "\"스카이라인을 감상하러 저와 한 바퀴 둘러보시겠어요? 어쨌든 이 도시가 번창한 건 우리 덕분이니까요.\"", "status": "reviewed"}
+{"key": "120155", "en": "\"I've been saving for forever to get my diving school off the ground! But I do need the perfect spot now, too.\"", "ko": "\"다이빙 학교를 열려고 정말 오랫동안 돈을 모았어요! 그런데 이제 딱 맞는 장소도 필요해요.\"", "status": "reviewed"}
+{"key": "120156", "en": "\"Hey! Can I hitch a ride with you? It's an unconvential way to travel out here, but there are stranger things.\"", "ko": "\"저기요! 좀 태워 주실 수 있어요? 여기선 좀 특이한 이동 방법이지만, 더 이상한 일도 많잖아요.\"", "status": "reviewed"}
+{"key": "120157", "en": "\"The food up here is decent, but I can't help but miss the food from home, you know? A lot of us feel that way, so why not boost morale?\"", "ko": "\"여기 음식도 괜찮긴 한데, 고향 음식이 자꾸 그리워요. 무슨 말인지 아시죠? 다들 그러니까, 사기 좀 올려 보면 어때요?\"", "status": "reviewed"}
+{"key": "120158", "en": "\"Vegetables are all fine and dandy, but what about fruits? All were told is 'nah, need too much water'! You don't think so, right?\"", "ko": "\"채소도 좋긴 한데, 과일은요? 듣는 말이라곤 '안 돼, 물이 너무 많이 들어'뿐이에요! 그렇게 생각 안 하시죠?\"", "status": "reviewed"}
+{"key": "120159", "en": "\"Everyone can come up here now! Well, not really anyone. Can you help with signatures for a petition to keep dogs?\"", "ko": "\"이제 누구나 여기 올 수 있어요! 음, 꼭 누구나는 아니지만요. 개를 키울 수 있게 해 달라는 청원에 서명 모으는 것 좀 도와주실래요?\"", "status": "reviewed"}
+{"key": "120160", "en": "\"I heard about the dog petition, it's preposterous to keep a pet in such a hostile environment! They're better off with pet algae.\"", "ko": "\"개 청원 얘기는 들었습니다. 이렇게 혹독한 환경에서 애완동물을 키운다니 말도 안 됩니다! 차라리 해조류나 키우라고 하십시오.\"", "status": "reviewed"}
+{"key": "120608", "en": "\"I got two strange newcomers. No IDs and not from here, but they insist on finding a blue box out there. Heck, if I knew how they got here!\"", "ko": "\"낯선 사람 둘이 새로 왔습니다. 신분증도 없고 이곳 사람도 아닌데, 저 바깥에서 파란 상자를 찾겠다고 고집합니다. 젠장, 어떻게 여기 왔는지 저도 모르겠습니다!\"", "status": "reviewed"}
+{"key": "120864", "en": "\"It's that time of the year again! So I had my little helpers lay out some stocking fillers for my dearest friends. At a well-fitting place, if I may say so.\"", "ko": "\"올해도 그때가 왔군요! 그래서 제 꼬마 도우미들에게 가장 아끼는 친구들을 위한 작은 선물을 놓아 두라고 했습니다. 제 입으로 말하긴 뭐하지만, 딱 어울리는 곳에요.\"", "status": "reviewed"}
+{"key": "120865", "en": "Presents unlocked in all sessions", "ko": "모든 섹터에서 선물 잠금 해제됨", "status": "reviewed"}
+{"key": "120878", "en": "[NOTIFICATION_CHARACTER_NAME] thinks he deserves the milk and cookies now.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 이제 우유와 쿠키를 받을 자격이 있다고 생각합니다.", "status": "reviewed"}
+{"key": "120875", "en": "[NOTIFICATION_CHARACTER_NAME] won't give away the secret behind his super-fast christmas deliveries.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 초고속 크리스마스 배달의 비밀을 알려 주지 않습니다.", "status": "reviewed"}
+{"key": "120901", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] on any island in the arctic region", "ko": "북극 지역의 아무 섬에서 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "120879", "en": "\"Don't know if it's my beard or what... The whole company is burying me in wishlists. We'd rather gather some specialists to take care of that!\"", "ko": "\"수염 때문인지 뭔지 모르겠어요... 회사 사람들이 다 저한테 소원 목록을 쏟아붓네요. 차라리 이걸 맡아 줄 전문가들을 모으는 게 낫겠어요!\"", "status": "reviewed"}
+{"key": "120880", "en": "Сhristmas tree ornamental unlocked", "ko": "크리스마스트리 장식 건물 잠금 해제됨", "status": "reviewed"}
+{"key": "120881", "en": "[NOTIFICATION_CHARACTER_NAME] can't believe people are mistaking him for Santa.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 사람들이 자기를 산타로 착각하는 게 믿기지 않습니다.", "status": "reviewed"}
+{"key": "120882", "en": "[NOTIFICATION_CHARACTER_NAME] is glad he doesn't have to seize his red mantle.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 산타 역할을 떠맡지 않아도 되어 다행이라고 생각합니다.", "status": "reviewed"}
+{"key": "120883", "en": "Find a gathering of Santas at a public building in the temperate region", "ko": "온대 지역의 공공 건물에서 산타들의 모임을 찾으십시오", "status": "reviewed"}
+{"key": "120884", "en": "Santas found", "ko": "산타 발견", "status": "reviewed"}

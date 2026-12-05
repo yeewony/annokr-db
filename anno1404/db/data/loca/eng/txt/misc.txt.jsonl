@@ -1,0 +1,8 @@
+{"key": "1500000", "en": ",", "ko": ",", "status": "keep"}
+{"key": "1500001", "en": "and", "ko": "및", "status": "reviewed"}
+{"key": "1500003", "en": " \"?*/[]\\:|<>", "ko": " \"?*/[]\\:|<>", "status": "keep"}
+{"key": "1500004", "en": ".", "ko": ".", "status": "keep"}
+{"key": "1500005", "en": "mill.", "ko": "백만", "status": "reviewed"}
+{"key": "1500006", "en": "\"?*/[]\\:|<>", "ko": "\"?*/[]\\:|<>", "status": "keep"}
+{"key": "1500007", "en": "Anno 1404", "ko": "Anno 1404", "status": "reviewed"}
+{"key": "1500008", "en": "Anno 1404 Demo", "ko": "Anno 1404 데모", "status": "reviewed"}

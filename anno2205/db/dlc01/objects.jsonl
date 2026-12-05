@@ -1,0 +1,159 @@
+{"key": "7001469", "en": "Agriculture Biocatalyst Funnel", "ko": "농업 생체 촉매 깔때기", "status": "reviewed"}
+{"key": "7001872", "en": "Biotech Biocatalyst Funnel", "ko": "생명공학 생체 촉매 깔때기", "status": "reviewed"}
+{"key": "7001468", "en": "Energy Aerogel Tube", "ko": "에너지 에어로겔 튜브", "status": "reviewed"}
+{"key": "7001875", "en": "Heavy Industry Aerogel Tube", "ko": "중공업 에어로겔 튜브", "status": "reviewed"}
+{"key": "7001876", "en": "Electronics Aerogel Tube", "ko": "전자 에어로겔 튜브", "status": "reviewed"}
+{"key": "7000007", "en": "Tundra Dwelling", "ko": "툰드라 주거지", "status": "reviewed"}
+{"key": "7000008", "en": "Tundra Dwelling", "ko": "툰드라 주거지", "status": "reviewed"}
+{"key": "7000012", "en": "[GUIDNAME 1000245]", "ko": null, "status": "keep"}
+{"key": "7000013", "en": "[GUIDNAME 1000246]", "ko": null, "status": "keep"}
+{"key": "7000041", "en": "Moss Plantation", "ko": "이끼 농원", "status": "reviewed"}
+{"key": "7000045", "en": "Musk-ox Ranch", "ko": "사향소 목장", "status": "reviewed"}
+{"key": "7000038", "en": "Flax Plantation", "ko": "아마 농장", "status": "reviewed"}
+{"key": "7000043", "en": "Sunflower Farm", "ko": "해바라기 농장", "status": "reviewed"}
+{"key": "7000253", "en": "Algae Farm", "ko": "조류 농장", "status": "reviewed"}
+{"key": "7000048", "en": "Advanced Bioreactor", "ko": "고급 생물 반응기", "status": "reviewed"}
+{"key": "7000047", "en": "Ionization Chamber", "ko": "이온화 챔버", "status": "reviewed"}
+{"key": "7000257", "en": "Synthcell Incubator", "ko": "합성 세포 배양기", "status": "reviewed"}
+{"key": "7000027", "en": "Desalinization Plant", "ko": "담수화 시설", "status": "reviewed"}
+{"key": "7000029", "en": "Nanoprecision Factory", "ko": "나노 정밀 공장", "status": "reviewed"}
+{"key": "7000028", "en": "Boreal Tailor", "ko": "북방 재단소", "status": "reviewed"}
+{"key": "7000250", "en": "Drone Hive", "ko": "드론 하이브", "status": "reviewed"}
+{"key": "7000251", "en": "Microbotics Center", "ko": "마이크로로봇 센터", "status": "reviewed"}
+{"key": "7000030", "en": "Windpark", "ko": "풍력 단지", "status": "reviewed"}
+{"key": "7000256", "en": "Fossil-fuel Power Plant", "ko": "화력 발전소", "status": "reviewed"}
+{"key": "7000039", "en": "Vitamin Extractor", "ko": "비타민 추출기", "status": "reviewed"}
+{"key": "7000051", "en": "Drilling Rig", "ko": "시추 장비", "status": "reviewed"}
+{"key": "7000252", "en": "Robot Assembly Hall", "ko": "로봇 조립 공장", "status": "reviewed"}
+{"key": "7000049", "en": "Biopolymer Factory", "ko": "바이오폴리머 공장", "status": "reviewed"}
+{"key": "7000254", "en": "Feldspar Quarry", "ko": "장석 채석장", "status": "reviewed"}
+{"key": "7000032", "en": "Tungsten Mine", "ko": "텅스텐 광산", "status": "reviewed"}
+{"key": "7000255", "en": "Cobalt Mine", "ko": "코발트 광산", "status": "reviewed"}
+{"key": "7000042", "en": "Moss Bed", "ko": "이끼 재배상", "status": "reviewed"}
+{"key": "7000261", "en": "Musk-ox Paddock", "ko": "사향소 방목장", "status": "reviewed"}
+{"key": "7000263", "en": "[GUIDNAME 1000365]", "ko": null, "status": "keep"}
+{"key": "7000262", "en": "[GUIDNAME 1000366]", "ko": null, "status": "keep"}
+{"key": "7000313", "en": "[GUIDNAME 1000368]", "ko": null, "status": "keep"}
+{"key": "7000302", "en": "Reactor Chambers", "ko": "반응 챔버", "status": "reviewed"}
+{"key": "7000303", "en": "High Pressure Chamber", "ko": "고압 챔버", "status": "reviewed"}
+{"key": "7000305", "en": "[GUIDNAME 1000372]", "ko": null, "status": "keep"}
+{"key": "7000306", "en": "[GUIDNAME 1000376]", "ko": null, "status": "keep"}
+{"key": "7000307", "en": "Antistatic Room", "ko": "정전기 방지실", "status": "reviewed"}
+{"key": "7000304", "en": "Precision Mill", "ko": "정밀 밀링기", "status": "reviewed"}
+{"key": "7000308", "en": "Assembly Floor", "ko": "조립 작업장", "status": "reviewed"}
+{"key": "7000309", "en": "Autoclave", "ko": "오토클레이브", "status": "reviewed"}
+{"key": "7000310", "en": "[GUIDNAME 1000392]", "ko": null, "status": "keep"}
+{"key": "7000311", "en": "[GUIDNAME 1000391]", "ko": null, "status": "keep"}
+{"key": "7000312", "en": "[GUIDNAME 1000403]", "ko": null, "status": "keep"}
+{"key": "7000314", "en": "Drill Tower", "ko": "시추탑", "status": "reviewed"}
+{"key": "7000316", "en": "[GUIDNAME 1000383]", "ko": null, "status": "keep"}
+{"key": "7000315", "en": "[GUIDNAME 1000417]", "ko": null, "status": "keep"}
+{"key": "7000318", "en": "[GUIDNAME 1000426]", "ko": null, "status": "keep"}
+{"key": "7000317", "en": "Tungsten Shearer", "ko": "텅스텐 절삭기", "status": "reviewed"}
+{"key": "7000319", "en": "[GUIDNAME 1000889]", "ko": null, "status": "keep"}
+{"key": "7000285", "en": "[GUIDNAME 109065] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000286", "en": "[GUIDNAME 109065] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "7000287", "en": "[GUIDNAME 109065] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "7000288", "en": "[GUIDNAME 109075] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000289", "en": "[GUIDNAME 109075] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "7000290", "en": "[GUIDNAME 109075] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "7000291", "en": "[GUIDNAME 109078] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000292", "en": "[GUIDNAME 109078] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "7000293", "en": "[GUIDNAME 109078] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "7000294", "en": "[GUIDNAME 109081] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000295", "en": "[GUIDNAME 109081] [GUIDNAME 102704]", "ko": null, "status": "keep"}
+{"key": "7001917", "en": "[GUIDNAME 109081] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "7000296", "en": "[GUIDNAME 109081] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "7000297", "en": "[GUIDNAME 109084] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000298", "en": "[GUIDNAME 109084] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "7000299", "en": "[GUIDNAME 109084] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "7000272", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000273", "en": "[GUIDNAME 102704]", "ko": null, "status": "keep"}
+{"key": "7000274", "en": "[GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "7000275", "en": "[GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "7001466", "en": "[GUIDNAME 7001469]", "ko": null, "status": "keep"}
+{"key": "7001877", "en": "[GUIDNAME 7001872]", "ko": null, "status": "keep"}
+{"key": "7001467", "en": "[GUIDNAME 7001468]", "ko": null, "status": "keep"}
+{"key": "7001878", "en": "[GUIDNAME 7001875]", "ko": null, "status": "keep"}
+{"key": "7001879", "en": "[GUIDNAME 7001876]", "ko": null, "status": "keep"}
+{"key": "7000158", "en": "[GUIDNAME 1000157]", "ko": null, "status": "keep"}
+{"key": "7000036", "en": "[GUIDNAME 1000123]", "ko": null, "status": "keep"}
+{"key": "7000159", "en": "[GUIDNAME 1000156]", "ko": null, "status": "keep"}
+{"key": "7000160", "en": "[GUIDNAME 1001229]", "ko": null, "status": "keep"}
+{"key": "7000161", "en": "[GUIDNAME 1001231]", "ko": null, "status": "keep"}
+{"key": "7000162", "en": "[GUIDNAME 1001232]", "ko": null, "status": "keep"}
+{"key": "7000163", "en": "[GUIDNAME 1000178]", "ko": null, "status": "keep"}
+{"key": "7001400", "en": "Drainage Site", "ko": "배수 부지", "status": "reviewed"}
+{"key": "7001401", "en": "[GUIDNAME 7001400]", "ko": null, "status": "keep"}
+{"key": "7001402", "en": "[GUIDNAME 7001400]", "ko": null, "status": "keep"}
+{"key": "7001403", "en": "[GUIDNAME 7001400]", "ko": null, "status": "keep"}
+{"key": "7001404", "en": "[GUIDNAME 7001400]", "ko": null, "status": "keep"}
+{"key": "7001405", "en": "[GUIDNAME 7001400]", "ko": null, "status": "keep"}
+{"key": "7001406", "en": "[GUIDNAME 7001400]", "ko": null, "status": "keep"}
+{"key": "7001407", "en": "Drainage Pump", "ko": "배수 펌프", "status": "reviewed"}
+{"key": "7001408", "en": "[GUIDNAME 7001407]", "ko": null, "status": "keep"}
+{"key": "7001409", "en": "[GUIDNAME 7001407]", "ko": null, "status": "keep"}
+{"key": "7001410", "en": "[GUIDNAME 7001407]", "ko": null, "status": "keep"}
+{"key": "7001411", "en": "[GUIDNAME 7001407]", "ko": null, "status": "keep"}
+{"key": "7001412", "en": "[GUIDNAME 7001407]", "ko": null, "status": "keep"}
+{"key": "7001413", "en": "[GUIDNAME 7001407]", "ko": null, "status": "keep"}
+{"key": "7001414", "en": "Dried out marsh", "ko": "말라붙은 습지", "status": "reviewed"}
+{"key": "7001415", "en": "[GUIDNAME 7001414]", "ko": null, "status": "keep"}
+{"key": "7001416", "en": "[GUIDNAME 7001414]", "ko": null, "status": "keep"}
+{"key": "7001417", "en": "[GUIDNAME 7001414]", "ko": null, "status": "keep"}
+{"key": "7001418", "en": "[GUIDNAME 7001414]", "ko": null, "status": "keep"}
+{"key": "7001419", "en": "[GUIDNAME 7001414]", "ko": null, "status": "keep"}
+{"key": "7001420", "en": "[GUIDNAME 7001414]", "ko": null, "status": "keep"}
+{"key": "7000420", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000421", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000422", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000423", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000424", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000425", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000426", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000427", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000428", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000429", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000430", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7000431", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "7001470", "en": "[GUIDNAME 7001469]", "ko": null, "status": "keep"}
+{"key": "7001880", "en": "[GUIDNAME 7001872]", "ko": null, "status": "keep"}
+{"key": "7001471", "en": "[GUIDNAME 7001468]", "ko": null, "status": "keep"}
+{"key": "7001881", "en": "[GUIDNAME 7001875]", "ko": null, "status": "keep"}
+{"key": "7001882", "en": "[GUIDNAME 7001876]", "ko": null, "status": "keep"}
+{"key": "7001472", "en": "[GUIDNAME 7001469]", "ko": null, "status": "keep"}
+{"key": "7001883", "en": "[GUIDNAME 7001872]", "ko": null, "status": "keep"}
+{"key": "7001473", "en": "[GUIDNAME 7001468]", "ko": null, "status": "keep"}
+{"key": "7001884", "en": "[GUIDNAME 7001875]", "ko": null, "status": "keep"}
+{"key": "7001885", "en": "[GUIDNAME 7001876]", "ko": null, "status": "keep"}
+{"key": "7000040", "en": "Command Aircraft", "ko": "지휘기", "status": "reviewed"}
+{"key": "7000117", "en": "[GUIDNAME 1000029]", "ko": null, "status": "keep"}
+{"key": "7000119", "en": "[GUIDNAME 1000806]", "ko": null, "status": "keep"}
+{"key": "7000379", "en": "Rice Farm", "ko": "벼농장", "status": "reviewed"}
+{"key": "7000380", "en": "Rice Farm", "ko": "벼농장", "status": "reviewed"}
+{"key": "7000433", "en": "Rice Farm", "ko": "벼농장", "status": "reviewed"}
+{"key": "7000145", "en": "Dr. Esther Nylund's Plane", "ko": "에스터 닐룬드 박사의 비행기", "status": "reviewed"}
+{"key": "7000150", "en": "Vault Temperature Control", "ko": "저장고 온도 조절기", "status": "reviewed"}
+{"key": "7000151", "en": "Vault Temperature Control", "ko": "저장고 온도 조절기", "status": "reviewed"}
+{"key": "7001427", "en": "Vault Generator", "ko": "저장고 발전기", "status": "reviewed"}
+{"key": "7001428", "en": "Vault Generator", "ko": "저장고 발전기", "status": "reviewed"}
+{"key": "7001429", "en": "Seed Vault", "ko": "종자 저장고", "status": "reviewed"}
+{"key": "7001430", "en": "Seed Vault", "ko": "종자 저장고", "status": "reviewed"}
+{"key": "7000174", "en": "[GUIDNAME 1002917]", "ko": null, "status": "keep"}
+{"key": "7000172", "en": "Blocking Lava", "ko": "가로막는 용암", "status": "reviewed"}
+{"key": "7000187", "en": "Temperature Module", "ko": "온도 모듈", "status": "reviewed"}
+{"key": "7000189", "en": "Temperature Unit", "ko": "온도 장치", "status": "reviewed"}
+{"key": "7000190", "en": "[GUIDNAME 1002914]", "ko": null, "status": "keep"}
+{"key": "7000191", "en": "Radiating Wreckage", "ko": "방사능 잔해", "status": "reviewed"}
+{"key": "7000192", "en": "Engineer Transporter", "ko": "엔지니어 수송선", "status": "reviewed"}
+{"key": "7000193", "en": "Generator Control", "ko": "발전기 제어 장치", "status": "reviewed"}
+{"key": "7000195", "en": "Afflicted Researchers", "ko": "피해 입은 연구원", "status": "reviewed"}
+{"key": "7000196", "en": "Infected Wildlife", "ko": "감염된 야생 동물", "status": "reviewed"}
+{"key": "7000197", "en": "Secured Seed Container", "ko": "밀봉된 종자 컨테이너", "status": "reviewed"}
+{"key": "7000202", "en": "[GUIDNAME 1002917]", "ko": null, "status": "keep"}
+{"key": "7000186", "en": "Leak", "ko": "누출", "status": "reviewed"}
+{"key": "7000198", "en": "Vaccine Container", "ko": "백신 컨테이너", "status": "reviewed"}
+{"key": "7001444", "en": "Infected Wildlife", "ko": "감염된 야생 동물", "status": "reviewed"}
+{"key": "7000203", "en": "Antidote Container", "ko": "해독제 컨테이너", "status": "reviewed"}
+{"key": "7001454", "en": "[GUIDNAME 7001407]", "ko": null, "status": "keep"}
+{"key": "7001770", "en": "[GUIDNAME 7001400]", "ko": null, "status": "keep"}

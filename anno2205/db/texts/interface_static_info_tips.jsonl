@@ -1,0 +1,133 @@
+{"key": "100486", "en": "Contact List", "ko": "연락처 목록", "status": "reviewed"}
+{"key": "100493", "en": "Repeat message", "ko": "메시지 다시 보기", "status": "reviewed"}
+{"key": "102661", "en": "Options ([KEYBINDING ui.toggleEscapeMenu()])", "ko": "옵션 ([KEYBINDING ui.toggleEscapeMenu()])", "status": "reviewed"}
+{"key": "102663", "en": "[GUIDNAME 122103] ([KEYBINDING ui.popUI()])", "ko": null, "status": "keep"}
+{"key": "102659", "en": "Session Overview ([KEYBINDING ui.toggleMetaUI()])", "ko": "섹터 개요 ([KEYBINDING ui.toggleMetaUI()])", "status": "reviewed"}
+{"key": "108789", "en": "Club features", "ko": "클럽 기능", "status": "reviewed"}
+{"key": "115922", "en": "[GUIDNAME 100842]", "ko": null, "status": "keep"}
+{"key": "121190", "en": "Click to adjust new Difficulty Settings", "ko": "클릭해 새 난이도 설정 조정", "status": "reviewed"}
+{"key": "118385", "en": "Temperate Region Goods", "ko": "온대 지역 물품", "status": "reviewed"}
+{"key": "118386", "en": "Arctic Region Goods", "ko": "북극 지역 물품", "status": "reviewed"}
+{"key": "118387", "en": "Lunar Region Goods", "ko": "달 지역 물품", "status": "reviewed"}
+{"key": "118388", "en": "Sector Project Overview", "ko": "섹터 프로젝트 개요", "status": "reviewed"}
+{"key": "118389", "en": "Credit Fluctuation", "ko": "크레딧 변동", "status": "reviewed"}
+{"key": "118390", "en": "Global Employee Count", "ko": "전체 직원 수", "status": "reviewed"}
+{"key": "118391", "en": "Global Energy Balance", "ko": "전체 에너지 수지", "status": "reviewed"}
+{"key": "118392", "en": "Spaceports", "ko": "우주항", "status": "reviewed"}
+{"key": "120967", "en": "Tundra Goods", "ko": "툰드라 물품", "status": "reviewed"}
+{"key": "120968", "en": "Mars Goods", "ko": "화성 물품", "status": "reviewed"}
+{"key": "120083", "en": "[COMMAND_SHIP_COLOR_NAME]", "ko": null, "status": "keep"}
+{"key": "120084", "en": "Empire Headquarter", "ko": "제국 본사", "status": "reviewed"}
+{"key": "120085", "en": "Corporation Headquarter", "ko": "기업 본사", "status": "reviewed"}
+{"key": "120086", "en": "Trimaran", "ko": "트라이마란", "status": "reviewed"}
+{"key": "120087", "en": "Catamaran", "ko": "쌍동선", "status": "reviewed"}
+{"key": "120430", "en": "Edit corporation name", "ko": "기업 이름 편집", "status": "reviewed"}
+{"key": "120431", "en": "Edit corporation logo", "ko": "기업 로고 편집", "status": "reviewed"}
+{"key": "120435", "en": "Edit selected skins", "ko": "선택한 스킨 편집", "status": "reviewed"}
+{"key": "120436", "en": "Delete this corporation", "ko": "이 기업 삭제", "status": "reviewed"}
+{"key": "121057", "en": "Loading in progress", "ko": "불러오는 중", "status": "reviewed"}
+{"key": "121093", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "121094", "en": "DLC [GUIDNAME] needed!", "ko": "DLC [GUIDNAME] 필요!", "status": "reviewed"}
+{"key": "121061", "en": "[CORPORATION_TITLES]", "ko": null, "status": "keep"}
+{"key": "102990", "en": "Not enough credits to purchase this item", "ko": "이 품목을 구입할 크레딧이 부족합니다", "status": "reviewed"}
+{"key": "108599", "en": "Trade Route", "ko": "무역 경로", "status": "reviewed"}
+{"key": "108601", "en": "Energy Transfer", "ko": "에너지 전송", "status": "reviewed"}
+{"key": "108612", "en": "InfoTip Corporation Logo", "ko": "InfoTip Corporation Logo", "status": "reviewed"}
+{"key": "115425", "en": "Average price difference to production cost.", "ko": "생산 비용 대비 평균 가격 차이입니다.", "status": "reviewed"}
+{"key": "116049", "en": "[SESSION_NAME_FROM_SECTOR]", "ko": null, "status": "keep"}
+{"key": "116464", "en": "NO LOCA InfoTip Session Taken", "ko": null, "status": "keep"}
+{"key": "116475", "en": "NO LOCA InfoTip Session Routes", "ko": null, "status": "keep"}
+{"key": "116723", "en": "No Connection established", "ko": "연결되지 않음", "status": "reviewed"}
+{"key": "116724", "en": "Enter [SESSION_NAME] ([KEYBINDING ui.toggleMetaUI()])", "ko": "[SESSION_NAME] 들어가기 ([KEYBINDING ui.toggleMetaUI()])", "status": "reviewed"}
+{"key": "116725", "en": "Strategy Map ([KEYBINDING ui.toggleMetaUI()])", "ko": "전략 지도 ([KEYBINDING ui.toggleMetaUI()])", "status": "reviewed"}
+{"key": "116726", "en": "NO LOCA Info Tip Event Session Name and Description", "ko": null, "status": "keep"}
+{"key": "116737", "en": "[GUIDNAME 117394]", "ko": null, "status": "keep"}
+{"key": "116739", "en": "[TOOLTIP_REFERENCE_VALUE] Modules", "ko": "모듈 [TOOLTIP_REFERENCE_VALUE]개", "status": "reviewed"}
+{"key": "116740", "en": "Global market prices [TOOLTIP_REFERENCE_VALUE]%", "ko": "세계 시장 가격 [TOOLTIP_REFERENCE_VALUE]%", "status": "reviewed"}
+{"key": "116741", "en": "Construction costs [TOOLTIP_REFERENCE_VALUE]%", "ko": "건설 비용 [TOOLTIP_REFERENCE_VALUE]%", "status": "reviewed"}
+{"key": "116798", "en": "NO LOCA Info Tip Event Session Difficulty", "ko": null, "status": "keep"}
+{"key": "116806", "en": "Sort by Amount", "ko": "수량순 정렬", "status": "reviewed"}
+{"key": "116805", "en": "Sort by Good", "ko": "물품순 정렬", "status": "reviewed"}
+{"key": "116808", "en": "Sort by Balance", "ko": "수지순 정렬", "status": "reviewed"}
+{"key": "116809", "en": "Sort by remaining time", "ko": "남은 시간순 정렬", "status": "reviewed"}
+{"key": "116817", "en": "click to create a new route", "ko": "클릭해 새 경로 만들기", "status": "reviewed"}
+{"key": "117130", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "117158", "en": "[GUIDNAME 117162]", "ko": null, "status": "keep"}
+{"key": "117359", "en": "Gamma Only Configurable In Fullscreen Mode", "ko": "감마는 전체 화면 모드에서만 설정할 수 있음", "status": "reviewed"}
+{"key": "118186", "en": "NO LOCA InfoTip RouteCreation Select a Good first", "ko": null, "status": "keep"}
+{"key": "120811", "en": "Show in Assignement Center", "ko": "의뢰 센터에서 보기", "status": "reviewed"}
+{"key": "120868", "en": "Game Credits", "ko": "제작진", "status": "reviewed"}
+{"key": "120869", "en": "Game Settings", "ko": "게임 설정", "status": "reviewed"}
+{"key": "120870", "en": "Exit Game", "ko": "게임 종료", "status": "reviewed"}
+{"key": "116854", "en": "[GUIDNAME 1000178] ([KEYBINDING game.startBuild(1000178)])", "ko": null, "status": "keep"}
+{"key": "116855", "en": "[GUIDNAME 1000179] ([KEYBINDING game.startBuild(1000178)])", "ko": null, "status": "keep"}
+{"key": "116856", "en": "[GUIDNAME 1000180] ([KEYBINDING game.startBuild(1000178)])", "ko": null, "status": "keep"}
+{"key": "116850", "en": "[GUIDNAME 1000005] ([KEYBINDING game.startBuild(1000005)])", "ko": null, "status": "keep"}
+{"key": "116851", "en": "[GUIDNAME 1000151] ([KEYBINDING game.startBuild(1000151)])", "ko": null, "status": "keep"}
+{"key": "116852", "en": "[GUIDNAME 1000247] ([KEYBINDING game.startBuild(1000151)])", "ko": null, "status": "keep"}
+{"key": "116853", "en": "[GUIDNAME 1000183] ([KEYBINDING game.startBuild(1000151)])", "ko": null, "status": "keep"}
+{"key": "121004", "en": "Mission Objective", "ko": "임무 목표", "status": "reviewed"}
+{"key": "121005", "en": "Your Fleet", "ko": "아군 함대", "status": "reviewed"}
+{"key": "121006", "en": "Big hostile Vehicle", "ko": "대형 적 유닛", "status": "reviewed"}
+{"key": "121007", "en": "Hostiles", "ko": "적", "status": "reviewed"}
+{"key": "121008", "en": "Support Vehicles", "ko": "지원 유닛", "status": "reviewed"}
+{"key": "121009", "en": "[GUIDNAME 1001567]", "ko": null, "status": "keep"}
+{"key": "121010", "en": "Ammo and Support", "ko": "탄약 및 지원", "status": "reviewed"}
+{"key": "121012", "en": "Enemy Structures", "ko": "적 구조물", "status": "reviewed"}
+{"key": "121011", "en": "Rare Materials", "ko": "희귀 자원", "status": "reviewed"}
+{"key": "121013", "en": "Material Storage", "ko": "자원 저장소", "status": "reviewed"}
+{"key": "117227", "en": "Reset Camera ([KEYBINDING session.setDefaultRotation()])", "ko": "카메라 초기화 ([KEYBINDING session.setDefaultRotation()])", "status": "reviewed"}
+{"key": "117228", "en": "Select Vehicles ([KEYBINDING session.selectNextObject(False)])", "ko": "유닛 선택 ([KEYBINDING session.selectNextObject(False)])", "status": "reviewed"}
+{"key": "117229", "en": "Jump to Vehicles ([KEYBINDING session.selectNextObject(False)])", "ko": "유닛으로 이동 ([KEYBINDING session.selectNextObject(False)])", "status": "reviewed"}
+{"key": "117230", "en": "Minimap Filters", "ko": "미니맵 필터", "status": "reviewed"}
+{"key": "118031", "en": "Promotion Menu", "ko": "승격 메뉴", "status": "reviewed"}
+{"key": "118032", "en": "Camera Modes", "ko": "카메라 모드", "status": "reviewed"}
+{"key": "118033", "en": "Enter Postcard View", "ko": "엽서 보기 시작", "status": "reviewed"}
+{"key": "118034", "en": "Rotate Camera", "ko": "카메라 회전", "status": "reviewed"}
+{"key": "118035", "en": "Daytime Cycle", "ko": "낮밤 주기", "status": "reviewed"}
+{"key": "118036", "en": "Camera Sequence 1", "ko": "카메라 시퀀스 1", "status": "reviewed"}
+{"key": "118037", "en": "Camera Sequence 2", "ko": "카메라 시퀀스 2", "status": "reviewed"}
+{"key": "110499", "en": "Minimap Token", "ko": "미니맵 표시", "status": "reviewed"}
+{"key": "108531", "en": "Spaceport", "ko": "우주항", "status": "reviewed"}
+{"key": "108532", "en": "Command Ship", "ko": "지휘함", "status": "reviewed"}
+{"key": "108535", "en": "Assignment available", "ko": "의뢰 있음", "status": "reviewed"}
+{"key": "108536", "en": "Assignment object", "ko": "의뢰 대상", "status": "reviewed"}
+{"key": "120632", "en": "Scanner", "ko": "스캐너", "status": "reviewed"}
+{"key": "110498", "en": "Sector Project", "ko": "섹터 프로젝트", "status": "reviewed"}
+{"key": "108537", "en": "Warehouse", "ko": "창고", "status": "reviewed"}
+{"key": "115517", "en": "Trading post", "ko": "교역소", "status": "reviewed"}
+{"key": "118344", "en": "Mission available", "ko": "임무 있음", "status": "reviewed"}
+{"key": "118345", "en": "Sector project", "ko": "섹터 프로젝트", "status": "reviewed"}
+{"key": "120415", "en": "Sector Project Object", "ko": "섹터 프로젝트 대상", "status": "reviewed"}
+{"key": "121014", "en": "Trade Vehicle", "ko": "무역 유닛", "status": "reviewed"}
+{"key": "122030", "en": "Buildings Quick View", "ko": "건물 빠른 보기", "status": "reviewed"}
+{"key": "122031", "en": "Fast forward to specific time of day", "ko": "원하는 시각으로 빨리 감기", "status": "reviewed"}
+{"key": "117963", "en": "Credits", "ko": "크레딧", "status": "reviewed"}
+{"key": "117964", "en": "Workforce", "ko": "노동력", "status": "reviewed"}
+{"key": "117965", "en": "Logistic", "ko": "물류", "status": "reviewed"}
+{"key": "117966", "en": "Energy", "ko": "에너지", "status": "reviewed"}
+{"key": "121434", "en": "Demolish mode disabled due to an an ongoing Calamity", "ko": "진행 중인 재난 때문에 철거 모드를 쓸 수 없음", "status": "reviewed"}
+{"key": "121435", "en": "Promotion mode disabled due to an ongoing Calamity", "ko": "진행 중인 재난 때문에 승격 모드를 쓸 수 없음", "status": "reviewed"}
+{"key": "121436", "en": "Move mode disabled due to an ongoing Calamity", "ko": "진행 중인 재난 때문에 이동 모드를 쓸 수 없음", "status": "reviewed"}
+{"key": "121437", "en": "Copy mode disabled due to an ongoing Calamity", "ko": "진행 중인 재난 때문에 복사 모드를 쓸 수 없음", "status": "reviewed"}
+{"key": "121438", "en": "Construction options disabled due to an ongoing Calamity", "ko": "진행 중인 재난 때문에 건설 선택지를 쓸 수 없음", "status": "reviewed"}
+{"key": "121465", "en": "Disabled due to an ongoing Calamity", "ko": "진행 중인 재난 때문에 쓸 수 없음", "status": "reviewed"}
+{"key": "100502", "en": "Goods Overview ([KEYBINDING ui.toggleCentralStorage()])", "ko": "물품 개요 ([KEYBINDING ui.toggleCentralStorage()])", "status": "reviewed"}
+{"key": "100500", "en": "Construction Menu ([KEYBINDING ui.toggleBuildMenu()])", "ko": "건설 메뉴 ([KEYBINDING ui.toggleBuildMenu()])", "status": "reviewed"}
+{"key": "100760", "en": "Place Modules", "ko": "모듈 배치", "status": "reviewed"}
+{"key": "100759", "en": "Occupied module slot", "ko": "사용 중인 모듈 칸", "status": "reviewed"}
+{"key": "100505", "en": "Demolish ([KEYBINDING game.startMouseMode(2001044)])", "ko": "철거 ([KEYBINDING game.startMouseMode(2001044)])", "status": "reviewed"}
+{"key": "100506", "en": "Copy ([KEYBINDING game.startMouseMode(2001043)])", "ko": "복사 ([KEYBINDING game.startMouseMode(2001043)])", "status": "reviewed"}
+{"key": "100504", "en": "Move ([KEYBINDING game.startMouseMode(2001042)])", "ko": "이동 ([KEYBINDING game.startMouseMode(2001042)])", "status": "reviewed"}
+{"key": "102960", "en": "Begin Construction of [NEXT_LEVEL_GUIDNAME]", "ko": "[NEXT_LEVEL_GUIDNAME] 건설 시작", "status": "reviewed"}
+{"key": "103031", "en": "Promotion ([KEYBINDING game.startMouseMode(2001775)])", "ko": "승격 ([KEYBINDING game.startMouseMode(2001775)])", "status": "reviewed"}
+{"key": "109095", "en": "NO LOCA InfoTip Module Primary occupied slot", "ko": null, "status": "keep"}
+{"key": "109097", "en": "NO LOCA InfoTip Module Secondary occupied slot", "ko": null, "status": "keep"}
+{"key": "114942", "en": "Transfer to stock", "ko": "재고로 옮기기", "status": "reviewed"}
+{"key": "116417", "en": "Minimap", "ko": "미니맵", "status": "reviewed"}
+{"key": "120114", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "121357", "en": "Relocation of buildings is disabled", "ko": "건물 이전을 쓸 수 없음", "status": "reviewed"}
+{"key": "102954", "en": "NO LOCA Select Vehicles ([KEYBINDING session.selectNextObject(False)])", "ko": null, "status": "keep"}
+{"key": "102951", "en": "[GUIDNAME 1001544]: [MANA_RESOURCE_CURRENT]/[MANA_RESOURCE_MAX]", "ko": null, "status": "keep"}
+{"key": "108597", "en": "This option is currently disabled", "ko": "이 옵션은 지금 사용할 수 없습니다", "status": "reviewed"}
+{"key": "108609", "en": "NO LOCA InfoTip Forfeit Button", "ko": null, "status": "keep"}

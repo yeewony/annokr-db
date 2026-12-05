@@ -1,0 +1,37 @@
+{"key": "6000376", "en": "Small Container Ship", "ko": "소형 컨테이너선", "status": "reviewed"}
+{"key": "6000460", "en": "Medium Container Ship", "ko": "중형 컨테이너선", "status": "reviewed"}
+{"key": "6000474", "en": "Large Container Ship", "ko": "대형 컨테이너선", "status": "reviewed"}
+{"key": "6000378", "en": "Small Icebreaker", "ko": "소형 쇄빙선", "status": "reviewed"}
+{"key": "6000475", "en": "Medium Icebreaker", "ko": "중형 쇄빙선", "status": "reviewed"}
+{"key": "6000476", "en": "Large Icebreaker", "ko": "대형 쇄빙선", "status": "reviewed"}
+{"key": "6000495", "en": "Small Elevator Car", "ko": "소형 엘리베이터 차량", "status": "reviewed"}
+{"key": "6000496", "en": "Medium Elevator Car", "ko": "중형 엘리베이터 차량", "status": "reviewed"}
+{"key": "6000497", "en": "Large Elevator Car", "ko": "대형 엘리베이터 차량", "status": "reviewed"}
+{"key": "6000437", "en": "Small Cargo Shuttle", "ko": "소형 화물 셔틀", "status": "reviewed"}
+{"key": "6000477", "en": "Medium Cargo Shuttle", "ko": "중형 화물 셔틀", "status": "reviewed"}
+{"key": "6000478", "en": "Large Cargo Shuttle", "ko": "대형 화물 셔틀", "status": "reviewed"}
+{"key": "6000551", "en": "Combat Experience", "ko": "전투 경험", "status": "reviewed"}
+{"key": "6000501", "en": "[GUIDNAME 1001632]", "ko": null, "status": "keep"}
+{"key": "6000502", "en": "[GUIDNAME 1001634]", "ko": null, "status": "keep"}
+{"key": "6000504", "en": "[GUIDNAME 1001378]", "ko": null, "status": "keep"}
+{"key": "6000515", "en": "[GUIDNAME 1001750]", "ko": null, "status": "keep"}
+{"key": "6000500", "en": "[GUIDNAME 1001633]", "ko": null, "status": "keep"}
+{"key": "6000505", "en": "[GUIDNAME 1001379]", "ko": null, "status": "keep"}
+{"key": "6000516", "en": "[GUIDNAME 1001749]", "ko": null, "status": "keep"}
+{"key": "6000503", "en": "[GUIDNAME 1001380]", "ko": null, "status": "keep"}
+{"key": "6000544", "en": "NO LOCA Module Construction Permit electronics & biotech logistics", "ko": null, "status": "keep"}
+{"key": "6000545", "en": "NO LOCA Module Construction Permit electronics & biotech energy", "ko": null, "status": "keep"}
+{"key": "6000546", "en": "NO LOCA Module Construction Permit electronics & biotech workforce", "ko": null, "status": "keep"}
+{"key": "6000541", "en": "NO LOCA Module Construction Permit heavy & mining logistics", "ko": null, "status": "keep"}
+{"key": "6000542", "en": "NO LOCA Module Construction Permit heavy & mining energy", "ko": null, "status": "keep"}
+{"key": "6000543", "en": "NO LOCA Module Construction Permit heavy & mining workforce", "ko": null, "status": "keep"}
+{"key": "6000536", "en": "NO LOCA Module Construction Permit chemical logistics", "ko": null, "status": "keep"}
+{"key": "6000537", "en": "NO LOCA Module Construction Permit chemical energy", "ko": null, "status": "keep"}
+{"key": "6000535", "en": "NO LOCA Module Construction Permit chemical workforce", "ko": null, "status": "keep"}
+{"key": "6000528", "en": "NO LOCA Module Construction Permit energy logistics", "ko": null, "status": "keep"}
+{"key": "6000569", "en": "NO LOCA Module Construction Permit energy workforce", "ko": null, "status": "keep"}
+{"key": "6000530", "en": "NO LOCA Module Construction Permit energy credits", "ko": null, "status": "keep"}
+{"key": "6000531", "en": "NO LOCA Module Construction Permit energy workforce", "ko": null, "status": "keep"}
+{"key": "6000538", "en": "NO LOCA Module Construction Permit agriculture & food logistics", "ko": null, "status": "keep"}
+{"key": "6000539", "en": "NO LOCA Module Construction Permit agriculture & food energy", "ko": null, "status": "keep"}
+{"key": "6000540", "en": "NO LOCA Module Construction Permit agriculture & food workforce", "ko": null, "status": "keep"}

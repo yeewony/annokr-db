@@ -1,0 +1,23 @@
+# 명시한 경로만 공개한다(화이트리스트). 게임 파일(*.rda, file.db, 추출물)은 절대 넣지 않는다.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CREDITS.md
+!/LICENSE
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.yml
+!/anno1404/
+!/anno2070/
+!/anno2205/
+!/anno*/db/
+!/anno*/db/**/
+!/anno*/db/**/*.jsonl
+!/anno*/data/
+!/anno*/data/**/
+!/anno*/data/**/*.tsv
+!/anno*/data/**/*.json
+!/anno*/data/**/*.ttf
+!/anno*/data/**/*.txt
+!/anno*/data/fonts/*.alpha.png

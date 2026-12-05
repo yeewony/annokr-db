@@ -1,0 +1,454 @@
+{"key": "c0001", "en": "ANNO 2070 - DEEP OCEAN", "ko": "ANNO 2070 - 딥 오션", "status": "reviewed"}
+{"key": "c0002", "en": "Development", "ko": "개발", "status": "reviewed"}
+{"key": "c0003", "en": "Production Director", "ko": "제작 디렉터", "status": "reviewed"}
+{"key": "c0004", "en": "Creative Director", "ko": "크리에이티브 디렉터", "status": "reviewed"}
+{"key": "c0005", "en": "Producer", "ko": "프로듀서", "status": "reviewed"}
+{"key": "c0006", "en": "Lead Game Programmers", "ko": "리드 게임 프로그래머", "status": "reviewed"}
+{"key": "c0007", "en": "Head of Graphics and R&D", "ko": "그래픽·연구개발 책임자", "status": "reviewed"}
+{"key": "c0008", "en": "Art Director", "ko": "아트 디렉터", "status": "reviewed"}
+{"key": "c0009", "en": "Lead Game Designer", "ko": "리드 게임 디자이너", "status": "reviewed"}
+{"key": "c0010", "en": "Content Designer", "ko": "콘텐츠 디자이너", "status": "reviewed"}
+{"key": "c0011", "en": "Outsourcing Manager", "ko": "외주 매니저", "status": "reviewed"}
+{"key": "c0012", "en": "Lead Tester", "ko": "리드 테스터", "status": "reviewed"}
+{"key": "c0013", "en": "Game Programmers", "ko": "게임 프로그래머", "status": "reviewed"}
+{"key": "c0014", "en": "3D-Engine Programmers", "ko": "3D 엔진 프로그래머", "status": "reviewed"}
+{"key": "c0015", "en": "Digital Artists", "ko": "디지털 아티스트", "status": "reviewed"}
+{"key": "c0016", "en": "Animator", "ko": "애니메이터", "status": "reviewed"}
+{"key": "c0017", "en": "Concept Artists", "ko": "콘셉트 아티스트", "status": "reviewed"}
+{"key": "c0018", "en": "Interface Designer", "ko": "인터페이스 디자이너", "status": "reviewed"}
+{"key": "c0019", "en": "Game Designers", "ko": "게임 디자이너", "status": "reviewed"}
+{"key": "c0020", "en": "Additional Game Designers", "ko": "추가 게임 디자이너", "status": "reviewed"}
+{"key": "c0021", "en": "Additional Content Designer", "ko": "추가 콘텐츠 디자이너", "status": "reviewed"}
+{"key": "c0022", "en": "Main Game Testers", "ko": "메인 게임 테스터", "status": "reviewed"}
+{"key": "c0023", "en": "Focus Group Support", "ko": "포커스 그룹 지원", "status": "reviewed"}
+{"key": "c0024", "en": "Localization Support", "ko": "현지화 지원", "status": "reviewed"}
+{"key": "c0025", "en": "Game Testers", "ko": "게임 테스터", "status": "reviewed"}
+{"key": "c0026", "en": "Assistant to the Managing Director", "ko": "대표 이사 비서", "status": "reviewed"}
+{"key": "c0027", "en": "Office Assistant", "ko": "사무 보조", "status": "reviewed"}
+{"key": "c0028", "en": "System Administrator", "ko": "시스템 관리자", "status": "reviewed"}
+{"key": "c0029", "en": "2022 PATCH TEAM", "ko": "2022 패치 팀", "status": "reviewed"}
+{"key": "c0030", "en": "Ubisoft Production International", "ko": "Ubisoft Production International", "status": "reviewed"}
+{"key": "c0031", "en": "Engineering-Studio Manager", "ko": "엔지니어링 스튜디오 매니저", "status": "reviewed"}
+{"key": "c0032", "en": "Lead programmer", "ko": "리드 프로그래머", "status": "reviewed"}
+{"key": "c0033", "en": "Programmers", "ko": "프로그래머", "status": "reviewed"}
+{"key": "c0034", "en": "Development Testers", "ko": "개발 테스터", "status": "reviewed"}
+{"key": "c0035", "en": "Ubisoft Mainz", "ko": "Ubisoft Mainz", "status": "reviewed"}
+{"key": "c0036", "en": "Senior Producer", "ko": "시니어 프로듀서", "status": "reviewed"}
+{"key": "c0037", "en": "Production Director", "ko": "제작 디렉터", "status": "reviewed"}
+{"key": "c0038", "en": "Producer", "ko": "프로듀서", "status": "reviewed"}
+{"key": "c0039", "en": "Community Developer", "ko": "커뮤니티 개발자", "status": "reviewed"}
+{"key": "c0040", "en": "Technical Director", "ko": "기술 디렉터", "status": "reviewed"}
+{"key": "c0041", "en": "Programming", "ko": "프로그래밍", "status": "reviewed"}
+{"key": "c0042", "en": "Build Engineer", "ko": "빌드 엔지니어", "status": "reviewed"}
+{"key": "c0043", "en": "QA Manager", "ko": "QA 매니저", "status": "reviewed"}
+{"key": "c0044", "en": "QA Lead", "ko": "QA 리드", "status": "reviewed"}
+{"key": "c0045", "en": "QA Development Tester", "ko": "QA 개발 테스터", "status": "reviewed"}
+{"key": "c0046", "en": "Ubisoft Ukraine QC Studios", "ko": "Ubisoft Ukraine QC Studios", "status": "reviewed"}
+{"key": "c0047", "en": "Ubisoft Kyiv", "ko": "Ubisoft Kyiv", "status": "reviewed"}
+{"key": "c0048", "en": "QC Project Manager", "ko": "QC 프로젝트 매니저", "status": "reviewed"}
+{"key": "c0049", "en": "QC Project Lead", "ko": "QC 프로젝트 리드", "status": "reviewed"}
+{"key": "c0050", "en": "Game Testers", "ko": "게임 테스터", "status": "reviewed"}
+{"key": "c0051", "en": "Ubisoft Odesa", "ko": "Ubisoft Odesa", "status": "reviewed"}
+{"key": "c0052", "en": "Senior QC Project Lead", "ko": "시니어 QC 프로젝트 리드", "status": "reviewed"}
+{"key": "c0053", "en": "Game Testers", "ko": "게임 테스터", "status": "reviewed"}
+{"key": "c0054", "en": "Technical Standards Division", "ko": "기술 표준 부서", "status": "reviewed"}
+{"key": "c0055", "en": "Ubisoft Kyiv", "ko": "Ubisoft Kyiv", "status": "reviewed"}
+{"key": "c0056", "en": "Technical Standards Manager", "ko": "기술 표준 매니저", "status": "reviewed"}
+{"key": "c0057", "en": "UOR/Networking Lead", "ko": "UOR/네트워킹 리드", "status": "reviewed"}
+{"key": "c0058", "en": "Networking Specialists", "ko": "네트워킹 전문가", "status": "reviewed"}
+{"key": "c0059", "en": "UX Requirements Lead", "ko": "UX 요구 사항 리드", "status": "reviewed"}
+{"key": "c0060", "en": "UX Requirements Specialist", "ko": "UX 요구 사항 전문가", "status": "reviewed"}
+{"key": "c0061", "en": "Ubisoft Bucharest", "ko": "Ubisoft Bucharest", "status": "reviewed"}
+{"key": "c0062", "en": "Technical Standards Manager", "ko": "기술 표준 매니저", "status": "reviewed"}
+{"key": "c0063", "en": "QC Tracking Team Lead", "ko": "QC 트래킹 팀 리드", "status": "reviewed"}
+{"key": "c0064", "en": "QC Tracking Specialists", "ko": "QC 트래킹 전문가", "status": "reviewed"}
+{"key": "c0065", "en": "Junior QC Tracking Specialists", "ko": "주니어 QC 트래킹 전문가", "status": "reviewed"}
+{"key": "c0066", "en": "PC Requirements Team Lead", "ko": "PC 요구 사항 팀 리드", "status": "reviewed"}
+{"key": "c0067", "en": "PC Requirements Specialists", "ko": "PC 요구 사항 전문가", "status": "reviewed"}
+{"key": "c0068", "en": "UBISOFT BLUE BYTE STUDIOS", "ko": "UBISOFT BLUE BYTE STUDIOS", "status": "reviewed"}
+{"key": "c0069", "en": "Producing", "ko": "제작", "status": "reviewed"}
+{"key": "c0070", "en": "Managing Director", "ko": "대표 이사", "status": "reviewed"}
+{"key": "c0071", "en": "Director of Product Develpment", "ko": "제품 개발 디렉터", "status": "reviewed"}
+{"key": "c0072", "en": "Associate Producer", "ko": "어소시에이트 프로듀서", "status": "reviewed"}
+{"key": "c0073", "en": "Creative Supervisor & Associate Project Coordinator", "ko": "크리에이티브 수퍼바이저 및 어소시에이트 프로젝트 코디네이터", "status": "reviewed"}
+{"key": "c0074", "en": "Lead Tester", "ko": "리드 테스터", "status": "reviewed"}
+{"key": "c0075", "en": "Testers", "ko": "테스터", "status": "reviewed"}
+{"key": "c0076", "en": "Forum Moderators", "ko": "포럼 운영자", "status": "reviewed"}
+{"key": "c0077", "en": "Data Manager", "ko": "데이터 매니저", "status": "reviewed"}
+{"key": "c0078", "en": "Games Lab Manager", "ko": "게임 랩 매니저", "status": "reviewed"}
+{"key": "c0079", "en": "Playtest Coordinator", "ko": "플레이테스트 코디네이터", "status": "reviewed"}
+{"key": "c0080", "en": "Assistant Playtest Coordinators", "ko": "플레이테스트 보조 코디네이터", "status": "reviewed"}
+{"key": "c0081", "en": "Assistant Playtest Coordinators", "ko": "플레이테스트 보조 코디네이터", "status": "reviewed"}
+{"key": "c0082", "en": "Director of Marketing & Brand Development", "ko": "마케팅·브랜드 개발 디렉터", "status": "reviewed"}
+{"key": "c0083", "en": "International Brand Manager", "ko": "해외 브랜드 매니저", "status": "reviewed"}
+{"key": "c0084", "en": "CRM & PR Manager", "ko": "CRM·PR 매니저", "status": "reviewed"}
+{"key": "c0085", "en": "Online Marketing Manager", "ko": "온라인 마케팅 매니저", "status": "reviewed"}
+{"key": "c0086", "en": "Junior International Product Manager", "ko": "주니어 해외 프로덕트 매니저", "status": "reviewed"}
+{"key": "c0087", "en": "Junior International Marketing Manager", "ko": "주니어 해외 마케팅 매니저", "status": "reviewed"}
+{"key": "c0088", "en": "Marketing Artist Trainee", "ko": "마케팅 아티스트 수습", "status": "reviewed"}
+{"key": "c0089", "en": "DYNAMEDION", "ko": "DYNAMEDION", "status": "reviewed"}
+{"key": "c0090", "en": "Music and Sound", "ko": "음악 및 사운드", "status": "reviewed"}
+{"key": "c0091", "en": "Audio Direction", "ko": "오디오 디렉션", "status": "reviewed"}
+{"key": "c0092", "en": "Original Sound Design", "ko": "오리지널 사운드 디자인", "status": "reviewed"}
+{"key": "c0093", "en": "Original Soundtrack", "ko": "오리지널 사운드트랙", "status": "reviewed"}
+{"key": "c0094", "en": "Orchestrations", "ko": "오케스트레이션", "status": "reviewed"}
+{"key": "c0095", "en": "Orchestras", "ko": "오케스트라", "status": "reviewed"}
+{"key": "c0096", "en": "Conductors", "ko": "지휘", "status": "reviewed"}
+{"key": "c0097", "en": "Choir", "ko": "합창", "status": "reviewed"}
+{"key": "c0098", "en": "Vocal Artist", "ko": "보컬", "status": "reviewed"}
+{"key": "c0099", "en": "Orchestra Recorded, Mixed and Mastered by", "ko": "오케스트라 녹음·믹싱·마스터링", "status": "reviewed"}
+{"key": "c0100", "en": "Recording Engineers", "ko": "녹음 엔지니어", "status": "reviewed"}
+{"key": "c0101", "en": "4-REAL INTERMEDIA", "ko": "4-REAL INTERMEDIA", "status": "reviewed"}
+{"key": "c0102", "en": "Voice Recording (German, French)", "ko": "음성 녹음(독일어, 프랑스어)", "status": "reviewed"}
+{"key": "c0103", "en": "Cast (German Dialogues)", "ko": "출연진(독일어 대사)", "status": "reviewed"}
+{"key": "c0104", "en": "OUTSOURCE MEDIA UK", "ko": "OUTSOURCE MEDIA UK", "status": "reviewed"}
+{"key": "c0105", "en": "Voice Recording (English)", "ko": "음성 녹음(영어)", "status": "reviewed"}
+{"key": "c0106", "en": "Recorded at Outsource Media London", "ko": "녹음 장소: Outsource Media London", "status": "reviewed"}
+{"key": "c0107", "en": "Voice Director", "ko": "음성 디렉터", "status": "reviewed"}
+{"key": "c0108", "en": "Dialogue Engineer", "ko": "대사 엔지니어", "status": "reviewed"}
+{"key": "c0109", "en": "Dialogue Editors", "ko": "대사 편집", "status": "reviewed"}
+{"key": "c0110", "en": "Casting", "ko": "캐스팅", "status": "reviewed"}
+{"key": "c0111", "en": "Production Coordinator", "ko": "제작 코디네이터", "status": "reviewed"}
+{"key": "c0112", "en": "Cast (English Dialogues)", "ko": "출연진(영어 대사)", "status": "reviewed"}
+{"key": "c0113", "en": "LA MARQUE ROSE", "ko": "LA MARQUE ROSE", "status": "reviewed"}
+{"key": "c0114", "en": "Voice Recording (French Dialogues)", "ko": "음성 녹음(프랑스어 대사)", "status": "reviewed"}
+{"key": "c0115", "en": "Voice Director", "ko": "음성 디렉터", "status": "reviewed"}
+{"key": "c0116", "en": "Sound Engineer", "ko": "사운드 엔지니어", "status": "reviewed"}
+{"key": "c0117", "en": "Project Manager", "ko": "프로젝트 매니저", "status": "reviewed"}
+{"key": "c0118", "en": "Artistic Manager", "ko": "아티스틱 매니저", "status": "reviewed"}
+{"key": "c0119", "en": "Audio Manager", "ko": "오디오 매니저", "status": "reviewed"}
+{"key": "c0120", "en": "Localization Manager", "ko": "현지화 매니저", "status": "reviewed"}
+{"key": "c0121", "en": "Cast (French Dialogues)", "ko": "출연진(프랑스어 대사)", "status": "reviewed"}
+{"key": "c0122", "en": "English translation", "ko": "영어 번역", "status": "reviewed"}
+{"key": "c0123", "en": "Manual", "ko": "매뉴얼", "status": "reviewed"}
+{"key": "c0124", "en": "UBISOFT ENTERTAINMENT", "ko": "UBISOFT ENTERTAINMENT", "status": "reviewed"}
+{"key": "c0125", "en": "Publishing and Distribution", "ko": "퍼블리싱 및 유통", "status": "reviewed"}
+{"key": "c0126", "en": "President and CEO", "ko": "회장 겸 CEO", "status": "reviewed"}
+{"key": "c0127", "en": "Executive Director, Worldwide Studios", "ko": "글로벌 스튜디오 총괄 디렉터", "status": "reviewed"}
+{"key": "c0128", "en": "Chief Creative Officer", "ko": "최고 크리에이티브 책임자", "status": "reviewed"}
+{"key": "c0129", "en": "Worldwide Content Director", "ko": "글로벌 콘텐츠 디렉터", "status": "reviewed"}
+{"key": "c0130", "en": "Pre-production Director", "ko": "프리프로덕션 디렉터", "status": "reviewed"}
+{"key": "c0131", "en": "Online Content Director", "ko": "온라인 콘텐츠 디렉터", "status": "reviewed"}
+{"key": "c0132", "en": "Line Designers", "ko": "라인 디자이너", "status": "reviewed"}
+{"key": "c0133", "en": "CCO- Executive Assistant", "ko": "CCO 비서", "status": "reviewed"}
+{"key": "c0134", "en": "Editorial Direction Assistant", "ko": "편집 디렉션 어시스턴트", "status": "reviewed"}
+{"key": "c0135", "en": "Technical and Data Manager Assistant", "ko": "기술·데이터 매니저 어시스턴트", "status": "reviewed"}
+{"key": "c0136", "en": "Ubi IP Director", "ko": "Ubi IP 디렉터", "status": "reviewed"}
+{"key": "c0137", "en": "Gameplay Engineering & Entertainment Analysis Director", "ko": "게임플레이 엔지니어링·엔터테인먼트 분석 디렉터", "status": "reviewed"}
+{"key": "c0138", "en": "Game Analytics Research Director", "ko": "게임 분석 연구 디렉터", "status": "reviewed"}
+{"key": "c0139", "en": "User Research Engineer", "ko": "사용자 조사 엔지니어", "status": "reviewed"}
+{"key": "c0140", "en": "FSO & GD Expert", "ko": "FSO·GD 전문가", "status": "reviewed"}
+{"key": "c0141", "en": "Animation Expert", "ko": "애니메이션 전문가", "status": "reviewed"}
+{"key": "c0142", "en": "Narration & Real Expert", "ko": "내레이션·실사 전문가", "status": "reviewed"}
+{"key": "c0143", "en": "Movie Edition", "ko": "영상 편집", "status": "reviewed"}
+{"key": "c0144", "en": "Story Expert", "ko": "스토리 전문가", "status": "reviewed"}
+{"key": "c0145", "en": "Games Lab Manager", "ko": "게임 랩 매니저", "status": "reviewed"}
+{"key": "c0146", "en": "Production Management Director", "ko": "제작 관리 디렉터", "status": "reviewed"}
+{"key": "c0147", "en": "Associate Production Management Director", "ko": "어소시에이트 제작 관리 디렉터", "status": "reviewed"}
+{"key": "c0148", "en": "Transversal Projects Manager", "ko": "부서 간 프로젝트 매니저", "status": "reviewed"}
+{"key": "c0149", "en": "Productivity Expert", "ko": "생산성 전문가", "status": "reviewed"}
+{"key": "c0150", "en": "Europe Localization Manager", "ko": "유럽 현지화 매니저", "status": "reviewed"}
+{"key": "c0151", "en": "Knowledge Management Production Director", "ko": "지식 관리 제작 디렉터", "status": "reviewed"}
+{"key": "c0152", "en": "Line Producer", "ko": "라인 프로듀서", "status": "reviewed"}
+{"key": "c0153", "en": "Certifications Manager", "ko": "인증 매니저", "status": "reviewed"}
+{"key": "c0154", "en": "Certification Coordinator - Age Rating", "ko": "인증 코디네이터 - 연령 등급", "status": "reviewed"}
+{"key": "c0155", "en": "Certification 1st Party Coordinator", "ko": "퍼스트 파티 인증 코디네이터", "status": "reviewed"}
+{"key": "c0156", "en": "EMEA Certification Specialists", "ko": "EMEA 인증 전문가", "status": "reviewed"}
+{"key": "c0157", "en": "Digital Certification Specialist", "ko": "디지털 인증 전문가", "status": "reviewed"}
+{"key": "c0158", "en": "Certifications Data Manager", "ko": "인증 데이터 매니저", "status": "reviewed"}
+{"key": "c0159", "en": "DMIS Technical Coordinator", "ko": "DMIS 기술 코디네이터", "status": "reviewed"}
+{"key": "c0160", "en": "Worldwide QC Director", "ko": "글로벌 QC 디렉터", "status": "reviewed"}
+{"key": "c0161", "en": "QC Localization Team", "ko": "QC 현지화 팀", "status": "reviewed"}
+{"key": "c0162", "en": "Studio Manager", "ko": "스튜디오 매니저", "status": "reviewed"}
+{"key": "c0163", "en": "QC Unit Manager", "ko": "QC 부서 매니저", "status": "reviewed"}
+{"key": "c0164", "en": "QC Localization Lead", "ko": "QC 현지화 리드", "status": "reviewed"}
+{"key": "c0165", "en": "QC Localization Testers", "ko": "QC 현지화 테스터", "status": "reviewed"}
+{"key": "c0166", "en": "French Tester", "ko": "프랑스어 테스터", "status": "reviewed"}
+{"key": "c0167", "en": "Italian Tester", "ko": "이탈리아어 테스터", "status": "reviewed"}
+{"key": "c0168", "en": "German Tester", "ko": "독일어 테스터", "status": "reviewed"}
+{"key": "c0169", "en": "Spanish Tester", "ko": "스페인어 테스터", "status": "reviewed"}
+{"key": "c0170", "en": "UOR/Networking Team Ubisoft Bucharest", "ko": "UOR/네트워킹 팀 Ubisoft Bucharest", "status": "reviewed"}
+{"key": "c0171", "en": "UOR/Networking Lead", "ko": "UOR/네트워킹 리드", "status": "reviewed"}
+{"key": "c0172", "en": "UOR/Networking Associate Lead", "ko": "UOR/네트워킹 어소시에이트 리드", "status": "reviewed"}
+{"key": "c0173", "en": "UOR/Networking Team", "ko": "UOR/네트워킹 팀", "status": "reviewed"}
+{"key": "c0174", "en": "Special Tests Lead", "ko": "특수 테스트 리드", "status": "reviewed"}
+{"key": "c0175", "en": "Special Tests Team", "ko": "특수 테스트 팀", "status": "reviewed"}
+{"key": "c0176", "en": "QC Compatibility Lead", "ko": "QC 호환성 리드", "status": "reviewed"}
+{"key": "c0177", "en": "Hardware Compatibility Specialist", "ko": "하드웨어 호환성 전문가", "status": "reviewed"}
+{"key": "c0178", "en": "Sound Compatibility Specialist", "ko": "사운드 호환성 전문가", "status": "reviewed"}
+{"key": "c0179", "en": "Compliance ETR Team", "ko": "규정 준수 ETR 팀", "status": "reviewed"}
+{"key": "c0180", "en": "USR Test Department Coordinator", "ko": "USR 테스트 부서 코디네이터", "status": "reviewed"}
+{"key": "c0181", "en": "PC/MAC Compliance Lead", "ko": "PC/MAC 규정 준수 리드", "status": "reviewed"}
+{"key": "c0182", "en": "PC/MAC Compliance Specialists", "ko": "PC/MAC 규정 준수 전문가", "status": "reviewed"}
+{"key": "c0183", "en": "TG Ops / Load Testing Ubisoft Bucharest", "ko": "TG 운영 / 부하 테스트 Ubisoft Bucharest", "status": "reviewed"}
+{"key": "c0184", "en": "Localization Project Manager", "ko": "현지화 프로젝트 매니저", "status": "reviewed"}
+{"key": "c0185", "en": "FRENCH, ITALIAN AND SPANISH LOCALIZATION", "ko": "프랑스어·이탈리아어·스페인어 현지화", "status": "reviewed"}
+{"key": "c0186", "en": "POLISH LOCALIZATION", "ko": "폴란드어 현지화", "status": "reviewed"}
+{"key": "c0187", "en": "CZECH LOCALIZATION", "ko": "체코어 현지화", "status": "reviewed"}
+{"key": "c0188", "en": "RUSSIAN LOCALIZATION", "ko": "러시아어 현지화", "status": "reviewed"}
+{"key": "c0189", "en": "Russian and Polish LOC QA", "ko": "러시아어·폴란드어 현지화 QA", "status": "reviewed"}
+{"key": "c0190", "en": "Project manager", "ko": "프로젝트 매니저", "status": "reviewed"}
+{"key": "c0191", "en": "Team manager", "ko": "팀 매니저", "status": "reviewed"}
+{"key": "c0192", "en": "Lead tester", "ko": "리드 테스터", "status": "reviewed"}
+{"key": "c0193", "en": "Linguistic tester", "ko": "언어 테스터", "status": "reviewed"}
+{"key": "c0194", "en": "© 2012 Ubisoft Entertainment. All Rights Reserved. Anno 2070, Ubisoft and the Ubisoft logo are trademarks of Ubisoft Entertainment in the US and/or other countries. Produced by Blue Byte. Developed by Related Designs. Blue Byte and the Blue Byte logo are trademarks of Ubisoft GmbH n the US and/or other countries.", "ko": "© 2012 Ubisoft Entertainment. All Rights Reserved. Anno 2070, Ubisoft 및 Ubisoft 로고는 미국 및/또는 기타 국가에서 Ubisoft Entertainment의 상표입니다. 제작: Blue Byte. 개발: Related Designs. Blue Byte 및 Blue Byte 로고는 미국 및/또는 기타 국가에서 Ubisoft GmbH의 상표입니다.", "status": "reviewed"}
+{"key": "c0195", "en": "ANNO 2070", "ko": "ANNO 2070", "status": "reviewed"}
+{"key": "c0196", "en": "Development", "ko": "개발", "status": "reviewed"}
+{"key": "c0197", "en": "Production Director", "ko": "제작 디렉터", "status": "reviewed"}
+{"key": "c0198", "en": "Creative Director", "ko": "크리에이티브 디렉터", "status": "reviewed"}
+{"key": "c0199", "en": "Associate Producer", "ko": "어소시에이트 프로듀서", "status": "reviewed"}
+{"key": "c0200", "en": "Lead Game Programmers", "ko": "리드 게임 프로그래머", "status": "reviewed"}
+{"key": "c0201", "en": "Head of Graphics and R&D", "ko": "그래픽·연구개발 책임자", "status": "reviewed"}
+{"key": "c0202", "en": "Art Director", "ko": "아트 디렉터", "status": "reviewed"}
+{"key": "c0203", "en": "Lead Game Designer", "ko": "리드 게임 디자이너", "status": "reviewed"}
+{"key": "c0204", "en": "Lead Level Designer", "ko": "리드 레벨 디자이너", "status": "reviewed"}
+{"key": "c0205", "en": "Outsourcing Manager", "ko": "외주 매니저", "status": "reviewed"}
+{"key": "c0206", "en": "Head of Localization & QA", "ko": "현지화·QA 책임자", "status": "reviewed"}
+{"key": "c0207", "en": "Lead Tester", "ko": "리드 테스터", "status": "reviewed"}
+{"key": "c0208", "en": "Game Programmers", "ko": "게임 프로그래머", "status": "reviewed"}
+{"key": "c0209", "en": "Additional Game Programmers", "ko": "추가 게임 프로그래머", "status": "reviewed"}
+{"key": "c0210", "en": "3D-Engine Programmers", "ko": "3D 엔진 프로그래머", "status": "reviewed"}
+{"key": "c0211", "en": "Digital Artists", "ko": "디지털 아티스트", "status": "reviewed"}
+{"key": "c0212", "en": "Animator", "ko": "애니메이터", "status": "reviewed"}
+{"key": "c0213", "en": "Concept Artists", "ko": "콘셉트 아티스트", "status": "reviewed"}
+{"key": "c0214", "en": "Additional Artists", "ko": "추가 아티스트", "status": "reviewed"}
+{"key": "c0215", "en": "Interface Designer", "ko": "인터페이스 디자이너", "status": "reviewed"}
+{"key": "c0216", "en": "Game Designers", "ko": "게임 디자이너", "status": "reviewed"}
+{"key": "c0217", "en": "Game Writer", "ko": "게임 작가", "status": "reviewed"}
+{"key": "c0218", "en": "Additional Game Designers", "ko": "추가 게임 디자이너", "status": "reviewed"}
+{"key": "c0219", "en": "Level Designers", "ko": "레벨 디자이너", "status": "reviewed"}
+{"key": "c0220", "en": "Main Game Testers", "ko": "메인 게임 테스터", "status": "reviewed"}
+{"key": "c0221", "en": "Localization & Build Coordinator", "ko": "현지화·빌드 코디네이터", "status": "reviewed"}
+{"key": "c0222", "en": "Game Testers", "ko": "게임 테스터", "status": "reviewed"}
+{"key": "c0223", "en": "Testing - Research & Feedback", "ko": "테스트 - 조사 및 피드백", "status": "reviewed"}
+{"key": "c0224", "en": "Assistant to the Managing Director", "ko": "대표 이사 비서", "status": "reviewed"}
+{"key": "c0225", "en": "Office Assistant", "ko": "사무 보조", "status": "reviewed"}
+{"key": "c0226", "en": "System Administrator", "ko": "시스템 관리자", "status": "reviewed"}
+{"key": "c0227", "en": "UBISOFT BLUE BYTE STUDIOS", "ko": "UBISOFT BLUE BYTE STUDIOS", "status": "reviewed"}
+{"key": "c0228", "en": "Producing", "ko": "제작", "status": "reviewed"}
+{"key": "c0229", "en": "Managing Director", "ko": "대표 이사", "status": "reviewed"}
+{"key": "c0230", "en": "Head of Production", "ko": "제작 책임자", "status": "reviewed"}
+{"key": "c0231", "en": "Project Coordinator", "ko": "프로젝트 코디네이터", "status": "reviewed"}
+{"key": "c0232", "en": "Creative Supervisor & Associate Project Coordinator", "ko": "크리에이티브 수퍼바이저 및 어소시에이트 프로젝트 코디네이터", "status": "reviewed"}
+{"key": "c0233", "en": "Lead Tester", "ko": "리드 테스터", "status": "reviewed"}
+{"key": "c0234", "en": "Testers", "ko": "테스터", "status": "reviewed"}
+{"key": "c0235", "en": "Data Manager", "ko": "데이터 매니저", "status": "reviewed"}
+{"key": "c0236", "en": "Games Lab Manager", "ko": "게임 랩 매니저", "status": "reviewed"}
+{"key": "c0237", "en": "Playtest Coordinator", "ko": "플레이테스트 코디네이터", "status": "reviewed"}
+{"key": "c0238", "en": "Assistant Playtest Coordinator", "ko": "플레이테스트 보조 코디네이터", "status": "reviewed"}
+{"key": "c0239", "en": "Head of Marketing & Brand Development", "ko": "마케팅·브랜드 개발 책임자", "status": "reviewed"}
+{"key": "c0240", "en": "Junior International Product Manager", "ko": "주니어 해외 프로덕트 매니저", "status": "reviewed"}
+{"key": "c0241", "en": "VIRGIN LANDS", "ko": "VIRGIN LANDS", "status": "reviewed"}
+{"key": "c0242", "en": "3D-Graphics", "ko": "3D 그래픽", "status": "reviewed"}
+{"key": "c0243", "en": "Art Direction", "ko": "아트 디렉션", "status": "reviewed"}
+{"key": "c0244", "en": "Artists", "ko": "아티스트", "status": "reviewed"}
+{"key": "c0245", "en": "DISTORTUM", "ko": "DISTORTUM", "status": "reviewed"}
+{"key": "c0246", "en": "3D-Graphics", "ko": "3D 그래픽", "status": "reviewed"}
+{"key": "c0247", "en": "Art Director", "ko": "아트 디렉터", "status": "reviewed"}
+{"key": "c0248", "en": "PIXELTEK GAMING SOLUTIONS", "ko": "PIXELTEK GAMING SOLUTIONS", "status": "reviewed"}
+{"key": "c0249", "en": "Additional 3D-Graphics", "ko": "추가 3D 그래픽", "status": "reviewed"}
+{"key": "c0250", "en": "Lead Artist", "ko": "리드 아티스트", "status": "reviewed"}
+{"key": "c0251", "en": "3D-Artists", "ko": "3D 아티스트", "status": "reviewed"}
+{"key": "c0252", "en": "Producer", "ko": "프로듀서", "status": "reviewed"}
+{"key": "c0253", "en": "CREATURE FACTORY", "ko": "CREATURE FACTORY", "status": "reviewed"}
+{"key": "c0254", "en": "Additional 3D-Graphics", "ko": "추가 3D 그래픽", "status": "reviewed"}
+{"key": "c0255", "en": "3D-Modeling and Texturing", "ko": "3D 모델링 및 텍스처링", "status": "reviewed"}
+{"key": "c0256", "en": "Additional Concept Artists", "ko": "추가 콘셉트 아티스트", "status": "reviewed"}
+{"key": "c0257", "en": "DYNAMEDION", "ko": "DYNAMEDION", "status": "reviewed"}
+{"key": "c0258", "en": "Music and Sound", "ko": "음악 및 사운드", "status": "reviewed"}
+{"key": "c0259", "en": "Audio Direction", "ko": "오디오 디렉션", "status": "reviewed"}
+{"key": "c0260", "en": "Original Sound Design", "ko": "오리지널 사운드 디자인", "status": "reviewed"}
+{"key": "c0261", "en": "Original Soundtrack", "ko": "오리지널 사운드트랙", "status": "reviewed"}
+{"key": "c0262", "en": "Orchestrations", "ko": "오케스트레이션", "status": "reviewed"}
+{"key": "c0263", "en": "Orchestras", "ko": "오케스트라", "status": "reviewed"}
+{"key": "c0264", "en": "Conductors", "ko": "지휘", "status": "reviewed"}
+{"key": "c0265", "en": "Choir", "ko": "합창", "status": "reviewed"}
+{"key": "c0266", "en": "Vocal Artist", "ko": "보컬", "status": "reviewed"}
+{"key": "c0267", "en": "Orchestra Recorded, Mixed and Mastered by", "ko": "오케스트라 녹음·믹싱·마스터링", "status": "reviewed"}
+{"key": "c0268", "en": "Recording Engineers", "ko": "녹음 엔지니어", "status": "reviewed"}
+{"key": "c0269", "en": "4-REAL INTERMEDIA", "ko": "4-REAL INTERMEDIA", "status": "reviewed"}
+{"key": "c0270", "en": "Voice Recording (German, French)", "ko": "음성 녹음(독일어, 프랑스어)", "status": "reviewed"}
+{"key": "c0271", "en": "Cast (German Dialogues)", "ko": "출연진(독일어 대사)", "status": "reviewed"}
+{"key": "c0272", "en": "OUTSOURCE MEDIA UK", "ko": "OUTSOURCE MEDIA UK", "status": "reviewed"}
+{"key": "c0273", "en": "Voice Recording (English)", "ko": "음성 녹음(영어)", "status": "reviewed"}
+{"key": "c0274", "en": "Recorded at Outsource Media London", "ko": "녹음 장소: Outsource Media London", "status": "reviewed"}
+{"key": "c0275", "en": "Voice Director", "ko": "음성 디렉터", "status": "reviewed"}
+{"key": "c0276", "en": "Dialogue Engineer", "ko": "대사 엔지니어", "status": "reviewed"}
+{"key": "c0277", "en": "Dialogue Editors", "ko": "대사 편집", "status": "reviewed"}
+{"key": "c0278", "en": "Casting", "ko": "캐스팅", "status": "reviewed"}
+{"key": "c0279", "en": "Production Coordinator", "ko": "제작 코디네이터", "status": "reviewed"}
+{"key": "c0280", "en": "Cast (English Dialogues)", "ko": "출연진(영어 대사)", "status": "reviewed"}
+{"key": "c0281", "en": "LA MARQUE ROSE", "ko": "LA MARQUE ROSE", "status": "reviewed"}
+{"key": "c0282", "en": "Voice Recording (French Dialogues)", "ko": "음성 녹음(프랑스어 대사)", "status": "reviewed"}
+{"key": "c0283", "en": "Voice Director", "ko": "음성 디렉터", "status": "reviewed"}
+{"key": "c0284", "en": "Sound Engineer", "ko": "사운드 엔지니어", "status": "reviewed"}
+{"key": "c0285", "en": "Project Manager", "ko": "프로젝트 매니저", "status": "reviewed"}
+{"key": "c0286", "en": "Artistic Manager", "ko": "아티스틱 매니저", "status": "reviewed"}
+{"key": "c0287", "en": "Audio Manager", "ko": "오디오 매니저", "status": "reviewed"}
+{"key": "c0288", "en": "Localization Manager", "ko": "현지화 매니저", "status": "reviewed"}
+{"key": "c0289", "en": "Cast (French Dialogues)", "ko": "출연진(프랑스어 대사)", "status": "reviewed"}
+{"key": "c0290", "en": "Localization", "ko": "현지화", "status": "reviewed"}
+{"key": "c0291", "en": "Manual", "ko": "매뉴얼", "status": "reviewed"}
+{"key": "c0292", "en": "Enzyme Testing Labs", "ko": "Enzyme Testing Labs", "status": "reviewed"}
+{"key": "c0293", "en": "Worldwide Production Director", "ko": "글로벌 제작 디렉터", "status": "reviewed"}
+{"key": "c0294", "en": "Head of Production", "ko": "제작 책임자", "status": "reviewed"}
+{"key": "c0295", "en": "Project Managers", "ko": "프로젝트 매니저", "status": "reviewed"}
+{"key": "c0296", "en": "Localization Testers", "ko": "현지화 테스터", "status": "reviewed"}
+{"key": "c0297", "en": "UK English", "ko": "영어(영국)", "status": "reviewed"}
+{"key": "c0298", "en": "French", "ko": "프랑스어", "status": "reviewed"}
+{"key": "c0299", "en": "Italian", "ko": "이탈리아어", "status": "reviewed"}
+{"key": "c0300", "en": "Spanish", "ko": "스페인어", "status": "reviewed"}
+{"key": "c0301", "en": "Czech", "ko": "체코어", "status": "reviewed"}
+{"key": "c0302", "en": "Polish", "ko": "폴란드어", "status": "reviewed"}
+{"key": "c0303", "en": "Russian", "ko": "러시아어", "status": "reviewed"}
+{"key": "c0304", "en": "UBISOFT ENTERTAINMENT", "ko": "UBISOFT ENTERTAINMENT", "status": "reviewed"}
+{"key": "c0305", "en": "Publishing and Distribution", "ko": "퍼블리싱 및 유통", "status": "reviewed"}
+{"key": "c0306", "en": "President and CEO", "ko": "회장 겸 CEO", "status": "reviewed"}
+{"key": "c0307", "en": "Executive Director, Worldwide Studios", "ko": "글로벌 스튜디오 총괄 디렉터", "status": "reviewed"}
+{"key": "c0308", "en": "Chief Creative Officer", "ko": "최고 크리에이티브 책임자", "status": "reviewed"}
+{"key": "c0309", "en": "Worldwide Content Director", "ko": "글로벌 콘텐츠 디렉터", "status": "reviewed"}
+{"key": "c0310", "en": "Production Content Director", "ko": "제작 콘텐츠 디렉터", "status": "reviewed"}
+{"key": "c0311", "en": "Pre-Production Director", "ko": "프리프로덕션 디렉터", "status": "reviewed"}
+{"key": "c0312", "en": "Game Design Conception Director", "ko": "게임 디자인 구상 디렉터", "status": "reviewed"}
+{"key": "c0313", "en": "Game Content Manager", "ko": "게임 콘텐츠 매니저", "status": "reviewed"}
+{"key": "c0314", "en": "Game Content Manager Junior", "ko": "주니어 게임 콘텐츠 매니저", "status": "reviewed"}
+{"key": "c0315", "en": "CCO- Executive Assistant", "ko": "CCO 비서", "status": "reviewed"}
+{"key": "c0316", "en": "Editorial Direction Assistant", "ko": "편집 디렉션 어시스턴트", "status": "reviewed"}
+{"key": "c0317", "en": "Technical and Data Manager Assistant", "ko": "기술·데이터 매니저 어시스턴트", "status": "reviewed"}
+{"key": "c0318", "en": "New IP & UBI IP Director", "ko": "신규 IP 및 UBI IP 디렉터", "status": "reviewed"}
+{"key": "c0319", "en": "IP Development", "ko": "IP 개발", "status": "reviewed"}
+{"key": "c0320", "en": "Scenario Director", "ko": "시나리오 디렉터", "status": "reviewed"}
+{"key": "c0321", "en": "Gameplay Engineering & Entertainment Analysis Director", "ko": "게임플레이 엔지니어링·엔터테인먼트 분석 디렉터", "status": "reviewed"}
+{"key": "c0322", "en": "Process & Methods Director", "ko": "프로세스·방법론 디렉터", "status": "reviewed"}
+{"key": "c0323", "en": "Worldwide Studios Casual Games – Online Director", "ko": "글로벌 스튜디오 캐주얼 게임 – 온라인 디렉터", "status": "reviewed"}
+{"key": "c0324", "en": "Online Services Manager", "ko": "온라인 서비스 매니저", "status": "reviewed"}
+{"key": "c0325", "en": "Online Services Coordinator", "ko": "온라인 서비스 코디네이터", "status": "reviewed"}
+{"key": "c0326", "en": "Online Games Assistant", "ko": "온라인 게임 어시스턴트", "status": "reviewed"}
+{"key": "c0327", "en": "Online Business Coordination Manager", "ko": "온라인 비즈니스 조정 매니저", "status": "reviewed"}
+{"key": "c0328", "en": "Online Services Operations Coordinator", "ko": "온라인 서비스 운영 코디네이터", "status": "reviewed"}
+{"key": "c0329", "en": "Online Technical Coordination Manager", "ko": "온라인 기술 조정 매니저", "status": "reviewed"}
+{"key": "c0330", "en": "Web Services Manager", "ko": "웹 서비스 매니저", "status": "reviewed"}
+{"key": "c0331", "en": "Web Services Technical Manager", "ko": "웹 서비스 기술 매니저", "status": "reviewed"}
+{"key": "c0332", "en": "Web Services Technical Assistant", "ko": "웹 서비스 기술 어시스턴트", "status": "reviewed"}
+{"key": "c0333", "en": "Web Production Manager", "ko": "웹 제작 매니저", "status": "reviewed"}
+{"key": "c0334", "en": "Web Producers", "ko": "웹 프로듀서", "status": "reviewed"}
+{"key": "c0335", "en": "Web Producer Assistant", "ko": "웹 프로듀서 어시스턴트", "status": "reviewed"}
+{"key": "c0336", "en": "Web Applications Manager", "ko": "웹 애플리케이션 매니저", "status": "reviewed"}
+{"key": "c0337", "en": "Web Applications Project Managers", "ko": "웹 애플리케이션 프로젝트 매니저", "status": "reviewed"}
+{"key": "c0338", "en": "Worldwide Production Coordination Director", "ko": "글로벌 제작 조정 디렉터", "status": "reviewed"}
+{"key": "c0339", "en": "Senior Production Coordination Manager", "ko": "시니어 제작 조정 매니저", "status": "reviewed"}
+{"key": "c0340", "en": "Production Coordination Manager(S)", "ko": "제작 조정 매니저", "status": "reviewed"}
+{"key": "c0341", "en": "DMIS Manager", "ko": "DMIS 매니저", "status": "reviewed"}
+{"key": "c0342", "en": "DMIS Technical Coordinator", "ko": "DMIS 기술 코디네이터", "status": "reviewed"}
+{"key": "c0343", "en": "DMIS Mastering Specialist", "ko": "DMIS 마스터링 전문가", "status": "reviewed"}
+{"key": "c0344", "en": "Certification Manager", "ko": "인증 매니저", "status": "reviewed"}
+{"key": "c0345", "en": "Certification Coordinator - Age Rating", "ko": "인증 코디네이터 - 연령 등급", "status": "reviewed"}
+{"key": "c0346", "en": "Age Rating Assistant", "ko": "연령 등급 어시스턴트", "status": "reviewed"}
+{"key": "c0347", "en": "EMEA Certification Specialists", "ko": "EMEA 인증 전문가", "status": "reviewed"}
+{"key": "c0348", "en": "Certification Assistant", "ko": "인증 어시스턴트", "status": "reviewed"}
+{"key": "c0349", "en": "US Director, Production Planning & Customer Support", "ko": "미국 제작 계획·고객 지원 디렉터", "status": "reviewed"}
+{"key": "c0350", "en": "US Production Planning Manager", "ko": "미국 제작 계획 매니저", "status": "reviewed"}
+{"key": "c0351", "en": "US Production Coordinator", "ko": "미국 제작 코디네이터", "status": "reviewed"}
+{"key": "c0352", "en": "Uplay", "ko": "Uplay", "status": "reviewed"}
+{"key": "c0353", "en": "Technical Directors", "ko": "기술 디렉터", "status": "reviewed"}
+{"key": "c0354", "en": "Production Manager", "ko": "제작 매니저", "status": "reviewed"}
+{"key": "c0355", "en": "Digital Strategy", "ko": "디지털 전략", "status": "reviewed"}
+{"key": "c0356", "en": "Design", "ko": "디자인", "status": "reviewed"}
+{"key": "c0357", "en": "Game Designer", "ko": "게임 디자이너", "status": "reviewed"}
+{"key": "c0358", "en": "UI Design", "ko": "UI 디자인", "status": "reviewed"}
+{"key": "c0359", "en": "Operations", "ko": "운영", "status": "reviewed"}
+{"key": "c0360", "en": "Technical Lead", "ko": "기술 리드", "status": "reviewed"}
+{"key": "c0361", "en": "Product Manager", "ko": "프로덕트 매니저", "status": "reviewed"}
+{"key": "c0362", "en": "Programmer", "ko": "프로그래머", "status": "reviewed"}
+{"key": "c0363", "en": "Web Services", "ko": "웹 서비스", "status": "reviewed"}
+{"key": "c0364", "en": "Technical Lead", "ko": "기술 리드", "status": "reviewed"}
+{"key": "c0365", "en": "Programmers", "ko": "프로그래머", "status": "reviewed"}
+{"key": "c0366", "en": "Engine", "ko": "엔진", "status": "reviewed"}
+{"key": "c0367", "en": "Technical Lead", "ko": "기술 리드", "status": "reviewed"}
+{"key": "c0368", "en": "Programmers", "ko": "프로그래머", "status": "reviewed"}
+{"key": "c0369", "en": "Technology Group", "ko": "기술 그룹", "status": "reviewed"}
+{"key": "c0370", "en": "Technology Group Director", "ko": "기술 그룹 디렉터", "status": "reviewed"}
+{"key": "c0371", "en": "Technology Group Deputy Directors", "ko": "기술 그룹 부디렉터", "status": "reviewed"}
+{"key": "c0372", "en": "Management Team", "ko": "관리 팀", "status": "reviewed"}
+{"key": "c0373", "en": "Middleware Product Manager", "ko": "미들웨어 프로덕트 매니저", "status": "reviewed"}
+{"key": "c0374", "en": "Middleware Engineering Leads", "ko": "미들웨어 엔지니어링 리드", "status": "reviewed"}
+{"key": "c0375", "en": "Online Engineering Leads", "ko": "온라인 엔지니어링 리드", "status": "reviewed"}
+{"key": "c0376", "en": "Service Team", "ko": "서비스 팀", "status": "reviewed"}
+{"key": "c0377", "en": "Service Team Product Manager", "ko": "서비스 팀 프로덕트 매니저", "status": "reviewed"}
+{"key": "c0378", "en": "QA Team Lead", "ko": "QA 팀 리드", "status": "reviewed"}
+{"key": "c0379", "en": "Tool Programmers", "ko": "툴 프로그래머", "status": "reviewed"}
+{"key": "c0380", "en": "Release and build specialists", "ko": "릴리스·빌드 전문가", "status": "reviewed"}
+{"key": "c0381", "en": "Technical Writer", "ko": "테크니컬 라이터", "status": "reviewed"}
+{"key": "c0382", "en": "Interface Designer", "ko": "인터페이스 디자이너", "status": "reviewed"}
+{"key": "c0383", "en": "Gear Team", "ko": "Gear 팀", "status": "reviewed"}
+{"key": "c0384", "en": "Team Lead", "ko": "팀 리드", "status": "reviewed"}
+{"key": "c0385", "en": "Gear Programmers", "ko": "Gear 프로그래머", "status": "reviewed"}
+{"key": "c0386", "en": "Tool Programmers", "ko": "툴 프로그래머", "status": "reviewed"}
+{"key": "c0387", "en": "Rendez-Vous Platform Team", "ko": "Rendez-Vous 플랫폼 팀", "status": "reviewed"}
+{"key": "c0388", "en": "Product Managers", "ko": "프로덕트 매니저", "status": "reviewed"}
+{"key": "c0389", "en": "Team Leads", "ko": "팀 리드", "status": "reviewed"}
+{"key": "c0390", "en": "Programmers", "ko": "프로그래머", "status": "reviewed"}
+{"key": "c0391", "en": "Tool Programmers", "ko": "툴 프로그래머", "status": "reviewed"}
+{"key": "c0392", "en": "Build Specialist", "ko": "빌드 전문가", "status": "reviewed"}
+{"key": "c0393", "en": "Online Operation Team", "ko": "온라인 운영 팀", "status": "reviewed"}
+{"key": "c0394", "en": "Team Lead", "ko": "팀 리드", "status": "reviewed"}
+{"key": "c0395", "en": "Operation Coordinator", "ko": "운영 코디네이터", "status": "reviewed"}
+{"key": "c0396", "en": "Technical Architect", "ko": "기술 아키텍트", "status": "reviewed"}
+{"key": "c0397", "en": "DBAs", "ko": "데이터베이스 관리자", "status": "reviewed"}
+{"key": "c0398", "en": "Tool Programmers", "ko": "툴 프로그래머", "status": "reviewed"}
+{"key": "c0399", "en": "Support Specialist", "ko": "지원 전문가", "status": "reviewed"}
+{"key": "c0400", "en": "This product contains copyrighted material owned or distributed under authority by Quazal Technologies, Inc. Copyright 1998-2011, Quazal Technologies Inc. All Rights Reserved.", "ko": "이 제품에는 Quazal Technologies, Inc.가 소유하거나 그 권한에 따라 배포되는 저작물이 포함되어 있습니다. Copyright 1998-2011, Quazal Technologies Inc. All Rights Reserved.", "status": "reviewed"}
+{"key": "c0401", "en": "Multiplayer Engine Team", "ko": "멀티플레이 엔진 팀", "status": "reviewed"}
+{"key": "c0402", "en": "Team Lead", "ko": "팀 리드", "status": "reviewed"}
+{"key": "c0403", "en": "Programmers", "ko": "프로그래머", "status": "reviewed"}
+{"key": "c0404", "en": "Multiplayer Connectivity by Quazal This product contains copyrighted material owned or distributed under authority by Quazal Technologies, Inc. Copyright 1998-2011, Quazal Technologies Inc. All Rights Reserved.", "ko": "멀티플레이 연결: Quazal. 이 제품에는 Quazal Technologies, Inc.가 소유하거나 그 권한에 따라 배포되는 저작물이 포함되어 있습니다. Copyright 1998-2011, Quazal Technologies Inc. All Rights Reserved.", "status": "reviewed"}
+{"key": "c0405", "en": "User Experience", "ko": "사용자 경험", "status": "reviewed"}
+{"key": "c0406", "en": "Team Lead", "ko": "팀 리드", "status": "reviewed"}
+{"key": "c0407", "en": "Action Script Developers", "ko": "액션스크립트 개발자", "status": "reviewed"}
+{"key": "c0408", "en": "Tools & Automation", "ko": "툴·자동화", "status": "reviewed"}
+{"key": "c0409", "en": "Team Lead", "ko": "팀 리드", "status": "reviewed"}
+{"key": "c0410", "en": "Tools Programmers", "ko": "툴 프로그래머", "status": "reviewed"}
+{"key": "c0411", "en": "Tool Support Specialist", "ko": "툴 지원 전문가", "status": "reviewed"}
+{"key": "c0412", "en": "Release & Build Specialists", "ko": "릴리스·빌드 전문가", "status": "reviewed"}
+{"key": "c0413", "en": "Art", "ko": "아트", "status": "reviewed"}
+{"key": "c0414", "en": "Menu and UI Graphics", "ko": "메뉴·UI 그래픽", "status": "reviewed"}
+{"key": "c0415", "en": "Mobile", "ko": "모바일", "status": "reviewed"}
+{"key": "c0416", "en": "Programmers", "ko": "프로그래머", "status": "reviewed"}
+{"key": "c0417", "en": "North American Age Rating Manager", "ko": "북미 연령 등급 매니저", "status": "reviewed"}
+{"key": "c0418", "en": "North American Age Rating Coordinator", "ko": "북미 연령 등급 코디네이터", "status": "reviewed"}
+{"key": "c0419", "en": "North American Age Rating Specialist", "ko": "북미 연령 등급 전문가", "status": "reviewed"}
+{"key": "c0420", "en": "Studios Operations Director", "ko": "스튜디오 운영 디렉터", "status": "reviewed"}
+{"key": "c0421", "en": "Games Lab Manager", "ko": "게임 랩 매니저", "status": "reviewed"}
+{"key": "c0422", "en": "Global Brand Strategy Director", "ko": "글로벌 브랜드 전략 디렉터", "status": "reviewed"}
+{"key": "c0423", "en": "Head of CMK", "ko": "CMK 책임자", "status": "reviewed"}
+{"key": "c0424", "en": "CMK Director, Traditional Games", "ko": "CMK 디렉터(전통 게임)", "status": "reviewed"}
+{"key": "c0425", "en": "Consumer Research Senior Analysts", "ko": "소비자 조사 시니어 분석가", "status": "reviewed"}
+{"key": "c0426", "en": "Consumer Research Analysts", "ko": "소비자 조사 분석가", "status": "reviewed"}
+{"key": "c0427", "en": "Worldwide QC Director", "ko": "글로벌 QC 디렉터", "status": "reviewed"}
+{"key": "c0428", "en": "Special Test Team Ubisoft Romania", "ko": "특수 테스트 팀 Ubisoft Romania", "status": "reviewed"}
+{"key": "c0429", "en": "USR Test Department Coordinator", "ko": "USR 테스트 부서 코디네이터", "status": "reviewed"}
+{"key": "c0430", "en": "PC/MAC Compliance Lead", "ko": "PC/MAC 규정 준수 리드", "status": "reviewed"}
+{"key": "c0431", "en": "PC/MAC Compliance Specialists", "ko": "PC/MAC 규정 준수 전문가", "status": "reviewed"}
+{"key": "c0432", "en": "UOR Team Ubisoft Romania", "ko": "UOR 팀 Ubisoft Romania", "status": "reviewed"}
+{"key": "c0433", "en": "Compatibility Lab Ubisoft Romania", "ko": "호환성 랩 Ubisoft Romania", "status": "reviewed"}
+{"key": "c0434", "en": "QC Compatibility Lead", "ko": "QC 호환성 리드", "status": "reviewed"}
+{"key": "c0435", "en": "QC Compatibility Specialist", "ko": "QC 호환성 전문가", "status": "reviewed"}
+{"key": "c0436", "en": "Localization Project Manager", "ko": "현지화 프로젝트 매니저", "status": "reviewed"}
+{"key": "c0437", "en": "QC Localization Team - Ubisoft Bucharest", "ko": "QC 현지화 팀 - Ubisoft Bucharest", "status": "reviewed"}
+{"key": "c0438", "en": "Studio Manager", "ko": "스튜디오 매니저", "status": "reviewed"}
+{"key": "c0439", "en": "Quality Control Coordinator", "ko": "품질 관리 코디네이터", "status": "reviewed"}
+{"key": "c0440", "en": "QC Localization Lead", "ko": "QC 현지화 리드", "status": "reviewed"}
+{"key": "c0441", "en": "QC Localization Testers", "ko": "QC 현지화 테스터", "status": "reviewed"}
+{"key": "c0442", "en": "Polish", "ko": "폴란드어", "status": "reviewed"}
+{"key": "c0443", "en": "Russian", "ko": "러시아어", "status": "reviewed"}
+{"key": "c0444", "en": "LEGAL", "ko": "법적 고지", "status": "reviewed"}
+{"key": "c0445", "en": "This software contains source code provided by NVIDIA Corporation.", "ko": "이 소프트웨어에는 NVIDIA Corporation이 제공한 소스 코드가 포함되어 있습니다.", "status": "reviewed"}
+{"key": "c0446", "en": "Uses BINK VIDEO Technology Copyright (c) 1997-2011 by RAD Game Tools, Inc..", "ko": "BINK VIDEO 기술 사용. Copyright (c) 1997-2011 by RAD Game Tools, Inc.", "status": "reviewed"}
+{"key": "c0447", "en": "Contains images courtesy of the National Aeronautics and Space Administration (NASA).", "ko": "미국 항공우주국(NASA)이 제공한 이미지가 포함되어 있습니다.", "status": "reviewed"}
+{"key": "c0448", "en": "FMOD Sound System, copyright © Firelight Technologies Pty, Ltd., 1994-2011.", "ko": "FMOD Sound System, copyright © Firelight Technologies Pty, Ltd., 1994-2011.", "status": "reviewed"}
+{"key": "c0449", "en": "MPEG Layer-3 audio coding technology licensed from Fraunhofer IIS and Thomson Licensing.", "ko": "MPEG Layer-3 오디오 코딩 기술은 Fraunhofer IIS 및 Thomson의 라이선스를 받아 사용합니다.", "status": "reviewed"}
+{"key": "c0450", "en": "Magistral Medium is distributed by Monotype Imaging under license from ParaType Inc. Magistral is a trademark of ParaType Inc. registered in the U.S. Patent and Trademark Office and certain other jurisdictions. Monotype Imaging is a trademark of Monotype Imaging Holdings Inc. which is registered in the U.S. Patent and Trademark Office and certain other jurisdictions.", "ko": "Magistral Medium은 ParaType Inc.의 라이선스에 따라 Monotype Imaging이 배포합니다. Magistral은 미국 특허상표청 및 일부 기타 관할 지역에 등록된 ParaType Inc.의 상표입니다. Monotype Imaging은 미국 특허상표청 및 일부 기타 관할 지역에 등록된 Monotype Imaging Holdings Inc.의 상표입니다.", "status": "reviewed"}
+{"key": "c0451", "en": "Awesomium © 2010 Khrona LLC. All rights reserved. Awesomium is a trademark of Khrona LLC.Copyright © 2008. The Chromium Authors. All rights reserved. Copyright (c) 1995-2009 International Business Machines Corporation and others. All rights reserved. This software is based in part on the work of the Independent JPEG Group. This software is copyright (C) 1991-1998, Thomas G. Lane. All Rights Reserved except as specified. Copyright (c) 2000-2002 Glenn Randers-Pehrson.", "ko": "Awesomium © 2010 Khrona LLC. All rights reserved. Awesomium은 Khrona LLC의 상표입니다. Copyright © 2008. The Chromium Authors. All rights reserved. Copyright (c) 1995-2009 International Business Machines Corporation and others. All rights reserved. 이 소프트웨어는 부분적으로 Independent JPEG Group의 작업을 바탕으로 합니다. This software is copyright (C) 1991-1998, Thomas G. Lane. All Rights Reserved except as specified. Copyright (c) 2000-2002 Glenn Randers-Pehrson.", "status": "reviewed"}
+{"key": "c0452", "en": "© 2011 Ubisoft Entertainment. All Rights Reserved. Anno 2070, Ubisoft and the Ubisoft logo are trademarks of Ubisoft Entertainment in the US and/or other countries. Produced by Blue Byte. Developed by Related Designs. Blue Byte and the Blue Byte logo are trademarks of Red Storm Entertainment in the US and/or other countries. Red Storm Entertainment InC. is a Ubisoft Entertainment company.", "ko": "© 2011 Ubisoft Entertainment. All Rights Reserved. Anno 2070, Ubisoft 및 Ubisoft 로고는 미국 및/또는 기타 국가에서 Ubisoft Entertainment의 상표입니다. 제작: Blue Byte. 개발: Related Designs. Blue Byte 및 Blue Byte 로고는 미국 및/또는 기타 국가에서 Red Storm Entertainment의 상표입니다. Red Storm Entertainment Inc.는 Ubisoft Entertainment의 계열사입니다.", "status": "reviewed"}
+{"key": "c0453", "en": "Very special thanks to the ANNO Community; especially all you dedicated focus group participants, beta testers and forum contributors.", "ko": "ANNO 커뮤니티에 각별한 감사를 드립니다. 특히 열정적으로 참여해 주신 포커스 그룹 참가자, 베타 테스터, 포럼 기여자 여러분께 감사드립니다.", "status": "reviewed"}
+{"key": "c0454", "en": "THANK YOU FOR PLAYING ANNO 2070!", "ko": "ANNO 2070을 플레이해 주셔서 감사합니다!", "status": "reviewed"}

@@ -1,0 +1,229 @@
+{"key": "12013157", "en": "Technology Nexus", "ko": "기술 넥서스", "status": "reviewed"}
+{"key": "12012814", "en": "[GUIDNAME 12000455]", "ko": null, "status": "keep"}
+{"key": "12012815", "en": "[GUIDNAME 12000032]", "ko": null, "status": "keep"}
+{"key": "12012816", "en": "[GUIDNAME 12000032]", "ko": null, "status": "keep"}
+{"key": "12013438", "en": "Only available for medium or higher view distance settings", "ko": "시야 거리 설정이 보통 이상일 때만 쓸 수 있습니다", "status": "reviewed"}
+{"key": "12012855", "en": "[GUIDNAME 2001256]", "ko": null, "status": "keep"}
+{"key": "12012889", "en": "[GUIDNAME 100210]", "ko": null, "status": "keep"}
+{"key": "12013183", "en": "Geo-Engineer Sector Traits", "ko": "지구공학으로 섹터 특성 변경", "status": "reviewed"}
+{"key": "12012939", "en": "Workshops need Astronauts to operate", "ko": "작업장을 운영하려면 우주비행사가 필요합니다", "status": "reviewed"}
+{"key": "12012940", "en": "New Astronauts reach the station with every Resupply Flight", "ko": "새 우주비행사는 보급 비행마다 정거장에 도착합니다", "status": "reviewed"}
+{"key": "12012941", "en": "Astronauts in the Workshop", "ko": "작업장의 우주비행사", "status": "reviewed"}
+{"key": "12012943", "en": "Expertise is gained by Experts in Workshops", "ko": "전문 지식은 작업장의 전문가가 만들어 냅니다", "status": "reviewed"}
+{"key": "12012944", "en": "Expertise can be applied in the Technology Nexus.", "ko": "전문 지식은 기술 넥서스에서 적용할 수 있습니다.", "status": "reviewed"}
+{"key": "12012946", "en": "Expertise", "ko": "전문 지식", "status": "reviewed"}
+{"key": "12012948", "en": "Increase Expertise by supplying the Workshop with goods and supporting Orbital Modules.", "ko": "작업장에 물품을 공급하고 궤도 모듈로 지원하면 전문 지식이 늘어납니다.", "status": "reviewed"}
+{"key": "12012945", "en": "Current Bonuses", "ko": "현재 보너스", "status": "reviewed"}
+{"key": "12012950", "en": "Keep Workshops at their optimal working temperature to optimize their Expertise gain.", "ko": "작업장을 최적 작동 온도로 유지해 전문 지식 획득을 최대화하십시오.", "status": "reviewed"}
+{"key": "12012951", "en": "Workshop Temperature", "ko": "작업장 온도", "status": "reviewed"}
+{"key": "12012952", "en": "Standard Temperature", "ko": "기준 온도", "status": "reviewed"}
+{"key": "12012953", "en": "External Influences", "ko": "외부 영향", "status": "reviewed"}
+{"key": "12012954", "en": "Optimal Temperature", "ko": "최적 온도", "status": "reviewed"}
+{"key": "12012956", "en": "[GUIDNAME] supply Workshops to provide more Expertise.", "ko": "작업장에 [GUIDNAME] 공급 시 전문 지식이 더 늘어납니다.", "status": "reviewed"}
+{"key": "12012958", "en": "Workshops need equipment provided by Orbital Modules. Dock them in close vicinity to gain more Expertise.", "ko": "작업장에는 궤도 모듈이 주는 장비가 필요합니다. 가까이에 도킹하면 전문 지식이 더 늘어납니다.", "status": "reviewed"}
+{"key": "12013177", "en": "Synergies accelerate Expertise gain in Workshops.", "ko": "시너지는 작업장의 전문 지식 획득 속도를 높입니다.", "status": "reviewed"}
+{"key": "12013319", "en": "The station has to remain inside the shield radius to be protected.", "ko": "정거장이 보호받으려면 보호막 반경 안에 있어야 합니다.", "status": "reviewed"}
+{"key": "12000164", "en": "Launch Special Flight now", "ko": "지금 특별 비행 발사", "status": "reviewed"}
+{"key": "12000165", "en": "Special Flight currently unavailable", "ko": "현재 특별 비행 불가", "status": "reviewed"}
+{"key": "12013318", "en": "Unknown Sector Trait", "ko": "알 수 없는 섹터 특성", "status": "reviewed"}
+{"key": "12013359", "en": "You can geo-engineer sector traits with increasing costs.", "ko": "섹터 특성을 지구공학으로 바꿀 수 있습니다. 비용은 점점 늘어납니다.", "status": "reviewed"}
+{"key": "12013543", "en": "All Sector Traits are unique and cannot be found in more than one Sector.", "ko": "모든 섹터 특성은 고유하며 두 섹터 이상에서 나오지 않습니다.", "status": "reviewed"}
+{"key": "12012801", "en": "Outside shield radius", "ko": "보호막 반경 밖", "status": "reviewed"}
+{"key": "12012802", "en": "Limit reached", "ko": "한도 도달", "status": "reviewed"}
+{"key": "12012803", "en": "Not in position", "ko": "올바른 위치 아님", "status": "reviewed"}
+{"key": "12013158", "en": "Workshops require more [REFERENCE_TEXT] to provide Expertise.", "ko": "작업장에서 전문 지식을 얻으려면 [REFERENCE_TEXT] 인원이 더 필요합니다.", "status": "reviewed"}
+{"key": "12013159", "en": "On the Station", "ko": "정거장 내", "status": "reviewed"}
+{"key": "12013160", "en": "In Workshops", "ko": "작업장 내", "status": "reviewed"}
+{"key": "12013161", "en": "Expected", "ko": "예상", "status": "reviewed"}
+{"key": "12013162", "en": "In the next Shuttle", "ko": "다음 셔틀", "status": "reviewed"}
+{"key": "12013163", "en": "Idle", "ko": "대기", "status": "reviewed"}
+{"key": "12013164", "en": "Total", "ko": "합계", "status": "reviewed"}
+{"key": "12013165", "en": "[GUIDNAME 12000095] provide Expertise in Agriculture Chambers.", "ko": "[GUIDNAME 12000095]는 농업 챔버에서 전문 지식을 제공합니다.", "status": "reviewed"}
+{"key": "12013166", "en": "[GUIDNAME 12000096] provide Expertise in Biotech Complexes and Electronics Cleanrooms.", "ko": "[GUIDNAME 12000096]는 생명공학 단지와 전자 클린룸에서 전문 지식을 제공합니다.", "status": "reviewed"}
+{"key": "12013167", "en": "[GUIDNAME 12000097] provide Expertise in Energy Clusters and Heavy Industry Halls.", "ko": "[GUIDNAME 12000097]는 에너지 클러스터와 중공업 홀에서 전문 지식을 제공합니다.", "status": "reviewed"}
+{"key": "12013389", "en": "<font [GUI_COLOR GreyLight1]>Click to cycle through these Workshops on the station</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 정거장의 이 작업장들을 차례로 보기</font>", "status": "reviewed"}
+{"key": "12013391", "en": "Workshops do not have enough Astronauts", "ko": "작업장에 우주비행사가 부족합니다", "status": "reviewed"}
+{"key": "12013392", "en": "Some of these Workshops are outside of optimal temperature conditions", "ko": "이 작업장 중 일부가 최적 온도를 벗어났습니다", "status": "reviewed"}
+{"key": "12013393", "en": "Workshop effectivity", "ko": "작업장 효율", "status": "reviewed"}
+{"key": "12013394", "en": "[EXPERTS_NAME] allocated", "ko": "[EXPERTS_NAME] 배치됨", "status": "reviewed"}
+{"key": "12013396", "en": "<font [GUI_COLOR GreyLight1]>Click to cycle through these Modules on the station</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 정거장의 이 모듈들을 차례로 보기</font>", "status": "reviewed"}
+{"key": "12013447", "en": "Expertise Gain", "ko": "전문 지식 획득량", "status": "reviewed"}
+{"key": "12013468", "en": "Produce new Kits in the Technology Nexus", "ko": "기술 넥서스에서 새 키트 생산", "status": "reviewed"}
+{"key": "12000452", "en": "Countdown", "ko": "카운트다운", "status": "reviewed"}
+{"key": "12000453", "en": "Current Training Period", "ko": "현재 훈련 기간", "status": "reviewed"}
+{"key": "12000454", "en": "Next Resupply Flight", "ko": "다음 보급 비행", "status": "reviewed"}
+{"key": "12000455", "en": "Astronauts", "ko": "우주비행사", "status": "reviewed"}
+{"key": "12000456", "en": "Astronauts will be sent to your Orbital Station with the next Resupply Flight", "ko": "우주비행사는 다음 보급 비행 때 궤도 정거장으로 보내집니다", "status": "reviewed"}
+{"key": "12012916", "en": "<font [GUI_COLOR Green]>Technology effect active</font>", "ko": "<font [GUI_COLOR Green]>기술 효과 적용 중</font>", "status": "reviewed"}
+{"key": "12012962", "en": "+10% Increased productivity in agriculture facilities", "ko": "+10% 농업 시설 생산성 증가", "status": "reviewed"}
+{"key": "12012963", "en": "+50% Increased rewards for Assignments from Saayman International", "ko": "+50% 사이만 인터내셔널 의뢰 보상 증가", "status": "reviewed"}
+{"key": "12012964", "en": "+50% Improved trading prices for agriculture goods", "ko": "+50% 농업 물품 거래 가격 개선", "status": "reviewed"}
+{"key": "12012965", "en": "+25% Faster security reduction<br />+5% Effectivity increase for Saayman Insiders", "ko": "+25% 보안 감소 속도 증가<br />+5% 사이만 내부자 효율 증가", "status": "reviewed"}
+{"key": "12012966", "en": "+100% Increased resource salvage in Crisis Sectors", "ko": "+100% 위기 섹터 자원 회수량 증가", "status": "reviewed"}
+{"key": "12012967", "en": "+10% Increased productivity in agriculture facilities", "ko": "+10% 농업 시설 생산성 증가", "status": "reviewed"}
+{"key": "12012968", "en": "Support Fleet now calls John Rafferty for help instead", "ko": "이제 지원 함대 대신 존 래퍼티를 불러 도움을 받습니다", "status": "reviewed"}
+{"key": "12012969", "en": "Desalinization Plants also produce Algae", "ko": "담수화 시설에서 조류도 생산합니다", "status": "reviewed"}
+{"key": "12012970", "en": "+15% Workforce increase<br />+5% Goods consumption<br />In Arctic, Tundra and Lunar Regions", "ko": "+15% 노동력 증가<br />+5% 물품 소비<br />북극·툰드라·달 지역 적용", "status": "reviewed"}
+{"key": "12012971", "en": "Food Design Workshops use Rice instead of Beef", "ko": "음식 디자인 공방에서 소고기 대신 쌀을 씁니다", "status": "reviewed"}
+{"key": "12012972", "en": "15% Reduced consumption of agriculture goods in all regions", "ko": "모든 지역의 농업 물품 소비 15% 감소", "status": "reviewed"}
+{"key": "12013022", "en": "+4 Orbital Module Kits<br />+10 Orbital Links Kits", "ko": "궤도 모듈 키트 +4<br />궤도 연결 통로 키트 +10", "status": "reviewed"}
+{"key": "12013023", "en": "+1 Workshop Kit", "ko": "작업장 키트 +1", "status": "reviewed"}
+{"key": "12013024", "en": "+1 Orbital Shield Radius", "ko": "궤도 보호막 반경 +1", "status": "reviewed"}
+{"key": "12013025", "en": "+1 Workshop Kit", "ko": "작업장 키트 +1", "status": "reviewed"}
+{"key": "12013026", "en": "+4 Orbital Module Kits<br />+10 Orbital Links Kits", "ko": "궤도 모듈 키트 +4<br />궤도 연결 통로 키트 +10", "status": "reviewed"}
+{"key": "12012974", "en": "+10% Increased productivity in biotech facilities", "ko": "+10% 생명공학 시설 생산성 증가", "status": "reviewed"}
+{"key": "12012975", "en": "+50% Increased rewards for Assignments from Usoyev Inc.", "ko": "+50% 우소예프 사 의뢰 보상 증가", "status": "reviewed"}
+{"key": "12012976", "en": "+50% Improved trading prices for biotech goods", "ko": "+50% 생명공학 물품 거래 가격 개선", "status": "reviewed"}
+{"key": "12012977", "en": "+25% Faster security reduction<br />+5% Effectivity increase for Usoyev Insiders", "ko": "+25% 보안 감소 속도 증가<br />+5% 우소예프 내부자 효율 증가", "status": "reviewed"}
+{"key": "12012978", "en": "Obtain 10 Petrochemicals per minute", "ko": "분당 석유화학 제품 10단위 획득", "status": "reviewed"}
+{"key": "12012979", "en": "+10% Increased productivity in biotech facilities", "ko": "+10% 생명공학 시설 생산성 증가", "status": "reviewed"}
+{"key": "12012980", "en": "Radius of the Kinetic Shield increases by +100% and fuel costs are reduced by 2", "ko": "운동 에너지 보호막 반경 +100%, 연료 비용 2 감소", "status": "reviewed"}
+{"key": "12012981", "en": "Android Factories also produce Neuro Implants", "ko": "안드로이드 공장에서 신경 임플란트도 생산합니다", "status": "reviewed"}
+{"key": "12012982", "en": "+15% increase in Revenue<br />+5% Goods consumption<br />In Arctic, Tundra and Lunar Regions", "ko": "+15% 수익 증가<br />+5% 물품 소비<br />북극·툰드라·달 지역 적용", "status": "reviewed"}
+{"key": "12012983", "en": "Biomedical Laboratories use Bioresin instead of Synthcells", "ko": "생체 의학 연구소에서 합성 세포 대신 바이오 수지를 씁니다", "status": "reviewed"}
+{"key": "12012984", "en": "All residents produce energy", "ko": "모든 주민이 에너지를 생산합니다", "status": "reviewed"}
+{"key": "12013027", "en": "[GUIDNAME 12013023]", "ko": null, "status": "keep"}
+{"key": "12013028", "en": "[GUIDNAME 12013022]", "ko": null, "status": "keep"}
+{"key": "12013029", "en": "[GUIDNAME 12013024]", "ko": null, "status": "keep"}
+{"key": "12013030", "en": "[GUIDNAME 12013022]", "ko": null, "status": "keep"}
+{"key": "12013031", "en": "[GUIDNAME 12013023]", "ko": null, "status": "keep"}
+{"key": "12012986", "en": "+10% Increased productivity in electronics facilities", "ko": "+10% 전자 시설 생산성 증가", "status": "reviewed"}
+{"key": "12012987", "en": "+50% Increased rewards for Assignments from Ibarra-FoxCom", "ko": "+50% 이바라폭스컴 의뢰 보상 증가", "status": "reviewed"}
+{"key": "12012988", "en": "+50% Improved trading prices for electronics goods", "ko": "+50% 전자 물품 거래 가격 개선", "status": "reviewed"}
+{"key": "12012989", "en": "+25% Faster security reduction<br />+5% Effectivity increase for Ibarra-Foxcom Insiders", "ko": "+25% 보안 감소 속도 증가<br />+5% 이바라폭스컴 내부자 효율 증가", "status": "reviewed"}
+{"key": "12012990", "en": "Obtain 11 Graphene units per minute", "ko": "분당 그래핀 11단위 획득", "status": "reviewed"}
+{"key": "12012991", "en": "+10% Increased productivity in electronics facilities", "ko": "+10% 전자 시설 생산성 증가", "status": "reviewed"}
+{"key": "12012992", "en": "Radius of Repair Drone increases by +100% and fuel cost are reduced by 2", "ko": "수리 드론 반경 +100%, 연료 비용 2 감소", "status": "reviewed"}
+{"key": "12012993", "en": "Anti-G Workshops additionally produce IntelliWear", "ko": "반중력 작업장에서 인텔리웨어도 생산합니다", "status": "reviewed"}
+{"key": "12012994", "en": "+10% Increase in Revenue<br />-10% Workforce generation<br />In the Temperate Region", "ko": "+10% 수익 증가<br />-10% 노동력 생산<br />온대 지역 적용", "status": "reviewed"}
+{"key": "12012995", "en": "Hardware Fabrication Plants use Microchips instead of Qubit Processors", "ko": "하드웨어 제조 공장에서 큐비트 프로세서 대신 마이크로칩을 씁니다", "status": "reviewed"}
+{"key": "12012996", "en": "Androids in storage provide Workforce", "ko": "창고에 있는 안드로이드가 노동력을 제공합니다", "status": "reviewed"}
+{"key": "12013032", "en": "[GUIDNAME 12013022]", "ko": null, "status": "keep"}
+{"key": "12013033", "en": "[GUIDNAME 12013023]", "ko": null, "status": "keep"}
+{"key": "12013034", "en": "[GUIDNAME 12013024]", "ko": null, "status": "keep"}
+{"key": "12013035", "en": "[GUIDNAME 12013023]", "ko": null, "status": "keep"}
+{"key": "12013036", "en": "[GUIDNAME 12013022]", "ko": null, "status": "keep"}
+{"key": "12012998", "en": "+10% Increased productivity in energy facilities", "ko": "+10% 에너지 시설 생산성 증가", "status": "reviewed"}
+{"key": "12012999", "en": "+50% Increased rewards for Assignments from Lei Sheng", "ko": "+50% 레이성 의뢰 보상 증가", "status": "reviewed"}
+{"key": "12013000", "en": "+50% Improved trading prices for energy goods", "ko": "+50% 에너지 물품 거래 가격 개선", "status": "reviewed"}
+{"key": "12013001", "en": "+25% Faster security reduction<br />+5% Effectivity increase for Lei Sheng Insiders", "ko": "+25% 보안 감소 속도 증가<br />+5% 레이성 내부자 효율 증가", "status": "reviewed"}
+{"key": "12013002", "en": "Obtain 15 Iridium units per minute", "ko": "분당 이리듐 15단위 획득", "status": "reviewed"}
+{"key": "12013003", "en": "+10% Increased productivity in energy facilities", "ko": "+10% 에너지 시설 생산성 증가", "status": "reviewed"}
+{"key": "12013004", "en": "Missile Barrages fires from Satellite Artillery instead", "ko": "미사일 일제 사격을 대신 위성 포대에서 발사합니다", "status": "reviewed"}
+{"key": "12013005", "en": "Methane Extractors also produce Deuterium", "ko": "메탄 추출기에서 중수소도 생산합니다", "status": "reviewed"}
+{"key": "12013006", "en": "+10% Workforce increase<br />-10% Revenue gain<br />In Arctic, Tundra and Lunar Regions", "ko": "+10% 노동력 증가<br />-10% 수익<br />북극·툰드라·달 지역 적용", "status": "reviewed"}
+{"key": "12013007", "en": "Fusion Preparation Plants use Moon Ice instead of Deuterium", "ko": "핵융합 연료 처리 공장에서 중수소 대신 달 얼음을 씁니다", "status": "reviewed"}
+{"key": "12013008", "en": "+5% Increased productivity in all facilities<br />Increased Energy Maintenance by 25%", "ko": "+5% 모든 시설 생산성 증가<br />에너지 유지비 25% 증가", "status": "reviewed"}
+{"key": "12013037", "en": "[GUIDNAME 12013023]", "ko": null, "status": "keep"}
+{"key": "12013038", "en": "[GUIDNAME 12013022]", "ko": null, "status": "keep"}
+{"key": "12013039", "en": "[GUIDNAME 12013024]", "ko": null, "status": "keep"}
+{"key": "12013040", "en": "[GUIDNAME 12013022]", "ko": null, "status": "keep"}
+{"key": "12013041", "en": "[GUIDNAME 12013023]", "ko": null, "status": "keep"}
+{"key": "12013010", "en": "+10% Increased productivity in heavy industry facilities", "ko": "+10% 중공업 시설 생산성 증가", "status": "reviewed"}
+{"key": "12013011", "en": "+50% Increased rewards for Assignments from Cassian Industries", "ko": "+50% 캐시언 인더스트리스 의뢰 보상 증가", "status": "reviewed"}
+{"key": "12013012", "en": "+50% Improved trading prices for heavy industry goods<br />", "ko": "+50% 중공업 물품 거래 가격 개선<br />", "status": "reviewed"}
+{"key": "12013013", "en": "+25% Faster security reduction<br />+5% Effectivity increase for Cassian Insiders", "ko": "+25% 보안 감소 속도 증가<br />+5% 캐시언 내부자 효율 증가", "status": "reviewed"}
+{"key": "12013014", "en": "Obtain 6 Magnetite units per minute", "ko": "분당 자철석 6단위 획득", "status": "reviewed"}
+{"key": "12013015", "en": "+10% Increased productivity in heavy industry facilities<br />", "ko": "+10% 중공업 시설 생산성 증가<br />", "status": "reviewed"}
+{"key": "12013016", "en": "Damage and repulsion of Wave Mines increases by +100% and fuel costs are reduced by 1", "ko": "파동 기뢰의 피해와 밀어내는 힘 +100%, 연료 비용 1 감소", "status": "reviewed"}
+{"key": "12013017", "en": "Molybdenum Mines also produce Aluminum", "ko": "몰리브덴 광산에서 알루미늄도 생산합니다", "status": "reviewed"}
+{"key": "12013018", "en": "-10% Goods consumption<br />-10% Workforce generation<br />In the Temperate Region", "ko": "-10% 물품 소비<br />-10% 노동력 생산<br />온대 지역 적용", "status": "reviewed"}
+{"key": "12013019", "en": "Plasma Smelters use Cobalt instead of Molybdenum", "ko": "플라스마 제련소에서 몰리브덴 대신 코발트를 씁니다", "status": "reviewed"}
+{"key": "12013020", "en": "A new, global storage for all construction materials is opened", "ko": "모든 건설 자재를 보관하는 새 공용 창고가 열립니다", "status": "reviewed"}
+{"key": "12013042", "en": "[GUIDNAME 12013022]", "ko": null, "status": "keep"}
+{"key": "12013043", "en": "[GUIDNAME 12013023]", "ko": null, "status": "keep"}
+{"key": "12013044", "en": "[GUIDNAME 12013024]", "ko": null, "status": "keep"}
+{"key": "12013045", "en": "[GUIDNAME 12013023]", "ko": null, "status": "keep"}
+{"key": "12013046", "en": "[GUIDNAME 12013022]", "ko": null, "status": "keep"}
+{"key": "12013338", "en": "Technology", "ko": "기술", "status": "reviewed"}
+{"key": "12013339", "en": "Station Expansion", "ko": "정거장 확장", "status": "reviewed"}
+{"key": "12013055", "en": "Allocated Resources", "ko": "배정된 자원", "status": "reviewed"}
+{"key": "12013118", "en": "Technology Requirements", "ko": "기술 요구 조건", "status": "reviewed"}
+{"key": "12013115", "en": "Technology requirements not fulfilled.", "ko": "기술 요구 조건을 충족하지 못했습니다.", "status": "reviewed"}
+{"key": "12013049", "en": "Build more Orbital Workshops of the corresponding industry.", "ko": "해당 산업의 궤도 작업장을 더 지으십시오.", "status": "reviewed"}
+{"key": "12013114", "en": "Prove reliability of a preceding Technology.", "ko": "선행 기술의 신뢰성을 입증하십시오.", "status": "reviewed"}
+{"key": "12013050", "en": "Apply a preceding Technology.", "ko": "선행 기술을 적용하십시오.", "status": "reviewed"}
+{"key": "12013086", "en": "Availability", "ko": "이용 가능 시점", "status": "reviewed"}
+{"key": "12013085", "en": "Technology available in", "ko": "기술 이용 가능까지", "status": "reviewed"}
+{"key": "12013087", "en": "Technology Reliable", "ko": "기술 신뢰성 확보", "status": "reviewed"}
+{"key": "12013112", "en": "Application Status", "ko": "적용 상태", "status": "reviewed"}
+{"key": "12013051", "en": "<font [GUI_COLOR Green]>Technology applied</font>", "ko": "<font [GUI_COLOR Green]>기술 적용됨</font>", "status": "reviewed"}
+{"key": "12013111", "en": "<font [GUI_COLOR OrangeHighlightDark1]>Requirements no longer met</font>", "ko": "<font [GUI_COLOR OrangeHighlightDark1]>요구 조건을 더는 충족하지 않음</font>", "status": "reviewed"}
+{"key": "12013337", "en": "Resources to allocate", "ko": "배정할 자원", "status": "reviewed"}
+{"key": "12013343", "en": "<font [GUI_COLOR GreyLight1]>Click to apply Technology</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 기술 적용</font>", "status": "reviewed"}
+{"key": "12013344", "en": "<font [GUI_COLOR GreyLight1]>Click to stop application</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭해 적용 중단</font>", "status": "reviewed"}
+{"key": "12013366", "en": "Expansion Status", "ko": "확장 상태", "status": "reviewed"}
+{"key": "12013367", "en": "<font [GUI_COLOR Green]>Station Expansion Kits produced</font>", "ko": "<font [GUI_COLOR Green]>정거장 확장 키트 생산됨</font>", "status": "reviewed"}
+{"key": "12013368", "en": "<font [GUI_COLOR OrangeHighlightDark1]>Kits are in progress</font>", "ko": "<font [GUI_COLOR OrangeHighlightDark1]>키트 생산 중</font>", "status": "reviewed"}
+{"key": "12013369", "en": "Apply a connected Technology to start production", "ko": "연결된 기술을 적용하면 생산이 시작됩니다", "status": "reviewed"}
+{"key": "12013370", "en": "Kits produced in", "ko": "키트 생산까지", "status": "reviewed"}
+{"key": "12013333", "en": "Runtime increased", "ko": "지속 시간 증가", "status": "reviewed"}
+{"key": "12013547", "en": "Insufficient Expertise for some Technologies", "ko": "일부 기술에 쓸 전문 지식 부족", "status": "reviewed"}
+{"key": "12013304", "en": "Agriculture Good", "ko": "농업 물품", "status": "reviewed"}
+{"key": "12013305", "en": "Biotech Good", "ko": "생명공학 물품", "status": "reviewed"}
+{"key": "12013306", "en": "Electronics Good", "ko": "전자 물품", "status": "reviewed"}
+{"key": "12013307", "en": "Energy Good", "ko": "에너지 물품", "status": "reviewed"}
+{"key": "12013308", "en": "Heavy Industry Good", "ko": "중공업 물품", "status": "reviewed"}
+{"key": "12013335", "en": "Rare Material", "ko": "희귀 자원", "status": "reviewed"}
+{"key": "12013416", "en": "Produced in the Technology Nexus", "ko": "기술 넥서스에서 생산", "status": "reviewed"}
+{"key": "12012931", "en": "You need to enter the Stock Market before constructing this building.", "ko": "이 건물을 지으려면 먼저 주식 시장에 진입해야 합니다.", "status": "reviewed"}
+{"key": "12013151", "en": "Expertise is gained by Astronauts on your Orbital Station.", "ko": "전문 지식은 궤도 정거장의 우주비행사가 얻습니다.", "status": "reviewed"}
+{"key": "12013150", "en": "Apply Expertise in the Technology Nexus.", "ko": "기술 넥서스에서 전문 지식을 적용하십시오.", "status": "reviewed"}
+{"key": "12013184", "en": "Resupply Flights to the station launch after a training period.", "ko": "정거장행 보급 비행은 훈련 기간이 끝나면 발사됩니다.", "status": "reviewed"}
+{"key": "12013185", "en": "Crew Estimation", "ko": "승무원 예상", "status": "reviewed"}
+{"key": "12013431", "en": "Not enough Astronauts on the next Flight to fully staff Workshops", "ko": "다음 비행의 우주비행사가 작업장을 모두 채우기에 부족합니다", "status": "reviewed"}
+{"key": "12013439", "en": "Build a Training Center in any region to begin Resupply Flights to the station.", "ko": "아무 지역에나 훈련 센터를 지으면 정거장으로 가는 보급 비행이 시작됩니다.", "status": "reviewed"}
+{"key": "12013443", "en": "Less Astronauts expected on this Flight than the last", "ko": "이번 비행에 올 우주비행사가 지난번보다 적을 것으로 예상됩니다", "status": "reviewed"}
+{"key": "12013444", "en": "This sector is currently under construction.", "ko": "이 섹터는 현재 건설 중입니다.", "status": "reviewed"}
+{"key": "12013480", "en": "Training Period", "ko": "훈련 기간", "status": "reviewed"}
+{"key": "12013508", "en": "Energy Routes to the World Market are not possible.", "ko": "세계 시장으로 가는 에너지 경로는 만들 수 없습니다.", "status": "reviewed"}
+{"key": "12013510", "en": "Energy Routes to your Orbital Station are not possible.", "ko": "궤도 정거장으로 가는 에너지 경로는 만들 수 없습니다.", "status": "reviewed"}
+{"key": "12012854", "en": "[SESSION_SCIENCE_WORKFORCE_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "12012888", "en": "[SESSION_SCIENCE_ENERGY_PRODUCTION]", "ko": null, "status": "keep"}
+{"key": "12013420", "en": "[INNOVATION_WORKSHOP_NAME]", "ko": null, "status": "keep"}
+{"key": "12013422", "en": "[INNOVATION_CURRENT_WORKSHOP_COUNT]", "ko": null, "status": "keep"}
+{"key": "12013421", "en": "[INNOVATION_REQUIRED_WORKSHOP_COUNT]", "ko": null, "status": "keep"}
+{"key": "12013423", "en": "[INNOVATION_CURRENT_WORKSHOP_COUNT] / [INNOVATION_REQUIRED_WORKSHOP_COUNT]", "ko": null, "status": "keep"}
+{"key": "12013430", "en": "[INNOVATION_WORKSHOP_ICON]", "ko": null, "status": "keep"}
+{"key": "12012959", "en": "[INNOVATION_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "12013082", "en": "[INNOVATION_RESEARCH_TIME_REMAINING]", "ko": null, "status": "keep"}
+{"key": "12013417", "en": "[INNOVATION_WORKSHOP_NAME]", "ko": null, "status": "keep"}
+{"key": "12013418", "en": "[INNOVATION_REQUIRED_WORKSHOP_COUNT]", "ko": null, "status": "keep"}
+{"key": "12013419", "en": "[INNOVATION_CURRENT_WORKSHOP_COUNT]", "ko": null, "status": "keep"}
+{"key": "12013424", "en": "[INNOVATION_WORKSHOP_ICON]", "ko": null, "status": "keep"}
+{"key": "12013303", "en": "[ORBIT_MODULE_EMITTED_HEAT]", "ko": null, "status": "keep"}
+{"key": "12000143", "en": "[INTERNAL_STORAGE]", "ko": null, "status": "keep"}
+{"key": "12000144", "en": "[REMAINING_SCIENCE_INTERVAL]", "ko": null, "status": "keep"}
+{"key": "12000145", "en": "[PRODUCTION_TIME_LEFT]", "ko": null, "status": "keep"}
+{"key": "12013168", "en": "[EXPERTS_IN_NEXT_ROCKET]", "ko": null, "status": "keep"}
+{"key": "12013169", "en": "[EXPERTS_IN_LABS]", "ko": null, "status": "keep"}
+{"key": "12013170", "en": "[EXPERTS_FREE]", "ko": null, "status": "keep"}
+{"key": "12013171", "en": "[EXPERTS_TOTAL]", "ko": null, "status": "keep"}
+{"key": "12013189", "en": "[EXPERTS_IN_NEXT_ROCKET 12000095]", "ko": null, "status": "keep"}
+{"key": "12013190", "en": "[EXPERTS_IN_NEXT_ROCKET 12000096]", "ko": null, "status": "keep"}
+{"key": "12013191", "en": "[EXPERTS_IN_NEXT_ROCKET 12000097]", "ko": null, "status": "keep"}
+{"key": "12013406", "en": "[EXPERTS_REQUIRED]", "ko": null, "status": "keep"}
+{"key": "12013432", "en": "[EXPERTS_REQUIRED 12000095]", "ko": null, "status": "keep"}
+{"key": "12013433", "en": "[EXPERTS_REQUIRED 12000096]", "ko": null, "status": "keep"}
+{"key": "12013434", "en": "[EXPERTS_REQUIRED 12000097]", "ko": null, "status": "keep"}
+{"key": "12013435", "en": "[EXPERTS_IN_NEXT_ROCKET 12000097] / [EXPERTS_REQUIRED 12000097]", "ko": null, "status": "keep"}
+{"key": "12013436", "en": "[EXPERTS_IN_NEXT_ROCKET 12000096] / [EXPERTS_REQUIRED 12000096]", "ko": null, "status": "keep"}
+{"key": "12013437", "en": "[EXPERTS_IN_NEXT_ROCKET 12000095] / [EXPERTS_REQUIRED 12000095]", "ko": null, "status": "keep"}
+{"key": "12013491", "en": "[SCIENCE_EFFECT_NAME]", "ko": null, "status": "keep"}
+{"key": "12013492", "en": "[SCIENCE_EFFECT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "12013516", "en": "[SELECTED_TRAININGSCAMP_SPECIAL_DELIVERY_AMOUNT]", "ko": null, "status": "keep"}
+{"key": "12013520", "en": "[ASTRONAUT_TYPE_IN_CAMP_ICON]", "ko": null, "status": "keep"}
+{"key": "12013521", "en": "[ASTRONAUT_TYPE_IN_CAMP_NAME]", "ko": null, "status": "keep"}
+{"key": "12000470", "en": "[GUIDNAME 12000465]", "ko": null, "status": "keep"}
+{"key": "12013373", "en": "Technologies", "ko": "기술", "status": "reviewed"}
+{"key": "12013374", "en": "Recruit Your Astronauts", "ko": "우주비행사 모집", "status": "reviewed"}
+{"key": "12013375", "en": "Build Training Centers to scout specialized astronauts among your populace. Regular shuttle flights will bring them to your Orbital Station.", "ko": "훈련 센터를 지어 주민 가운데서 전문 우주비행사를 발굴하십시오. 정기 셔틀 비행이 이들을 궤도 정거장으로 데려갑니다.", "status": "reviewed"}
+{"key": "12013376", "en": "Command an Orbital Station", "ko": "궤도 정거장 지휘", "status": "reviewed"}
+{"key": "12013377", "en": "Direct the in-orbit assembly of Orbital Workshops and supporting modules to maximize your astronauts’ Expertise.", "ko": "궤도 작업장과 지원 모듈의 궤도 조립을 지휘해 우주비행사의 전문 지식을 최대로 끌어내십시오.", "status": "reviewed"}
+{"key": "12013404", "en": "Apply New Technologies", "ko": "신기술 적용", "status": "reviewed"}
+{"key": "12013405", "en": "Your Expertise can be applied in Technology Nexus. Expand you station with Workshops to gain access to more advanced Technologies.", "ko": "전문 지식은 기술 넥서스에서 적용할 수 있습니다. 작업장으로 정거장을 확장하면 더 고급 기술을 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "12013378", "en": "Gain Expertise", "ko": "전문 지식 획득", "status": "reviewed"}
+{"key": "12013383", "en": "[NOTIFICATION_CHARACTER_NAME] greets you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 인사합니다.", "status": "reviewed"}
+{"key": "12013384", "en": "[NOTIFICATION_CHARACTER_NAME] welcomes you on your Orbital Station.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 궤도 정거장에 온 것을 환영합니다.", "status": "reviewed"}
+{"key": "12013385", "en": "[NOTIFICATION_CHARACTER_NAME] mentions the station's Technologies.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 정거장의 기술을 언급합니다.", "status": "reviewed"}
+{"key": "12013386", "en": "[NOTIFICATION_CHARACTER_NAME] is at your service.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 명령을 기다립니다.", "status": "reviewed"}

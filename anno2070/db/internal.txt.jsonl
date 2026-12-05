@@ -1,0 +1,437 @@
+{"key": "2400009", "en": "PirateShips", "ko": null, "status": "skip"}
+{"key": "2400010", "en": "Submarines", "ko": null, "status": "skip"}
+{"key": "2400011", "en": "Airships", "ko": null, "status": "skip"}
+{"key": "2400023", "en": "Eco SpawnPool Air", "ko": null, "status": "skip"}
+{"key": "2400024", "en": "Eco SpawnPool UnderWater", "ko": null, "status": "skip"}
+{"key": "2400025", "en": "Eco SpawnPool Water", "ko": null, "status": "skip"}
+{"key": "2400026", "en": "Pirate ships", "ko": null, "status": "skip"}
+{"key": "2400027", "en": "Oil Baron SpawnPool Water", "ko": null, "status": "skip"}
+{"key": "2400028", "en": "Oil Baron SpawnPool UnderWater", "ko": null, "status": "skip"}
+{"key": "2400029", "en": "Oil Baron SpawnPool Air", "ko": null, "status": "skip"}
+{"key": "2400035", "en": "RaiderShips", "ko": null, "status": "skip"}
+{"key": "2400098", "en": "RivalShipPool", "ko": null, "status": "skip"}
+{"key": "2400099", "en": "RivalAirshipPool", "ko": null, "status": "skip"}
+{"key": "2400100", "en": "RivalSubmarinePool", "ko": null, "status": "skip"}
+{"key": "2400101", "en": "ScientistShipPool", "ko": null, "status": "skip"}
+{"key": "2400102", "en": "ScientistAirshipPool", "ko": null, "status": "skip"}
+{"key": "2400103", "en": "ScientistSubmarinePool", "ko": null, "status": "skip"}
+{"key": "2400104", "en": "EcoWarriorWarShipPool", "ko": null, "status": "skip"}
+{"key": "2400105", "en": "EcoWarriorAirshipPool", "ko": null, "status": "skip"}
+{"key": "2400106", "en": "EcoWarriorSubmarinePool", "ko": null, "status": "skip"}
+{"key": "2400107", "en": "OilBaronWarShipPool", "ko": null, "status": "skip"}
+{"key": "2400108", "en": "OilBaronAirshipPool", "ko": null, "status": "skip"}
+{"key": "2400109", "en": "OilBaronSubmarinePool", "ko": null, "status": "skip"}
+{"key": "2400110", "en": "SupporterWarShipPool", "ko": null, "status": "skip"}
+{"key": "2400111", "en": "SupporterAirshipPool", "ko": null, "status": "skip"}
+{"key": "2400112", "en": "SupporterSubmarinePool", "ko": null, "status": "skip"}
+{"key": "2400130", "en": "EcoWarriorTradingShipPool", "ko": null, "status": "skip"}
+{"key": "2400131", "en": "ScientistTradingShipPool", "ko": null, "status": "skip"}
+{"key": "2400132", "en": "RivalTradingShipPool", "ko": null, "status": "skip"}
+{"key": "2400133", "en": "OilBaronTradingShipPool", "ko": null, "status": "skip"}
+{"key": "2400134", "en": "SupoorterTradingShipPool", "ko": null, "status": "skip"}
+{"key": "2400448", "en": "Aqunaut Trade Pool", "ko": null, "status": "skip"}
+{"key": "2400450", "en": "RaiderShipsEasy", "ko": null, "status": "skip"}
+{"key": "2400451", "en": "RaiderShipsHard", "ko": null, "status": "skip"}
+{"key": "2400452", "en": "PirateShipsEasy", "ko": null, "status": "skip"}
+{"key": "2400453", "en": "PirateShipHard", "ko": null, "status": "skip"}
+{"key": "2400001", "en": "Global Enemy", "ko": null, "status": "skip"}
+{"key": "2400002", "en": "Resident", "ko": null, "status": "skip"}
+{"key": "2400003", "en": "WinQuest", "ko": null, "status": "skip"}
+{"key": "2400004", "en": "StoryQuest", "ko": null, "status": "skip"}
+{"key": "2400005", "en": "HelperQuest", "ko": null, "status": "skip"}
+{"key": "2400006", "en": "SideQuest", "ko": null, "status": "skip"}
+{"key": "2400007", "en": "MainQuest", "ko": null, "status": "skip"}
+{"key": "2400021", "en": "DecisionQuest", "ko": null, "status": "skip"}
+{"key": "2400200", "en": "RelationQuest", "ko": null, "status": "skip"}
+{"key": "2400201", "en": "StatusQuest", "ko": null, "status": "skip"}
+{"key": "2400017", "en": "Black market Trader_Island Upgrades", "ko": null, "status": "skip"}
+{"key": "2400018", "en": "Eco Warrior_Action Items", "ko": null, "status": "skip"}
+{"key": "2400019", "en": "Oil Baron_Action Items", "ko": null, "status": "skip"}
+{"key": "2400020", "en": "Jana Rodriguez_Action Items1", "ko": null, "status": "skip"}
+{"key": "2400022", "en": "Dr. Devi_Action Items", "ko": null, "status": "skip"}
+{"key": "2400030", "en": "Aquanaut_Normal", "ko": null, "status": "skip"}
+{"key": "2400031", "en": "Supporter_Normal", "ko": null, "status": "skip"}
+{"key": "2400032", "en": "Scientist_Normal ", "ko": null, "status": "skip"}
+{"key": "2400033", "en": "RelicPool", "ko": null, "status": "skip"}
+{"key": "2400034", "en": "RelicPool", "ko": null, "status": "skip"}
+{"key": "2400042", "en": "Pirate Early", "ko": null, "status": "skip"}
+{"key": "2400043", "en": "Pirate MidGame", "ko": null, "status": "skip"}
+{"key": "2400044", "en": "Pirate LateGame", "ko": null, "status": "skip"}
+{"key": "2400045", "en": "Pirate Endgame", "ko": null, "status": "skip"}
+{"key": "2400047", "en": "Pirate Actions", "ko": null, "status": "skip"}
+{"key": "2400097", "en": "VehicleTradePool", "ko": null, "status": "skip"}
+{"key": "2400113", "en": "SeedsTycoon", "ko": null, "status": "skip"}
+{"key": "2400114", "en": "SeedsEco", "ko": null, "status": "skip"}
+{"key": "2400115", "en": "SeedsTech", "ko": null, "status": "skip"}
+{"key": "2400116", "en": "ResourceTycoon", "ko": null, "status": "skip"}
+{"key": "2400117", "en": "ResourceEco", "ko": null, "status": "skip"}
+{"key": "2400125", "en": "ProductionCountEco", "ko": null, "status": "skip"}
+{"key": "2400126", "en": "ProductionCountTycoon", "ko": null, "status": "skip"}
+{"key": "2400127", "en": "SeedTycoon", "ko": null, "status": "skip"}
+{"key": "2400128", "en": "VehicleUpgrades", "ko": null, "status": "skip"}
+{"key": "2400129", "en": "ProductionCountTech", "ko": null, "status": "skip"}
+{"key": "2400235", "en": "PirateItemUsagePoolHard", "ko": null, "status": "skip"}
+{"key": "2400236", "en": "SupporterUsagePoolHard", "ko": null, "status": "skip"}
+{"key": "2400237", "en": "OilBaronUsagePoolHard", "ko": null, "status": "skip"}
+{"key": "2400238", "en": "ScientistUsagePoolHard", "ko": null, "status": "skip"}
+{"key": "2400239", "en": "EcoWarriorUsagePoolHard", "ko": null, "status": "skip"}
+{"key": "2400240", "en": "RivalUsagePoolHard", "ko": null, "status": "skip"}
+{"key": "2400241", "en": "PirateItemUsagePoolMedium", "ko": null, "status": "skip"}
+{"key": "2400242", "en": "SupporterUsagePoolMedium", "ko": null, "status": "skip"}
+{"key": "2400243", "en": "OilBaronUsagePoolMedium", "ko": null, "status": "skip"}
+{"key": "2400244", "en": "ScientistUsagePoolMedium", "ko": null, "status": "skip"}
+{"key": "2400245", "en": "EcoWarriorUsagePoolMedium", "ko": null, "status": "skip"}
+{"key": "2400246", "en": "RivalUsagePoolMedium", "ko": null, "status": "skip"}
+{"key": "2400247", "en": "PirateItemUsagePoolEasy", "ko": null, "status": "skip"}
+{"key": "2400248", "en": "SupporterUsagePoolEasy", "ko": null, "status": "skip"}
+{"key": "2400249", "en": "OilBaronUsagePoolEasy", "ko": null, "status": "skip"}
+{"key": "2400250", "en": "ScientistUsagePoolEasy", "ko": null, "status": "skip"}
+{"key": "2400251", "en": "EcoWarriorUsagePoolEasy", "ko": null, "status": "skip"}
+{"key": "2400252", "en": "RivalUsagePoolEasy", "ko": null, "status": "skip"}
+{"key": "2400334", "en": "EcoWarrior_Seeds", "ko": null, "status": "skip"}
+{"key": "2400335", "en": "Jana Rodriguez_Seeds", "ko": null, "status": "skip"}
+{"key": "2400336", "en": "Black market Trader_Seeds", "ko": null, "status": "skip"}
+{"key": "2400345", "en": "Black market Trader_Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400347", "en": "Eco Warrior_Island Upgrades", "ko": null, "status": "skip"}
+{"key": "2400348", "en": "Eco Warrior_Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400349", "en": "Oil Baron_Seeds", "ko": null, "status": "skip"}
+{"key": "2400350", "en": "Oil Baron__Island Upgrades", "ko": null, "status": "skip"}
+{"key": "2400351", "en": "Oil Baron_Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400352", "en": "Jana Rodriguez_Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400353", "en": "Jana Rodriguez_Island Upgrades", "ko": null, "status": "skip"}
+{"key": "2400354", "en": "Dr. Devi_Seeds", "ko": null, "status": "skip"}
+{"key": "2400355", "en": "Dr. Devi_Island Upgardes", "ko": null, "status": "skip"}
+{"key": "2400356", "en": "Dr. Devi_ Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400357", "en": "Rufus Throne_Seeds", "ko": null, "status": "skip"}
+{"key": "2400358", "en": "Rufus Throne_Island Upgardes", "ko": null, "status": "skip"}
+{"key": "2400359", "en": "Rufus Throne_ Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400360", "en": "Tori Bartok_Seeds", "ko": null, "status": "skip"}
+{"key": "2400361", "en": "Tori Bartok_Island Upgardes1", "ko": null, "status": "skip"}
+{"key": "2400362", "en": "Tori Bartok_ Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400363", "en": "Thor Strindberg_Seeds", "ko": null, "status": "skip"}
+{"key": "2400364", "en": "Thor Strindberg_Island Upgardes", "ko": null, "status": "skip"}
+{"key": "2400365", "en": "Thord Strindberg_ Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400366", "en": "Black market Trader_Relics", "ko": null, "status": "skip"}
+{"key": "2400367", "en": "Rufus Throne_Action Items", "ko": null, "status": "skip"}
+{"key": "2400368", "en": "Tori Bartok_Action Items1", "ko": null, "status": "skip"}
+{"key": "2400369", "en": "Thord Strindberg_Action Items", "ko": null, "status": "skip"}
+{"key": "2400370", "en": "Tori Bartok_Action Items2", "ko": null, "status": "skip"}
+{"key": "2400371", "en": "Tori Bartok_Island Upgardes2", "ko": null, "status": "skip"}
+{"key": "2400372", "en": "Jana Rodriguez_Action Items2", "ko": null, "status": "skip"}
+{"key": "2400384", "en": "Black market Trader_Island Upgrades2", "ko": null, "status": "skip"}
+{"key": "2400385", "en": "Black market Trader_Island Upgrades2", "ko": null, "status": "skip"}
+{"key": "2400386", "en": "Jana Rodriguez_Island Upgrades2", "ko": null, "status": "skip"}
+{"key": "2400387", "en": "Dr. Devi_Island Upgrades2", "ko": null, "status": "skip"}
+{"key": "2400389", "en": "Rufus Throne_Island Upgrades2", "ko": null, "status": "skip"}
+{"key": "2400390", "en": "Black market Trader_Island Upgrades2", "ko": null, "status": "skip"}
+{"key": "2400391", "en": "Black market Trader_Island Upgrades2", "ko": null, "status": "skip"}
+{"key": "2400449", "en": "Resource_General", "ko": null, "status": "skip"}
+{"key": "2400455", "en": "Aqunaut_Action Items_1", "ko": null, "status": "skip"}
+{"key": "2400456", "en": "Aqunaut_Island Upgardes", "ko": null, "status": "skip"}
+{"key": "2400457", "en": "Aqunaut_ Vehicle Upgrades", "ko": null, "status": "skip"}
+{"key": "2400458", "en": "Aqunaut_Island Upgrades2", "ko": null, "status": "skip"}
+{"key": "2400459", "en": "Aqunaut_Action Items_2", "ko": null, "status": "skip"}
+{"key": "2400273", "en": "Survey_Grundlagen1", "ko": null, "status": "skip"}
+{"key": "2400274", "en": "Survey_Grundlagen2.1", "ko": null, "status": "skip"}
+{"key": "2400275", "en": "Survey_Grundlagen2.2", "ko": null, "status": "skip"}
+{"key": "2400276", "en": "Survey_Grundlagen2.3", "ko": null, "status": "skip"}
+{"key": "2400277", "en": "Survey_Grundlagen2.4", "ko": null, "status": "skip"}
+{"key": "2400278", "en": "Survey_Grundlagen2.5", "ko": null, "status": "skip"}
+{"key": "2400279", "en": "Survey_Aufträge", "ko": null, "status": "skip"}
+{"key": "2400280", "en": "Survey8", "ko": null, "status": "skip"}
+{"key": "2400281", "en": "Survey9", "ko": null, "status": "skip"}
+{"key": "2400282", "en": "Survey_GUI1", "ko": null, "status": "skip"}
+{"key": "2400283", "en": "Survey_Gameworld", "ko": null, "status": "skip"}
+{"key": "2400284", "en": "Survey_GameworldUnderwater", "ko": null, "status": "skip"}
+{"key": "2400285", "en": "Survey_KI", "ko": null, "status": "skip"}
+{"key": "2400286", "en": "Survey_Handelsrouten", "ko": null, "status": "skip"}
+{"key": "2400287", "en": "Survey_Faction", "ko": null, "status": "skip"}
+{"key": "2400288", "en": "Survey_Faction_Eco", "ko": null, "status": "skip"}
+{"key": "2400289", "en": "Survey_Faction_Tycoon", "ko": null, "status": "skip"}
+{"key": "2400290", "en": "Survey_Faction_Tech", "ko": null, "status": "skip"}
+{"key": "2400291", "en": "Survey_Items&Science", "ko": null, "status": "skip"}
+{"key": "2400292", "en": "Survey_Senate", "ko": null, "status": "skip"}
+{"key": "2400293", "en": "Survey_WorldPatron", "ko": null, "status": "skip"}
+{"key": "2400294", "en": "Survey_Energy", "ko": null, "status": "skip"}
+{"key": "2400295", "en": "Survey_Ökobilanz", "ko": null, "status": "skip"}
+{"key": "2400296", "en": "Survey_Underwater", "ko": null, "status": "skip"}
+{"key": "2400297", "en": "Survey_DailyQuests", "ko": null, "status": "skip"}
+{"key": "2400298", "en": "Survey_Handbuch", "ko": null, "status": "skip"}
+{"key": "2400299", "en": "Survey_Multiplayer", "ko": null, "status": "skip"}
+{"key": "2400300", "en": "Survey_Coop", "ko": null, "status": "skip"}
+{"key": "2400301", "en": "Survey_Military1", "ko": null, "status": "skip"}
+{"key": "2400302", "en": "Survey31Done", "ko": null, "status": "skip"}
+{"key": "2400303", "en": "Survey32Done", "ko": null, "status": "skip"}
+{"key": "2400304", "en": "Survey33Done", "ko": null, "status": "skip"}
+{"key": "2400305", "en": "Survey34Done", "ko": null, "status": "skip"}
+{"key": "2400306", "en": "Survey35Done", "ko": null, "status": "skip"}
+{"key": "2400307", "en": "Survey36", "ko": null, "status": "skip"}
+{"key": "2400308", "en": "Survey37", "ko": null, "status": "skip"}
+{"key": "2400309", "en": "Survey38", "ko": null, "status": "skip"}
+{"key": "2400310", "en": "Survey39Done", "ko": null, "status": "skip"}
+{"key": "2400311", "en": "Survey40Done", "ko": null, "status": "skip"}
+{"key": "2400312", "en": "Survey41Done", "ko": null, "status": "skip"}
+{"key": "2400313", "en": "Survey42Done", "ko": null, "status": "skip"}
+{"key": "2400314", "en": "Survey43Done", "ko": null, "status": "skip"}
+{"key": "2400315", "en": "Survey44Done", "ko": null, "status": "skip"}
+{"key": "2400316", "en": "Survey45", "ko": null, "status": "skip"}
+{"key": "2400317", "en": "Survey46", "ko": null, "status": "skip"}
+{"key": "2400318", "en": "Survey47", "ko": null, "status": "skip"}
+{"key": "2400319", "en": "Survey48Done", "ko": null, "status": "skip"}
+{"key": "2400320", "en": "Survey49", "ko": null, "status": "skip"}
+{"key": "2400321", "en": "Survey50", "ko": null, "status": "skip"}
+{"key": "2400322", "en": "Survey51Done", "ko": null, "status": "skip"}
+{"key": "2400323", "en": "Survey52Done", "ko": null, "status": "skip"}
+{"key": "2400324", "en": "Survey_Media", "ko": null, "status": "skip"}
+{"key": "2400325", "en": "Survey54", "ko": null, "status": "skip"}
+{"key": "2400326", "en": "Survey55", "ko": null, "status": "skip"}
+{"key": "2400327", "en": "Survey56", "ko": null, "status": "skip"}
+{"key": "2400328", "en": "Survey57", "ko": null, "status": "skip"}
+{"key": "2400329", "en": "Survey58", "ko": null, "status": "skip"}
+{"key": "2400330", "en": "Survey59", "ko": null, "status": "skip"}
+{"key": "2400331", "en": "Survey_GUI2", "ko": null, "status": "skip"}
+{"key": "2400337", "en": "Survey_Diplomacy", "ko": null, "status": "skip"}
+{"key": "2400338", "en": "Survey_Arche", "ko": null, "status": "skip"}
+{"key": "2400392", "en": "Survey_Military2", "ko": null, "status": "skip"}
+{"key": "2400393", "en": "Survey_Military3", "ko": null, "status": "skip"}
+{"key": "2400394", "en": "Survey_Military4", "ko": null, "status": "skip"}
+{"key": "2400395", "en": "Survey_Military5", "ko": null, "status": "skip"}
+{"key": "2400396", "en": "Survey_Media2", "ko": null, "status": "skip"}
+{"key": "2400012", "en": "Eco Pioneers", "ko": null, "status": "skip"}
+{"key": "2400013", "en": "OzoneMakers", "ko": null, "status": "skip"}
+{"key": "2400014", "en": "Windparks", "ko": null, "status": "skip"}
+{"key": "2400015", "en": "Atomkraftwerke", "ko": null, "status": "skip"}
+{"key": "2400016", "en": "Sprengstofffabrik", "ko": null, "status": "skip"}
+{"key": "2400069", "en": "OilDriller", "ko": null, "status": "skip"}
+{"key": "2400070", "en": "OilRig", "ko": null, "status": "skip"}
+{"key": "2400071", "en": "OilRig", "ko": null, "status": "skip"}
+{"key": "2400072", "en": "OilDriller", "ko": null, "status": "skip"}
+{"key": "2400073", "en": "Atomkraftwerk", "ko": null, "status": "skip"}
+{"key": "2400074", "en": "UnderwaterWarehouse", "ko": null, "status": "skip"}
+{"key": "2400075", "en": "UnderwaterWarehouse", "ko": null, "status": "skip"}
+{"key": "2400076", "en": "Arsenal", "ko": null, "status": "skip"}
+{"key": "2400077", "en": "NuclearMissle", "ko": null, "status": "skip"}
+{"key": "2400078", "en": "Raketensilo", "ko": null, "status": "skip"}
+{"key": "2400079", "en": "Arsenal", "ko": null, "status": "skip"}
+{"key": "2400080", "en": "Academy ", "ko": null, "status": "skip"}
+{"key": "2400081", "en": "Lab", "ko": null, "status": "skip"}
+{"key": "2400082", "en": "Academy", "ko": null, "status": "skip"}
+{"key": "2400083", "en": "Lab", "ko": null, "status": "skip"}
+{"key": "2400084", "en": "ResidenceEco", "ko": null, "status": "skip"}
+{"key": "2400085", "en": "ResidenceTycoon", "ko": null, "status": "skip"}
+{"key": "2400086", "en": "ResidencesTech", "ko": null, "status": "skip"}
+{"key": "2400093", "en": "EcoBalance Island", "ko": null, "status": "skip"}
+{"key": "2400094", "en": "EcoBalance", "ko": null, "status": "skip"}
+{"key": "2400095", "en": "MonumentEco", "ko": null, "status": "skip"}
+{"key": "2400096", "en": "MonumentTycoon", "ko": null, "status": "skip"}
+{"key": "2400145", "en": "WeakPlayer", "ko": null, "status": "skip"}
+{"key": "2400146", "en": "StrongPlayer", "ko": null, "status": "skip"}
+{"key": "2400147", "en": "Hijacker Low", "ko": null, "status": "skip"}
+{"key": "2400148", "en": "Hijacker Medium", "ko": null, "status": "skip"}
+{"key": "2400149", "en": "Hijacker High", "ko": null, "status": "skip"}
+{"key": "2400150", "en": "Survival Short", "ko": null, "status": "skip"}
+{"key": "2400151", "en": "Static Defense I", "ko": null, "status": "skip"}
+{"key": "2400152", "en": "Positive Eco I", "ko": null, "status": "skip"}
+{"key": "2400153", "en": "Positive Eco II", "ko": null, "status": "skip"}
+{"key": "2400154", "en": "Positive Eco III", "ko": null, "status": "skip"}
+{"key": "2400155", "en": "Eco Battle Ships I", "ko": null, "status": "skip"}
+{"key": "2400156", "en": "Eco Battle Ships II", "ko": null, "status": "skip"}
+{"key": "2400157", "en": "Eco Battle Ships III", "ko": null, "status": "skip"}
+{"key": "2400158", "en": "Airships", "ko": null, "status": "skip"}
+{"key": "2400159", "en": "RelicHunter", "ko": null, "status": "skip"}
+{"key": "2400160", "en": "Eco Energy Low", "ko": null, "status": "skip"}
+{"key": "2400161", "en": "Eco Energy Medium", "ko": null, "status": "skip"}
+{"key": "2400162", "en": "Eco Energy High", "ko": null, "status": "skip"}
+{"key": "2400163", "en": "Submarines", "ko": null, "status": "skip"}
+{"key": "2400164", "en": "TaxScrew Low", "ko": null, "status": "skip"}
+{"key": "2400165", "en": "Low ResidentCount I", "ko": null, "status": "skip"}
+{"key": "2400166", "en": "Low ResidentCount II", "ko": null, "status": "skip"}
+{"key": "2400167", "en": "Low ResidentCount III", "ko": null, "status": "skip"}
+{"key": "2400168", "en": "High ResidentCount I", "ko": null, "status": "skip"}
+{"key": "2400169", "en": "High ResidentCount II", "ko": null, "status": "skip"}
+{"key": "2400170", "en": "High ResidentCount III", "ko": null, "status": "skip"}
+{"key": "2400171", "en": "OilConsume", "ko": null, "status": "skip"}
+{"key": "2400172", "en": "MediaChannel Active", "ko": null, "status": "skip"}
+{"key": "2400173", "en": "MediaChannel Inactive", "ko": null, "status": "skip"}
+{"key": "2400174", "en": "PositiveBalance I", "ko": null, "status": "skip"}
+{"key": "2400175", "en": "PositiveBalance II", "ko": null, "status": "skip"}
+{"key": "2400176", "en": "PositiveBalance III", "ko": null, "status": "skip"}
+{"key": "2400177", "en": "PositiveBalance IV", "ko": null, "status": "skip"}
+{"key": "2400178", "en": "Formulas Developed", "ko": null, "status": "skip"}
+{"key": "2400179", "en": "No Formulas", "ko": null, "status": "skip"}
+{"key": "2400180", "en": "NegativeBalance", "ko": null, "status": "skip"}
+{"key": "2400181", "en": "OwningTradingShips", "ko": null, "status": "skip"}
+{"key": "2400182", "en": "LosingTradingShips", "ko": null, "status": "skip"}
+{"key": "2400183", "en": "Eco Streets I", "ko": null, "status": "skip"}
+{"key": "2400184", "en": "Eco Streets II", "ko": null, "status": "skip"}
+{"key": "2400185", "en": "Eco Streets III", "ko": null, "status": "skip"}
+{"key": "2400186", "en": "Enhanced Streets I", "ko": null, "status": "skip"}
+{"key": "2400188", "en": "NucleaPowerPlant", "ko": null, "status": "skip"}
+{"key": "2400189", "en": "UnderwaterWarehouse", "ko": null, "status": "skip"}
+{"key": "2400190", "en": "Regular Streets I", "ko": null, "status": "skip"}
+{"key": "2400198", "en": "Static Defense II", "ko": null, "status": "skip"}
+{"key": "2400199", "en": "Static Defense III", "ko": null, "status": "skip"}
+{"key": "2400219", "en": "NuclearDisaster", "ko": null, "status": "skip"}
+{"key": "2400256", "en": "Resident Quests", "ko": null, "status": "skip"}
+{"key": "2400257", "en": "DestroyEcoBuildings III", "ko": null, "status": "skip"}
+{"key": "2400258", "en": "DestroyEcoBuildings IV", "ko": null, "status": "skip"}
+{"key": "2400259", "en": "DestroyTycoonBuildings III", "ko": null, "status": "skip"}
+{"key": "2400260", "en": "DestroyTycoonBuildings IV", "ko": null, "status": "skip"}
+{"key": "2400261", "en": "ResidentCount", "ko": null, "status": "skip"}
+{"key": "2400263", "en": "WithoutUnderwaterWarehouse", "ko": null, "status": "skip"}
+{"key": "2400264", "en": "NoScience", "ko": null, "status": "skip"}
+{"key": "2400265", "en": "TechnologiesDeveloped", "ko": null, "status": "skip"}
+{"key": "2400266", "en": "LabDisaster I", "ko": null, "status": "skip"}
+{"key": "2400267", "en": "LabDisaster II", "ko": null, "status": "skip"}
+{"key": "2400268", "en": "LabDisaster III", "ko": null, "status": "skip"}
+{"key": "2400332", "en": "TaxScrewHigh", "ko": null, "status": "skip"}
+{"key": "2400333", "en": "Long Peace", "ko": null, "status": "skip"}
+{"key": "2400373", "en": "Lab", "ko": null, "status": "skip"}
+{"key": "2400374", "en": "Eco Battle Ships Start", "ko": null, "status": "skip"}
+{"key": "2400375", "en": "Windparks Start", "ko": null, "status": "skip"}
+{"key": "2400376", "en": "OzoneMakers Start", "ko": null, "status": "skip"}
+{"key": "2400377", "en": "Submarine Base", "ko": null, "status": "skip"}
+{"key": "2400378", "en": "Residences GeniusTech", "ko": null, "status": "skip"}
+{"key": "2400379", "en": "Rive Filter Plant", "ko": null, "status": "skip"}
+{"key": "2400380", "en": "Hydroelectric Powerplant", "ko": null, "status": "skip"}
+{"key": "2400381", "en": "Nuclear Powerplant", "ko": null, "status": "skip"}
+{"key": "2400382", "en": "Airport", "ko": null, "status": "skip"}
+{"key": "2400383", "en": "Academy", "ko": null, "status": "skip"}
+{"key": "2400399", "en": "Eco Streets IV", "ko": null, "status": "skip"}
+{"key": "2400454", "en": "WarehouseDestroyedEarly", "ko": null, "status": "skip"}
+{"key": "2400036", "en": "Oil Baron_Normal ", "ko": null, "status": "skip"}
+{"key": "2400037", "en": "Eco Warrior_Normal", "ko": null, "status": "skip"}
+{"key": "2400038", "en": "Rival_Normal", "ko": null, "status": "skip"}
+{"key": "2400039", "en": "Pirate_Normal", "ko": null, "status": "skip"}
+{"key": "2400040", "en": "Black Market Trader_Normal ", "ko": null, "status": "skip"}
+{"key": "2400041", "en": "All ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400055", "en": "TycoonGoodsPool", "ko": null, "status": "skip"}
+{"key": "2400056", "en": "EcoGoodsPool", "ko": null, "status": "skip"}
+{"key": "2400057", "en": "TechGoodsPool", "ko": null, "status": "skip"}
+{"key": "2400123", "en": "Blackmarket Trader_ActionItems_Special ", "ko": null, "status": "skip"}
+{"key": "2400124", "en": "PirateDestructionPool", "ko": null, "status": "skip"}
+{"key": "2400204", "en": "Yana_Normal", "ko": null, "status": "skip"}
+{"key": "2400205", "en": "Rufus_Normal", "ko": null, "status": "skip"}
+{"key": "2400206", "en": "Dr.Below_Normal", "ko": null, "status": "skip"}
+{"key": "2400207", "en": "Aquanaut_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400208", "en": "Supporter_ActionItemsSpecial", "ko": null, "status": "skip"}
+{"key": "2400209", "en": "Oil Baron_ActionItems_Special ", "ko": null, "status": "skip"}
+{"key": "2400210", "en": "Scientist_ActionItems_Special ", "ko": null, "status": "skip"}
+{"key": "2400211", "en": "Eco Warrior_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400212", "en": "Pirate_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400213", "en": "Rival_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400214", "en": "Yana_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400215", "en": "Rufus_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400216", "en": "Dr.Devi_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400253", "en": "AllUpgradeItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400269", "en": "Aquanaut_ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400270", "en": "Aquanaut_UpgradeItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400271", "en": "BlackmarketTrader_ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400272", "en": "BlackmarketTrader_UpgradeItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400339", "en": "SeamusGreen_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400340", "en": "SeamusGreen_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400341", "en": "SkylarBanes_ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400342", "en": "SkylarBanes_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400401", "en": "EcoWarrior_UpgradeItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400408", "en": "Pirate_ActionItems_Nromal", "ko": null, "status": "skip"}
+{"key": "2400409", "en": "Pirate_UpgradeItems_nromal", "ko": null, "status": "skip"}
+{"key": "2400410", "en": "Dr.Devi_ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400411", "en": "Dr.Devi_UpgradeItems_Nromal", "ko": null, "status": "skip"}
+{"key": "2400412", "en": "Yana_ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400413", "en": "Jana_UpgradeItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400414", "en": "Rufus_ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400415", "en": "Rufus_UpgradeItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400416", "en": "EcoWarrior_ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400417", "en": "AllUpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400418", "en": "All ActionItems_Special", "ko": null, "status": "skip"}
+{"key": "2400419", "en": "OilBaron_ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400420", "en": "OilBaron_UpgradeItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400421", "en": "Scientist_ActionItems_normal", "ko": null, "status": "skip"}
+{"key": "2400422", "en": "Scientist_UpgradeItems_normal", "ko": null, "status": "skip"}
+{"key": "2400423", "en": "Rival_ActionItems_normal", "ko": null, "status": "skip"}
+{"key": "2400424", "en": "Rival_UpgradeItems_normal", "ko": null, "status": "skip"}
+{"key": "2400425", "en": "Aquanaut_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400426", "en": "Blackmarket Trader_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400427", "en": "Eco Warrior_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400428", "en": "Oil Baron_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400429", "en": "Scientist_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400430", "en": "Rival_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400431", "en": "Pirate_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400432", "en": "Dr.Devi_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400433", "en": "Yana_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400434", "en": "Rufus_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400435", "en": "Supporter_UpgradeItems_Special", "ko": null, "status": "skip"}
+{"key": "2400447", "en": "EcoWarrior_ActionItems_Normal", "ko": null, "status": "skip"}
+{"key": "2400462", "en": "All ActionItems_Normal_Expedition ", "ko": null, "status": "skip"}
+{"key": "2400463", "en": "All ActionItems_Special_Expedition ", "ko": null, "status": "skip"}
+{"key": "2400046", "en": "Pirate_Normal ", "ko": null, "status": "skip"}
+{"key": "2400048", "en": "Aquanaut_Normal", "ko": null, "status": "skip"}
+{"key": "2400058", "en": "OilBaron_Normal", "ko": null, "status": "skip"}
+{"key": "2400059", "en": "EcoWarrior_Normal", "ko": null, "status": "skip"}
+{"key": "2400060", "en": "Supporter_Normal", "ko": null, "status": "skip"}
+{"key": "2400061", "en": "Scientist_Normal", "ko": null, "status": "skip"}
+{"key": "2400062", "en": "Rival_Normal", "ko": null, "status": "skip"}
+{"key": "2400063", "en": "BlackMarketTrader_Normal", "ko": null, "status": "skip"}
+{"key": "2400064", "en": "YanaRodriguez_Normal", "ko": null, "status": "skip"}
+{"key": "2400065", "en": "RufusThrone_Normal", "ko": null, "status": "skip"}
+{"key": "2400066", "en": "Dr.Devi_Normal", "ko": null, "status": "skip"}
+{"key": "2400067", "en": "Expedition_Normal ", "ko": null, "status": "skip"}
+{"key": "2400068", "en": "Expedition_Special", "ko": null, "status": "skip"}
+{"key": "2400118", "en": "Money_Reward", "ko": null, "status": "skip"}
+{"key": "2400120", "en": "Resident_Eco_Normal", "ko": null, "status": "skip"}
+{"key": "2400121", "en": "Resident_Tycoon_Normal", "ko": null, "status": "skip"}
+{"key": "2400122", "en": "Resident_Tech_Normal", "ko": null, "status": "skip"}
+{"key": "2400202", "en": "ProgressQuests", "ko": null, "status": "skip"}
+{"key": "2400203", "en": "RelationQuests", "ko": null, "status": "skip"}
+{"key": "2400262", "en": "RaiderRelic", "ko": null, "status": "skip"}
+{"key": "2400343", "en": "SeamusGreen_Special", "ko": null, "status": "skip"}
+{"key": "2400344", "en": "Skylarbanes_Special", "ko": null, "status": "skip"}
+{"key": "2400436", "en": "EcoWarrior_Special", "ko": null, "status": "skip"}
+{"key": "2400437", "en": "Blackmarket Trader_Special", "ko": null, "status": "skip"}
+{"key": "2400438", "en": "Aquanaut_Special", "ko": null, "status": "skip"}
+{"key": "2400439", "en": "Supporter_Special", "ko": null, "status": "skip"}
+{"key": "2400440", "en": "Pirate_Special", "ko": null, "status": "skip"}
+{"key": "2400441", "en": "Scientist_Special", "ko": null, "status": "skip"}
+{"key": "2400442", "en": "Rival_Special", "ko": null, "status": "skip"}
+{"key": "2400443", "en": "Yana_Special", "ko": null, "status": "skip"}
+{"key": "2400444", "en": "Rufus_Special", "ko": null, "status": "skip"}
+{"key": "2400445", "en": "Dr.Devi_Special", "ko": null, "status": "skip"}
+{"key": "2400446", "en": "OilBaron_Special", "ko": null, "status": "skip"}
+{"key": "2400461", "en": "Money-Reward_Gurus", "ko": null, "status": "skip"}
+{"key": "2400483", "en": "Resident_Tycoon_Special", "ko": null, "status": "skip"}
+{"key": "2400484", "en": "Resident_Eco_Special ", "ko": null, "status": "skip"}
+{"key": "2400485", "en": "Resident_Tech_Special", "ko": null, "status": "skip"}
+{"key": "2400087", "en": "OilBaronVehicleLoadPools", "ko": null, "status": "skip"}
+{"key": "2400088", "en": "PirateVehicleLoadPool", "ko": null, "status": "skip"}
+{"key": "2400089", "en": "EcoWarriorVehicleLoadPool", "ko": null, "status": "skip"}
+{"key": "2400090", "en": "SupporterVehicleLoadPools", "ko": null, "status": "skip"}
+{"key": "2400091", "en": "ScientistVehicleLoadPool", "ko": null, "status": "skip"}
+{"key": "2400092", "en": "RivalVehicleLoadPool", "ko": null, "status": "skip"}
+{"key": "2400398", "en": "RaiderVehicleLoadPool", "ko": null, "status": "skip"}
+{"key": "2400119", "en": "RaiderShipReward", "ko": null, "status": "skip"}
+{"key": "2400460", "en": "PirateShipReward", "ko": null, "status": "skip"}
+{"key": "2400254", "en": "Eco Introduction", "ko": null, "status": "skip"}
+{"key": "2400255", "en": "Tycoon Introduction", "ko": null, "status": "skip"}
+{"key": "2400397", "en": "Eve Introduction", "ko": null, "status": "skip"}
+{"key": "2400402", "en": "Tech Introduction", "ko": null, "status": "skip"}
+{"key": "2400403", "en": "Eco Introduction", "ko": null, "status": "skip"}
+{"key": "2400404", "en": "Tycoon Introduction", "ko": null, "status": "skip"}
+{"key": "2400464", "en": "Integer", "ko": null, "status": "skip"}
+{"key": "2400465", "en": "Boolean", "ko": null, "status": "skip"}
+{"key": "2400466", "en": "Choice", "ko": null, "status": "skip"}
+{"key": "2400467", "en": "Flags", "ko": null, "status": "skip"}
+{"key": "2400468", "en": "RealInt", "ko": null, "status": "skip"}
+{"key": "2400469", "en": "Asset", "ko": null, "status": "skip"}
+{"key": "2400470", "en": "Feature", "ko": null, "status": "skip"}
+{"key": "2400471", "en": "AIProfile", "ko": null, "status": "skip"}
+{"key": "2400472", "en": "Quest", "ko": null, "status": "skip"}
+{"key": "2400473", "en": "Text", "ko": null, "status": "skip"}
+{"key": "2400474", "en": "Time", "ko": null, "status": "skip"}
+{"key": "2400475", "en": "Color", "ko": null, "status": "skip"}
+{"key": "2400476", "en": "HSVColor", "ko": null, "status": "skip"}
+{"key": "2400477", "en": "Float", "ko": null, "status": "skip"}
+{"key": "2400478", "en": "QuestGroup", "ko": null, "status": "skip"}
+{"key": "2400479", "en": "Vector", "ko": null, "status": "skip"}
+{"key": "2400480", "en": "FileName", "ko": null, "status": "skip"}
+{"key": "2400481", "en": "Upgrade", "ko": null, "status": "skip"}
+{"key": "2400482", "en": "FontName", "ko": null, "status": "skip"}

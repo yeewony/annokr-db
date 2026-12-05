@@ -1,0 +1,30 @@
+{"key": "100328", "en": "Credit Balance", "ko": "크레딧 수지", "status": "reviewed"}
+{"key": "102544", "en": "Employee gains", "ko": "직원 수익", "status": "reviewed"}
+{"key": "102546", "en": "Route maintenance", "ko": "경로 유지비", "status": "reviewed"}
+{"key": "102548", "en": "Maintenance", "ko": "유지비", "status": "reviewed"}
+{"key": "102550", "en": "Union debt repayment", "ko": "연합 부채 상환", "status": "reviewed"}
+{"key": "108243", "en": "Trade Balance", "ko": "무역 수지", "status": "reviewed"}
+{"key": "114912", "en": "Route maintenance", "ko": "경로 유지비", "status": "reviewed"}
+{"key": "117232", "en": "Warehouse gains", "ko": "창고 수익", "status": "reviewed"}
+{"key": "108244", "en": "Debt repayment<br>[BAILOUT_PAYBACK_CREDITS_PERCENTAGE] of Balance", "ko": "부채 상환<br>수지의 [BAILOUT_PAYBACK_CREDITS_PERCENTAGE]", "status": "reviewed"}
+{"key": "120099", "en": "Repayed in", "ko": "상환까지", "status": "reviewed"}
+{"key": "120100", "en": "[BAILOUT_PAYBACK_TIME_LEFT]", "ko": null, "status": "keep"}
+{"key": "121180", "en": "Administration", "ko": "관리비", "status": "reviewed"}
+{"key": "121235", "en": "Company Shares", "ko": "기업 주식", "status": "reviewed"}
+{"key": "121309", "en": "Employee Administration", "ko": "직원 관리비", "status": "reviewed"}
+{"key": "121310", "en": "Route Administration", "ko": "경로 관리비", "status": "reviewed"}
+{"key": "102610", "en": "NO LOCA Next Corporation Level at", "ko": "다음 기업 등급까지", "status": "reviewed"}
+{"key": "102608", "en": "Corporation Level", "ko": "기업 등급", "status": "reviewed"}
+{"key": "102688", "en": "Employees", "ko": "직원", "status": "reviewed"}
+{"key": "100327", "en": "Credits", "ko": "크레딧", "status": "reviewed"}
+{"key": "102534", "en": "Account Limit", "ko": "계좌 한도", "status": "reviewed"}
+{"key": "102536", "en": "Increase per Corporation Rating", "ko": "기업 등급당 증가량", "status": "reviewed"}
+{"key": "118398", "en": "<font [GUI_COLOR GreyLight1]>Click to open Corporation Profile</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 기업 프로필이 열립니다</font>", "status": "reviewed"}
+{"key": "118399", "en": "Next level at [GLOBAL_POPULATION_NEEDED_FOR_NEXT_CORPORATION_LEVEL] employees", "ko": "다음 등급: 직원 [GLOBAL_POPULATION_NEEDED_FOR_NEXT_CORPORATION_LEVEL]명", "status": "reviewed"}
+{"key": "120725", "en": "Credit Account", "ko": "크레딧 계좌", "status": "reviewed"}
+{"key": "120730", "en": "Credit Capital", "ko": "크레딧 자본", "status": "reviewed"}
+{"key": "121274", "en": "Influence grows with your Corporation Level.", "ko": "영향력은 기업 등급에 따라 늘어납니다.", "status": "reviewed"}
+{"key": "121276", "en": "Can be used to start Auctions and trigger Espionage Actions.", "ko": "경매를 시작하고 첩보 활동을 벌이는 데 쓸 수 있습니다.", "status": "reviewed"}
+{"key": "121527", "en": "Every Hour", "ko": "매시간", "status": "reviewed"}
+{"key": "121529", "en": "Generating", "ko": "생성 중", "status": "reviewed"}
+{"key": "122103", "en": "Return to Title Screen", "ko": "타이틀 화면으로", "status": "reviewed"}

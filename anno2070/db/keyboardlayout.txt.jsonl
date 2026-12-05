@@ -1,0 +1,330 @@
+{"key": "2100000", "en": "Description", "ko": "설명", "status": "reviewed"}
+{"key": "2100001", "en": "Shortcut key", "ko": "단축키", "status": "reviewed"}
+{"key": "2100002", "en": "<font color=\"97bac9\">Select a function!</font>", "ko": "<font color=\"97bac9\">기능을 선택하십시오!</font>", "status": "reviewed"}
+{"key": "2100003", "en": "<font color=\"97bac9\">Press a key!</font>", "ko": "<font color=\"97bac9\">키를 누르십시오!</font>", "status": "reviewed"}
+{"key": "2100004", "en": "<font color=\"20d224\">Key successfully assigned!</font>", "ko": "<font color=\"20d224\">키가 지정되었습니다!</font>", "status": "reviewed"}
+{"key": "2100005", "en": "The key assignment for [FUNCTION] has been removed.", "ko": "[FUNCTION]의 키 지정이 해제되었습니다.", "status": "reviewed"}
+{"key": "2100006", "en": "This key is blocked.", "ko": "사용할 수 없는 키입니다.", "status": "reviewed"}
+{"key": "2100007", "en": "Too many keys", "ko": "키가 너무 많음", "status": "reviewed"}
+{"key": "2100100", "en": "Pipette", "ko": "스포이트", "status": "reviewed"}
+{"key": "2100101", "en": "Demolish mode", "ko": "철거 모드", "status": "reviewed"}
+{"key": "2100102", "en": "Rotate Building clockwise", "ko": "건물 시계 방향 회전", "status": "reviewed"}
+{"key": "2100103", "en": "Rotate Building counterclockwise", "ko": "건물 반시계 방향 회전", "status": "reviewed"}
+{"key": "2100104", "en": "Change Building model (Houses only)", "ko": "건물 모양 변경(주택만)", "status": "reviewed"}
+{"key": "2100105", "en": "Delete Buildings and Units", "ko": "건물·유닛 삭제", "status": "reviewed"}
+{"key": "2100106", "en": "Upgrade Building", "ko": "건물 업그레이드", "status": "reviewed"}
+{"key": "2100107", "en": "Scroll forwards", "ko": "앞으로 스크롤", "status": "reviewed"}
+{"key": "2100108", "en": "Scroll backwards", "ko": "뒤로 스크롤", "status": "reviewed"}
+{"key": "2100109", "en": "Scroll left", "ko": "왼쪽으로 스크롤", "status": "reviewed"}
+{"key": "2100110", "en": "Scroll right", "ko": "오른쪽으로 스크롤", "status": "reviewed"}
+{"key": "2100111", "en": "Rotate camera clockwise", "ko": "카메라 시계 방향 회전", "status": "reviewed"}
+{"key": "2100112", "en": "Rotate camera counterclockwise", "ko": "카메라 반시계 방향 회전", "status": "reviewed"}
+{"key": "2100113", "en": "Point camera North", "ko": "카메라 북쪽 정렬", "status": "reviewed"}
+{"key": "2100114", "en": "Zoom in", "ko": "확대", "status": "reviewed"}
+{"key": "2100115", "en": "Zoom out", "ko": "축소", "status": "reviewed"}
+{"key": "2100116", "en": "Camera close up", "ko": "카메라 근거리", "status": "reviewed"}
+{"key": "2100117", "en": "Camera medium range", "ko": "카메라 중거리", "status": "reviewed"}
+{"key": "2100118", "en": "Camera long range", "ko": "카메라 원거리", "status": "reviewed"}
+{"key": "2100119", "en": "Postcard view", "ko": "엽서 시점", "status": "reviewed"}
+{"key": "2100120", "en": "Free / lock camera", "ko": "카메라 고정/해제", "status": "reviewed"}
+{"key": "2100121", "en": "Disable interface", "ko": "인터페이스 끄기", "status": "reviewed"}
+{"key": "2100123", "en": "Camera to last event", "ko": "마지막 이벤트로 카메라 이동", "status": "reviewed"}
+{"key": "2100124", "en": "Open strategic map", "ko": "전략 지도 열기", "status": "reviewed"}
+{"key": "2100125", "en": "Open Diplomacy interface", "ko": "외교 화면 열기", "status": "reviewed"}
+{"key": "2100126", "en": "Open mission ranking", "ko": "임무 평가 열기", "status": "reviewed"}
+{"key": "2100127", "en": "Open game settings", "ko": "게임 설정 열기", "status": "reviewed"}
+{"key": "2100128", "en": "Open Construction menu", "ko": "건설 메뉴 열기", "status": "reviewed"}
+{"key": "2100129", "en": "Toggle through all Ships", "ko": "모든 함선 순환 선택", "status": "reviewed"}
+{"key": "2100130", "en": "Toggle through Ships without moving camera", "ko": "함선 순환 선택(카메라 고정)", "status": "reviewed"}
+{"key": "2100131", "en": "Toggle through Warehouses", "ko": "창고 순환 선택", "status": "reviewed"}
+{"key": "2100132", "en": "Toggle through Warehouses without moving camera", "ko": "창고 순환 선택(카메라 고정)", "status": "reviewed"}
+{"key": "2100133", "en": "Toggle through Troops", "ko": "부대 순환 선택", "status": "reviewed"}
+{"key": "2100134", "en": "Toggle through Troops without moving camera", "ko": "부대 순환 선택(카메라 고정)", "status": "reviewed"}
+{"key": "2100135", "en": "Speed game up", "ko": "게임 속도 높이기", "status": "reviewed"}
+{"key": "2100136", "en": "Slow game down", "ko": "게임 속도 낮추기", "status": "reviewed"}
+{"key": "2100137", "en": "Pause", "ko": "일시 정지", "status": "reviewed"}
+{"key": "2100138", "en": "Quicksave", "ko": "빠른 저장", "status": "reviewed"}
+{"key": "2100139", "en": "Quickload", "ko": "빠른 불러오기", "status": "reviewed"}
+{"key": "2100140", "en": "Screenshot", "ko": "스크린샷", "status": "reviewed"}
+{"key": "2100141", "en": "Display Military mode", "ko": "군사 모드 표시", "status": "reviewed"}
+{"key": "2100142", "en": "Display subtitles", "ko": "자막 표시", "status": "reviewed"}
+{"key": "2101000", "en": "Pause", "ko": "Pause", "status": "keep"}
+{"key": "2101001", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101002", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101003", "en": "Scroll Lock", "ko": "Scroll Lock", "status": "keep"}
+{"key": "2101004", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101005", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101006", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101007", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101008", "en": "Backspace", "ko": "Backspace", "status": "keep"}
+{"key": "2101009", "en": "Tab", "ko": "Tab", "status": "keep"}
+{"key": "2101010", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101011", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101012", "en": "Num 5", "ko": "Num 5", "status": "keep"}
+{"key": "2101013", "en": "Enter", "ko": "Enter", "status": "keep"}
+{"key": "2101014", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101015", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101016", "en": "Shift", "ko": "Shift", "status": "keep"}
+{"key": "2101017", "en": "Ctrl", "ko": "Ctrl", "status": "keep"}
+{"key": "2101018", "en": "Alt", "ko": "Alt", "status": "keep"}
+{"key": "2101019", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101020", "en": "Caps Lock", "ko": "Caps Lock", "status": "keep"}
+{"key": "2101021", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101022", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101023", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101024", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101025", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101026", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101027", "en": "Esc", "ko": "Esc", "status": "reviewed"}
+{"key": "2101028", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101029", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101030", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101031", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101032", "en": "Space", "ko": "Space", "status": "keep"}
+{"key": "2101033", "en": "Page Up", "ko": "Page Up", "status": "keep"}
+{"key": "2101034", "en": "Page Down", "ko": "Page Down", "status": "keep"}
+{"key": "2101035", "en": "End", "ko": "End", "status": "keep"}
+{"key": "2101036", "en": "Home", "ko": "Home", "status": "keep"}
+{"key": "2101037", "en": "Left arrow key", "ko": "왼쪽 화살표 키", "status": "reviewed"}
+{"key": "2101038", "en": "Up arrow key", "ko": "위쪽 화살표 키", "status": "reviewed"}
+{"key": "2101039", "en": "Right arrow key", "ko": "오른쪽 화살표 키", "status": "reviewed"}
+{"key": "2101040", "en": "Down arrow key", "ko": "아래쪽 화살표 키", "status": "reviewed"}
+{"key": "2101041", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101042", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101043", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101044", "en": "Sys Req", "ko": "Sys Req", "status": "keep"}
+{"key": "2101045", "en": "Insert", "ko": "Insert", "status": "keep"}
+{"key": "2101046", "en": "Delete", "ko": "Delete", "status": "keep"}
+{"key": "2101047", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101048", "en": "0", "ko": null, "status": "keep"}
+{"key": "2101049", "en": "1", "ko": null, "status": "keep"}
+{"key": "2101050", "en": "2", "ko": null, "status": "keep"}
+{"key": "2101051", "en": "3", "ko": null, "status": "keep"}
+{"key": "2101052", "en": "4", "ko": null, "status": "keep"}
+{"key": "2101053", "en": "5", "ko": null, "status": "keep"}
+{"key": "2101054", "en": "6", "ko": null, "status": "keep"}
+{"key": "2101055", "en": "7", "ko": null, "status": "keep"}
+{"key": "2101056", "en": "8", "ko": null, "status": "keep"}
+{"key": "2101057", "en": "9", "ko": null, "status": "keep"}
+{"key": "2101058", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101059", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101060", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101061", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101062", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101063", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101064", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101065", "en": "A", "ko": null, "status": "keep"}
+{"key": "2101066", "en": "B", "ko": null, "status": "keep"}
+{"key": "2101067", "en": "C", "ko": null, "status": "keep"}
+{"key": "2101068", "en": "D", "ko": null, "status": "keep"}
+{"key": "2101069", "en": "E", "ko": null, "status": "keep"}
+{"key": "2101070", "en": "F", "ko": null, "status": "keep"}
+{"key": "2101071", "en": "G", "ko": null, "status": "keep"}
+{"key": "2101072", "en": "H", "ko": null, "status": "keep"}
+{"key": "2101073", "en": "I", "ko": null, "status": "keep"}
+{"key": "2101074", "en": "J", "ko": null, "status": "keep"}
+{"key": "2101075", "en": "K", "ko": null, "status": "keep"}
+{"key": "2101076", "en": "L", "ko": null, "status": "keep"}
+{"key": "2101077", "en": "M", "ko": null, "status": "keep"}
+{"key": "2101078", "en": "N", "ko": null, "status": "keep"}
+{"key": "2101079", "en": "O", "ko": null, "status": "keep"}
+{"key": "2101080", "en": "P", "ko": null, "status": "keep"}
+{"key": "2101081", "en": "Q", "ko": null, "status": "keep"}
+{"key": "2101082", "en": "R", "ko": null, "status": "keep"}
+{"key": "2101083", "en": "S", "ko": null, "status": "keep"}
+{"key": "2101084", "en": "T", "ko": null, "status": "keep"}
+{"key": "2101085", "en": "U", "ko": null, "status": "keep"}
+{"key": "2101086", "en": "V", "ko": null, "status": "keep"}
+{"key": "2101087", "en": "W", "ko": null, "status": "keep"}
+{"key": "2101088", "en": "X", "ko": null, "status": "keep"}
+{"key": "2101089", "en": "Y", "ko": null, "status": "keep"}
+{"key": "2101090", "en": "Z", "ko": null, "status": "keep"}
+{"key": "2101091", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101092", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101093", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101094", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101095", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101096", "en": "Num 0", "ko": "Num 0", "status": "keep"}
+{"key": "2101097", "en": "Num 1", "ko": "Num 1", "status": "keep"}
+{"key": "2101098", "en": "Num 2", "ko": "Num 2", "status": "keep"}
+{"key": "2101099", "en": "Num 3", "ko": "Num 3", "status": "keep"}
+{"key": "2101100", "en": "Num 4", "ko": "Num 4", "status": "keep"}
+{"key": "2101101", "en": "Num 5", "ko": "Num 5", "status": "keep"}
+{"key": "2101102", "en": "Num 6", "ko": "Num 6", "status": "keep"}
+{"key": "2101103", "en": "Num 7", "ko": "Num 7", "status": "keep"}
+{"key": "2101104", "en": "Num 8", "ko": "Num 8", "status": "keep"}
+{"key": "2101105", "en": "Num 9", "ko": "Num 9", "status": "keep"}
+{"key": "2101106", "en": "Num *", "ko": "Num *", "status": "keep"}
+{"key": "2101107", "en": "Num +", "ko": "Num +", "status": "keep"}
+{"key": "2101108", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101109", "en": "Num -", "ko": "Num -", "status": "keep"}
+{"key": "2101110", "en": "Num Del", "ko": "Num Del", "status": "keep"}
+{"key": "2101111", "en": "Num /", "ko": "Num /", "status": "keep"}
+{"key": "2101112", "en": "F1", "ko": null, "status": "keep"}
+{"key": "2101113", "en": "F2", "ko": null, "status": "keep"}
+{"key": "2101114", "en": "F3", "ko": null, "status": "keep"}
+{"key": "2101115", "en": "F4", "ko": null, "status": "keep"}
+{"key": "2101116", "en": "F5", "ko": null, "status": "keep"}
+{"key": "2101117", "en": "F6", "ko": null, "status": "keep"}
+{"key": "2101118", "en": "F7", "ko": null, "status": "keep"}
+{"key": "2101119", "en": "F8", "ko": null, "status": "keep"}
+{"key": "2101120", "en": "F9", "ko": null, "status": "keep"}
+{"key": "2101121", "en": "F10", "ko": null, "status": "keep"}
+{"key": "2101122", "en": "F11", "ko": null, "status": "keep"}
+{"key": "2101123", "en": "F12", "ko": null, "status": "keep"}
+{"key": "2101124", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101125", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101126", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101127", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101128", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101129", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101130", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101131", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101132", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101133", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101134", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101135", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101136", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101137", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101138", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101139", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101140", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101141", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101142", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101143", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101144", "en": "Pause", "ko": "Num Lock", "status": "reviewed"}
+{"key": "2101145", "en": "Scroll Lock", "ko": "Scroll Lock", "status": "keep"}
+{"key": "2101146", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101147", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101148", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101149", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101150", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101151", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101152", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101153", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101154", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101155", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101156", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101157", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101158", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101159", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101160", "en": "Shift", "ko": "Shift", "status": "keep"}
+{"key": "2101161", "en": "Right Shift", "ko": "오른쪽 Shift", "status": "reviewed"}
+{"key": "2101162", "en": "Ctrl", "ko": "Ctrl", "status": "keep"}
+{"key": "2101163", "en": "Ctrl", "ko": "Ctrl", "status": "keep"}
+{"key": "2101164", "en": "Alt", "ko": "Alt", "status": "keep"}
+{"key": "2101165", "en": "Alt", "ko": "Alt", "status": "keep"}
+{"key": "2101166", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101167", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101168", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101169", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101170", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101171", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101172", "en": "M", "ko": null, "status": "keep"}
+{"key": "2101173", "en": "D", "ko": null, "status": "keep"}
+{"key": "2101174", "en": "C", "ko": null, "status": "keep"}
+{"key": "2101175", "en": "B", "ko": null, "status": "keep"}
+{"key": "2101176", "en": "P", "ko": null, "status": "keep"}
+{"key": "2101177", "en": "Q", "ko": null, "status": "keep"}
+{"key": "2101178", "en": "J", "ko": null, "status": "keep"}
+{"key": "2101179", "en": "G", "ko": null, "status": "keep"}
+{"key": "2101180", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101181", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101182", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101183", "en": "F", "ko": null, "status": "keep"}
+{"key": "2101184", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101185", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101186", "en": ";", "ko": null, "status": "keep"}
+{"key": "2101187", "en": "=", "ko": null, "status": "keep"}
+{"key": "2101188", "en": ",", "ko": null, "status": "keep"}
+{"key": "2101189", "en": "-", "ko": null, "status": "keep"}
+{"key": "2101190", "en": ".", "ko": null, "status": "keep"}
+{"key": "2101191", "en": "/", "ko": null, "status": "keep"}
+{"key": "2101192", "en": "`", "ko": null, "status": "keep"}
+{"key": "2101193", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101194", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101195", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101196", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101197", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101198", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101199", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101200", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101201", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101202", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101203", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101204", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101205", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101206", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101207", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101208", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101209", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101210", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101211", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101212", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101213", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101214", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101215", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101216", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101217", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101218", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101219", "en": "[", "ko": null, "status": "keep"}
+{"key": "2101220", "en": "^", "ko": null, "status": "keep"}
+{"key": "2101221", "en": "]", "ko": null, "status": "keep"}
+{"key": "2101222", "en": "'", "ko": null, "status": "keep"}
+{"key": "2101223", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101224", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101225", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101226", "en": "<", "ko": null, "status": "keep"}
+{"key": "2101227", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101228", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101229", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101230", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101231", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101232", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101233", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101234", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101235", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101236", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101237", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101238", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101239", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101240", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101241", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101242", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101243", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101244", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101245", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101246", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101247", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101248", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101249", "en": "Menu", "ko": "메뉴", "status": "reviewed"}
+{"key": "2101250", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101251", "en": "!!! UNLABELED! internal name: ", "ko": "!!! UNLABELED! internal name: ", "status": "keep"}
+{"key": "2101252", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101253", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101254", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2101255", "en": "(blocked)", "ko": "(사용 불가)", "status": "reviewed"}
+{"key": "2100008", "en": "Default settings", "ko": "기본 설정", "status": "reviewed"}
+{"key": "2100143", "en": "Pause", "ko": "일시 정지", "status": "reviewed"}
+{"key": "2101256", "en": "Camera cut to Ships", "ko": "함선으로 카메라 이동", "status": "reviewed"}
+{"key": "2101257", "en": "Camera to Warehouses", "ko": "창고로 카메라 이동", "status": "reviewed"}
+{"key": "2101258", "en": "Camera to Troops", "ko": "부대로 카메라 이동", "status": "reviewed"}
+{"key": "2101259", "en": "Toggle through idle Ships", "ko": "대기 중인 함선 순환 선택", "status": "reviewed"}
+{"key": "2101260", "en": "Open Vehicle fleet and Buildings", "ko": "유닛·건물 목록 열기", "status": "reviewed"}
+{"key": "2101261", "en": "Open function database", "ko": "기능 데이터베이스 열기", "status": "reviewed"}
+{"key": "2101262", "en": "Demolish last Farm field", "ko": "마지막 농지 철거", "status": "reviewed"}
+{"key": "2101263", "en": "Relocate Encampment", "ko": "주둔지 이전", "status": "reviewed"}
+{"key": "2101264", "en": "Close menus", "ko": "메뉴 닫기", "status": "reviewed"}
+{"key": "2101267", "en": "Dive Vehicle", "ko": "유닛 잠수", "status": "reviewed"}
+{"key": "2101268", "en": "Surface Vehicle", "ko": "유닛 부상", "status": "reviewed"}
+{"key": "2101269", "en": "Start takeover", "ko": "나포 시작", "status": "reviewed"}
+{"key": "2101270", "en": "Launch depth charge", "ko": "폭뢰 발사", "status": "reviewed"}
+{"key": "2101271", "en": "Activate EMP", "ko": "EMP 작동", "status": "reviewed"}
+{"key": "2101272", "en": "Activate Combat drone", "ko": "전투 드론 작동", "status": "reviewed"}
+{"key": "2101273", "en": "Start bombardement", "ko": "폭격 시작", "status": "reviewed"}
+{"key": "2101274", "en": "Move position", "ko": "위치 이동", "status": "reviewed"}
+{"key": "2101275", "en": "Underwater camera", "ko": "수중 카메라", "status": "reviewed"}
+{"key": "2101276", "en": "Jump camera to Ark", "ko": "방주로 카메라 이동", "status": "reviewed"}
+{"key": "2101277", "en": "Select all Buildings", "ko": "모든 건물 선택", "status": "reviewed"}
+{"key": "2101278", "en": "Offload Goods from Vehicle", "ko": "유닛에서 물품 하역", "status": "reviewed"}
+{"key": "2101280", "en": "Begin Road construction", "ko": "도로 건설 시작", "status": "reviewed"}

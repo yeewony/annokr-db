@@ -1,0 +1,118 @@
+{"key": "7000246", "en": "<font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001469]</font> Module", "ko": "<font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001469]</font> 모듈", "status": "reviewed"}
+{"key": "7000247", "en": "<font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001875]</font> Module", "ko": "<font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001875]</font> 모듈", "status": "reviewed"}
+{"key": "7000248", "en": "<font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001872]</font> Module", "ko": "<font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001872]</font> 모듈", "status": "reviewed"}
+{"key": "7000249", "en": "<font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001468]</font> Module & <font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001876]</font> Module", "ko": "<font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001468]</font> 모듈 & <font [MINIMAPDOT_COLOR 2001947]>[GUIDNAME 7001876]</font> 모듈", "status": "reviewed"}
+{"key": "7000336", "en": "Eden Initiative Recovery", "ko": "에덴 이니셔티브 복구", "status": "reviewed"}
+{"key": "7000386", "en": "[NOTIFICATION_CHARACTER_NAME] begins preparations to reactivate the Seed Vault.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 종자 저장고 재가동 준비를 시작합니다.", "status": "reviewed"}
+{"key": "7000387", "en": "[NOTIFICATION_CHARACTER_NAME] is thrilled the heating systems are running.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 난방 시스템이 돌아가자 크게 기뻐합니다.", "status": "reviewed"}
+{"key": "7000388", "en": "[NOTIFICATION_CHARACTER_NAME] is grateful that you are supplying the vault with energy.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 저장고에 에너지를 공급해 준 데 감사합니다.", "status": "reviewed"}
+{"key": "7001348", "en": "[NOTIFICATION_CHARACTER_NAME] is thankful you helped to extinguish the virus.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 바이러스 박멸을 도와준 데 감사합니다.", "status": "reviewed"}
+{"key": "7000389", "en": "Project enabled", "ko": "프로젝트 시작 가능", "status": "reviewed"}
+{"key": "7000390", "en": "Tundra settled", "ko": "툰드라 정착 완료", "status": "reviewed"}
+{"key": "7000391", "en": "[GUIDNAME 7001469] unlocked", "ko": "[GUIDNAME 7001469] 잠금 해제", "status": "reviewed"}
+{"key": "7000392", "en": "Project stage 1 completed", "ko": "프로젝트 1단계 완료", "status": "reviewed"}
+{"key": "7000393", "en": "Temperature Control repaired", "ko": "온도 조절기 수리됨", "status": "reviewed"}
+{"key": "7000394", "en": "[INLINE_ICON 7001875] [GUIDNAME 7001875] unlocked", "ko": "[INLINE_ICON 7001875] [GUIDNAME 7001875] 잠금 해제", "status": "reviewed"}
+{"key": "7000395", "en": "Project stage 2 completed", "ko": "프로젝트 2단계 완료", "status": "reviewed"}
+{"key": "7000396", "en": "Vault Generator repaired", "ko": "저장고 발전기 수리됨", "status": "reviewed"}
+{"key": "7000397", "en": "[INLINE_ICON 7001872] [GUIDNAME 7001872] unlocked", "ko": "[INLINE_ICON 7001872] [GUIDNAME 7001872] 잠금 해제", "status": "reviewed"}
+{"key": "7001381", "en": "Project stage 3 completed", "ko": "프로젝트 3단계 완료", "status": "reviewed"}
+{"key": "7001382", "en": "Virus contained", "ko": "바이러스 억제됨", "status": "reviewed"}
+{"key": "7001383", "en": "[INLINE_ICON 7001468] [GUIDNAME 7001468] & [INLINE_ICON 7001876] [GUIDNAME 7001876] unlocked", "ko": "[INLINE_ICON 7001468] [GUIDNAME 7001468] & [INLINE_ICON 7001876] [GUIDNAME 7001876] 잠금 해제", "status": "reviewed"}
+{"key": "7001484", "en": "Damaged Structure", "ko": "손상된 구조물", "status": "reviewed"}
+{"key": "7001781", "en": "[NOTIFICATION_CHARACTER_NAME] invites you to the Tundra sector.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 툰드라 섹터로 초대합니다.", "status": "reviewed"}
+{"key": "7001782", "en": "[NOTIFICATION_CHARACTER_NAME] is ready to proceed with the Seed Vault.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 종자 저장고 작업을 계속할 준비가 되었습니다.", "status": "reviewed"}
+{"key": "7001783", "en": "[NOTIFICATION_CHARACTER_NAME] wants to set up a research division.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 연구 부서를 세우고 싶어 합니다.", "status": "reviewed"}
+{"key": "7001784", "en": "[NOTIFICATION_CHARACTER_NAME] reveals the real challenge: a virus outbreak.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 진짜 난관을 밝힙니다. 바이러스가 발생했습니다.", "status": "reviewed"}
+{"key": "7001785", "en": "[NOTIFICATION_CHARACTER_NAME] advises you to drain the marshland.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 습지의 물을 빼라고 조언합니다.", "status": "reviewed"}
+{"key": "7001786", "en": "[NOTIFICATION_CHARACTER_NAME] stresses the importance of specialists.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 전문 인력의 중요성을 강조합니다.", "status": "reviewed"}
+{"key": "7001787", "en": "[NOTIFICATION_CHARACTER_NAME] asks you to expand the team.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 팀을 늘려 달라고 요청합니다.", "status": "reviewed"}
+{"key": "7001788", "en": "[NOTIFICATION_CHARACTER_NAME] reports the success of a new module.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 새 모듈의 성공을 알립니다.", "status": "reviewed"}
+{"key": "7001791", "en": "[NOTIFICATION_CHARACTER_NAME] prioritizes fixing the temperature control.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 온도 조절기 수리를 최우선으로 꼽습니다.", "status": "reviewed"}
+{"key": "7001792", "en": "[NOTIFICATION_CHARACTER_NAME] explains how to repair the controls.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 조절 장치 수리 방법을 설명합니다.", "status": "reviewed"}
+{"key": "7001793", "en": "[NOTIFICATION_CHARACTER_NAME] instructs you to clear the ventilation shafts.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 환기 통로를 뚫으라고 지시합니다.", "status": "reviewed"}
+{"key": "7001794", "en": "[NOTIFICATION_CHARACTER_NAME] has bad news: new temperature modules are needed.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님에게 나쁜 소식이 있습니다. 새 온도 모듈이 필요합니다.", "status": "reviewed"}
+{"key": "7001795", "en": "[NOTIFICATION_CHARACTER_NAME] warns you how power-hungry this endeavor is.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이번 일에 전력이 아주 많이 든다고 경고합니다.", "status": "reviewed"}
+{"key": "7001796", "en": "[NOTIFICATION_CHARACTER_NAME] is anxious to start up the structure.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 시설을 빨리 가동하고 싶어 안달입니다.", "status": "reviewed"}
+{"key": "7001797", "en": "[NOTIFICATION_CHARACTER_NAME] is horrified at how much needs to be cleaned up.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 치워야 할 것이 너무 많아 경악합니다.", "status": "reviewed"}
+{"key": "7001798", "en": "[NOTIFICATION_CHARACTER_NAME] instructs you to build a new cooling system.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 새 냉각 시스템을 지으라고 지시합니다.", "status": "reviewed"}
+{"key": "7001799", "en": "[NOTIFICATION_CHARACTER_NAME] states that the wreckage still needs to be transported.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 아직 잔해를 운반해야 한다고 말합니다.", "status": "reviewed"}
+{"key": "7001800", "en": "[NOTIFICATION_CHARACTER_NAME] points out that you'll also need an operating crew.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 운영 인력도 필요하다고 지적합니다.", "status": "reviewed"}
+{"key": "7001801", "en": "[NOTIFICATION_CHARACTER_NAME] gives you the go-ahead to supply energy.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 에너지 공급을 승인합니다.", "status": "reviewed"}
+{"key": "7001802", "en": "[NOTIFICATION_CHARACTER_NAME] urges you to start up the generator.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 발전기를 가동하라고 재촉합니다.", "status": "reviewed"}
+{"key": "7001803", "en": "[NOTIFICATION_CHARACTER_NAME] needs you to find infected animals.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 감염된 동물을 찾아 달라고 합니다.", "status": "reviewed"}
+{"key": "7001804", "en": "[NOTIFICATION_CHARACTER_NAME]'s fears have come true: people have contracted the virus.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님의 걱정이 현실이 되었습니다. 사람들이 바이러스에 감염되었습니다.", "status": "reviewed"}
+{"key": "7001805", "en": "[NOTIFICATION_CHARACTER_NAME] needs you to stabilize the patients.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 환자들의 상태를 안정시켜 달라고 합니다.", "status": "reviewed"}
+{"key": "7001806", "en": "[NOTIFICATION_CHARACTER_NAME] instructs you to transport the pathogen.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 병원체를 운반하라고 지시합니다.", "status": "reviewed"}
+{"key": "7001807", "en": "[NOTIFICATION_CHARACTER_NAME] wants to support the laboratories.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 연구실들을 지원하고 싶어 합니다.", "status": "reviewed"}
+{"key": "7001808", "en": "[NOTIFICATION_CHARACTER_NAME] reconstructs the events and asks you to seal the vault leaks.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 사건의 경위를 되짚어 보고 저장고의 누출 부위를 막아 달라고 요청합니다.", "status": "reviewed"}
+{"key": "7001809", "en": "[NOTIFICATION_CHARACTER_NAME] wants to bring down new infections by draining the marshlands.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 습지의 물을 빼서 새 감염을 줄이려 합니다.", "status": "reviewed"}
+{"key": "7001810", "en": "[NOTIFICATION_CHARACTER_NAME] developed a vaccine ready to be distributed.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 배포할 수 있는 백신을 개발했습니다.", "status": "reviewed"}
+{"key": "7001811", "en": "[NOTIFICATION_CHARACTER_NAME] brings up the vault contents that need to be identified.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 저장고 안에 있는 것들을 확인해야 한다고 말합니다.", "status": "reviewed"}
+{"key": "7001812", "en": "[NOTIFICATION_CHARACTER_NAME] knows how to rid the vault of virus traces.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 저장고에서 바이러스 흔적을 없애는 방법을 알고 있습니다.", "status": "reviewed"}
+{"key": "7001816", "en": "[NOTIFICATION_CHARACTER_NAME] thanks you on behalf of the Arctic Custodians.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 북극 수호단을 대표해 감사를 전합니다.", "status": "reviewed"}
+{"key": "7000399", "en": "Reach a Corporation Level of 1 to continue with the Seed Vault's repairs.", "ko": "종자 저장고 수리를 계속하려면 기업 등급 1에 도달하십시오.", "status": "reviewed"}
+{"key": "7000400", "en": "Reach a Corporation Level of 12 to continue with the Seed Vault's repairs.", "ko": "종자 저장고 수리를 계속하려면 기업 등급 12에 도달하십시오.", "status": "reviewed"}
+{"key": "7000407", "en": "Reach a Corporation Level of 24 to continue with the Seed Vault's repairs.", "ko": "종자 저장고 수리를 계속하려면 기업 등급 24에 도달하십시오.", "status": "reviewed"}
+{"key": "7000401", "en": "\"[GUIDNAME 7001318]\"", "ko": null, "status": "keep"}
+{"key": "7000402", "en": "Rid the sector of the virus that has befallen the lost seeds stored in the Eden Initiative's Vault.", "ko": "에덴 이니셔티브의 저장고에 보관된 잃어버린 종자들을 덮친 바이러스를 섹터에서 몰아내십시오.", "status": "reviewed"}
+{"key": "7001750", "en": "[NOTIFICATION_CHARACTER_NAME] welcomes you to her sector.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 자신의 섹터에 온 것을 환영합니다.", "status": "reviewed"}
+{"key": "7001751", "en": "[NOTIFICATION_CHARACTER_NAME] explains the Seed Vault to you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 종자 저장고에 대해 설명합니다.", "status": "reviewed"}
+{"key": "7001752", "en": "[NOTIFICATION_CHARACTER_NAME] leaves you with a warning.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 경고를 남깁니다.", "status": "reviewed"}
+{"key": "7001753", "en": "[NOTIFICATION_CHARACTER_NAME] is delighted at your success and the vault's treasures.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 성공과 저장고의 보물에 기뻐합니다.", "status": "reviewed"}
+{"key": "7001789", "en": "[NOTIFICATION_CHARACTER_NAME] outlines the next obstacle.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 다음 장애물을 설명합니다.", "status": "reviewed"}
+{"key": "7001790", "en": "[NOTIFICATION_CHARACTER_NAME] is still busy with the preparations.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 아직 준비로 바쁩니다.", "status": "reviewed"}
+{"key": "7001813", "en": "[NOTIFICATION_CHARACTER_NAME] shares a fascinating discovery with you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 놀라운 발견을 알려 줍니다.", "status": "reviewed"}
+{"key": "7001814", "en": "[NOTIFICATION_CHARACTER_NAME] urges you to try out the new module.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 새 모듈을 써 보라고 재촉합니다.", "status": "reviewed"}
+{"key": "7001815", "en": "[NOTIFICATION_CHARACTER_NAME] is deeply grateful for your partnership.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 협력에 깊이 감사합니다.", "status": "reviewed"}
+{"key": "7001817", "en": "[NOTIFICATION_CHARACTER_NAME] reports a scientific breakthrough to you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 과학적 돌파구를 알려 줍니다.", "status": "reviewed"}
+{"key": "7001818", "en": "[NOTIFICATION_CHARACTER_NAME] worries about the mutated virus and will contact you soon.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 변이된 바이러스를 걱정하며, 곧 연락하겠다고 합니다.", "status": "reviewed"}
+{"key": "7001819", "en": "[NOTIFICATION_CHARACTER_NAME] advises you to install the newest module.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 최신 모듈을 설치하라고 조언합니다.", "status": "reviewed"}
+{"key": "7000332", "en": "\"Setting up a research division comes before anything else, though. We've got to be prepared for anything.\"", "ko": "\"그래도 무엇보다 먼저 연구 부서부터 세워야 합니다. 어떤 일에든 대비해야 하니까요.\"", "status": "reviewed"}
+{"key": "7000331", "en": "\"Here's the catch: a virus has broken out of the vault. For a research team to match it, we're dependent on your supply network, your spaceport.\"", "ko": "\"문제는 이겁니다. 저장고에서 바이러스가 퍼져 나왔습니다. 연구팀이 맞서려면 귀사의 보급망, 그러니까 우주항이 필요합니다.\"", "status": "reviewed"}
+{"key": "7000334", "en": "\"Even though the marshes are the most biodiverse habitat here, we have no choice but to drain them. We can't work with the little space we have.\"", "ko": "\"습지가 이곳에서 생물 다양성이 가장 풍부한 서식지이긴 하지만, 물을 빼는 수밖에 없습니다. 지금 있는 좁은 공간으로는 일을 할 수가 없거든요.\"", "status": "reviewed"}
+{"key": "7000333", "en": "\"Not just any staff will do. The research division needs experts to combat the virus.\"", "ko": "\"아무 인력이나 되는 게 아닙니다. 연구 부서에는 바이러스와 싸울 전문가가 필요합니다.\"", "status": "reviewed"}
+{"key": "7001456", "en": "\"The team has extracted the first samples, but no trace of the virus so far. I want to run more tests, but we're understaffed.\"", "ko": "\"팀이 첫 시료를 채취했지만, 아직 바이러스 흔적은 없습니다. 검사를 더 하고 싶은데 일손이 모자랍니다.\"", "status": "reviewed"}
+{"key": "7000335", "en": "\"The moss sample is virus-free and surprisingly versatile. I've engineered an agriculture module with it, so go ahead and see for yourself how important our work is.\"", "ko": "\"이끼 시료에는 바이러스가 없고, 쓰임새도 놀랄 만큼 다양합니다. 그걸로 농업 모듈을 만들어 봤으니, 우리 일이 얼마나 중요한지 직접 확인해 보십시오.\"", "status": "reviewed"}
+{"key": "7000218", "en": "\"We can't do anything with frozen seeds, but thawing them isn't so easy. A fixed temperature control can do that without risking a viral outbreak.\"", "ko": "\"얼어붙은 종자로는 아무것도 할 수 없는데, 녹이는 게 그리 쉽지 않습니다. 온도 조절기를 고치면 바이러스가 퍼질 위험 없이 녹일 수 있습니다.\"", "status": "reviewed"}
+{"key": "7000219", "en": "\"Think of what we're building as a kind of climate stabilizer. I've got the blueprints of the real deal as reference and now we need the staff to realize them.\"", "ko": "\"지금 짓는 건 일종의 기후 안정기라고 생각하시면 됩니다. 진짜 기후 안정기의 설계도를 참고 자료로 갖고 있으니, 이제 그걸 실현할 인력이 필요합니다.\"", "status": "reviewed"}
+{"key": "7000220", "en": "\"For the temperature control to work, you'll need to clear its ventilation shafts. The Eden Initiative never imagined the volcano would bury them one day.\"", "ko": "\"온도 조절기가 작동하려면 환기 통로를 뚫어야 합니다. 에덴 이니셔티브는 언젠가 화산이 통로를 묻어 버릴 줄은 꿈에도 몰랐겠죠.\"", "status": "reviewed"}
+{"key": "7000221", "en": "\"Okay, so the old temperature modules are a complete loss. Time to replace them.\"", "ko": "\"좋아요, 옛 온도 모듈은 완전히 못 쓰게 됐습니다. 교체할 때입니다.\"", "status": "reviewed"}
+{"key": "7000222", "en": "\"And now comes the heavy-lifting on the shoulders of nature. This structure needs quite a lot of fuel to run.\"", "ko": "\"이제 자연의 어깨에 무거운 짐을 지울 차례입니다. 이 시설은 가동하는 데 연료가 꽤 많이 듭니다.\"", "status": "reviewed"}
+{"key": "7000223", "en": "\"All clear. I'm just waiting for you to flip the lever now.\"", "ko": "\"준비 끝입니다. 이제 레버만 당겨 주시면 됩니다.\"", "status": "reviewed"}
+{"key": "7000224", "en": "\"As if closing off the sector would make the blown up reactor disappear. Now it is up to us to clear out the radioactive wreckage.\"", "ko": "\"섹터를 봉쇄한다고 폭발한 원자로가 사라지기라도 할 것처럼 굴었죠. 이제 방사능 잔해를 치우는 건 우리 몫입니다.\"", "status": "reviewed"}
+{"key": "7000225", "en": "\"The reactor didn't stand a chance against the volcano. Making it safer will start with a new cooling system.\"", "ko": "\"원자로는 화산 앞에서 버틸 재간이 없었습니다. 안전하게 만드는 첫걸음은 새 냉각 시스템입니다.\"", "status": "reviewed"}
+{"key": "7000226", "en": "\"Alright, we've got all major wreckage parts and mapped out the rest. Now it's just a matter of shipping them off.\"", "ko": "\"좋습니다, 큰 잔해는 전부 확보했고 나머지도 위치를 파악했습니다. 이제 실어 내기만 하면 됩니다.\"", "status": "reviewed"}
+{"key": "7000227", "en": "\"With that out of the way our team can get to work on the reactor. They need to get there, though.\"", "ko": "\"그 일이 해결됐으니 우리 팀이 원자로 작업에 들어갈 수 있습니다. 다만 일단 거기까지 가야 하죠.\"", "status": "reviewed"}
+{"key": "7000228", "en": "\"Don't worry, we're just using the generator to get into the vault. And for that it needs quite a lot of input to start up.\"", "ko": "\"걱정 마십시오, 발전기는 저장고에 들어가는 데만 쓸 겁니다. 그런데 가동하려면 투입량이 꽤 많이 필요합니다.\"", "status": "reviewed"}
+{"key": "7000229", "en": "\"The sooner we finish up with the generator the faster we can get back to the virus. Switch it on, now.\"", "ko": "\"발전기 일을 빨리 끝낼수록 바이러스 문제로 빨리 돌아갈 수 있습니다. 지금 켜 주십시오.\"", "status": "reviewed"}
+{"key": "7000232", "en": "\"I've got news and it's not good: Sprawl Fever is back from extinction. Can you get me live samples? Infected musk oxen have been sighted at the fringes of the valley.\"", "ko": "\"소식이 있는데, 좋은 소식은 아닙니다. 박멸된 줄 알았던 번지는 열병이 돌아왔습니다. 살아 있는 시료를 구해 주실 수 있겠습니까? 계곡 가장자리에서 감염된 사향소가 목격됐습니다.\"", "status": "reviewed"}
+{"key": "7000230", "en": "\"Worst case just came true. Researchers just reported symptoms while taking water samples from the lakes. Recovering them is our top priority.\"", "ko": "\"최악의 상황이 현실이 됐습니다. 호수에서 물 시료를 채취하던 연구원들이 방금 증상을 보고했습니다. 그들을 회복시키는 게 최우선입니다.\"", "status": "reviewed"}
+{"key": "7000231", "en": "\"The vaccine isn't ready yet and the patients' vitals are failing. Quick, get them something to boost their immune system.\"", "ko": "\"백신은 아직 준비가 안 됐는데 환자들의 활력 징후가 떨어지고 있습니다. 어서 면역력을 높일 만한 걸 구해 주십시오.\"", "status": "reviewed"}
+{"key": "7000233", "en": "\"Our patients are stable and Howard has proposed a joint research endeavor. The Custodian labs can help us as soon as they get the seed samples.\"", "ko": "\"환자들은 안정됐고, 하워드가 공동 연구를 제안했습니다. 수호단 연구실이 종자 시료를 받는 즉시 도와줄 수 있습니다.\"", "status": "reviewed"}
+{"key": "7000234", "en": "\"Whatever the Custodian virologists are doing, it's too slow. We've got to support them from here.\"", "ko": "\"수호단 바이러스 학자들이 뭘 하고 있든, 너무 느립니다. 여기서 그들을 지원해야 합니다.\"", "status": "reviewed"}
+{"key": "7000235", "en": "\"Volcano erupted, damaged the reactor, reactor damaged the vault, vault exposed the infected seeds. And now here we are and need to seal the leaks.\"", "ko": "\"화산이 터져서 원자로가 망가지고, 원자로가 저장고를 망가뜨리고, 저장고에서 감염된 종자가 드러났습니다. 그래서 지금 우리가 여기서 누출 부위를 막아야 하는 거죠.\"", "status": "reviewed"}
+{"key": "7000236", "en": "\"This still leaves us with mosquitoes, the primary disease-spreaders. Draining the marshes in the valley will decimate their numbers.\"", "ko": "\"그래도 아직 주요 전파원인 모기가 남았습니다. 계곡의 습지에서 물을 빼면 모기 수가 크게 줄어들 겁니다.\"", "status": "reviewed"}
+{"key": "7000237", "en": "\"Finally, I've got a vaccine at the ready. I'll have it distributed amongst the staff, but the animals in the wild need individual treatment.\"", "ko": "\"드디어 백신이 준비됐습니다. 직원들에게는 나눠 주겠지만, 야생 동물들은 하나하나 치료해야 합니다.\"", "status": "reviewed"}
+{"key": "7000238", "en": "\"With our patients treated and disease vectors taken care of, we still have all those seed containers that need checking. Would you delegate a team?\"", "ko": "\"환자들은 치료했고 전파 경로도 처리했지만, 아직 확인해야 할 종자 컨테이너가 잔뜩 남았습니다. 팀을 하나 보내 주시겠습니까?\"", "status": "reviewed"}
+{"key": "7000239", "en": "\"The team has identified the infected seeds. Custodian regulations require us to scrub down the vault and I've got just the right antidote.\"", "ko": "\"팀이 감염된 종자를 찾아냈습니다. 수호단 규정상 저장고를 박박 소독해야 하는데, 마침 딱 맞는 해독제가 있습니다.\"", "status": "reviewed"}
+{"key": "7000522", "en": "Expand your Territory", "ko": "영토를 확장하십시오", "status": "reviewed"}
+{"key": "7001722", "en": "House enough Field Researchers to develop the Biocatalyst Funnel", "ko": "생체 촉매 깔때기를 개발할 수 있을 만큼 현장 연구원을 거주시키십시오", "status": "reviewed"}
+{"key": "7001853", "en": "Attach [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to your [COMMANDO_VEHICLE] at the harbor", "ko": "항구에서 [COMMANDO_VEHICLE]에 연결하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "7001854", "en": "Carry [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "[CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]까지 운반하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "7001855", "en": "Find [CONDITION_SOURCE_OBJECT_ASSET] in the valley", "ko": "계곡에서 찾으십시오: [CONDITION_SOURCE_OBJECT_ASSET]", "status": "reviewed"}
+{"key": "7001856", "en": "Attach [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to your [COMMANDO_VEHICLE] at the Seed Vault", "ko": "종자 저장고에서 [COMMANDO_VEHICLE]에 연결하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "7001857", "en": "Use the drone to seal the Leaks", "ko": "드론으로 누출 부위를 막으십시오", "status": "reviewed"}
+{"key": "7001858", "en": "Drain marshlands [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "ko": "습지의 물을 빼십시오 [CONDITION_PROFILE_COUNTER_SCOPE_TEXT]", "status": "reviewed"}
+{"key": "7001859", "en": "Activate <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font> on top of the structure", "ko": "구조물 꼭대기에서 작동시키십시오: <font [MINIMAPDOT_COLOR 2001947]>[CONDITION_SOURCE_OBJECT_ASSET]</font>", "status": "reviewed"}
+{"key": "7001871", "en": "Guide [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT] to [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "[CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]까지 인도하십시오: [CONDITION_SOURCE_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "7001956", "en": "Construct a Drainage Pump and drain the marshland", "ko": "배수 펌프를 건설해 습지의 물을 빼십시오", "status": "reviewed"}
+{"key": "7001967", "en": "Expand an Agriculture Facility with a Biocatalyst Module", "ko": "농업 시설에 생체 촉매 모듈을 붙여 확장하십시오", "status": "reviewed"}
+{"key": "7001997", "en": "Build a [CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] and connect it to the [GUIDNAME 1000157]", "ko": "[CONDITION_PROFILE_COUNTER_CONTEXT_OBJECT] 건설 후 [GUIDNAME 1000157]와(과) 연결하십시오", "status": "reviewed"}
+{"key": "7001727", "en": "\"Folks are finally living here! I'm set to transport a shipment for them, but... Who put the pickup spot so far from the coast?!\"", "ko": "\"드디어 여기 사람들이 살아요! 이 사람들 화물을 실어 나르기로 했는데... 대체 누가 인수 장소를 해안에서 이렇게 멀리 잡은 거예요?!\"", "status": "reviewed"}
+{"key": "7001728", "en": "\"I'm a friend to the Custodians, I cannot believe that woman threw me out! As it stands I need to recover research equipment.\"", "ko": "\"저는 수호단의 친구인데, 그 여자가 저를 쫓아내다니 믿을 수가 없군요! 아무튼 지금은 연구 장비를 회수해야 합니다.\"", "status": "reviewed"}
+{"key": "7001729", "en": "\"The arctic might be a barren desert, but I see potential here! Now, let me offer you a deal for a local moss culture...\"", "ko": "\"북극은 황량한 사막일지 몰라도, 저는 여기서 가능성을 봅니다! 자, 이 지역 이끼 배양에 관한 거래를 하나 제안하겠습니다...\"", "status": "reviewed"}
+{"key": "7001730", "en": "\"The scenery might be breathtaking, but we've got far too few aircraft to pick up our field equipment!\"", "ko": "\"경치는 숨 막히게 멋진데, 현장 장비를 실어 올 항공기가 턱없이 모자라요!\"", "status": "reviewed"}
+{"key": "7001731", "en": "\"When I signed up for field research I didn't expect to be hauling samples of this size around.\"", "ko": "\"현장 연구를 지원할 때만 해도 이렇게 큰 시료를 끌고 다닐 줄은 몰랐어요.\"", "status": "reviewed"}
+{"key": "7001964", "en": "\"Add Tundra modules to factories and supply them with Biocatalysts to double your output.\"", "ko": "\"공장에 툰드라 모듈을 붙이고 생체 촉매를 공급하면 생산량이 두 배가 됩니다.\"", "status": "reviewed"}
+{"key": "7001965", "en": "Select any agriculture factory. Attach and supply a Biocatalysts Funnel.", "ko": "농업 공장을 하나 선택하십시오. 생체 촉매 깔때기를 붙이고 공급하십시오.", "status": "reviewed"}

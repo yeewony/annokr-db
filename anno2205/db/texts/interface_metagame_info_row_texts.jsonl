@@ -1,0 +1,473 @@
+{"key": "103018", "en": "No goods available!", "ko": "물품 없음!", "status": "reviewed"}
+{"key": "105950", "en": "Notorious Nic Papadakis delivers plenty of commodities from dubious sources. When you are online, you can establish stable Trade Routes between your sessions and his warehouses.", "ko": "악명 높은 닉 파파다키스는 출처가 수상한 상품을 잔뜩 공급합니다. 온라인 상태에서는 귀사의 섹터와 그의 창고 사이에 안정적인 무역 경로를 만들 수 있습니다.", "status": "reviewed"}
+{"key": "105951", "en": "Nic Papadakis' well-stocked warehouses are open for express deliveries and world market commerce.", "ko": "닉 파파다키스의 물건 가득한 창고가 특급 배송과 세계 시장 거래를 위해 열려 있습니다.", "status": "reviewed"}
+{"key": "105952", "en": "Ville Jorgensen is always willing to share the Arctic's treasures. When you are online, you can establish stable Trade Routes between your sessions and his warehouses.", "ko": "빌레 요르겐센은 언제든 북극의 보물을 나눌 준비가 되어 있습니다. 온라인 상태에서는 귀사의 섹터와 그의 창고 사이에 안정적인 무역 경로를 만들 수 있습니다.", "status": "reviewed"}
+{"key": "105953", "en": "Fully laden icebreakers under Ville Jorgensen's colors are ready for express deliveries and world market commerce.", "ko": "빌레 요르겐센의 깃발을 단 쇄빙선이 짐을 가득 싣고 특급 배송과 세계 시장 거래를 기다리고 있습니다.", "status": "reviewed"}
+{"key": "105954", "en": "Zandra Haynes sells the LEC's last remaining stocks. When you are online, you can establish stable Trade Routes between your sessions and her storehouses.", "ko": "잔드라 헤인스는 LEC에 마지막으로 남은 재고를 팝니다. 온라인 상태에서는 귀사의 섹터와 그녀의 저장고 사이에 안정적인 무역 경로를 만들 수 있습니다.", "status": "reviewed"}
+{"key": "105955", "en": "Zandra Haynes' trade convoys slip through Orbital Watch blockades to engage in express deliveries and world market commerce.", "ko": "잔드라 헤인스의 무역 호송대는 궤도 감시단의 봉쇄를 몰래 빠져나가 특급 배송과 세계 시장 거래를 합니다.", "status": "reviewed"}
+{"key": "105966", "en": "Reach a Corporation Level of [CORP_LEVEL] to get access to [GUIDNAME].", "ko": "[GUIDNAME]에 접근하려면 기업 등급 [CORP_LEVEL]에 도달하십시오.", "status": "reviewed"}
+{"key": "116819", "en": "[TRADEROUTE_SOURCESESSION] to [TRADEROUTE_TARGETSESSION]", "ko": "[TRADEROUTE_SOURCESESSION]에서 [TRADEROUTE_TARGETSESSION]까지", "status": "reviewed"}
+{"key": "117133", "en": "Transferring", "ko": "수송 중", "status": "reviewed"}
+{"key": "120774", "en": "Route Inefficient", "ko": "비효율적인 경로", "status": "reviewed"}
+{"key": "120775", "en": "Produce more [TRADE_ROUTE_GOOD_NAME] in [TRADE_ROUTE_SOURCE_SESSION]", "ko": "[TRADE_ROUTE_SOURCE_SESSION]에서 [TRADE_ROUTE_GOOD_NAME]의 생산량을 늘리십시오", "status": "reviewed"}
+{"key": "117135", "en": "(Amount)", "ko": "(수량)", "status": "reviewed"}
+{"key": "117134", "en": "Cost & Runtime", "ko": "비용·운행 시간", "status": "reviewed"}
+{"key": "116821", "en": "Upkeep Cost", "ko": "유지비", "status": "reviewed"}
+{"key": "116824", "en": "Profit", "ko": "이익", "status": "reviewed"}
+{"key": "117136", "en": "Costs", "ko": "비용", "status": "reviewed"}
+{"key": "117137", "en": "Remaining Runtime", "ko": "남은 운행 시간", "status": "reviewed"}
+{"key": "116816", "en": "<font [GUI_COLOR GreyLight1]>Click to modify route properties</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 경로 설정을 바꿀 수 있습니다</font>", "status": "reviewed"}
+{"key": "117162", "en": "Select a good first", "ko": "먼저 물품을 선택하십시오", "status": "reviewed"}
+{"key": "117163", "en": "<font [GUI_COLOR GreyLight1]>Click to select as source</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 출발지로 선택합니다</font>", "status": "reviewed"}
+{"key": "117164", "en": "You have no settlement here.", "ko": "이곳에 정착지가 없습니다.", "status": "reviewed"}
+{"key": "117165", "en": "There is no excess stock of [ROUTES_EDIT_GOOD_NAME] in this sector", "ko": "이 섹터에는 [ROUTES_EDIT_GOOD_NAME]의 잉여 재고가 없습니다", "status": "reviewed"}
+{"key": "118401", "en": "The export of this good from the sector might impede the local employees' satisfaction.", "ko": "이 섹터에서 이 물품을 내보내면 현지 직원의 만족도가 떨어질 수 있습니다.", "status": "reviewed"}
+{"key": "118394", "en": "Exporting [ROUTES_EDIT_GOOD_NAME] from this sector is only reasonable as long as you have sufficient goods stored there.", "ko": "이 섹터에서 [ROUTES_EDIT_GOOD_NAME] 물품을 수출하는 것은 그곳에 재고가 충분할 때만 의미가 있습니다.", "status": "reviewed"}
+{"key": "117166", "en": "<font [GUI_COLOR GreyLight1]>Click to select as target</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 도착지로 선택합니다</font>", "status": "reviewed"}
+{"key": "117183", "en": "No connection to the World Market possible.", "ko": "세계 시장에 연결할 수 없습니다.", "status": "reviewed"}
+{"key": "117184", "en": "World market route limit reached", "ko": "세계 시장 경로 한도 도달", "status": "reviewed"}
+{"key": "120583", "en": "Delete a route to the world market to setup a new route.", "ko": "새 경로를 만들려면 세계 시장으로 가는 경로를 하나 삭제하십시오.", "status": "reviewed"}
+{"key": "118188", "en": "This is already the Source Sector", "ko": "이미 출발 섹터입니다", "status": "reviewed"}
+{"key": "118397", "en": "Stored Goods", "ko": "저장된 물품", "status": "reviewed"}
+{"key": "120105", "en": "Sector is not connected to the Trade Network", "ko": "섹터가 무역 네트워크에 연결되어 있지 않습니다", "status": "reviewed"}
+{"key": "120106", "en": "Upgrade the Sector Spaceport to integrate it into the Network", "ko": "섹터의 우주항을 업그레이드해 네트워크에 연결하십시오", "status": "reviewed"}
+{"key": "120120", "en": "The spaceport in [ROUTES_SOURCE_SESSION_NAME] is not equipped for transfer with this sector. Upgrade it.", "ko": "[ROUTES_SOURCE_SESSION_NAME]의 우주항은 이 섹터와 수송할 설비를 갖추지 못했습니다. 업그레이드하십시오.", "status": "reviewed"}
+{"key": "120119", "en": "Upgrade this sector's spaceport to furnish it for transfer.", "ko": "이 섹터의 우주항을 업그레이드해 수송 설비를 갖추십시오.", "status": "reviewed"}
+{"key": "120121", "en": "Neither of the desired sector's spaceports are fit for transfer. Upgrade both of them.", "ko": "두 섹터의 우주항 모두 수송에 적합하지 않습니다. 둘 다 업그레이드하십시오.", "status": "reviewed"}
+{"key": "120122", "en": "Spaceport expansion level too low", "ko": "우주항 확장 단계가 너무 낮음", "status": "reviewed"}
+{"key": "118369", "en": "Route Revenue", "ko": "경로 수익", "status": "reviewed"}
+{"key": "118370", "en": "Goods revenue", "ko": "물품 수익", "status": "reviewed"}
+{"key": "118371", "en": "Vehicle upkeep cost", "ko": "유닛 유지비", "status": "reviewed"}
+{"key": "118373", "en": "World Market Routes", "ko": "세계 시장 경로", "status": "reviewed"}
+{"key": "118374", "en": "Active routes", "ko": "활성 경로", "status": "reviewed"}
+{"key": "118375", "en": "Current Corporation Level", "ko": "현재 기업 등급", "status": "reviewed"}
+{"key": "118376", "en": "Increase your corporation level to expand the route limit.", "ko": "기업 등급을 올리면 경로 한도가 늘어납니다.", "status": "reviewed"}
+{"key": "120792", "en": "Transfer Capacity", "ko": "수송 용량", "status": "reviewed"}
+{"key": "120820", "en": "Route has delayed effects", "ko": "경로에 지연 효과 있음", "status": "reviewed"}
+{"key": "120821", "en": "[TRADE_ROUTE_SOURCE_SESSION] can't deliver enough goods on an ongoing basis", "ko": "[TRADE_ROUTE_SOURCE_SESSION]에서는 물품을 계속 충분히 공급할 수 없습니다", "status": "reviewed"}
+{"key": "120822", "en": "Once its Sector Storage runs dry, the route will become inefficient", "ko": "섹터 저장소가 바닥나면 경로가 비효율적이 됩니다", "status": "reviewed"}
+{"key": "122064", "en": "Remaining Runtime", "ko": "남은 운행 시간", "status": "reviewed"}
+{"key": "122111", "en": "Selected good cannot be traded on the World Market", "ko": "선택한 물품은 세계 시장에서 거래할 수 없습니다", "status": "reviewed"}
+{"key": "104953", "en": "Your corporation is not permitted to maintain a fleet of this size.", "ko": "귀사는 이 규모의 함대를 유지할 허가가 없습니다.", "status": "reviewed"}
+{"key": "104954", "en": "This ship was damaged in the field. It must be repaired before further use.", "ko": "이 함선은 작전 중 손상되었습니다. 다시 쓰려면 먼저 수리해야 합니다.", "status": "reviewed"}
+{"key": "104956", "en": "Locked slot", "ko": "잠긴 칸", "status": "reviewed"}
+{"key": "105911", "en": "Prerequisites:", "ko": "선행 조건:", "status": "reviewed"}
+{"key": "105912", "en": "Unlock costs:", "ko": "잠금 해제 비용:", "status": "reviewed"}
+{"key": "105913", "en": "Construction costs:", "ko": "건설 비용:", "status": "reviewed"}
+{"key": "105945", "en": "Order this vehicle to add it to your fleet.", "ko": "이 유닛을 주문해 함대에 추가합니다.", "status": "reviewed"}
+{"key": "105946", "en": "Remove this vehicle from your fleet. Removing vehicles will not refund their construction costs.", "ko": "이 유닛을 함대에서 제외합니다. 유닛을 제외해도 건설 비용은 돌려받지 못합니다.", "status": "reviewed"}
+{"key": "105948", "en": "Buy a vehicle to add it to your fleet.", "ko": "유닛을 사서 함대에 추가하십시오.", "status": "reviewed"}
+{"key": "105964", "en": "NO LOCA InfoTip Dock Descr. Transport Ship", "ko": null, "status": "keep"}
+{"key": "105965", "en": "Reach a Corporation Rating of [CORPORATION_LEVEL_TRANSPORTATION_VEHICLE_UNLOCK] to get access to [GUIDNAME].", "ko": "[GUIDNAME]에 접근하려면 기업 등급 [CORPORATION_LEVEL_TRANSPORTATION_VEHICLE_UNLOCK]에 도달하십시오.", "status": "reviewed"}
+{"key": "108272", "en": "Construct [GUIDNAME]", "ko": "[GUIDNAME] 건조", "status": "reviewed"}
+{"key": "108273", "en": "Construction Costs", "ko": "건설 비용", "status": "reviewed"}
+{"key": "108276", "en": "Abandon [GUIDNAME]", "ko": "[GUIDNAME] 포기", "status": "reviewed"}
+{"key": "108282", "en": "Corporation Level", "ko": "기업 등급", "status": "reviewed"}
+{"key": "108283", "en": "Add a vehicle to your fleet", "ko": "함대에 유닛 추가", "status": "reviewed"}
+{"key": "115317", "en": "Repair [VEHICLE_SLOT_SHIP_CLASS]", "ko": "[VEHICLE_SLOT_SHIP_CLASS] 수리", "status": "reviewed"}
+{"key": "116406", "en": "Stats", "ko": "능력치", "status": "reviewed"}
+{"key": "116797", "en": "[NEXT_VEHICLE_UPGRADE_NAME] requires", "ko": "[NEXT_VEHICLE_UPGRADE_NAME]에 필요한 것:", "status": "reviewed"}
+{"key": "117131", "en": "Upgrade to [NEXT_VEHICLE_UPGRADE_NAME]", "ko": "업그레이드: [NEXT_VEHICLE_UPGRADE_NAME]", "status": "reviewed"}
+{"key": "105957", "en": "Terrorists capture ships passing important Global Union trade routes. The ships must be rescued.", "ko": "테러리스트들이 세계 연합의 주요 무역 경로를 지나는 함선을 붙잡고 있습니다. 함선들을 구출해야 합니다.", "status": "reviewed"}
+{"key": "105958", "en": "The Orbital Watch took over the Arctic Custodian's climate stabilizers. The global climate is at stake.", "ko": "궤도 감시단이 북극 수호단의 기후 안정기를 장악했습니다. 지구 기후가 위태롭습니다.", "status": "reviewed"}
+{"key": "105959", "en": "Enemies hardly pose a threat, but you only receive a few rewards.", "ko": "적은 거의 위협이 되지 않지만, 보상도 적습니다.", "status": "reviewed"}
+{"key": "105960", "en": "Your enemies are stronger and more numerous. Missions take longer, but are more profitable.<br />Suggested for Veteran-Level ships.", "ko": "적이 더 강하고 많습니다. 임무가 더 오래 걸리지만 수익도 더 큽니다.<br />베테랑 등급 함선에 권장합니다.", "status": "reviewed"}
+{"key": "105961", "en": "Challenging missions with scarce power reserves and very dangerous enemies.<br />Suggested for Elite-Level ships and above.", "ko": "에너지 비축량이 부족하고 적이 매우 위험한 어려운 임무입니다.<br />정예 등급 이상 함선에 권장합니다.", "status": "reviewed"}
+{"key": "108940", "en": "Standard Difficulty", "ko": "표준 난이도", "status": "reviewed"}
+{"key": "108941", "en": "Advanced Difficulty", "ko": "숙련 난이도", "status": "reviewed"}
+{"key": "108942", "en": "Expert Difficulty", "ko": "전문가 난이도", "status": "reviewed"}
+{"key": "108943", "en": "Locked Difficulty", "ko": "잠긴 난이도", "status": "reviewed"}
+{"key": "105947", "en": "Research this upgrade to permanently improve all vehicles of this class.", "ko": "이 업그레이드를 연구하면 이 등급의 모든 유닛이 영구히 강화됩니다.", "status": "reviewed"}
+{"key": "106005", "en": "Research this upgrade to permanently improve this action.", "ko": "이 업그레이드를 연구하면 이 행동이 영구히 강화됩니다.", "status": "reviewed"}
+{"key": "108129", "en": "Attributes", "ko": "속성", "status": "reviewed"}
+{"key": "105975", "en": "Improvement", "ko": "향상", "status": "reviewed"}
+{"key": "105976", "en": "Research Costs", "ko": "연구 비용", "status": "reviewed"}
+{"key": "104944", "en": "Hitpoints", "ko": "내구도", "status": "reviewed"}
+{"key": "104946", "en": "Projectiles", "ko": "발사체", "status": "reviewed"}
+{"key": "104947", "en": "Attack Range", "ko": "공격 범위", "status": "reviewed"}
+{"key": "104948", "en": "Viewing Distance", "ko": "시야 거리", "status": "reviewed"}
+{"key": "104949", "en": "Speed", "ko": "속도", "status": "reviewed"}
+{"key": "108523", "en": "Base Damage", "ko": "기본 피해", "status": "reviewed"}
+{"key": "108524", "en": "Reload Time", "ko": "재장전 시간", "status": "reviewed"}
+{"key": "108525", "en": "Bonus Power", "ko": "추가 동력", "status": "reviewed"}
+{"key": "108249", "en": "Radius", "ko": "반경", "status": "reviewed"}
+{"key": "108248", "en": "Delay", "ko": "지연", "status": "reviewed"}
+{"key": "108246", "en": "Damage", "ko": "피해", "status": "reviewed"}
+{"key": "108245", "en": "No. of missiles", "ko": "미사일 수", "status": "reviewed"}
+{"key": "108251", "en": "Max. distance", "ko": "최대 거리", "status": "reviewed"}
+{"key": "108250", "en": "Max. charges", "ko": "최대 충전 횟수", "status": "reviewed"}
+{"key": "108526", "en": "Duration", "ko": "지속 시간", "status": "reviewed"}
+{"key": "108527", "en": "Barrage Count", "ko": "일제 사격 횟수", "status": "reviewed"}
+{"key": "108528", "en": "Inner Damage", "ko": "중심 피해", "status": "reviewed"}
+{"key": "108529", "en": "Outer Damage", "ko": "외곽 피해", "status": "reviewed"}
+{"key": "108530", "en": "Unit Count", "ko": "유닛 수", "status": "reviewed"}
+{"key": "108533", "en": "Outer Damage Radius", "ko": "외곽 피해 반경", "status": "reviewed"}
+{"key": "108534", "en": "Effect Duration", "ko": "효과 지속 시간", "status": "reviewed"}
+{"key": "108538", "en": "[INLINE_ICON 1001567] Mana Cost", "ko": "[INLINE_ICON 1001567] 연료 비용", "status": "reviewed"}
+{"key": "108539", "en": "Effect Value", "ko": "효과 수치", "status": "reviewed"}
+{"key": "108547", "en": "Shield Radius", "ko": "보호막 반경", "status": "reviewed"}
+{"key": "105938", "en": "Max. Hitpoints", "ko": "최대 내구도", "status": "reviewed"}
+{"key": "105939", "en": "Reward Count", "ko": "보상 수", "status": "reviewed"}
+{"key": "105940", "en": "Damage", "ko": "피해", "status": "reviewed"}
+{"key": "105941", "en": "Reloading Time", "ko": "재장전 시간", "status": "reviewed"}
+{"key": "105942", "en": "Inital [GUIDNAME 1001567]", "ko": "초기 [GUIDNAME 1001567]", "status": "reviewed"}
+{"key": "105943", "en": "Max. [GUIDNAME 1001567]", "ko": "최대 [GUIDNAME 1001567]", "status": "reviewed"}
+{"key": "108281", "en": "Speed", "ko": "속도", "status": "reviewed"}
+{"key": "108148", "en": "Additional Charges", "ko": "추가 충전 횟수", "status": "reviewed"}
+{"key": "108212", "en": "Reduced [GUIDNAME 1001567] Cost", "ko": "[GUIDNAME 1001567] 비용 감소", "status": "reviewed"}
+{"key": "108147", "en": "Max. Distance Increase", "ko": "최대 거리 증가", "status": "reviewed"}
+{"key": "108145", "en": "Delay Reduction (ms)", "ko": "지연 감소(ms)", "status": "reviewed"}
+{"key": "108215", "en": "Barrage Duration Increase (ms)", "ko": "일제 사격 지속 시간 증가(ms)", "status": "reviewed"}
+{"key": "108216", "en": "Additional missiles", "ko": "추가 미사일", "status": "reviewed"}
+{"key": "108217", "en": "Repair Radius Increase", "ko": "수리 반경 증가", "status": "reviewed"}
+{"key": "108218", "en": "Shield Radius Increase", "ko": "보호막 반경 증가", "status": "reviewed"}
+{"key": "108240", "en": "Additional Submarines", "ko": "추가 잠수함", "status": "reviewed"}
+{"key": "108220", "en": "Target Radius Increase", "ko": "목표 반경 증가", "status": "reviewed"}
+{"key": "108221", "en": "Damage Increase", "ko": "피해 증가", "status": "reviewed"}
+{"key": "108222", "en": "Impact Radius Increase", "ko": "충격 반경 증가", "status": "reviewed"}
+{"key": "108223", "en": "Push Force Increase", "ko": "밀어내는 힘 증가", "status": "reviewed"}
+{"key": "108224", "en": "Push Duration Increase", "ko": "밀어내는 시간 증가", "status": "reviewed"}
+{"key": "108232", "en": "Effect Duration Increase (ms)", "ko": "효과 지속 시간 증가(ms)", "status": "reviewed"}
+{"key": "108233", "en": "Effect Amount Increase", "ko": "효과량 증가", "status": "reviewed"}
+{"key": "108225", "en": "Submarine Hitpoint Increase", "ko": "잠수함 내구도 증가", "status": "reviewed"}
+{"key": "108142", "en": "Projectiles ZZZ", "ko": "Projectiles ZZZ", "status": "reviewed"}
+{"key": "108143", "en": "Damage ZZZ", "ko": "Damage ZZZ", "status": "reviewed"}
+{"key": "108144", "en": "Duration ZZZ", "ko": "Duration ZZZ", "status": "reviewed"}
+{"key": "108230", "en": "Max. [GUIDNAME 1001567] ZZZ", "ko": "Max. [GUIDNAME 1001567] ZZZ", "status": "reviewed"}
+{"key": "108219", "en": "Stun Radius ZZZ", "ko": "Stun Radius ZZZ", "status": "reviewed"}
+{"key": "108146", "en": "Radius ZZZ", "ko": "Radius ZZZ", "status": "reviewed"}
+{"key": "108247", "en": "Duration (ms) ZZZ", "ko": "Duration (ms) ZZZ", "status": "reviewed"}
+{"key": "108513", "en": "[GUIDNAME] Level [GUID_VEHICLE_UPGRADE_LEVEL]", "ko": "[GUIDNAME] 등급 [GUID_VEHICLE_UPGRADE_LEVEL]", "status": "reviewed"}
+{"key": "108514", "en": "[GUIDNAME] Level [GUID_SPECIAL_ACTION_UPGRADE_LEVEL]", "ko": "[GUIDNAME] 등급 [GUID_SPECIAL_ACTION_UPGRADE_LEVEL]", "status": "reviewed"}
+{"key": "108263", "en": "Unlock [GUIDNAME]", "ko": "[GUIDNAME] 잠금 해제", "status": "reviewed"}
+{"key": "108254", "en": "Construct [GUIDNAME]", "ko": "[GUIDNAME] 건조", "status": "reviewed"}
+{"key": "108255", "en": "Technical Specifications", "ko": "기술 사양", "status": "reviewed"}
+{"key": "108256", "en": "Construction Costs", "ko": "건설 비용", "status": "reviewed"}
+{"key": "108257", "en": "Unlock [GUIDNAME]", "ko": "[GUIDNAME] 잠금 해제", "status": "reviewed"}
+{"key": "108258", "en": "You have reached the maximum number of [GUIDNAME] you may store.", "ko": "보관할 수 있는 [GUIDNAME]의 최대 수에 도달했습니다.", "status": "reviewed"}
+{"key": "108259", "en": "The [GUIDNAME] combines cheap construction costs with very low maintenance costs to make the most out of your money!", "ko": "[GUIDNAME]의 경우 건설 비용이 싸고 유지비도 아주 낮아 돈을 최대한 효율적으로 쓸 수 있습니다!", "status": "reviewed"}
+{"key": "108260", "en": "Vehicle Capacity", "ko": "유닛 적재량", "status": "reviewed"}
+{"key": "108261", "en": "Upkeep Cost of Associated Route", "ko": "연결된 경로의 유지비", "status": "reviewed"}
+{"key": "108265", "en": "Cannot construct additional Vehicles", "ko": "유닛을 더 건조할 수 없음", "status": "reviewed"}
+{"key": "108672", "en": "Employees in [GUIDNAME 100009]", "ko": "[GUIDNAME 100009]의 직원", "status": "reviewed"}
+{"key": "108673", "en": "Energy in [GUIDNAME 100009]", "ko": "[GUIDNAME 100009]의 에너지", "status": "reviewed"}
+{"key": "108675", "en": "Local Energy Balance", "ko": "현지 에너지 수지", "status": "reviewed"}
+{"key": "108676", "en": "Energy Transmissions", "ko": "에너지 전송", "status": "reviewed"}
+{"key": "108677", "en": "Production", "ko": "생산", "status": "reviewed"}
+{"key": "108678", "en": "Consumption", "ko": "소비", "status": "reviewed"}
+{"key": "108679", "en": "Receiving", "ko": "받는 중", "status": "reviewed"}
+{"key": "108680", "en": "Sending out", "ko": "보내는 중", "status": "reviewed"}
+{"key": "108703", "en": "[OBJECT_NAME_STRATEGIC_VIEW_FILTER] in [GUIDNAME 100009]", "ko": "[GUIDNAME 100009]의 [OBJECT_NAME_STRATEGIC_VIEW_FILTER]", "status": "reviewed"}
+{"key": "108704", "en": "Production & Consumption", "ko": "생산·소비", "status": "reviewed"}
+{"key": "108705", "en": "Production", "ko": "생산", "status": "reviewed"}
+{"key": "108706", "en": "Consumption", "ko": "소비", "status": "reviewed"}
+{"key": "108707", "en": "Import & Export", "ko": "수입·수출", "status": "reviewed"}
+{"key": "108708", "en": "Import", "ko": "수입", "status": "reviewed"}
+{"key": "108709", "en": "Export", "ko": "수출", "status": "reviewed"}
+{"key": "108862", "en": "Employee Type Distribution", "ko": "직원 계층 분포", "status": "reviewed"}
+{"key": "116096", "en": "<font [GUI_COLOR GreyLight1]>Click to enter sector</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 섹터에 들어갑니다</font>", "status": "reviewed"}
+{"key": "116378", "en": "<font [GUI_COLOR GreyLight1]>Click to open sector selection</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 섹터 선택 화면이 열립니다</font>", "status": "reviewed"}
+{"key": "116453", "en": "<font [GUI_COLOR GreyLight1]>Click to choose this sector</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 이 섹터를 고릅니다</font>", "status": "reviewed"}
+{"key": "116455", "en": "<font [GUI_COLOR GreyLight1]>Click to load sector</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 섹터를 불러옵니다</font>", "status": "reviewed"}
+{"key": "116457", "en": "<font [GUI_COLOR GreyLight1]>Click to select difficulty</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 난이도를 선택합니다</font>", "status": "reviewed"}
+{"key": "116463", "en": "This sector has already been selected", "ko": "이미 선택한 섹터입니다", "status": "reviewed"}
+{"key": "119850", "en": "This sector is currently owned by another corporation.", "ko": "이 섹터는 현재 다른 기업이 소유하고 있습니다.", "status": "reviewed"}
+{"key": "119851", "en": "<font [GUI_COLOR GreyLight1]>Click to open negotiations panel</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 협상 창이 열립니다</font>", "status": "reviewed"}
+{"key": "116474", "en": "<font [GUI_COLOR GreyLight1]>Click to show routes</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 경로를 표시합니다</font>", "status": "reviewed"}
+{"key": "117110", "en": "You must unlock this sector first", "ko": "먼저 이 섹터를 잠금 해제해야 합니다", "status": "reviewed"}
+{"key": "118004", "en": "There is currently no mission requiring your intervention.<br />Check back later.", "ko": "지금은 개입이 필요한 임무가 없습니다.<br />나중에 다시 확인하십시오.", "status": "reviewed"}
+{"key": "118005", "en": "<font [GUI_COLOR GreyLight1]>Click to see mission details</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 임무 상세 정보를 봅니다</font>", "status": "reviewed"}
+{"key": "118010", "en": "<font [GUI_COLOR GreyLight1]>Click to close details</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 상세 정보를 닫습니다</font>", "status": "reviewed"}
+{"key": "118006", "en": "Uncover Conflict", "ko": "분쟁 찾기", "status": "reviewed"}
+{"key": "118007", "en": "Pay credits to instantly cause a mission to become available again.", "ko": "크레딧을 내면 즉시 임무를 다시 받을 수 있습니다.", "status": "reviewed"}
+{"key": "118012", "en": "Costs", "ko": "비용", "status": "reviewed"}
+{"key": "119829", "en": "Low Threat", "ko": "낮은 위협", "status": "reviewed"}
+{"key": "119830", "en": "No Orbital Watch activities recorded.", "ko": "궤도 감시단 활동 기록 없음.", "status": "reviewed"}
+{"key": "118008", "en": "Medium Threat", "ko": "중간 위협", "status": "reviewed"}
+{"key": "118009", "en": "Sectors show signs of Orbital Watch activities.", "ko": "섹터에서 궤도 감시단 활동의 징후가 보입니다.", "status": "reviewed"}
+{"key": "118003", "en": "Intervention Required", "ko": "개입 필요", "status": "reviewed"}
+{"key": "119828", "en": "Orbital Watch is likely to strike.", "ko": "궤도 감시단이 공격할 가능성이 높습니다.", "status": "reviewed"}
+{"key": "120202", "en": "<font [GUI_COLOR GreyLight1]>Click to load sector</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 섹터를 불러옵니다</font>", "status": "reviewed"}
+{"key": "108499", "en": "Price Per Ton", "ko": "톤당 가격", "status": "reviewed"}
+{"key": "108500", "en": "Offer", "ko": "제안", "status": "reviewed"}
+{"key": "120630", "en": "Space Station", "ko": "우주 정거장", "status": "reviewed"}
+{"key": "120172", "en": "Network Status", "ko": "네트워크 상태", "status": "reviewed"}
+{"key": "120176", "en": "Ubisoft Club", "ko": "유비소프트 클럽", "status": "reviewed"}
+{"key": "120178", "en": "Access the World Market and the Council via the space station.", "ko": "우주 정거장을 통해 세계 시장과 평의회에 접근합니다.", "status": "reviewed"}
+{"key": "120179", "en": "Access to the Council and the World Market is only possible while connected to Uplay Services.", "ko": "평의회와 세계 시장은 유플레이 서비스에 연결되어 있을 때만 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "120180", "en": "Access to the Council and the World Market is only possible while connected to Uplay Services.", "ko": "평의회와 세계 시장은 유플레이 서비스에 연결되어 있을 때만 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "118404", "en": "Watch your Assignments, see your progress.", "ko": "의뢰를 살펴보고 진행 상황을 확인하십시오.", "status": "reviewed"}
+{"key": "116360", "en": "<font [GUI_COLOR GreyLight1]>Click to open the menu</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 메뉴가 열립니다</font>", "status": "reviewed"}
+{"key": "116364", "en": "Manage your fleet and upgrade your military.", "ko": "함대를 관리하고 군사력을 강화합니다.", "status": "reviewed"}
+{"key": "118403", "en": "<font [GUI_COLOR GreyLight1]>Click to open the menu</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 메뉴가 열립니다</font>", "status": "reviewed"}
+{"key": "121003", "en": "John Rafferty is currently unavailable. He sends his regards.", "ko": "존 래퍼티는 지금 자리에 없습니다. 안부를 전한다고 합니다.", "status": "reviewed"}
+{"key": "116731", "en": "[GUIDNAME] Bonus", "ko": "[GUIDNAME] 보너스", "status": "reviewed"}
+{"key": "116732", "en": "Facility construction cost reduction", "ko": "시설 건설 비용 감소", "status": "reviewed"}
+{"key": "116733", "en": "Global Market price reduction", "ko": "세계 시장 가격 인하", "status": "reviewed"}
+{"key": "116734", "en": "[GUIDNAME] modules available", "ko": "[GUIDNAME] 모듈 사용 가능", "status": "reviewed"}
+{"key": "116735", "en": "[INDUSTRY_NAME]", "ko": null, "status": "keep"}
+{"key": "116736", "en": "Affected Buildings", "ko": "영향받는 건물", "status": "reviewed"}
+{"key": "116743", "en": "[GUIDNAME] achieved [VOTING_RESULT_PERCENTAGE]% support during the last period.", "ko": "지난 기간에 [GUIDNAME]에 대한 지지율은 [VOTING_RESULT_PERCENTAGE]%였습니다.", "status": "reviewed"}
+{"key": "116744", "en": "Accrued Benefits", "ko": "누적 혜택", "status": "reviewed"}
+{"key": "116750", "en": "[GUIDNAME] [GUIDNAME 108284]", "ko": null, "status": "keep"}
+{"key": "116751", "en": "Global market prices", "ko": "세계 시장 가격", "status": "reviewed"}
+{"key": "116752", "en": "[GUIDNAME 108256]", "ko": null, "status": "keep"}
+{"key": "116756", "en": "No effect", "ko": "효과 없음", "status": "reviewed"}
+{"key": "120165", "en": "Cast your vote and earn modules and rare materials.", "ko": "투표하고 모듈과 희귀 자원을 얻으십시오.", "status": "reviewed"}
+{"key": "120609", "en": "The Council", "ko": "평의회", "status": "reviewed"}
+{"key": "120737", "en": "Your corporation is not influential enough to be invited to [GUIDNAME 120609].", "ko": "기업의 영향력이 아직 부족해 [GUIDNAME 120609]에 초대받지 못합니다.", "status": "reviewed"}
+{"key": "120735", "en": "<font [GUI_COLOR GreyLight1]>Click to open the menu</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 메뉴가 열립니다</font>", "status": "reviewed"}
+{"key": "120751", "en": "A space elevator is required to visit [GUIDNAME 120609].", "ko": "[GUIDNAME 120609]에 가려면 우주 엘리베이터가 필요합니다.", "status": "reviewed"}
+{"key": "119889", "en": "Sector Balance", "ko": "섹터 수지", "status": "reviewed"}
+{"key": "119766", "en": "Employees in [GUIDNAME]", "ko": "[GUIDNAME]의 직원", "status": "reviewed"}
+{"key": "119855", "en": "Energy in [GUIDNAME]", "ko": "[GUIDNAME]의 에너지", "status": "reviewed"}
+{"key": "117243", "en": "Sector Supply", "ko": "섹터 공급량", "status": "reviewed"}
+{"key": "100796", "en": "Energy generated", "ko": "생산한 에너지", "status": "reviewed"}
+{"key": "100797", "en": "Energy consumed", "ko": "에너지 소비량", "status": "reviewed"}
+{"key": "108565", "en": "Energy Transfer", "ko": "에너지 전송", "status": "reviewed"}
+{"key": "108566", "en": "Import", "ko": "수입", "status": "reviewed"}
+{"key": "108567", "en": "Export", "ko": "수출", "status": "reviewed"}
+{"key": "120198", "en": "Spacestation in [GUIDNAME]", "ko": "[GUIDNAME]의 우주 정거장", "status": "reviewed"}
+{"key": "120201", "en": "Stage of expansion", "ko": "확장 단계", "status": "reviewed"}
+{"key": "120356", "en": "Currently under construction", "ko": "건설 중", "status": "reviewed"}
+{"key": "120357", "en": "The Spaceport is waiting for finalization", "ko": "우주항 완공 대기 중", "status": "reviewed"}
+{"key": "120358", "en": "Upcoming Stage", "ko": "다음 단계", "status": "reviewed"}
+{"key": "120364", "en": "Construction Process", "ko": "건설 진행", "status": "reviewed"}
+{"key": "120387", "en": "Sector Project Progress", "ko": "섹터 프로젝트 진행도", "status": "reviewed"}
+{"key": "120392", "en": "Other Assignments", "ko": "기타 의뢰", "status": "reviewed"}
+{"key": "120397", "en": "Contact the project supervisor to find out about the sector project.", "ko": "섹터 프로젝트에 대해 알아보려면 프로젝트 감독관에게 연락하십시오.", "status": "reviewed"}
+{"key": "120866", "en": "Sector project complete", "ko": "섹터 프로젝트 완료", "status": "reviewed"}
+{"key": "121113", "en": "Project Offer", "ko": "프로젝트 제안", "status": "reviewed"}
+{"key": "122074", "en": "Warehouse earnings", "ko": "창고 수입", "status": "reviewed"}
+{"key": "120610", "en": "External Resources", "ko": "외부 자원", "status": "reviewed"}
+{"key": "120168", "en": "Resources are waiting to be picked up", "ko": "수령할 자원이 있습니다", "status": "reviewed"}
+{"key": "120169", "en": "Gather rare materials through Ubisoft Club Actions.", "ko": "유비소프트 클럽 활동으로 희귀 자원을 모으십시오.", "status": "reviewed"}
+{"key": "120170", "en": "Resources are waiting to be picked up", "ko": "수령할 자원이 있습니다", "status": "reviewed"}
+{"key": "120736", "en": "<font [GUI_COLOR GreyLight1]>Click to open the menu</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 메뉴가 열립니다</font>", "status": "reviewed"}
+{"key": "120738", "en": "There is nothing you could pick up at the moment.", "ko": "지금은 수령할 것이 없습니다.", "status": "reviewed"}
+{"key": "116373", "en": "NO LOCA Status", "ko": "상태", "status": "reviewed"}
+{"key": "119932", "en": "Market Volume", "ko": "시장 거래량", "status": "reviewed"}
+{"key": "120183", "en": "World Market Status", "ko": "세계 시장 현황", "status": "reviewed"}
+{"key": "120740", "en": "[GUIDNAME 116360]", "ko": null, "status": "keep"}
+{"key": "120973", "en": "[GUIDNAME 121036]", "ko": null, "status": "keep"}
+{"key": "120958", "en": "[GUIDNAME 108566]", "ko": null, "status": "keep"}
+{"key": "120959", "en": "[GUIDNAME 108567]", "ko": null, "status": "keep"}
+{"key": "120960", "en": "Price Development", "ko": "가격 추이", "status": "reviewed"}
+{"key": "120961", "en": "[GUIDNAME 117160]", "ko": null, "status": "keep"}
+{"key": "120964", "en": "Traded both ways", "ko": "양방향 거래", "status": "reviewed"}
+{"key": "120965", "en": "[GUIDNAME 116738]", "ko": null, "status": "keep"}
+{"key": "120966", "en": "Show basic Good Overview", "ko": "기본 물품 개요 보기", "status": "reviewed"}
+{"key": "120969", "en": "[GUIDNAME 114581]", "ko": null, "status": "keep"}
+{"key": "120970", "en": "[GUIDNAME 114580]", "ko": null, "status": "keep"}
+{"key": "120995", "en": "[REFERENCE_TEXT]", "ko": null, "status": "keep"}
+{"key": "114579", "en": "Production Price", "ko": "생산 가격", "status": "reviewed"}
+{"key": "114580", "en": "Sort by Selling Price", "ko": "판매가순 정렬", "status": "reviewed"}
+{"key": "114581", "en": "Sort by Buying Price", "ko": "구매가순 정렬", "status": "reviewed"}
+{"key": "121036", "en": "Sort by Production Price", "ko": "생산가순 정렬", "status": "reviewed"}
+{"key": "116371", "en": "Set up routes and trade goods at their current global exchange value.", "ko": "경로를 설정하고 현재 세계 시세로 물품을 거래하십시오.", "status": "reviewed"}
+{"key": "119934", "en": "[OBJECT_NAME_STRATEGIC_VIEW_FILTER] on the World Market", "ko": "세계 시장의 [OBJECT_NAME_STRATEGIC_VIEW_FILTER]", "status": "reviewed"}
+{"key": "120631", "en": "World Market", "ko": "세계 시장", "status": "reviewed"}
+{"key": "119931", "en": "Price Difference", "ko": "가격 차이", "status": "reviewed"}
+{"key": "120716", "en": "Increase your Corporation Level to be able to sustain more Routes with the World Market", "ko": "기업 등급을 올리면 세계 시장과 더 많은 경로를 유지할 수 있습니다", "status": "reviewed"}
+{"key": "120181", "en": "Route Limit reached!", "ko": "경로 한도 도달!", "status": "reviewed"}
+{"key": "120184", "en": "Active routes", "ko": "활성 경로", "status": "reviewed"}
+{"key": "120739", "en": "[WORLD_MARKET_ROUTE_COUNT] / [WORLD_MARKET_ROUTE_LIMIT]", "ko": null, "status": "keep"}
+{"key": "120182", "en": "Construct a space elevator to connect to the [GUIDNAME 120058]", "ko": "[GUIDNAME 120058]에 연결하려면 우주 엘리베이터를 건설하십시오", "status": "reviewed"}
+{"key": "116372", "en": "Connection not established.", "ko": "연결되지 않았습니다.", "status": "reviewed"}
+{"key": "120164", "en": "Currently undergoing Maintenance", "ko": "현재 점검 중", "status": "reviewed"}
+{"key": "108578", "en": "Enables your Spaceport to access the Global Union space station.", "ko": "우주항에서 세계 연합 우주 정거장에 갈 수 있게 합니다.", "status": "reviewed"}
+{"key": "108579", "en": "Enables your Spaceport to maintain Transfer Routes with the Arctic Region.", "ko": "우주항에서 북극 지역과의 수송 경로를 유지할 수 있게 합니다.", "status": "reviewed"}
+{"key": "108580", "en": "Enables your Spaceport to maintain Transport Routes to the Moon.", "ko": "우주항에서 달로 가는 수송 경로를 유지할 수 있게 합니다.", "status": "reviewed"}
+{"key": "108581", "en": "Enables your Sessions to transfer Energy via Energy Lines.", "ko": "섹터 간에 송전선으로 에너지를 전송할 수 있게 합니다.", "status": "reviewed"}
+{"key": "120403", "en": "NO LOCA Edit your Corporation Name", "ko": null, "status": "keep"}
+{"key": "120404", "en": "NO LOCA Change the Corporation Logo", "ko": null, "status": "keep"}
+{"key": "120407", "en": "NO LOCA Customize your Assets", "ko": null, "status": "keep"}
+{"key": "116418", "en": "[NOTIFICATION_TOP_GOOD] Shortage", "ko": "[NOTIFICATION_TOP_GOOD] 부족", "status": "reviewed"}
+{"key": "116419", "en": "Optimize your production or build an additional [NOTIFICATION_TOP_GOOD_FACTORY].", "ko": "생산을 최적화하거나 [NOTIFICATION_TOP_GOOD_FACTORY] 시설을 더 지으십시오.", "status": "reviewed"}
+{"key": "116420", "en": "Employees need more goods.", "ko": "직원에게 물품이 더 필요합니다.", "status": "reviewed"}
+{"key": "116421", "en": "Monument construction", "ko": "기념비 건설", "status": "reviewed"}
+{"key": "116422", "en": "At least one of your monuments demands you take action.", "ko": "기념비 중 적어도 하나에 조치가 필요합니다.", "status": "reviewed"}
+{"key": "117373", "en": "Resume the paused upgrade", "ko": "일시 중지된 업그레이드 재개", "status": "reviewed"}
+{"key": "117891", "en": "Resume or finalize the construction in question.", "ko": "해당 건설을 재개하거나 완공하십시오.", "status": "reviewed"}
+{"key": "117374", "en": "Finalize the pending construction.", "ko": "대기 중인 건설을 완공하십시오.", "status": "reviewed"}
+{"key": "116426", "en": "[NOTIFICATION_TOP_MAINTENANCE] [NOTIFICATION_TOP_MAINTENANCE_SEVERITY]", "ko": null, "status": "keep"}
+{"key": "116427", "en": "Production slightly lowered.", "ko": "생산량 약간 감소.", "status": "reviewed"}
+{"key": "116428", "en": "Production severely impaired.", "ko": "생산 심각하게 저하.", "status": "reviewed"}
+{"key": "116429", "en": "Build more transportation centers or optimize your traffic connections.", "ko": "교통 센터를 더 짓거나 교통 연결을 최적화하십시오.", "status": "reviewed"}
+{"key": "116430", "en": "Build more residences or provide missing goods.", "ko": "주택을 더 짓거나 부족한 물품을 공급하십시오.", "status": "reviewed"}
+{"key": "116431", "en": "Construct more power plants or decrease power consumption.", "ko": "발전소를 더 짓거나 전력 소비를 줄이십시오.", "status": "reviewed"}
+{"key": "116661", "en": "low", "ko": "낮음", "status": "reviewed"}
+{"key": "116662", "en": "critical<br />", "ko": "심각<br />", "status": "reviewed"}
+{"key": "118048", "en": "Lack of [NOTIFICATION_TOP_PUBLIC]", "ko": "[NOTIFICATION_TOP_PUBLIC] 부족", "status": "reviewed"}
+{"key": "118049", "en": "Employees have no access to important services.", "ko": "직원이 중요한 서비스를 이용하지 못하고 있습니다.", "status": "reviewed"}
+{"key": "118050", "en": "Optimize your public supply grid or establish more public buildings.", "ko": "공공 공급망을 최적화하거나 공공건물을 더 지으십시오.", "status": "reviewed"}
+{"key": "119834", "en": "Employees are freezing.", "ko": "직원이 추위에 떨고 있습니다.", "status": "reviewed"}
+{"key": "119835", "en": "Set up factories close to your residences to supply them with heat.", "ko": "주택 가까이에 공장을 지어 열을 공급하십시오.", "status": "reviewed"}
+{"key": "121296", "en": "Build shield generators close to your residences to protect them.", "ko": "주택 가까이에 보호막 발생기를 지어 주택을 보호하십시오.", "status": "reviewed"}
+{"key": "119740", "en": "Catamaran", "ko": "쌍동선", "status": "reviewed"}
+{"key": "119741", "en": "The catamaran comes with increased stability without sacrificing speed. <br />Unlocked by redeeming a preorder code.", "ko": "속도를 희생하지 않으면서 안정성을 높인 쌍동선입니다. <br />사전 구매 코드를 사용하면 잠금 해제됩니다.", "status": "reviewed"}
+{"key": "119742", "en": "Is unlocked by redeeming a preorder code.", "ko": "사전 구매 코드를 사용하면 잠금 해제됩니다.", "status": "reviewed"}
+{"key": "119744", "en": "Alternative design", "ko": "다른 디자인", "status": "reviewed"}
+{"key": "119745", "en": "[GUIDNAME 120589]", "ko": null, "status": "keep"}
+{"key": "119746", "en": "Unlock via Ubisoft Club", "ko": "유비소프트 클럽에서 잠금 해제", "status": "reviewed"}
+{"key": "119749", "en": "[COMMAND_SHIP_COLOR_NAME]", "ko": null, "status": "keep"}
+{"key": "119750", "en": "[GUIDNAME 120589]", "ko": null, "status": "keep"}
+{"key": "119804", "en": "Logo is locked", "ko": "잠긴 로고", "status": "reviewed"}
+{"key": "119805", "en": "Gather Achievement Points to unlock this logo", "ko": "업적 점수를 모아 이 로고를 잠금 해제하십시오", "status": "reviewed"}
+{"key": "120589", "en": "Can be unlocked at the Ubisoft Club using Club Units", "ko": "유비소프트 클럽에서 클럽 유닛으로 잠금 해제할 수 있습니다", "status": "reviewed"}
+{"key": "120590", "en": "Bonus for pre-ordering the game. [GUIDNAME 119742]", "ko": "게임 사전 구매 보너스. [GUIDNAME 119742]", "status": "reviewed"}
+{"key": "120593", "en": "Achievement points", "ko": "업적 점수", "status": "reviewed"}
+{"key": "121126", "en": "Is unlocked by purchasing the Tundra DLC", "ko": "툰드라 DLC를 구매하면 잠금 해제됩니다", "status": "reviewed"}
+{"key": "120801", "en": "Language Selection", "ko": "언어 선택", "status": "reviewed"}
+{"key": "120802", "en": "Select the desired language.<br/>Additional supported languages might be available in Uplay.<br/>These can be selected in the Uplay settings of ANNO 2205 and become available after the download.", "ko": "원하는 언어를 선택하십시오.<br/>유플레이에서 다른 지원 언어를 받을 수 있습니다.<br/>유플레이의 ANNO 2205 설정에서 선택하면 다운로드한 뒤에 사용할 수 있습니다.", "status": "reviewed"}
+{"key": "121074", "en": "Gain access to new Regions and lots of new content by adding this DLC to your game", "ko": "이 DLC를 추가하면 새로운 지역과 다양한 새 콘텐츠를 즐길 수 있습니다", "status": "reviewed"}
+{"key": "121075", "en": "You own this DLC", "ko": "보유한 DLC", "status": "reviewed"}
+{"key": "116754", "en": "Military Progress", "ko": "군사 진행도", "status": "reviewed"}
+{"key": "116755", "en": "Gather [MILITARY_POINTS_NEXT_LEVEL] Combat Experience to reach the next Military Level.", "ko": "전투 경험을 [MILITARY_POINTS_NEXT_LEVEL]만큼 모으면 다음 군사 등급에 도달합니다.", "status": "reviewed"}
+{"key": "121221", "en": "[GUIDNAME 102473]", "ko": null, "status": "keep"}
+{"key": "121317", "en": "[GUIDNAME 117935]", "ko": null, "status": "keep"}
+{"key": "121337", "en": "When running low on credits, you will receive a loan to get you back on your feet.", "ko": "크레딧이 바닥나면 다시 일어설 수 있도록 대출을 받습니다.", "status": "reviewed"}
+{"key": "121321", "en": "[GUIDNAME 117937]", "ko": null, "status": "keep"}
+{"key": "121334", "en": "Pay back conditions are not very strict.", "ko": "상환 조건이 그리 엄격하지 않습니다.", "status": "reviewed"}
+{"key": "121322", "en": "[GUIDNAME 117938]", "ko": null, "status": "keep"}
+{"key": "121335", "en": "Pay back conditions are comparatively strict.", "ko": "상환 조건이 비교적 엄격합니다.", "status": "reviewed"}
+{"key": "121323", "en": "[GUIDNAME 117936]", "ko": null, "status": "keep"}
+{"key": "121336", "en": "You will not receive any loans. If your account stays at zero for a period of time, your corporation will be declared bankrupt.", "ko": "대출을 받을 수 없습니다. 계좌가 일정 기간 0에 머무르면 기업은 파산 선고를 받습니다.", "status": "reviewed"}
+{"key": "121318", "en": "[GUIDNAME 117939]", "ko": null, "status": "keep"}
+{"key": "121338", "en": "Revenue is generated by your employees. The more, the better.", "ko": "수익은 직원에게서 나옵니다. 많을수록 좋습니다.", "status": "reviewed"}
+{"key": "121324", "en": "[GUIDNAME 117940]", "ko": null, "status": "keep"}
+{"key": "121339", "en": "Your employees generate a lot of credits. You will have much spending freedom.", "ko": "직원이 크레딧을 많이 벌어들입니다. 돈을 넉넉하게 쓸 수 있습니다.", "status": "reviewed"}
+{"key": "121325", "en": "[GUIDNAME 117941]", "ko": null, "status": "keep"}
+{"key": "121340", "en": "Your employees generate a decent amount of credits. Be mindful to have enough employees.", "ko": "직원이 크레딧을 적당히 벌어들입니다. 직원 수를 충분히 유지하십시오.", "status": "reviewed"}
+{"key": "121326", "en": "[GUIDNAME 117942]", "ko": null, "status": "keep"}
+{"key": "121341", "en": "Your employees generate a small amount of credits. Spend it wisely.", "ko": "직원이 크레딧을 조금만 벌어들입니다. 현명하게 쓰십시오.", "status": "reviewed"}
+{"key": "121319", "en": "[GUIDNAME 117944]", "ko": null, "status": "keep"}
+{"key": "121342", "en": "When demolishing a building, materials and credits can be refunded.", "ko": "건물을 철거하면 자재와 크레딧을 돌려받을 수 있습니다.", "status": "reviewed"}
+{"key": "121327", "en": "[GUIDNAME 117945]", "ko": null, "status": "keep"}
+{"key": "121343", "en": "All construction materials will be refunded.", "ko": "건설 자재를 모두 돌려받습니다.", "status": "reviewed"}
+{"key": "121328", "en": "[GUIDNAME 117946]", "ko": null, "status": "keep"}
+{"key": "121344", "en": "Half of the construction materials will be refunded.", "ko": "건설 자재를 절반 돌려받습니다.", "status": "reviewed"}
+{"key": "121329", "en": "[GUIDNAME 117947]", "ko": null, "status": "keep"}
+{"key": "121345", "en": "Construction materials will not be refunded.", "ko": "건설 자재를 돌려받지 않습니다.", "status": "reviewed"}
+{"key": "121330", "en": "[GUIDNAME 121211]", "ko": null, "status": "keep"}
+{"key": "121346", "en": "Demolishing a building requires a fee of materials and credits.", "ko": "건물을 철거하려면 자재와 크레딧을 수수료로 내야 합니다.", "status": "reviewed"}
+{"key": "121320", "en": "[GUIDNAME 117959]", "ko": null, "status": "keep"}
+{"key": "121347", "en": "Already placed buildings can be relocated using the Move Tool.", "ko": "이미 지은 건물을 이동 도구로 옮길 수 있습니다.", "status": "reviewed"}
+{"key": "121331", "en": "[GUIDNAME 117955]", "ko": null, "status": "keep"}
+{"key": "121348", "en": "Relocation is available and free of charge.", "ko": "건물을 무료로 이전할 수 있습니다.", "status": "reviewed"}
+{"key": "121332", "en": "[GUIDNAME 117952]", "ko": null, "status": "keep"}
+{"key": "121349", "en": "Relocation is unavailable. You may only demolish buildings to free up the desired space.", "ko": "건물을 이전할 수 없습니다. 원하는 자리를 비우려면 건물을 철거해야 합니다.", "status": "reviewed"}
+{"key": "121333", "en": "[GUIDNAME 121211]", "ko": null, "status": "keep"}
+{"key": "121350", "en": "Relocation is available, but requires a fee.", "ko": "건물을 이전할 수 있지만 수수료가 듭니다.", "status": "reviewed"}
+{"key": "121557", "en": "Competitor Growth", "ko": "경쟁사 성장", "status": "reviewed"}
+{"key": "121572", "en": "Competitors interact with the Shares Market and develop their individual industries as soon as your corporation enters the market.", "ko": "기업이 시장에 진입하는 즉시 경쟁사들이 주식 시장에 참여하고 각자의 산업을 키웁니다.", "status": "reviewed"}
+{"key": "121569", "en": "[GUIDNAME 117958]", "ko": null, "status": "keep"}
+{"key": "121573", "en": "Competitors can buy other companies' shares and reach dominance in various industries.", "ko": "경쟁사들이 다른 기업의 주식을 사들이고 여러 산업에서 지배에 이를 수 있습니다.", "status": "reviewed"}
+{"key": "121570", "en": "[GUIDNAME 117951]", "ko": null, "status": "keep"}
+{"key": "121574", "en": "Competitors are more agressive and should not be taken lightly.", "ko": "경쟁사들이 더 공격적이므로 가볍게 보면 안 됩니다.", "status": "reviewed"}
+{"key": "121571", "en": "[GUIDNAME 117957]", "ko": null, "status": "keep"}
+{"key": "121575", "en": "Competitors pose a serious threat to your corporation when underestimated.", "ko": "경쟁사들을 과소평가하면 기업에 심각한 위협이 됩니다.", "status": "reviewed"}
+{"key": "121568", "en": "Calamities", "ko": "재난", "status": "reviewed"}
+{"key": "121576", "en": "Calamities occur randomly in one of your sectors. They will cause problems, but can sometimes be waited out.", "ko": "재난은 섹터 중 한 곳에 무작위로 일어납니다. 문제를 일으키지만, 때로는 기다리면 지나갑니다.", "status": "reviewed"}
+{"key": "121577", "en": "[GUIDNAME 117952]", "ko": null, "status": "keep"}
+{"key": "121581", "en": "No calamities will occur. Your cities are safe from harm.", "ko": "재난이 일어나지 않습니다. 도시가 피해를 입지 않습니다.", "status": "reviewed"}
+{"key": "121578", "en": "[GUIDNAME 121259]", "ko": null, "status": "keep"}
+{"key": "121582", "en": "Calamities affect your sectors occasionally. Be on the lookout.", "ko": "재난이 가끔 섹터에 영향을 줍니다. 주의를 기울이십시오.", "status": "reviewed"}
+{"key": "121579", "en": "[GUIDNAME 121260]", "ko": null, "status": "keep"}
+{"key": "121583", "en": "Calamities regularly interrupt your sectors' economies. You will have to act if you want your corporation to stay successfull.", "ko": "재난이 섹터 경제를 정기적으로 방해합니다. 기업이 계속 성공하려면 대처해야 합니다.", "status": "reviewed"}
+{"key": "121580", "en": "[GUIDNAME 121261]", "ko": null, "status": "keep"}
+{"key": "121584", "en": "Fighting Calamities is part of your routine. A challenge with a remarkable impact.", "ko": "재난 대응이 일상입니다. 영향이 큰 도전입니다.", "status": "reviewed"}
+{"key": "121532", "en": "[GUIDNAME 121494]", "ko": null, "status": "keep"}
+{"key": "121533", "en": "Start with various benefits connected to this industry.", "ko": "이 산업과 관련된 여러 혜택을 받고 시작합니다.", "status": "reviewed"}
+{"key": "121534", "en": "Dominating this industry with any corporation will unlock this option for future corporations.", "ko": "어느 기업으로든 이 산업을 지배하면 이후 기업에서 이 선택지가 잠금 해제됩니다.", "status": "reviewed"}
+{"key": "121653", "en": "This corporation is suffering heavy losses.", "ko": "이 기업은 큰 손실을 보고 있습니다.", "status": "reviewed"}
+{"key": "121655", "en": "This corporation trying to minimize losses.", "ko": "이 기업은 손실을 줄이려 애쓰고 있습니다.", "status": "reviewed"}
+{"key": "121656", "en": "This corporation's financial situation is stable.", "ko": "이 기업의 재정 상태는 안정적입니다.", "status": "reviewed"}
+{"key": "121657", "en": "This corporation's purchasing power is increasing steadily.", "ko": "이 기업의 구매력이 꾸준히 늘고 있습니다.", "status": "reviewed"}
+{"key": "121658", "en": "This corporation is celebrating sensational growth rates.", "ko": "이 기업은 놀라운 성장률을 기록하고 있습니다.", "status": "reviewed"}
+{"key": "121406", "en": "[GUIDNAME 14000026]", "ko": null, "status": "keep"}
+{"key": "121407", "en": "[GUIDNAME 14001124]", "ko": null, "status": "keep"}
+{"key": "121562", "en": "Product Recall", "ko": "제품 리콜", "status": "reviewed"}
+{"key": "121417", "en": "Stages a product recall that will cost your rival credits and influence.", "ko": "제품 리콜을 일으켜 경쟁사에게 크레딧과 영향력 손실을 입힙니다.", "status": "reviewed"}
+{"key": "121563", "en": "Patent Transfer", "ko": "특허 이전", "status": "reviewed"}
+{"key": "121418", "en": "Supports your rival to increase their profitability.", "ko": "경쟁사의 수익성을 높이도록 지원합니다.", "status": "reviewed"}
+{"key": "121564", "en": "Smear Campaign", "ko": "흑색선전", "status": "reviewed"}
+{"key": "121419", "en": "Damages your rival's reputation to decrease their profitability.", "ko": "경쟁사의 평판을 떨어뜨려 수익성을 낮춥니다.", "status": "reviewed"}
+{"key": "121566", "en": "Hacker Attack", "ko": "해킹 공격", "status": "reviewed"}
+{"key": "121420", "en": "Breaches your rival's account to siphon off credits.", "ko": "경쟁사의 계좌에 침입해 크레딧을 빼돌립니다.", "status": "reviewed"}
+{"key": "121471", "en": "Hire Insiders at this corporation to increase the chances of Inside Jobs succeeding.", "ko": "이 기업에 내부자를 고용해 내부 공작의 성공 확률을 높입니다.", "status": "reviewed"}
+{"key": "121585", "en": "Security Level", "ko": "보안 등급", "status": "reviewed"}
+{"key": "121472", "en": "Security heavily influences the chances of success for Inside Jobs.", "ko": "보안 수준은 내부 공작의 성공 확률에 큰 영향을 줍니다.", "status": "reviewed"}
+{"key": "121473", "en": "Security tightens whenever you order an Inside Job.", "ko": "내부 공작을 지시할 때마다 보안이 강화됩니다.", "status": "reviewed"}
+{"key": "121476", "en": "Deduction", "ko": "감소", "status": "reviewed"}
+{"key": "121538", "en": "Addition", "ko": "추가", "status": "reviewed"}
+{"key": "121536", "en": "Insiders increase the chance of success for Insider Jobs.", "ko": "내부자는 내부 공작의 성공 확률을 높입니다.", "status": "reviewed"}
+{"key": "121537", "en": "Insiders are exposed when an Insider Job fails.", "ko": "내부 공작이 실패하면 내부자의 정체가 드러납니다.", "status": "reviewed"}
+{"key": "121539", "en": "Basic Rate", "ko": "기본 확률", "status": "reviewed"}
+{"key": "121540", "en": "Insider Bonus", "ko": "내부자 보너스", "status": "reviewed"}
+{"key": "121541", "en": "Security Risk", "ko": "보안 위험", "status": "reviewed"}
+{"key": "121542", "en": "Total Rate", "ko": "총 확률", "status": "reviewed"}
+{"key": "121561", "en": "Unknown", "ko": "알 수 없음", "status": "reviewed"}
+{"key": "121587", "en": "There are no Insiders at this corporation to execute Inside Jobs.", "ko": "이 기업에는 내부 공작을 수행할 내부자가 없습니다.", "status": "reviewed"}
+{"key": "121589", "en": "You do not have enough Influence to execute this Inside Job.", "ko": "이 내부 공작을 수행할 영향력이 부족합니다.", "status": "reviewed"}
+{"key": "121597", "en": "Order Inside Job", "ko": "내부 공작 지시", "status": "reviewed"}
+{"key": "121614", "en": "<font [GUI_COLOR GreyLight1]>Click to hire an Insider</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 내부자를 고용합니다</font>", "status": "reviewed"}
+{"key": "121641", "en": "You do not have enough Influence to hire an Insider at this Company", "ko": "이 기업에 내부자를 고용할 영향력이 부족합니다", "status": "reviewed"}
+{"key": "121647", "en": "Economy Balance", "ko": "경제 수지", "status": "reviewed"}
+{"key": "121652", "en": "Cannot start Auction", "ko": "경매를 시작할 수 없음", "status": "reviewed"}
+{"key": "121649", "en": "Missing Credits", "ko": "크레딧 부족", "status": "reviewed"}
+{"key": "121650", "en": "Missing Influence", "ko": "영향력 부족", "status": "reviewed"}
+{"key": "121651", "en": "Another Auction is currently running", "ko": "다른 경매가 진행 중", "status": "reviewed"}
+{"key": "121442", "en": "You own this corporation share.", "ko": "이 기업 주식을 보유하고 있습니다.", "status": "reviewed"}
+{"key": "121443", "en": "Represents", "ko": "속성", "status": "reviewed"}
+{"key": "121448", "en": "There is no intel on this corporations' financial status.", "ko": "이 기업의 재정 상태에 관한 정보가 없습니다.", "status": "reviewed"}
+{"key": "121449", "en": "Owned by [GUIDNAME 121450]", "ko": "소유: [GUIDNAME 121450]", "status": "reviewed"}
+{"key": "121451", "en": "Acquisition Costs", "ko": "인수 비용", "status": "reviewed"}
+{"key": "121452", "en": "[GUIDNAME 14000026]", "ko": null, "status": "keep"}
+{"key": "121457", "en": "This share is already part of a planned auction.", "ko": "이 주식은 이미 예정된 경매에 포함되어 있습니다.", "status": "reviewed"}
+{"key": "121446", "en": "<font [GUI_COLOR GreyLight1]>Click to offload this share</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 이 주식을 처분합니다</font>", "status": "reviewed"}
+{"key": "121454", "en": "<font [GUI_COLOR GreyLight1]>Click to start an auction with this type of share</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 이 종류의 주식으로 경매를 시작합니다</font>", "status": "reviewed"}
+{"key": "121455", "en": "<font [GUI_COLOR GreyLight1]>Click to add this share to an auction</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 이 주식을 경매에 추가합니다</font>", "status": "reviewed"}
+{"key": "121458", "en": "<font [GUI_COLOR GreyLight1]>Click to remove this share from the planned auction</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하면 이 주식을 예정된 경매에서 뺍니다</font>", "status": "reviewed"}
+{"key": "121460", "en": "This share cannot be part of the planned auction.", "ko": "이 주식은 예정된 경매에 포함할 수 없습니다.", "status": "reviewed"}
+{"key": "121462", "en": "This share is currently part of an auction. You cannot plan any new auctions including it.", "ko": "이 주식은 현재 경매 중입니다. 이 주식을 포함한 새 경매를 계획할 수 없습니다.", "status": "reviewed"}
+{"key": "121607", "en": "Corporation Overtaken", "ko": "기업 인수됨", "status": "reviewed"}
+{"key": "121608", "en": "This corporation cannot take part in share auctions anymore.", "ko": "이 기업은 더 이상 주식 경매에 참여할 수 없습니다.", "status": "reviewed"}
+{"key": "121622", "en": "Increased Influence", "ko": "영향력 증가", "status": "reviewed"}
+{"key": "121623", "en": "Minimum Bid", "ko": "최소 입찰가", "status": "reviewed"}
+{"key": "121624", "en": "Share Value", "ko": "주가", "status": "reviewed"}
+{"key": "121626", "en": "Gain this benefit by controlling all of this corporation's shares.", "ko": "이 기업의 주식을 모두 보유하면 이 혜택을 얻습니다.", "status": "reviewed"}
+{"key": "121675", "en": "Every share your corporation owns increases the rate at which you gain Influence.", "ko": "기업이 보유한 주식 하나하나가 영향력을 얻는 속도를 높입니다.", "status": "reviewed"}
+{"key": "121627", "en": "Every share your corporation owns increases the effect on your production facilities.", "ko": "기업이 보유한 주식 하나하나가 생산 시설에 주는 효과를 높입니다.", "status": "reviewed"}
+{"key": "121628", "en": "Increased Productivity", "ko": "생산성 증가", "status": "reviewed"}
+{"key": "121629", "en": "Effects", "ko": "효과", "status": "reviewed"}
+{"key": "121676", "en": "Global Benefits", "ko": "전체 혜택", "status": "reviewed"}
+{"key": "121633", "en": "[GUIDNAME 121441] Share", "ko": "[GUIDNAME 121441] 주식", "status": "reviewed"}
+{"key": "122061", "en": "You cannot offload your last Share!", "ko": "마지막 주식은 처분할 수 없습니다!", "status": "reviewed"}
+{"key": "121469", "en": "Dominance Status", "ko": "지배 현황", "status": "reviewed"}
+{"key": "121470", "en": "No one is contending for Industry Dominance right now.", "ko": "지금은 산업 지배를 다투는 기업이 없습니다.", "status": "reviewed"}
+{"key": "121474", "en": "Dominance is being established.", "ko": "지배를 확립하는 중입니다.", "status": "reviewed"}
+{"key": "121475", "en": "[GUIDNAME 121478] is contending for Industry Dominance. If successful, the benefits will become unattainable for your Corporation.", "ko": "[GUIDNAME 121478] 측이 산업 지배를 노리고 있습니다. 성공하면 그 혜택을 더는 얻을 수 없게 됩니다.", "status": "reviewed"}
+{"key": "121480", "en": "Dominance Gains", "ko": "지배 보상", "status": "reviewed"}
+{"key": "121481", "en": "Dominate this industry and new corporations can use these Dominance Gains from the start.", "ko": "이 산업을 지배하면 새 기업이 처음부터 이 지배 보상을 쓸 수 있습니다.", "status": "reviewed"}
+{"key": "121483", "en": "Dominance has been reached previously and your corporation already uses this industry's Dominance Gains.", "ko": "이미 이 산업을 지배한 적이 있어 기업이 이 산업의 지배 보상을 쓰고 있습니다.", "status": "reviewed"}
+{"key": "121485", "en": "You are dominating the [GUIDNAME 121605].", "ko": "[GUIDNAME 121605] 분야를 지배하고 있습니다.", "status": "reviewed"}
+{"key": "121486", "en": "Newly founded Corporations can now start with benefits in the [GUIDNAME 121605].", "ko": "이제 새로 세운 기업은 [GUIDNAME 121605] 분야의 혜택을 받고 시작할 수 있습니다.", "status": "reviewed"}
+{"key": "121489", "en": "Current Progress", "ko": "현재 진행도", "status": "reviewed"}
+{"key": "121492", "en": "[GUIDNAME 121491] / [GUIDNAME 121601]", "ko": null, "status": "keep"}
+{"key": "121604", "en": "[GUIDNAME 121478] dominates this industry.", "ko": "[GUIDNAME 121478] 측이 이 산업을 지배하고 있습니다.", "status": "reviewed"}
+{"key": "121673", "en": "This industry's benefits cannot be attained by your corporation anymore.", "ko": "이 산업의 혜택을 더 이상 얻을 수 없습니다.", "status": "reviewed"}
+{"key": "122063", "en": "[GUIDNAME 105537]", "ko": null, "status": "keep"}
+{"key": "110837", "en": "Unlocked at", "ko": "잠금 해제 조건", "status": "reviewed"}
+{"key": "110838", "en": "Unlocked at", "ko": "잠금 해제 조건", "status": "reviewed"}
+{"key": "110840", "en": "Needed for", "ko": "필요한 곳", "status": "reviewed"}
+{"key": "113576", "en": "Streets connect your Buildings to the Logistics Network", "ko": "도로는 건물을 물류망에 연결합니다", "status": "reviewed"}
+{"key": "113577", "en": "Residences earn revenue and provide workforce.", "ko": "주택은 수익을 내고 노동력을 제공합니다.", "status": "reviewed"}
+{"key": "113643", "en": "Requirements", "ko": "요구 조건", "status": "reviewed"}
+{"key": "121551", "en": "Facility Productivity", "ko": "시설 생산성", "status": "reviewed"}
+{"key": "121552", "en": "Facility Modules", "ko": "시설 모듈", "status": "reviewed"}
+{"key": "121550", "en": "Corporation HQ Modules", "ko": "기업 본사 모듈", "status": "reviewed"}
+{"key": "121549", "en": "[GUIDNAME 108977]", "ko": null, "status": "keep"}
+{"key": "121555", "en": "No Limit", "ko": "제한 없음", "status": "reviewed"}
+{"key": "121495", "en": "[GUIDNAME 108610] started with the following benefits.", "ko": "[GUIDNAME 108610] 회사는 다음 혜택을 받고 시작했습니다.", "status": "reviewed"}
+{"key": "121496", "en": "Industry Benefits", "ko": "산업 혜택", "status": "reviewed"}

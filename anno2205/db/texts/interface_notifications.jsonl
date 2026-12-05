@@ -1,0 +1,158 @@
+{"key": "100180", "en": "Not enough credits", "ko": "크레딧 부족", "status": "reviewed"}
+{"key": "100182", "en": "Construction area blocked", "ko": "건설 구역 막힘", "status": "reviewed"}
+{"key": "100183", "en": "Connection established", "ko": "연결됨", "status": "reviewed"}
+{"key": "100184", "en": "[CONSTRUCTION COST]", "ko": null, "status": "keep"}
+{"key": "100185", "en": "Cannot copy", "ko": "복사할 수 없음", "status": "reviewed"}
+{"key": "103033", "en": "Cannot upgrade", "ko": "업그레이드할 수 없음", "status": "reviewed"}
+{"key": "103068", "en": "Promotion not possible", "ko": "승격할 수 없음", "status": "reviewed"}
+{"key": "100221", "en": "Cannot select", "ko": "선택할 수 없음", "status": "reviewed"}
+{"key": "100222", "en": "Cannot relocate", "ko": "이전할 수 없음", "status": "reviewed"}
+{"key": "121283", "en": "Cannot expand", "ko": "확장할 수 없음", "status": "reviewed"}
+{"key": "100223", "en": "Already claimed", "ko": "이미 확보함", "status": "reviewed"}
+{"key": "100687", "en": "Limit reached", "ko": "한도 도달", "status": "reviewed"}
+{"key": "100752", "en": "+ 00:03", "ko": null, "status": "keep"}
+{"key": "102466", "en": "Must be placed adjacent", "ko": "붙여서 배치해야 함", "status": "reviewed"}
+{"key": "102467", "en": "No mountain building site available", "ko": "산악 건설 부지 없음", "status": "reviewed"}
+{"key": "114632", "en": "No coastal building site available", "ko": "해안 건설 부지 없음", "status": "reviewed"}
+{"key": "102530", "en": "[ONSCREEN_TEXT_BUILDCOST_ALL]", "ko": null, "status": "keep"}
+{"key": "102531", "en": "[INLINE_ICON] [GUIDNAME] [SIGNED_NUMBER]", "ko": null, "status": "keep"}
+{"key": "102656", "en": "[INLINE_ICON] [GUIDNAME] collected", "ko": "[INLINE_ICON] [GUIDNAME] 획득", "status": "reviewed"}
+{"key": "102928", "en": "[INLINE_ICON] [GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "117742", "en": "<font color=\"#FF14B9E0\">[INLINE_ICON] [GUIDNAME]</font>", "ko": null, "status": "keep"}
+{"key": "102930", "en": "<font size=\"22\" [GUI_COLOR Red]>Ship lost</font>", "ko": "<font size=\"22\" [GUI_COLOR Red]>함선 손실</font>", "status": "reviewed"}
+{"key": "102931", "en": "<font size=\"22\" [GUI_COLOR OrangeHighlight]>Assignment completed</font>", "ko": "<font size=\"22\" [GUI_COLOR OrangeHighlight]>의뢰 완료</font>", "status": "reviewed"}
+{"key": "105758", "en": "Too far away from fleet", "ko": "함대와 너무 멀리 떨어짐", "status": "reviewed"}
+{"key": "108522", "en": "Interaction complete", "ko": "상호작용 완료", "status": "reviewed"}
+{"key": "108540", "en": "Cargo loaded", "ko": "화물 적재됨", "status": "reviewed"}
+{"key": "108541", "en": "Cargo delivered", "ko": "화물 배달됨", "status": "reviewed"}
+{"key": "108542", "en": "Object delivered", "ko": "물체 배달됨", "status": "reviewed"}
+{"key": "108543", "en": "Items delivered", "ko": "물품 배달됨", "status": "reviewed"}
+{"key": "108544", "en": "Object attached", "ko": "물체 연결됨", "status": "reviewed"}
+{"key": "108545", "en": "Object detached", "ko": "물체 분리됨", "status": "reviewed"}
+{"key": "108550", "en": "Follow the drone's signal", "ko": "드론의 신호를 따라가십시오", "status": "reviewed"}
+{"key": "108551", "en": "Signal lost", "ko": "신호 끊김", "status": "reviewed"}
+{"key": "116440", "en": "[INLINE_ICON] [GUIDNAME]: [UNSIGNED_NUMBER]", "ko": null, "status": "keep"}
+{"key": "116449", "en": "Promoted", "ko": "승격됨", "status": "reviewed"}
+{"key": "119853", "en": "Invalid target area", "ko": "잘못된 목표 지역", "status": "reviewed"}
+{"key": "120066", "en": "+[INLINE_ICON 2002275] +[INLINE_ICON 2002276]", "ko": null, "status": "keep"}
+{"key": "120921", "en": "[INLINE_ICON] [GUIDNAME] activated", "ko": "[INLINE_ICON] [GUIDNAME] 활성화됨", "status": "reviewed"}
+{"key": "100186", "en": "Cannot demolish", "ko": "철거할 수 없음", "status": "reviewed"}
+{"key": "122104", "en": "Structure indestructible", "ko": "파괴할 수 없는 구조물", "status": "reviewed"}
+{"key": "122105", "en": "Cannot afford relocation costs", "ko": "이전 비용 부족", "status": "reviewed"}
+{"key": "122106", "en": "Cannot afford promotion", "ko": "승격 비용 부족", "status": "reviewed"}
+{"key": "122107", "en": "Employees are unsatisfied", "ko": "직원 불만족", "status": "reviewed"}
+{"key": "122108", "en": "Company Quota not fulfilled", "ko": "회사 할당량 미달", "status": "reviewed"}
+{"key": "102569", "en": "Corporation Level Up", "ko": "기업 등급 상승", "status": "reviewed"}
+{"key": "116530", "en": "New Corporation Level:[CORPORATION_LEVEL]", "ko": "새 기업 등급: [CORPORATION_LEVEL]", "status": "reviewed"}
+{"key": "116423", "en": "You receive the following rewards:", "ko": "다음 보상을 받습니다:", "status": "reviewed"}
+{"key": "116374", "en": "Fleet size increased", "ko": "함대 규모 증가", "status": "reviewed"}
+{"key": "116424", "en": "Arctic fleet size increased", "ko": "북극 함대 규모 증가", "status": "reviewed"}
+{"key": "116425", "en": "Moon fleet size increased", "ko": "달 함대 규모 증가", "status": "reviewed"}
+{"key": "116377", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "100216", "en": "New buildings available", "ko": "새 건물 사용 가능", "status": "reviewed"}
+{"key": "100215", "en": "You gained the following blueprints:", "ko": "다음 설계도를 얻었습니다:", "status": "reviewed"}
+{"key": "116376", "en": "Achievement unlocked", "ko": "업적 달성", "status": "reviewed"}
+{"key": "117144", "en": "[NOTIFICATION_CHARACTER_NAME] requests military support with the [GUIDNAME].", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 [GUIDNAME]에 군사 지원을 요청합니다.", "status": "reviewed"}
+{"key": "117145", "en": "[NOTIFICATION_CHARACTER_NAME] thanks you for your military support.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 군사 지원에 감사를 전합니다.", "status": "reviewed"}
+{"key": "117146", "en": "[NOTIFICATION_CHARACTER_NAME] is disappointed, as you failed the [GUIDNAME].", "ko": "[GUIDNAME]에 실패해 [NOTIFICATION_CHARACTER_NAME] 님이 실망했습니다.", "status": "reviewed"}
+{"key": "117147", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you to help with [GUIDNAME].", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 [GUIDNAME] 건으로 도움을 다시 요청합니다.", "status": "reviewed"}
+{"key": "117783", "en": "[NOTIFICATION_CHARACTER_NAME] informs you about the situation.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 상황을 알려 줍니다.", "status": "reviewed"}
+{"key": "118043", "en": "[NOTIFICATION_CHARACTER_NAME] steps in and repairs your ship.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 나서서 함선을 수리합니다.", "status": "reviewed"}
+{"key": "117793", "en": "[GUIDNAME] upgrade in [SESSION_NAME] running.", "ko": "[SESSION_NAME]의 [GUIDNAME] 업그레이드 진행 중.", "status": "reviewed"}
+{"key": "102673", "en": "[GUIDNAME] upgrade in [SESSION_NAME] paused.", "ko": "[SESSION_NAME]의 [GUIDNAME] 업그레이드 일시 중지.", "status": "reviewed"}
+{"key": "102672", "en": "[GUIDNAME] upgrade in [SESSION_NAME] ready for finalization!", "ko": "[SESSION_NAME]의 [GUIDNAME] 업그레이드 완공 준비 완료!", "status": "reviewed"}
+{"key": "102575", "en": "[GUIDNAME] has been successfully upgraded!", "ko": "[GUIDNAME] 업그레이드 성공!", "status": "reviewed"}
+{"key": "120711", "en": "Bridge construction in [SESSION_NAME] running.", "ko": "[SESSION_NAME]의 다리 건설 진행 중.", "status": "reviewed"}
+{"key": "120712", "en": "Bridge construction in [SESSION_NAME] paused.", "ko": "[SESSION_NAME]의 다리 건설 일시 중지.", "status": "reviewed"}
+{"key": "120713", "en": "Bridge in [SESSION_NAME] ready for finalization!", "ko": "[SESSION_NAME]의 다리 완공 준비 완료!", "status": "reviewed"}
+{"key": "120714", "en": "Bridge has been successfully constructed!", "ko": "다리 건설 성공!", "status": "reviewed"}
+{"key": "121062", "en": "Pump construction in [SESSION_NAME] in progress.", "ko": "[SESSION_NAME]의 펌프 건설 진행 중.", "status": "reviewed"}
+{"key": "121063", "en": "Pump construction in [SESSION_NAME] paused.", "ko": "[SESSION_NAME]의 펌프 건설 일시 중지.", "status": "reviewed"}
+{"key": "121064", "en": "Pump in [SESSION_NAME] ready for finalization!", "ko": "[SESSION_NAME]의 펌프 완공 준비 완료!", "status": "reviewed"}
+{"key": "121065", "en": "Pump has been successfully constructed!", "ko": "펌프 건설 성공!", "status": "reviewed"}
+{"key": "121066", "en": "Marsh drainage in [SESSION_NAME] in progress.", "ko": "[SESSION_NAME]의 습지 배수 진행 중.", "status": "reviewed"}
+{"key": "121067", "en": "Marsh drainage in [SESSION_NAME] paused.", "ko": "[SESSION_NAME]의 습지 배수 일시 중지.", "status": "reviewed"}
+{"key": "121068", "en": "Marsh drainage in [SESSION_NAME] ready for finalization!", "ko": "[SESSION_NAME]의 습지 배수 완공 준비 완료!", "status": "reviewed"}
+{"key": "121069", "en": "Marsh has been successfully drained!", "ko": "습지 배수 성공!", "status": "reviewed"}
+{"key": "100149", "en": "New trading offer submitted", "ko": "새 거래 제안 제출됨", "status": "reviewed"}
+{"key": "100135", "en": "New Transfer Route created", "ko": "새 수송 경로 생성됨", "status": "reviewed"}
+{"key": "100143", "en": "Success", "ko": "성공", "status": "reviewed"}
+{"key": "100195", "en": "Trading operation successful", "ko": "거래 성공", "status": "reviewed"}
+{"key": "100275", "en": "Your purchase is now in your inventory.", "ko": "구매한 물품이 인벤토리에 들어왔습니다.", "status": "reviewed"}
+{"key": "102533", "en": "Your employees have been promoted to [POPULATION_LEVEL].", "ko": "직원이 [POPULATION_LEVEL] 계층으로 승격했습니다.", "status": "reviewed"}
+{"key": "102568", "en": "[NOTIFICATION_CHARACTER_NAME] informs you, that [POPULATION_LEVEL] are migrating to this sector.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님의 소식: [POPULATION_LEVEL] 인구가 이 섹터로 이주해 오고 있습니다.", "status": "reviewed"}
+{"key": "102570", "en": "Max credit balance [CORPORATION_LEVEL_CREDITS_REWARD]", "ko": "최대 크레딧 보유량 [CORPORATION_LEVEL_CREDITS_REWARD]", "status": "reviewed"}
+{"key": "102571", "en": "Goods storage size [CORPORATION_LEVEL_STORAGE_REWARD]", "ko": "물품 저장 용량 [CORPORATION_LEVEL_STORAGE_REWARD]", "status": "reviewed"}
+{"key": "102572", "en": "Inventory size [CORPORATION_LEVEL_INVENTORY_SIZE_REWARD]", "ko": "인벤토리 크기 [CORPORATION_LEVEL_INVENTORY_SIZE_REWARD]", "status": "reviewed"}
+{"key": "102573", "en": "Transfer Route slots [CORPORATION_LEVEL_TRADE_SLOTS_REWARD]", "ko": "수송 경로 슬롯 [CORPORATION_LEVEL_TRADE_SLOTS_REWARD]", "status": "reviewed"}
+{"key": "102574", "en": "[POPULATION_LEVEL] in [SESSION_NAME] request [GUIDNAME]", "ko": "[SESSION_NAME]의 [POPULATION_LEVEL] 주민이 [GUIDNAME]의 공급을 요청합니다", "status": "reviewed"}
+{"key": "102576", "en": "New trade offers have been announced", "ko": "새 거래 제안이 나왔습니다", "status": "reviewed"}
+{"key": "102577", "en": "NO LOCA [PlayerName] bought the [OfferedGoodsName] you offered", "ko": "[PlayerName] 님이 판매 중인 [OfferedGoodsName] 물품을 구매했습니다", "status": "reviewed"}
+{"key": "102578", "en": "Collect [OfferCreditsAmount]", "ko": "[OfferCreditsAmount] 받기", "status": "reviewed"}
+{"key": "102581", "en": "New construction area claimed", "ko": "새 건설 구역 확보", "status": "reviewed"}
+{"key": "102582", "en": "New settlement established", "ko": "새 정착지 건설", "status": "reviewed"}
+{"key": "102583", "en": "[SESSION_NAME] is now available", "ko": "이제 [SESSION_NAME]에 진출할 수 있습니다", "status": "reviewed"}
+{"key": "102584", "en": "[REGION_NAME] is now accessible", "ko": "이제 [REGION_NAME]에 갈 수 있습니다", "status": "reviewed"}
+{"key": "102598", "en": "Dummy text population introduction", "ko": "Dummy text population introduction", "status": "reviewed"}
+{"key": "102671", "en": "[GUIDNAME]: [UNSIGNED_NUMBER]", "ko": null, "status": "keep"}
+{"key": "117182", "en": "[NOTIFICATION_CHARACTER_NAME] admits, that you now have a higher corporation level than [GUIDNAME].", "ko": "[NOTIFICATION_CHARACTER_NAME] 님의 인정: 이제 기업 등급이 [GUIDNAME]보다 높습니다.", "status": "reviewed"}
+{"key": "117185", "en": "[NOTIFICATION_CHARACTER_NAME] pities you, as your corporation level has been surpassed by [GUIDNAME].", "ko": "[NOTIFICATION_CHARACTER_NAME] 님의 위로: 기업 등급이 [GUIDNAME]에게 추월당했습니다.", "status": "reviewed"}
+{"key": "120059", "en": "Transfer route updated", "ko": "수송 경로 수정됨", "status": "reviewed"}
+{"key": "100172", "en": "[SIDE_FEEDBACK_CHARACTER_NAME] is now online.", "ko": "[SIDE_FEEDBACK_CHARACTER_NAME] 접속함.", "status": "reviewed"}
+{"key": "100310", "en": "[_SIDE_FEEDBACK_CHARACTER_NAME] is now offline.", "ko": "[_SIDE_FEEDBACK_CHARACTER_NAME] 접속 종료.", "status": "reviewed"}
+{"key": "100173", "en": "[_SIDE_FEEDBACK_CHARACTER_NAME] rejected your trade request.", "ko": "[_SIDE_FEEDBACK_CHARACTER_NAME] 님이 거래 요청을 거절했습니다.", "status": "reviewed"}
+{"key": "100174", "en": "[_SIDE_FEEDBACK_CHARACTER_NAME] has invested in you:", "ko": "[_SIDE_FEEDBACK_CHARACTER_NAME]의 투자:", "status": "reviewed"}
+{"key": "100276", "en": "Investment milestone reached", "ko": "투자 목표 도달", "status": "reviewed"}
+{"key": "100480", "en": "New region unlocked: Moon", "ko": "새 지역 잠금 해제: 달", "status": "reviewed"}
+{"key": "100483", "en": "New trade offers available", "ko": "새 거래 제안 있음", "status": "reviewed"}
+{"key": "101026", "en": "You received [GUIDNAME]", "ko": "받았습니다: [GUIDNAME]", "status": "reviewed"}
+{"key": "110507", "en": "Screenshot saved to Documents\\ANNO 2205", "ko": "스크린샷을 문서\\ANNO 2205에 저장했습니다", "status": "reviewed"}
+{"key": "102579", "en": "Low on [GUIDNAME]", "ko": "[GUIDNAME] 부족", "status": "reviewed"}
+{"key": "116909", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "117997", "en": "[GUIDNAME 106084]", "ko": null, "status": "keep"}
+{"key": "117998", "en": "[GUIDNAME 106087]", "ko": null, "status": "keep"}
+{"key": "118157", "en": "You have played for 2 hours", "ko": "2시간 동안 플레이했습니다", "status": "reviewed"}
+{"key": "118158", "en": "You have played for 4 hours", "ko": "4시간 동안 플레이했습니다", "status": "reviewed"}
+{"key": "118159", "en": "You have played for 6 hours", "ko": "6시간 동안 플레이했습니다", "status": "reviewed"}
+{"key": "118160", "en": "You have played for 8 hours", "ko": "8시간 동안 플레이했습니다", "status": "reviewed"}
+{"key": "120385", "en": "[TRADE_ROUTE_GOOD_NAME] route from [TRADE_ROUTE_SOURCE_SESSION] to [TRADE_ROUTE_TARGET_SESSION] is inefficient.", "ko": "[TRADE_ROUTE_SOURCE_SESSION]에서 [TRADE_ROUTE_TARGET_SESSION]까지 가는 [TRADE_ROUTE_GOOD_NAME] 경로가 비효율적입니다.", "status": "reviewed"}
+{"key": "122047", "en": "Several routes are inefficient", "ko": "비효율적인 경로가 여럿 있습니다", "status": "reviewed"}
+{"key": "100329", "en": "[NOTIFICATION_INTERACTION_NAME] bought the[NOTIFICATION_INTERACTION_INTERACTION_AMOUNT] t of[NOTIFICATION_INTERACTION_INTERACTION_PRODUCT] you offered. Collect [NOTIFICATION_INTERACTION_INVESTMENT] credits here.", "ko": "[NOTIFICATION_INTERACTION_NAME]: 판매 중인 [NOTIFICATION_INTERACTION_INTERACTION_PRODUCT] [NOTIFICATION_INTERACTION_INTERACTION_AMOUNT]t을 구매했습니다. 여기서 [NOTIFICATION_INTERACTION_INVESTMENT] 크레딧을 받으십시오.", "status": "reviewed"}
+{"key": "100330", "en": "[NOTIFICATION_INTERACTION_NAME] reached a new corporation level. Collect [NOTIFICATION_INTERACTION_INVESTMENT] credits here.", "ko": "[NOTIFICATION_INTERACTION_NAME]: 새 기업 등급에 도달했습니다. 여기서 [NOTIFICATION_INTERACTION_INVESTMENT] 크레딧을 받으십시오.", "status": "reviewed"}
+{"key": "100341", "en": "Accept", "ko": "수락", "status": "reviewed"}
+{"key": "100344", "en": "Decline", "ko": "거절", "status": "reviewed"}
+{"key": "100484", "en": "Investment milestone reached. Collect payout of [_INTERACTION_INVESTMENT] credits here.", "ko": "투자 목표에 도달했습니다. 여기서 배당금 [_INTERACTION_INVESTMENT] 크레딧을 받으십시오.", "status": "reviewed"}
+{"key": "100516", "en": "Credits collected", "ko": "크레딧 받음", "status": "reviewed"}
+{"key": "100522", "en": "[NOTIFICATION_INTERACTION_NAME] reached an investment milestone. Collect your payout of [NOTIFICATION_INTERACTION_INVESTMENT] credits here.", "ko": "[NOTIFICATION_INTERACTION_NAME]: 투자 목표에 도달했습니다. 여기서 배당금 [NOTIFICATION_INTERACTION_INVESTMENT] 크레딧을 받으십시오.", "status": "reviewed"}
+{"key": "100282", "en": "New employee group available!", "ko": "새 직원 집단 등장!", "status": "reviewed"}
+{"key": "100281", "en": "You have now access to [GUIDNAME 2001007].", "ko": "이제 [GUIDNAME 2001007]에 갈 수 있습니다.", "status": "reviewed"}
+{"key": "100283", "en": "New employee level reached!", "ko": "새 직원 계층 도달!", "status": "reviewed"}
+{"key": "100258", "en": "You now inhabit [GUIDNAME 2001008].", "ko": "이제 [GUIDNAME 2001008]가 살고 있습니다.", "status": "reviewed"}
+{"key": "100278", "en": "[GUIDNAME 2001009] took up residence in your sector.", "ko": "[GUIDNAME 2001009]가 섹터에 자리를 잡았습니다.", "status": "reviewed"}
+{"key": "100279", "en": "[GUIDNAME 2001010] took up residence in your sector.", "ko": "[GUIDNAME 2001010]이 섹터에 자리를 잡았습니다.", "status": "reviewed"}
+{"key": "100280", "en": "[GUIDNAME 2001011] have taken up residence in your city.", "ko": "[GUIDNAME 2001011]가 도시에 자리를 잡았습니다.", "status": "reviewed"}
+{"key": "100293", "en": "[GUIDNAME 2001015] have taken up residence in your city.", "ko": "[GUIDNAME 2001015]가 도시에 자리를 잡았습니다.", "status": "reviewed"}
+{"key": "100284", "en": "New goods available!", "ko": "새 물품 사용 가능!", "status": "reviewed"}
+{"key": "100193", "en": "You can now produce [GUIDNAME 2001020].", "ko": "이제 [GUIDNAME 2001020]을 생산할 수 있습니다.", "status": "reviewed"}
+{"key": "100226", "en": "<img src='icon_good4'/> [GUIDNAME 1000169] unlocked.", "ko": "<img src='icon_good4'/> [GUIDNAME 1000169] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100259", "en": "<img src='icon_good1'/> [GUIDNAME 1000174] unlocked.", "ko": "<img src='icon_good1'/> [GUIDNAME 1000174] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100253", "en": "<img src='icon_workforce1'/> [GUIDNAME 100026] unlocked.", "ko": "<img src='icon_workforce1'/> [GUIDNAME 100026] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100254", "en": "<img src='icon_good5'/> [GUIDNAME 1000170] unlocked.<br /><img src='icon_good7'/> [GUIDNAME 1000172] unlocked.", "ko": "<img src='icon_good5'/> [GUIDNAME 1000170] 잠금 해제됨.<br /><img src='icon_good7'/> [GUIDNAME 1000172] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100255", "en": "<img src='icon_transport'/> [GUIDNAME 1000123] unlocked.", "ko": "<img src='icon_transport'/> [GUIDNAME 1000123] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100268", "en": "<img src='icon_redcross'/> [GUIDNAME 1000182] unlocked.", "ko": "<img src='icon_redcross'/> [GUIDNAME 1000182] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100257", "en": "<img src='icon_bluelock'/> [GUIDNAME 1000181] unlocked.", "ko": "<img src='icon_bluelock'/> [GUIDNAME 1000181] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100256", "en": "<img src='icon_good6'/> [GUIDNAME 1000175] unlocked.", "ko": "<img src='icon_good6'/> [GUIDNAME 1000175] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100271", "en": "<img src='icon_good3'/> [GUIDNAME 1000187] unlocked.<br /><img src='icon_good9'/> [GUIDNAME 1000191] unlocked.", "ko": "<img src='icon_good3'/> [GUIDNAME 1000187] 잠금 해제됨.<br /><img src='icon_good9'/> [GUIDNAME 1000191] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100272", "en": "<img src='icon_good2'/> [GUIDNAME 1000188] unlocked.<br /><img src='icon_good8'/> [GUIDNAME 1000186] unlocked.", "ko": "<img src='icon_good2'/> [GUIDNAME 1000188] 잠금 해제됨.<br /><img src='icon_good8'/> [GUIDNAME 1000186] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100273", "en": "<img src='icon_transport'/> [GUIDNAME 1000185] unlocked.", "ko": "<img src='icon_transport'/> [GUIDNAME 1000185] 잠금 해제됨.", "status": "reviewed"}
+{"key": "100274", "en": "<img src='icon_good10'/> [GUIDNAME 1000190] unlocked.", "ko": "<img src='icon_good10'/> [GUIDNAME 1000190] 잠금 해제됨.", "status": "reviewed"}
+{"key": "116527", "en": "[GUIDNAME 9] informs you that a Route is about to expire.", "ko": "[GUIDNAME 9]의 알림: 곧 만료되는 경로가 있습니다.", "status": "reviewed"}
+{"key": "116528", "en": "[NOTIFICATION_CHARACTER_NAME] offers to renew the following Transfer Route:", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 다음 수송 경로의 갱신을 제안합니다:", "status": "reviewed"}
+{"key": "116529", "en": "[GUIDNAME 9] tells you that your Transfer Route has now expired.", "ko": "[GUIDNAME 9]의 알림: 수송 경로가 만료되었습니다.", "status": "reviewed"}
+{"key": "117148", "en": "[GUIDNAME 9] confirms your Transfer Route to the World Market.", "ko": "[GUIDNAME 9]이 세계 시장으로 가는 수송 경로를 확인했습니다.", "status": "reviewed"}
+{"key": "117149", "en": "[GUIDNAME 9] ensures you that your goods will arrive shortly.", "ko": "[GUIDNAME 9]의 약속: 물품이 곧 도착합니다.", "status": "reviewed"}
+{"key": "117197", "en": "[GUIDNAME 9] informs you that the Transfer Route has been shelved.", "ko": "[GUIDNAME 9]의 알림: 수송 경로가 보류되었습니다.", "status": "reviewed"}
+{"key": "117466", "en": "Rare Materials Delivery", "ko": "희귀 자원 배송", "status": "reviewed"}
+{"key": "117467", "en": "Move the collected rare materials to your current corporation?", "ko": "모은 희귀 자원을 현재 기업으로 옮기시겠습니까?", "status": "reviewed"}
+{"key": "100194", "en": "Skip", "ko": "건너뛰기", "status": "reviewed"}
+{"key": "117744", "en": "Hello.", "ko": "안녕하십니까.", "status": "reviewed"}

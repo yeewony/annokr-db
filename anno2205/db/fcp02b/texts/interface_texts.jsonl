@@ -1,0 +1,297 @@
+{"key": "14001124", "en": "Prognosis", "ko": "전망", "status": "reviewed"}
+{"key": "14001125", "en": "Free Fall", "ko": "폭락", "status": "reviewed"}
+{"key": "14001126", "en": "Declining", "ko": "하락", "status": "reviewed"}
+{"key": "14001127", "en": "Stagnating", "ko": "정체", "status": "reviewed"}
+{"key": "14001128", "en": "Growing", "ko": "성장", "status": "reviewed"}
+{"key": "14001129", "en": "Booming", "ko": "호황", "status": "reviewed"}
+{"key": "14001318", "en": "Confidential", "ko": "기밀", "status": "reviewed"}
+{"key": "14001130", "en": "Security", "ko": "보안", "status": "reviewed"}
+{"key": "14001131", "en": "Off Guard", "ko": "방심", "status": "reviewed"}
+{"key": "14001132", "en": "Cautious", "ko": "경계", "status": "reviewed"}
+{"key": "14001133", "en": "Alert", "ko": "비상", "status": "reviewed"}
+{"key": "14001135", "en": "Lockdown", "ko": "봉쇄", "status": "reviewed"}
+{"key": "14001145", "en": "Insiders", "ko": "내부자", "status": "reviewed"}
+{"key": "14001146", "en": "Hired Insiders", "ko": "고용한 내부자", "status": "reviewed"}
+{"key": "14001504", "en": "No Insiders", "ko": "내부자 없음", "status": "reviewed"}
+{"key": "14001151", "en": "Antitrust Investigation", "ko": "반독점 조사", "status": "reviewed"}
+{"key": "14001152", "en": "Downrate", "ko": "평가 절하", "status": "reviewed"}
+{"key": "14001157", "en": "Transaction Tax", "ko": "거래세", "status": "reviewed"}
+{"key": "14001338", "en": "Monitor your rivals and sabotage them.", "ko": "경쟁사를 감시하고 방해하십시오.", "status": "reviewed"}
+{"key": "14001339", "en": "Inside Jobs", "ko": "내부 공작", "status": "reviewed"}
+{"key": "14001340", "en": "Success Rate", "ko": "성공률", "status": "reviewed"}
+{"key": "14001341", "en": "Costs", "ko": "비용", "status": "reviewed"}
+{"key": "14001342", "en": "Intel on", "ko": "정보 수집:", "status": "reviewed"}
+{"key": "14001343", "en": "[GUIDNAME 121412]", "ko": null, "status": "keep"}
+{"key": "14001610", "en": "Stops the auction", "ko": "경매를 중지합니다", "status": "reviewed"}
+{"key": "14001611", "en": "Competitors are less likely to place high bids.", "ko": "경쟁사가 높은 입찰가를 부를 가능성이 줄어듭니다.", "status": "reviewed"}
+{"key": "14001612", "en": "Grants you a cut of [AUCTION_TAX_AMOUNT]% of the final bid", "ko": "최종 입찰가의 [AUCTION_TAX_AMOUNT]%를 몫으로 받습니다", "status": "reviewed"}
+{"key": "14001986", "en": "Inside Job uncovered, insider removed", "ko": "내부 공작 발각, 내부자 제거됨", "status": "reviewed"}
+{"key": "14001987", "en": "Successful Inside Job", "ko": "내부 공작 성공", "status": "reviewed"}
+{"key": "14001937", "en": "Corporation Share Auction", "ko": "기업 주식 경매", "status": "reviewed"}
+{"key": "14001938", "en": "You are about to auction off your own corporation share. Proceed?", "ko": "자사 주식을 경매에 부치려 합니다. 계속하시겠습니까?", "status": "reviewed"}
+{"key": "14002006", "en": "Turnover is in free fall. This is a convenient time for an investment.", "ko": "매출이 폭락하고 있습니다. 투자하기 좋은 때입니다.", "status": "reviewed"}
+{"key": "14002007", "en": "Revenue is declining. The trajectory is unclear.", "ko": "수익이 줄고 있습니다. 앞으로의 추세는 불분명합니다.", "status": "reviewed"}
+{"key": "14002008", "en": "Turnover is stable, but stagnating for the time being.", "ko": "매출은 안정적이지만 당분간 정체 상태입니다.", "status": "reviewed"}
+{"key": "14002009", "en": "The coffers are ringing. It's still possible to acquire shares.", "ko": "돈이 쏟아져 들어옵니다. 아직 주식을 사들일 수 있습니다.", "status": "reviewed"}
+{"key": "14002010", "en": "The shares have reached their highest value. Keeping or selling them is a tactical decision.", "ko": "주식 가치가 최고치에 이르렀습니다. 보유할지 팔지는 전술적 판단입니다.", "status": "reviewed"}
+{"key": "14000026", "en": "Influence", "ko": "영향력", "status": "reviewed"}
+{"key": "14000027", "en": "Corporation Shares", "ko": "기업 주식", "status": "reviewed"}
+{"key": "14000028", "en": "Your Shares", "ko": "보유 주식", "status": "reviewed"}
+{"key": "14000029", "en": "Cassian Industries Shares", "ko": "캐시언 인더스트리스 주식", "status": "reviewed"}
+{"key": "14000030", "en": "Ibarra-FoxCom Shares", "ko": "이바라폭스컴 주식", "status": "reviewed"}
+{"key": "14000031", "en": "Usoyev Inc. Shares", "ko": "우소예프 사 주식", "status": "reviewed"}
+{"key": "14000032", "en": "Lei Sheng Shares", "ko": "레이성 주식", "status": "reviewed"}
+{"key": "14000033", "en": "Saayman International Shares", "ko": "사이만 인터내셔널 주식", "status": "reviewed"}
+{"key": "14000034", "en": "Unassigned Shares", "ko": "미할당 주식", "status": "reviewed"}
+{"key": "14000035", "en": "Stock Market", "ko": "주식 시장", "status": "reviewed"}
+{"key": "14000036", "en": "Espionage", "ko": "첩보", "status": "reviewed"}
+{"key": "14000037", "en": "Victory", "ko": "승리", "status": "reviewed"}
+{"key": "14000038", "en": "Auction", "ko": "경매", "status": "reviewed"}
+{"key": "14000039", "en": "Planned Auction", "ko": "예정된 경매", "status": "reviewed"}
+{"key": "14000040", "en": "Running Auction", "ko": "진행 중인 경매", "status": "reviewed"}
+{"key": "14000080", "en": "[GUIDNAME 100713]", "ko": null, "status": "keep"}
+{"key": "14000081", "en": "[GUIDNAME 100712]", "ko": null, "status": "keep"}
+{"key": "14000082", "en": "[GUIDNAME 100714]", "ko": null, "status": "keep"}
+{"key": "14000083", "en": "[GUIDNAME 100719]", "ko": null, "status": "keep"}
+{"key": "14000084", "en": "[GUIDNAME 100708]", "ko": null, "status": "keep"}
+{"key": "14000099", "en": "Agriculture Leader", "ko": "농업 선도 기업", "status": "reviewed"}
+{"key": "14000100", "en": "Biotech Leader", "ko": "생명공학 선도 기업", "status": "reviewed"}
+{"key": "14000101", "en": "Electronics Leader", "ko": "전자 선도 기업", "status": "reviewed"}
+{"key": "14000102", "en": "Energy Leader", "ko": "에너지 선도 기업", "status": "reviewed"}
+{"key": "14000103", "en": "Heavy Industry Leader", "ko": "중공업 선도 기업", "status": "reviewed"}
+{"key": "14000085", "en": "[GUIDNAME 14000945]", "ko": null, "status": "keep"}
+{"key": "14000089", "en": "Facility Auction", "ko": "시설 경매", "status": "reviewed"}
+{"key": "14000090", "en": "Share Auction", "ko": "주식 경매", "status": "reviewed"}
+{"key": "14000091", "en": "Starting Bid", "ko": "시작 입찰가", "status": "reviewed"}
+{"key": "14000092", "en": "Total Auction Cost", "ko": "총 경매 비용", "status": "reviewed"}
+{"key": "14001491", "en": "----", "ko": null, "status": "keep"}
+{"key": "14001816", "en": "Auction ended. New owner:", "ko": "경매 종료. 새 소유자:", "status": "reviewed"}
+{"key": "14001969", "en": "Share Benefit", "ko": "주식 혜택", "status": "reviewed"}
+{"key": "14001970", "en": "Takeover Benefit", "ko": "인수 혜택", "status": "reviewed"}
+{"key": "14001978", "en": "Out of Business", "ko": "폐업", "status": "reviewed"}
+{"key": "14000983", "en": "Sector Traits", "ko": "섹터 특성", "status": "reviewed"}
+{"key": "14000984", "en": "Calamities", "ko": "재난", "status": "reviewed"}
+{"key": "14000095", "en": "Corporation has been bought up.", "ko": "기업이 인수되었습니다.", "status": "reviewed"}
+{"key": "14000937", "en": "Big Five Update released", "ko": "빅 파이브 업데이트 출시", "status": "reviewed"}
+{"key": "14000938", "en": "Aim for market dominance", "ko": "시장 지배를 노리십시오", "status": "reviewed"}
+{"key": "14000939", "en": "Deal with unforeseeable dangers", "ko": "예측할 수 없는 위험에 대처하십시오", "status": "reviewed"}
+{"key": "14000940", "en": "Defend yourself against hostile takeovers", "ko": "적대적 인수를 막아 내십시오", "status": "reviewed"}
+{"key": "14000941", "en": "You own the free update", "ko": "무료 업데이트 보유 중", "status": "reviewed"}
+{"key": "14000942", "en": "Trade corporation shares for profit", "ko": "기업 주식을 거래해 이익을 올리십시오", "status": "reviewed"}
+{"key": "14000943", "en": "Sabotage your rivals", "ko": "경쟁사를 방해하십시오", "status": "reviewed"}
+{"key": "14000944", "en": "and more...", "ko": "그 외 다수...", "status": "reviewed"}
+{"key": "14000981", "en": "Sector Traits are geographical features that benefit production permanently, but some also carry negative consequences. As these effects will also be applied to sectors in your possession, they have the potential to negatively impact your sector economy.", "ko": "섹터 특성은 생산에 영구적으로 이점을 주는 지리적 특징이지만, 일부는 불리한 결과도 따릅니다. 이 효과는 이미 소유한 섹터에도 적용되므로 섹터 경제에 나쁜 영향을 줄 수 있습니다.", "status": "reviewed"}
+{"key": "14001751", "en": "The Global Union alerts you to new opportunities and dangers. Will you face these new challenges?", "ko": "세계 연합이 새로운 기회와 위험을 알려 왔습니다. 새로운 도전에 맞서시겠습니까?", "status": "reviewed"}
+{"key": "14001752", "en": "<font size=\"24\">Your Sectors Won’t Be the Same</font><br /><br />Your sectors’ geographical features will now work to your advantage. These <font [GUI_COLOR BlueLight]>Sector Traits</font> will boost your production, but be mindful of the ones that come with drawbacks.<br /><br /><font [GUI_COLOR BlueLight]>Calamities</font> will ravage your sectors unless you find ways to mitigate their effects or to stop them entirely.", "ko": "<font size=\"24\">섹터가 달라집니다</font><br /><br />이제 섹터의 지리적 특징이 유리하게 작용합니다. 이 <font [GUI_COLOR BlueLight]>섹터 특성</font>은 생산을 늘려 주지만, 단점이 따르는 특성에는 주의하십시오.<br /><br /><font [GUI_COLOR BlueLight]>재난</font>은 그 영향을 줄이거나 완전히 멈출 방법을 찾지 않으면 섹터를 휩쓸 것입니다.", "status": "reviewed"}
+{"key": "14001753", "en": "As soon as your corporation is ready you will be able to join the Stock Market. There you can join the ruthless fight for market dominance and shares acquisitions.", "ko": "기업이 준비되는 대로 주식 시장에 참여할 수 있습니다. 그곳에서 시장 지배와 주식 인수를 둘러싼 무자비한 싸움에 뛰어들 수 있습니다.", "status": "reviewed"}
+{"key": "14001772", "en": "Official Notice", "ko": "공식 공지", "status": "reviewed"}
+{"key": "14001005", "en": "Company Buy-Out", "ko": "기업 인수", "status": "reviewed"}
+{"key": "14001007", "en": "[GUIDNAME Big5Corp] has lost its last original Share.", "ko": "[GUIDNAME Big5Corp]: 자사 고유 주식의 마지막 1주를 잃었습니다.", "status": "reviewed"}
+{"key": "14001008", "en": "[GUIDNAME Big5Owner] can no longer participate in auctions.", "ko": "[GUIDNAME Big5Owner] 님은 더 이상 경매에 참여할 수 없습니다.", "status": "reviewed"}
+{"key": "14001006", "en": "Industry Dominance", "ko": "산업 지배", "status": "reviewed"}
+{"key": "14001009", "en": "[GUIDNAME Big5Corp] has established itself as the dominant corporation in the [GUIDNAME IndustryType].", "ko": "[GUIDNAME Big5Corp]: [GUIDNAME IndustryType] 분야의 지배 기업으로 자리 잡았습니다.", "status": "reviewed"}
+{"key": "14001010", "en": "You can no longer achieve dominance in this industry.", "ko": "이 산업에서는 더 이상 지배를 달성할 수 없습니다.", "status": "reviewed"}
+{"key": "14001208", "en": "Congratulations! [CORPORATION_NAME] has established itself as the dominant corporation in the [GUIDNAME IndustryType]!", "ko": "축하합니다! [CORPORATION_NAME] 회사가 [GUIDNAME IndustryType] 분야의 지배 기업으로 자리 잡았습니다!", "status": "reviewed"}
+{"key": "14001209", "en": "You can now found new corporation in the [GUIDNAME IndustryType] mode, which includes all Dominance Gains from the start.", "ko": "이제 [GUIDNAME IndustryType] 모드로 새 기업을 설립할 수 있습니다. 이 모드에서는 처음부터 모든 지배 보상을 받습니다.", "status": "reviewed"}
+{"key": "14001225", "en": "Competitor Acquisition", "ko": "경쟁사 인수", "status": "reviewed"}
+{"key": "14001226", "en": "Congratulations! You have acquired all shares of [GUIDNAME Big5Corp].", "ko": "축하합니다! [GUIDNAME Big5Corp]의 주식을 모두 인수했습니다.", "status": "reviewed"}
+{"key": "14001227", "en": "You can now build modules without limitations.", "ko": "이제 제한 없이 모듈을 건설할 수 있습니다.", "status": "reviewed"}
+{"key": "14001016", "en": "Corporation Shares", "ko": "기업 주식", "status": "reviewed"}
+{"key": "14001017", "en": "You own", "ko": "보유", "status": "reviewed"}
+{"key": "14001018", "en": "Required", "ko": "필요", "status": "reviewed"}
+{"key": "14000106", "en": "Hostile Takeover", "ko": "적대적 인수", "status": "reviewed"}
+{"key": "14000107", "en": "You lost your company's last share.", "ko": "자사의 마지막 주식을 잃었습니다.", "status": "reviewed"}
+{"key": "14000946", "en": "Potential Output", "ko": "예상 생산량", "status": "reviewed"}
+{"key": "14000947", "en": "Starting Bid", "ko": "시작 입찰가", "status": "reviewed"}
+{"key": "14000988", "en": "A corporate rival is siphoning off [HACKER_ATTACK_PERCENTAGE]% from your credit balance.", "ko": "한 경쟁 기업이 크레딧 잔고에서 [HACKER_ATTACK_PERCENTAGE]%를 빼돌리고 있습니다.", "status": "reviewed"}
+{"key": "14000989", "en": "All mountain sites are shut down due to danger of landslides.", "ko": "산사태 위험으로 모든 산악 부지가 폐쇄됩니다.", "status": "reviewed"}
+{"key": "14000991", "en": "Construction is not permitted due to safety concerns.", "ko": "안전 문제로 건설이 허용되지 않습니다.", "status": "reviewed"}
+{"key": "14000992", "en": "Energy transfer routes are dampened by solar flares.", "ko": "태양 플레어로 에너지 수송 경로가 약해집니다.", "status": "reviewed"}
+{"key": "14000993", "en": "Air pollution leads to dissatisfaction among employees.", "ko": "대기 오염으로 직원들의 불만이 커집니다.", "status": "reviewed"}
+{"key": "14000994", "en": "Your employees consume more goods during whiteouts.", "ko": "화이트아웃 동안 직원들이 물품을 더 많이 소비합니다.", "status": "reviewed"}
+{"key": "14000995", "en": "Placeholder WIP", "ko": "Placeholder WIP", "status": "reviewed"}
+{"key": "14000996", "en": "Placeholder WIP", "ko": "Placeholder WIP", "status": "reviewed"}
+{"key": "121360", "en": "Mines provide a higher output in this sector.", "ko": "이 섹터에서는 광산의 생산량이 늘어납니다.", "status": "reviewed"}
+{"key": "121361", "en": "Coastal facilities provide a higher output in this sector.", "ko": "이 섹터에서는 해안 시설의 생산량이 늘어납니다.", "status": "reviewed"}
+{"key": "121362", "en": "Farms provide a higher output in this sector.", "ko": "이 섹터에서는 농장의 생산량이 늘어납니다.", "status": "reviewed"}
+{"key": "121363", "en": "Windparks are more effective in this sector.", "ko": "이 섹터에서는 풍력 단지의 효율이 높아집니다.", "status": "reviewed"}
+{"key": "121364", "en": "Tidal Power Stations are more effective in this sector.", "ko": "이 섹터에서는 조력 발전소의 효율이 높아집니다.", "status": "reviewed"}
+{"key": "121365", "en": "Geothermal Turbines are more effective in this sector.", "ko": "이 섹터에서는 지열 터빈의 효율이 높아집니다.", "status": "reviewed"}
+{"key": "121366", "en": "Coral Farms provide a higher output in this sector.", "ko": "이 섹터에서는 산호 농장의 생산량이 늘어납니다.", "status": "reviewed"}
+{"key": "121367", "en": "Shield Generators require less energy in the sector.", "ko": "이 섹터에서는 보호막 발생기에 필요한 에너지가 줄어듭니다.", "status": "reviewed"}
+{"key": "121369", "en": "Tidal Power Stations are more effective, but production in all other coastal facilities is impaired.", "ko": "조력 발전소의 효율이 높아지지만, 다른 모든 해안 시설의 생산이 저하됩니다.", "status": "reviewed"}
+{"key": "121370", "en": "Coral Farms and Fishing Harbors provide a higher output, but production in Aluminum and Molybdenum Mines is impaired.", "ko": "산호 농장과 어업 항구의 생산량이 늘어나지만, 알루미늄 광산과 몰리브덴 광산의 생산이 저하됩니다.", "status": "reviewed"}
+{"key": "121371", "en": "Regolith Collectors provide a higher output, but Shield Generators require more energy.", "ko": "레골리스 수집기의 생산량이 늘어나지만, 보호막 발생기에 필요한 에너지가 늘어납니다.", "status": "reviewed"}
+{"key": "121544", "en": "Desalinization Plants provide a higher output in this sector.", "ko": "이 섹터에서는 담수화 시설의 생산량이 늘어납니다.", "status": "reviewed"}
+{"key": "121545", "en": "Production facilities need less logistics, but production in farms is impaired.", "ko": "생산 시설에 필요한 물류가 줄어들지만, 농장의 생산이 저하됩니다.", "status": "reviewed"}
+{"key": "121546", "en": "Subzero Cleanrooms provide a higher output, but production in Methane Extractors is impaired.", "ko": "영하 클린룸의 생산량이 늘어나지만, 메탄 추출기의 생산이 저하됩니다.", "status": "reviewed"}
+{"key": "121368", "en": "Solar Arrays are more effective in this sector, but all production facilities need more workforce.", "ko": "이 섹터에서는 태양광 발전 단지의 효율이 높아지지만, 모든 생산 시설에 필요한 노동력이 늘어납니다.", "status": "reviewed"}
+{"key": "121547", "en": "Farms require less energy, but maintenance credit costs for all electronics facilities increase.", "ko": "농장에 필요한 에너지가 줄어들지만, 모든 전자 시설의 크레딧 유지비가 늘어납니다.", "status": "reviewed"}
+{"key": "121548", "en": "Moss Farms provide a higher output, but all production facilities need more logistics.", "ko": "이끼 농원의 생산량이 늘어나지만, 모든 생산 시설에 필요한 물류가 늘어납니다.", "status": "reviewed"}
+{"key": "14001760", "en": "Certain mines provide a higher output in this sector.", "ko": "이 섹터에서는 일부 광산의 생산량이 늘어납니다.", "status": "reviewed"}
+{"key": "14002069", "en": "Deuterium Strainers need less Energy, but Fishing Harbors generate less output.", "ko": "중수소 여과기에 필요한 에너지가 줄어들지만, 어업 항구의 생산량이 줄어듭니다.", "status": "reviewed"}
+{"key": "14002073", "en": "Aeroponic Farms need less input, but Oxygen Separators generate less output.", "ko": "에어로포닉 농장에 필요한 원료가 줄어들지만, 산소 분리기의 생산량이 줄어듭니다.", "status": "reviewed"}
+{"key": "14002075", "en": "Vitamin Extractors need more Energy, but Moss Farms need less.", "ko": "비타민 추출기에 필요한 에너지가 늘어나지만, 이끼 농원에 필요한 에너지는 줄어듭니다.", "status": "reviewed"}
+{"key": "14002078", "en": "Bioresin production is cheaper in this Sector.", "ko": "이 섹터에서는 바이오 수지 생산 비용이 저렴합니다.", "status": "reviewed"}
+{"key": "14002080", "en": "Construct-o-Bot production is cheaper in this Sector.", "ko": "이 섹터에서는 건설 로봇 생산 비용이 저렴합니다.", "status": "reviewed"}
+{"key": "14002083", "en": "Superalloy production needs less workforce in this Sector.", "ko": "이 섹터에서는 초합금 생산에 필요한 노동력이 줄어듭니다.", "status": "reviewed"}
+{"key": "14002084", "en": "Titanium Plating production requires less Titanium.", "ko": "티타늄 도금판 생산에 필요한 티타늄이 줄어듭니다.", "status": "reviewed"}
+{"key": "14002105", "en": "Rice Farms employ the natural flooding, but Fruit Plantations suffer from it.", "ko": "벼농장은 자연 범람의 덕을 보지만, 과수 농장은 피해를 입습니다.", "status": "reviewed"}
+{"key": "14002109", "en": "Wine yields are increased, but mining facilities use more refinement steps.", "ko": "와인 수확량이 늘어나지만, 채광 시설의 정제 단계가 늘어납니다.", "status": "reviewed"}
+{"key": "14002113", "en": "Energy facilities save on cooling, but logistics suffer from snow-covered roads.", "ko": "에너지 시설의 냉각 비용이 줄어들지만, 눈 덮인 도로 때문에 물류가 나빠집니다.", "status": "reviewed"}
+{"key": "14002118", "en": "Public buildings require less funds, but the output of production facilities is legally restricted.", "ko": "공공 건물에 드는 자금이 줄어들지만, 생산 시설의 생산량은 법으로 제한됩니다.", "status": "reviewed"}
+{"key": "14002122", "en": "Natural Gas resources are vast, but additional security measures slow down production in some facilities.", "ko": "천연가스 매장량은 막대하지만, 추가 안전 조치 때문에 일부 시설의 생산이 느려집니다.", "status": "reviewed"}
+{"key": "14002126", "en": "Warm winds mean All-Weather Parkas need less lining, but Natural Gas containers hold less because of gas expansion.", "ko": "따뜻한 바람 덕분에 전천후 파카에 안감이 덜 필요하지만, 가스가 팽창해 천연가스 용기에 담기는 양이 줄어듭니다.", "status": "reviewed"}
+{"key": "14002131", "en": "The melting snow makes roads are easier to travel, but Neuro Implants experience a higher failure rate.", "ko": "눈이 녹아 도로를 오가기 쉬워지지만, 신경 임플란트의 불량률이 높아집니다.", "status": "reviewed"}
+{"key": "14002134", "en": "Fusion Reactors use the stronger local magnetic field, but instruments in Cybernetics Factories are disturbed by it.", "ko": "핵융합로는 강해진 지역 자기장을 활용하지만, 사이버네틱스 공장의 계기는 그 때문에 교란됩니다.", "status": "reviewed"}
+{"key": "14002138", "en": "Pyrite replaces other impurities and is easy to extract for Titanium Mines, but not for Core Ice Drillers.", "ko": "황철석이 다른 불순물을 대신해 티타늄 광산에서는 쉽게 추출되지만, 얼음 코어 시추기는 그렇지 않습니다.", "status": "reviewed"}
+{"key": "14002142", "en": "The shaking ground benefits KREEP Gatherers, but requires more work of Maintenance Stations.", "ko": "흔들리는 지반이 KREEP 채집기에는 이롭지만, 정비소의 작업량이 늘어납니다.", "status": "reviewed"}
+{"key": "14002146", "en": "Reduced gravitational pull benefits Anti-G Workshops, but hinders regular work on all Factories.", "ko": "중력이 약해져 반중력 작업장에는 이롭지만, 모든 공장의 일반 작업이 방해받습니다.", "status": "reviewed"}
+{"key": "14001431", "en": "Hacker Attack", "ko": "해킹 공격", "status": "reviewed"}
+{"key": "14001432", "en": "Climate Warfare", "ko": "기후 전쟁", "status": "reviewed"}
+{"key": "14001434", "en": "Polar Night", "ko": "극야", "status": "reviewed"}
+{"key": "14001435", "en": "Solar Flare", "ko": "태양 플레어", "status": "reviewed"}
+{"key": "14001436", "en": "Smog", "ko": "스모그", "status": "reviewed"}
+{"key": "14001438", "en": "Whiteout", "ko": "화이트아웃", "status": "reviewed"}
+{"key": "14001439", "en": "Polar Front", "ko": "극지 전선", "status": "reviewed"}
+{"key": "14001440", "en": "Stabilizer Failure", "ko": "안정기 고장", "status": "reviewed"}
+{"key": "14001441", "en": "Cultivated Minerals", "ko": "배양 광물", "status": "reviewed"}
+{"key": "14001442", "en": "Ocean Nourishment", "ko": "해양 비옥화", "status": "reviewed"}
+{"key": "14001443", "en": "Terra Preta", "ko": "테라 프레타", "status": "reviewed"}
+{"key": "14001444", "en": "Trade Winds", "ko": "무역풍", "status": "reviewed"}
+{"key": "14001445", "en": "Strong Currents", "ko": "강한 해류", "status": "reviewed"}
+{"key": "14001446", "en": "Hot Spot", "ko": "핫스폿", "status": "reviewed"}
+{"key": "14001447", "en": "Restored Reefs", "ko": "복원된 산호초", "status": "reviewed"}
+{"key": "14001448", "en": "Sheltering Crater", "ko": "보호 크레이터", "status": "reviewed"}
+{"key": "14001449", "en": "High Insolation", "ko": "높은 일사량", "status": "reviewed"}
+{"key": "14001450", "en": "King Tides", "ko": "대조", "status": "reviewed"}
+{"key": "14001451", "en": "Tectonic Activity", "ko": "지각 활동", "status": "reviewed"}
+{"key": "14001452", "en": "Exposed Crater", "ko": "노출된 크레이터", "status": "reviewed"}
+{"key": "14001454", "en": "Deep Feldspar Deposits", "ko": "깊은 장석 매장지", "status": "reviewed"}
+{"key": "14001455", "en": "Deep Cobalt Deposits", "ko": "깊은 코발트 매장지", "status": "reviewed"}
+{"key": "14001456", "en": "Deep Silicon Deposits", "ko": "깊은 실리콘 매장지", "status": "reviewed"}
+{"key": "14001458", "en": "Deep Diamond Deposits", "ko": "깊은 다이아몬드 매장지", "status": "reviewed"}
+{"key": "14001459", "en": "Deep Aluminium Deposits", "ko": "깊은 알루미늄 매장지", "status": "reviewed"}
+{"key": "14001461", "en": "Deep Molybdenum Deposits", "ko": "깊은 몰리브덴 매장지", "status": "reviewed"}
+{"key": "14001463", "en": "Deep Tungsten Deposits", "ko": "깊은 텅스텐 매장지", "status": "reviewed"}
+{"key": "14001464", "en": "Deep Titanium Deposits", "ko": "깊은 티타늄 매장지", "status": "reviewed"}
+{"key": "14001465", "en": "Deep Moon Ice Deposits", "ko": "깊은 달 얼음 매장지", "status": "reviewed"}
+{"key": "14001466", "en": "Abundant KREEP Deposits", "ko": "풍부한 KREEP 매장지", "status": "reviewed"}
+{"key": "14001467", "en": "Abundant Helium-3 Deposits", "ko": "풍부한 헬륨-3 매장지", "status": "reviewed"}
+{"key": "14001665", "en": "Low Salinity", "ko": "낮은 염도", "status": "reviewed"}
+{"key": "14001666", "en": "Compacted Soil", "ko": "다져진 토양", "status": "reviewed"}
+{"key": "14001667", "en": "Nature Reserve", "ko": "자연 보호 구역", "status": "reviewed"}
+{"key": "14001668", "en": "High Humidity", "ko": "높은 습도", "status": "reviewed"}
+{"key": "14001669", "en": "Marsh Soil", "ko": "습지 토양", "status": "reviewed"}
+{"key": "14002062", "en": "Heavy Water", "ko": "중수", "status": "reviewed"}
+{"key": "14002063", "en": "Mineral Ice", "ko": "광물 얼음", "status": "reviewed"}
+{"key": "14002064", "en": "Unclean Waters", "ko": "오염된 물", "status": "reviewed"}
+{"key": "14002065", "en": "Sun Exposure", "ko": "강한 일조", "status": "reviewed"}
+{"key": "14002066", "en": "Magma Chamber", "ko": "마그마 방", "status": "reviewed"}
+{"key": "14002067", "en": "Borate Minerals", "ko": "붕산염 광물", "status": "reviewed"}
+{"key": "14002068", "en": "Pure Ores", "ko": "순수 광석", "status": "reviewed"}
+{"key": "14002106", "en": "Flood Plain", "ko": "범람원", "status": "reviewed"}
+{"key": "14002111", "en": "Slate Terroir", "ko": "점판암 테루아", "status": "reviewed"}
+{"key": "14002115", "en": "Katabatic Winds", "ko": "활강풍", "status": "reviewed"}
+{"key": "14002119", "en": "Recreational Area", "ko": "휴양지", "status": "reviewed"}
+{"key": "14002123", "en": "Volatile Gas Pockets", "ko": "불안정한 가스층", "status": "reviewed"}
+{"key": "14002127", "en": "Föhn", "ko": "푄", "status": "reviewed"}
+{"key": "14002130", "en": "Stratospheric Warming", "ko": "성층권 온난화", "status": "reviewed"}
+{"key": "14002135", "en": "Magnetized Grounds", "ko": "자화된 지반", "status": "reviewed"}
+{"key": "14002139", "en": "Pyrite Veins", "ko": "황철석 광맥", "status": "reviewed"}
+{"key": "14002143", "en": "Moonquake Territory", "ko": "월진 지대", "status": "reviewed"}
+{"key": "14002148", "en": "Peak Libration", "ko": "최대 칭동", "status": "reviewed"}
+{"key": "14001939", "en": "Increased mine output", "ko": "광산 생산량 증가", "status": "reviewed"}
+{"key": "14001940", "en": "Increased coastal facility output", "ko": "해안 시설 생산량 증가", "status": "reviewed"}
+{"key": "14001941", "en": "Increased farm output", "ko": "농장 생산량 증가", "status": "reviewed"}
+{"key": "14001942", "en": "Increased wind park output", "ko": "풍력 단지 생산량 증가", "status": "reviewed"}
+{"key": "14001943", "en": "Increased tidal power station output", "ko": "조력 발전소 생산량 증가", "status": "reviewed"}
+{"key": "14001945", "en": "Increased desalinization plant output", "ko": "담수화 시설 생산량 증가", "status": "reviewed"}
+{"key": "14001946", "en": "Increased geothermal turbine output", "ko": "지열 터빈 생산량 증가", "status": "reviewed"}
+{"key": "14001947", "en": "Increased coral farm output", "ko": "산호 농장 생산량 증가", "status": "reviewed"}
+{"key": "14001948", "en": "Decreased shield generator energy demand", "ko": "보호막 발생기 에너지 수요 감소", "status": "reviewed"}
+{"key": "14001950", "en": "Decreased facility logistics demand", "ko": "시설 물류 수요 감소", "status": "reviewed"}
+{"key": "14001953", "en": "Increased coral farm and fishing harbor output", "ko": "산호 농장·어업 항구 생산량 증가", "status": "reviewed"}
+{"key": "14001954", "en": "Increased subzero cleanroom output", "ko": "영하 클린룸 생산량 증가", "status": "reviewed"}
+{"key": "14001956", "en": "Increased regolith collector output", "ko": "레골리스 수집기 생산량 증가", "status": "reviewed"}
+{"key": "14001958", "en": "Increased solar array output", "ko": "태양광 발전 단지 생산량 증가", "status": "reviewed"}
+{"key": "14001960", "en": "Decreased farm energy demand", "ko": "농장 에너지 수요 감소", "status": "reviewed"}
+{"key": "14001962", "en": "Increased moss plantation output", "ko": "이끼 농원 생산량 증가", "status": "reviewed"}
+{"key": "14001949", "en": "Decreased output in other coastal facilities", "ko": "다른 해안 시설 생산량 감소", "status": "reviewed"}
+{"key": "14001951", "en": "Decreased farm output", "ko": "농장 생산량 감소", "status": "reviewed"}
+{"key": "14001952", "en": "Decreased aluminium and molybdenum mines output", "ko": "알루미늄·몰리브덴 광산 생산량 감소", "status": "reviewed"}
+{"key": "14001955", "en": "Decreased methane extractor output", "ko": "메탄 추출기 생산량 감소", "status": "reviewed"}
+{"key": "14001957", "en": "Increased shield generator energy demand", "ko": "보호막 발생기 에너지 수요 증가", "status": "reviewed"}
+{"key": "14001959", "en": "Increased facility workforce demand", "ko": "시설 노동력 수요 증가", "status": "reviewed"}
+{"key": "14001961", "en": "Increased electronics facilities credit demand", "ko": "전자 시설 크레딧 수요 증가", "status": "reviewed"}
+{"key": "14001963", "en": "Increased facility logistics demand", "ko": "시설 물류 수요 증가", "status": "reviewed"}
+{"key": "14001944", "en": "Increased feldspar quarry output", "ko": "장석 채석장 생산량 증가", "status": "reviewed"}
+{"key": "14001965", "en": "Increased cobalt mine output", "ko": "코발트 광산 생산량 증가", "status": "reviewed"}
+{"key": "14001966", "en": "Increased silicon mine output", "ko": "실리콘 광산 생산량 증가", "status": "reviewed"}
+{"key": "14001967", "en": "Increased diamond mine output", "ko": "다이아몬드 광산 생산량 증가", "status": "reviewed"}
+{"key": "14001968", "en": "Increased tungsten mine output", "ko": "텅스텐 광산 생산량 증가", "status": "reviewed"}
+{"key": "14001971", "en": "Increased aluminium mine output", "ko": "알루미늄 광산 생산량 증가", "status": "reviewed"}
+{"key": "14001972", "en": "Increased molybdenum mine output", "ko": "몰리브덴 광산 생산량 증가", "status": "reviewed"}
+{"key": "14001973", "en": "Increased titanium mine output", "ko": "티타늄 광산 생산량 증가", "status": "reviewed"}
+{"key": "14001974", "en": "Increased core ice driller output", "ko": "얼음 코어 시추기 생산량 증가", "status": "reviewed"}
+{"key": "14001975", "en": "Increased KREEP gatherer output", "ko": "KREEP 채집기 생산량 증가", "status": "reviewed"}
+{"key": "14001976", "en": "Increased regolith collector output", "ko": "레골리스 수집기 생산량 증가", "status": "reviewed"}
+{"key": "14000986", "en": "Calamity", "ko": "재난", "status": "reviewed"}
+{"key": "14000987", "en": "Sector Trait", "ko": "섹터 특성", "status": "reviewed"}
+{"key": "14001552", "en": "Establishing Industry Dominance", "ko": "산업 지배 구축", "status": "reviewed"}
+{"key": "14001553", "en": "Imminent Industry Dominance", "ko": "산업 지배 임박", "status": "reviewed"}
+{"key": "14001560", "en": "Dominance in Biotech", "ko": "생명공학 분야 지배", "status": "reviewed"}
+{"key": "14001561", "en": "Dominance in Electronics", "ko": "전자 분야 지배", "status": "reviewed"}
+{"key": "14001562", "en": "Dominance in Energy", "ko": "에너지 분야 지배", "status": "reviewed"}
+{"key": "14001563", "en": "Dominance in the Heavy Industry", "ko": "중공업 분야 지배", "status": "reviewed"}
+{"key": "14001564", "en": "Dominance in Agriculture", "ko": "농업 분야 지배", "status": "reviewed"}
+{"key": "14001555", "en": "is about to establish itself as the biotech industry leader.", "ko": "측이 생명공학 산업의 선두 자리를 굳히려 합니다.", "status": "reviewed"}
+{"key": "14001565", "en": "is about to establish itself as the electronics industry leader.", "ko": "측이 전자 산업의 선두 자리를 굳히려 합니다.", "status": "reviewed"}
+{"key": "14001566", "en": "is about to establish itself as the energy industry leader.", "ko": "측이 에너지 산업의 선두 자리를 굳히려 합니다.", "status": "reviewed"}
+{"key": "14001567", "en": "is about to establish itself as the heavy industry leader.", "ko": "측이 중공업의 선두 자리를 굳히려 합니다.", "status": "reviewed"}
+{"key": "14001568", "en": "is about to establish itself as the agriculture industry leader.", "ko": "측이 농업 산업의 선두 자리를 굳히려 합니다.", "status": "reviewed"}
+{"key": "14001554", "en": "You are about to establish yourself as the biotech industry leader.", "ko": "생명공학 산업의 선도 기업으로 자리 잡기 직전입니다.", "status": "reviewed"}
+{"key": "14001569", "en": "You are about to establish yourself as the electronics industry leader.", "ko": "전자 산업의 선도 기업으로 자리 잡기 직전입니다.", "status": "reviewed"}
+{"key": "14001570", "en": "You are about to establish yourself as the energy industry leader.", "ko": "에너지 산업의 선도 기업으로 자리 잡기 직전입니다.", "status": "reviewed"}
+{"key": "14001571", "en": "You are about to establish yourself as the heavy industry leader.", "ko": "중공업의 선도 기업으로 자리 잡기 직전입니다.", "status": "reviewed"}
+{"key": "14001572", "en": "You are about to establish yourself as the agriculture industry leader.", "ko": "농업 산업의 선도 기업으로 자리 잡기 직전입니다.", "status": "reviewed"}
+{"key": "14001603", "en": "Hold your Dominance in this industry branch", "ko": "이 산업 분야에서 지배를 유지하십시오", "status": "reviewed"}
+{"key": "14001599", "en": "Hold your Dominance in the Biotech Industry", "ko": "생명공학 산업에서 지배를 유지하십시오", "status": "reviewed"}
+{"key": "14001556", "en": "Hold your Dominance in the Electronics Industry", "ko": "전자 산업에서 지배를 유지하십시오", "status": "reviewed"}
+{"key": "14001600", "en": "Hold your Dominance in the Energy Industry", "ko": "에너지 산업에서 지배를 유지하십시오", "status": "reviewed"}
+{"key": "14001601", "en": "Hold your Dominance in the Heavy Industry", "ko": "중공업에서 지배를 유지하십시오", "status": "reviewed"}
+{"key": "14001602", "en": "Hold your Dominance in the Agricultural Industry", "ko": "농업 산업에서 지배를 유지하십시오", "status": "reviewed"}
+{"key": "14001557", "en": "Disrupt your competitor's Dominance by buying shares or building facilities", "ko": "주식을 사거나 시설을 지어 경쟁사의 지배를 무너뜨리십시오", "status": "reviewed"}
+{"key": "14001604", "en": "Disrupt your competitor's Dominance in the Biotech Industry by buying shares or building facilities", "ko": "주식을 사거나 시설을 지어 생명공학 산업에서 경쟁사의 지배를 무너뜨리십시오", "status": "reviewed"}
+{"key": "14001605", "en": "Disrupt your competitor's Dominance in the Electronics Industry by buying shares or building facilities", "ko": "주식을 사거나 시설을 지어 전자 산업에서 경쟁사의 지배를 무너뜨리십시오", "status": "reviewed"}
+{"key": "14001606", "en": "Disrupt your competitor's Dominance in the Energy Industry by buying shares or building facilities", "ko": "주식을 사거나 시설을 지어 에너지 산업에서 경쟁사의 지배를 무너뜨리십시오", "status": "reviewed"}
+{"key": "14001607", "en": "Disrupt your competitor's Dominance in the Heavy Industry by buying shares or building facilities", "ko": "주식을 사거나 시설을 지어 중공업에서 경쟁사의 지배를 무너뜨리십시오", "status": "reviewed"}
+{"key": "14001608", "en": "Disrupt your competitor's Dominance in the Agricultural Industry by buying shares or building facilities", "ko": "주식을 사거나 시설을 지어 농업 산업에서 경쟁사의 지배를 무너뜨리십시오", "status": "reviewed"}
+{"key": "14001643", "en": "Keep your Industry Dominance at least at: [CONDITION_AMOUNT_COUNTER_AMOUNT]%", "ko": "산업 지배율을 다음 이상으로 유지하십시오: [CONDITION_AMOUNT_COUNTER_AMOUNT]%", "status": "reviewed"}
+{"key": "14001640", "en": "Push your competitor's Industry Dominance below: [CONDITION_AMOUNT_COUNTER_AMOUNT]%", "ko": "경쟁사의 산업 지배율을 다음 미만으로 낮추십시오: [CONDITION_AMOUNT_COUNTER_AMOUNT]%", "status": "reviewed"}
+{"key": "14001033", "en": "Dominance Gains", "ko": "지배 보상", "status": "reviewed"}
+{"key": "14001032", "en": "Industry Dominance", "ko": "산업 지배", "status": "reviewed"}
+{"key": "14001558", "en": "[NOTIFICATION_CHARACTER_NAME] encourages you to hold your market position.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 시장 지위를 지키라고 격려합니다.", "status": "reviewed"}
+{"key": "14001559", "en": "[NOTIFICATION_CHARACTER_NAME] is striving for industry dominance.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 산업 지배를 노리고 있습니다.", "status": "reviewed"}
+{"key": "14001609", "en": "Current Industry Dominance:", "ko": "현재 산업 지배율:", "status": "reviewed"}
+{"key": "14001664", "en": "Impending Dominance", "ko": "지배 임박", "status": "reviewed"}
+{"key": "14001670", "en": "Approaching Dominance", "ko": "지배 근접", "status": "reviewed"}
+{"key": "14001671", "en": "Competitor-Dominated", "ko": "경쟁사 지배", "status": "reviewed"}
+{"key": "14001682", "en": "[GUIDNAME 121480]", "ko": null, "status": "keep"}
+{"key": "14001687", "en": "Open Market", "ko": "개방 시장", "status": "reviewed"}
+{"key": "14001683", "en": "Market Leader", "ko": "시장 선도 기업", "status": "reviewed"}
+{"key": "14001820", "en": "Domination at 75%", "ko": "지배 기준 75%", "status": "reviewed"}
+{"key": "14001134", "en": "The Stock Market", "ko": "주식 시장", "status": "reviewed"}
+{"key": "14001136", "en": "Join the Trading Floor", "ko": "거래소 참여", "status": "reviewed"}
+{"key": "14001137", "en": "Promote more employees by providing access to Trading Floors in your cities. Trade and buy your rivals' shares to maximize both your revenue and production!", "ko": "도시에서 거래소를 이용할 수 있게 하여 더 많은 직원을 승격하십시오. 경쟁사의 주식을 거래하고 사들여 수익과 생산을 극대화하십시오!", "status": "reviewed"}
+{"key": "14001138", "en": "Influence Auctions", "ko": "경매에 영향력 행사", "status": "reviewed"}
+{"key": "14001139", "en": "The highest bidder takes it all! Use your Influence to secure the Big Five's most valuable assets and to defend yourself against being bought out.", "ko": "최고 입찰자가 모든 것을 가져갑니다! 영향력을 써서 빅 파이브의 가장 값진 자산을 확보하고 인수당하지 않도록 방어하십시오.", "status": "reviewed"}
+{"key": "14001140", "en": "Hire Insiders", "ko": "내부자 고용", "status": "reviewed"}
+{"key": "14001141", "en": "Place insiders within the Big Five's ranks to gather intel and to sabotage their next moves.", "ko": "빅 파이브 내부에 내부자를 심어 정보를 모으고 다음 행보를 방해하십시오.", "status": "reviewed"}
+{"key": "14001142", "en": "Take Over the Big Five", "ko": "빅 파이브 인수", "status": "reviewed"}
+{"key": "14001143", "en": "Dominate the markets and outplay your enemies to be the last corporation standing!", "ko": "시장을 지배하고 적을 압도해 마지막까지 살아남는 기업이 되십시오!", "status": "reviewed"}
+{"key": "14001144", "en": "Join the Stock Market", "ko": "주식 시장 참여", "status": "reviewed"}
+{"key": "14001153", "en": "[NOTIFICATION_CHARACTER_NAME] informs you that your Corporation is ready to join the stock market.<br />", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사가 주식 시장에 참여할 준비가 되었다고 알려 왔습니다.<br />", "status": "reviewed"}
+{"key": "14001154", "en": "[NOTIFICATION_CHARACTER_NAME] explains that in return for half of its shares your corporation can now be traded publicly.<br />", "ko": "[NOTIFICATION_CHARACTER_NAME] 님의 설명에 따르면, 주식 절반을 내놓는 대가로 이제 기업 주식이 공개적으로 거래될 수 있습니다.<br />", "status": "reviewed"}
+{"key": "14001155", "en": "[NOTIFICATION_CHARACTER_NAME] mentions that cities with Trading Floors can hold additional high ranked employees.<br />", "ko": "[NOTIFICATION_CHARACTER_NAME] 님의 말로는, 거래소가 있는 도시는 고위 직원을 추가로 수용할 수 있습니다.<br />", "status": "reviewed"}
+{"key": "14001156", "en": "[NOTIFICATION_CHARACTER_NAME] is satisfied with the recent purchase.<br />", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 최근 매입에 만족하고 있습니다.<br />", "status": "reviewed"}

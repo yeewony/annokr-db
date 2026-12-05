@@ -1,0 +1,115 @@
+{"key": "2001088", "en": "No street connection", "ko": "도로 연결 없음", "status": "reviewed"}
+{"key": "2001902", "en": "Protection through Shield Generators insufficient", "ko": "보호막 발생기의 보호 부족", "status": "reviewed"}
+{"key": "2001920", "en": "Input goods missing", "ko": "투입 물품 부족", "status": "reviewed"}
+{"key": "2002085", "en": "Input goods missing", "ko": "투입 물품 부족", "status": "reviewed"}
+{"key": "2001102", "en": "Logistic insufficient", "ko": "물류 부족", "status": "reviewed"}
+{"key": "2002086", "en": "Logistic insufficient", "ko": "물류 부족", "status": "reviewed"}
+{"key": "2001577", "en": "Energy missing", "ko": "에너지 부족", "status": "reviewed"}
+{"key": "2001578", "en": "Energy critically low", "ko": "에너지 매우 부족", "status": "reviewed"}
+{"key": "2002087", "en": "Not enough workforce available", "ko": "노동력 부족", "status": "reviewed"}
+{"key": "2002088", "en": "Not enough workforce available", "ko": "노동력 부족", "status": "reviewed"}
+{"key": "2002057", "en": "Insufficient access to Heat Sources", "ko": "난방 이용 부족", "status": "reviewed"}
+{"key": "2001103", "en": "Insufficient access to Information", "ko": "정보 이용 부족", "status": "reviewed"}
+{"key": "2001104", "en": "Insufficient access to Security", "ko": "치안 이용 부족", "status": "reviewed"}
+{"key": "2001807", "en": "Insufficient access to Mobility", "ko": "교통 이용 부족", "status": "reviewed"}
+{"key": "2001808", "en": "Insufficient access to Entertainment", "ko": "오락 이용 부족", "status": "reviewed"}
+{"key": "2001809", "en": "Insufficient access to Community", "ko": "커뮤니티 이용 부족", "status": "reviewed"}
+{"key": "2001810", "en": "Insufficient access to Secrecy", "ko": "기밀 유지 이용 부족", "status": "reviewed"}
+{"key": "2001811", "en": "Insufficient access to Repairs", "ko": "수리 이용 부족", "status": "reviewed"}
+{"key": "2001812", "en": "Insufficient access to Health Care", "ko": "의료 이용 부족", "status": "reviewed"}
+{"key": "2001199", "en": "Awaiting promotion", "ko": "승격 대기 중", "status": "reviewed"}
+{"key": "2001292", "en": "Production paused", "ko": "생산 일시 중지", "status": "reviewed"}
+{"key": "2001576", "en": "Production output reduced", "ko": "생산량 감소", "status": "reviewed"}
+{"key": "2001198", "en": "Production output critically low", "ko": "생산량 매우 낮음", "status": "reviewed"}
+{"key": "2001386", "en": "Assigment Object", "ko": "의뢰 대상", "status": "reviewed"}
+{"key": "2001579", "en": "Assignment Object", "ko": "의뢰 대상", "status": "reviewed"}
+{"key": "2001895", "en": "Assignment available", "ko": "의뢰 있음", "status": "reviewed"}
+{"key": "2001907", "en": "Approach with [GUIDNAME 1002615] to destroy", "ko": "[GUIDNAME 1002615]으로 접근해 파괴", "status": "reviewed"}
+{"key": "2001906", "en": "Use vehicle to attach", "ko": "유닛으로 연결", "status": "reviewed"}
+{"key": "2001946", "en": "Use vehicle to attach", "ko": "유닛으로 연결", "status": "reviewed"}
+{"key": "2002301", "en": "Attachment limit reached", "ko": "연결 한도 도달", "status": "reviewed"}
+{"key": "2002302", "en": "Drone limit reached", "ko": "드론 한도 도달", "status": "reviewed"}
+{"key": "2001942", "en": "Use vehicle to detach", "ko": "유닛으로 분리", "status": "reviewed"}
+{"key": "2001908", "en": "Use vehicle to collect", "ko": "유닛으로 수집", "status": "reviewed"}
+{"key": "2001911", "en": "Click to collect", "ko": "클릭해 수집", "status": "reviewed"}
+{"key": "2001912", "en": "Use vehicle to interact", "ko": "유닛으로 상호작용", "status": "reviewed"}
+{"key": "2001917", "en": "Select object", "ko": "대상 선택", "status": "reviewed"}
+{"key": "2001909", "en": "Use vehicle to submit Assignment", "ko": "유닛으로 의뢰 완료", "status": "reviewed"}
+{"key": "2001910", "en": "Follow object with vehicle", "ko": "유닛으로 대상 따라가기", "status": "reviewed"}
+{"key": "2001837", "en": "Vehicle is performing an interaction", "ko": "유닛이 상호작용 중", "status": "reviewed"}
+{"key": "2002339", "en": "Use vehicle to pick up cargo", "ko": "유닛으로 화물 싣기", "status": "reviewed"}
+{"key": "2002340", "en": "Use vehicle to deliver cargo", "ko": "유닛으로 화물 배달", "status": "reviewed"}
+{"key": "2002064", "en": "Mission available", "ko": "임무 있음", "status": "reviewed"}
+{"key": "2002065", "en": "Mission Target", "ko": "임무 목표", "status": "reviewed"}
+{"key": "2001766", "en": "New Assignement available", "ko": "새 의뢰 가능", "status": "reviewed"}
+{"key": "2001768", "en": "Ready for finalization", "ko": "완공 준비 완료", "status": "reviewed"}
+{"key": "2001801", "en": "Upgrade paused", "ko": "업그레이드 일시 중지", "status": "reviewed"}
+{"key": "2001976", "en": "Storage capacity reached", "ko": "저장 용량 가득 참", "status": "reviewed"}
+{"key": "2002003", "en": "Good", "ko": "좋음", "status": "reviewed"}
+{"key": "2002004", "en": "Satisfaction decreased", "ko": "만족도 감소", "status": "reviewed"}
+{"key": "2002209", "en": "Project offered", "ko": "프로젝트 제안됨", "status": "reviewed"}
+{"key": "2002375", "en": "[GUIDNAME 1002626]", "ko": null, "status": "keep"}
+{"key": "2002376", "en": "[GUIDNAME 1000449]", "ko": null, "status": "keep"}
+{"key": "2002391", "en": "Click to activate", "ko": "클릭해 활성화", "status": "reviewed"}
+{"key": "2002461", "en": "Sold Facility", "ko": "매각된 시설", "status": "reviewed"}
+{"key": "2002498", "en": "[GUIDNAME 14000039]", "ko": null, "status": "keep"}
+{"key": "2002499", "en": "[GUIDNAME 14000040]", "ko": null, "status": "keep"}
+{"key": "2002544", "en": "Temperature too high", "ko": "온도 너무 높음", "status": "reviewed"}
+{"key": "2002545", "en": "Temperature critically high", "ko": "온도 위험 수준으로 높음", "status": "reviewed"}
+{"key": "2002549", "en": "Productivity reduced by Climate Warfare", "ko": "기후전으로 생산성 감소", "status": "reviewed"}
+{"key": "2002553", "en": "Temperature too low", "ko": "온도 너무 낮음", "status": "reviewed"}
+{"key": "2002554", "en": "Temperature critically low", "ko": "온도 위험 수준으로 낮음", "status": "reviewed"}
+{"key": "2002559", "en": "Astronauts missing", "ko": "우주비행사 실종", "status": "reviewed"}
+{"key": "2002555", "en": "Astronauts critically missing", "ko": "우주비행사 장기 실종", "status": "reviewed"}
+{"key": "2001756", "en": "[GUIDNAME 2002267]", "ko": null, "status": "keep"}
+{"key": "2001765", "en": "NO LOCA Enemy Towers", "ko": null, "status": "keep"}
+{"key": "2002256", "en": "NO LOCA Enemy Mines", "ko": null, "status": "keep"}
+{"key": "2002257", "en": "NO LOCA Walls", "ko": null, "status": "keep"}
+{"key": "2002258", "en": "NO LOCA Storages", "ko": null, "status": "keep"}
+{"key": "2002254", "en": "NO LOCA Partner Vehicles", "ko": null, "status": "keep"}
+{"key": "2002253", "en": "NO LOCA Power", "ko": null, "status": "keep"}
+{"key": "2002265", "en": "NO LOCA Ammunition", "ko": null, "status": "keep"}
+{"key": "2002266", "en": "NO LOCA Materials", "ko": null, "status": "keep"}
+{"key": "2002267", "en": "Enemy vehicles", "ko": "적 유닛", "status": "reviewed"}
+{"key": "2002268", "en": "Enemy structures", "ko": "적 건물", "status": "reviewed"}
+{"key": "2002269", "en": "Destructible structures", "ko": "파괴 가능한 구조물", "status": "reviewed"}
+{"key": "2002270", "en": "Destructible storages", "ko": "파괴 가능한 저장소", "status": "reviewed"}
+{"key": "2002271", "en": "Partner vehicles", "ko": "협력 유닛", "status": "reviewed"}
+{"key": "2002272", "en": "Collectable objects", "ko": "수집 가능한 물체", "status": "reviewed"}
+{"key": "2001558", "en": "Spaceport", "ko": "우주항", "status": "reviewed"}
+{"key": "2001560", "en": "NO LOCA All Quest Objects (Test)", "ko": null, "status": "keep"}
+{"key": "2001918", "en": "Assignments", "ko": "의뢰", "status": "reviewed"}
+{"key": "2001562", "en": "Warehouse", "ko": "창고", "status": "reviewed"}
+{"key": "2001564", "en": "NO LOCA Test!", "ko": null, "status": "keep"}
+{"key": "2001806", "en": "Transfer Routes", "ko": "수송 경로", "status": "reviewed"}
+{"key": "2001993", "en": "Bridge Building Sites", "ko": "다리 건설 부지", "status": "reviewed"}
+{"key": "2002250", "en": "Coastal Sites", "ko": "해안 부지", "status": "reviewed"}
+{"key": "2002251", "en": "Mountain Sites", "ko": "산악 부지", "status": "reviewed"}
+{"key": "2002219", "en": "Trading Hubs", "ko": "교역 거점", "status": "reviewed"}
+{"key": "2002281", "en": "Building Sites", "ko": "건설 부지", "status": "reviewed"}
+{"key": "2002330", "en": "Sector Project", "ko": "섹터 프로젝트", "status": "reviewed"}
+{"key": "2001065", "en": "Infrastructure", "ko": "기반 시설", "status": "reviewed"}
+{"key": "2001061", "en": "Sustenance", "ko": "생필품", "status": "reviewed"}
+{"key": "2001063", "en": "Convenience", "ko": "편의품", "status": "reviewed"}
+{"key": "2001064", "en": "Luxury", "ko": "사치품", "status": "reviewed"}
+{"key": "2001073", "en": "Logistic", "ko": "물류", "status": "reviewed"}
+{"key": "2001060", "en": "Information", "ko": "정보", "status": "reviewed"}
+{"key": "2001062", "en": "Security", "ko": "치안", "status": "reviewed"}
+{"key": "2001067", "en": "Mobility", "ko": "교통", "status": "reviewed"}
+{"key": "2001068", "en": "Entertainment", "ko": "오락", "status": "reviewed"}
+{"key": "2001069", "en": "Community", "ko": "커뮤니티", "status": "reviewed"}
+{"key": "2001876", "en": "Secrecy", "ko": "기밀 유지", "status": "reviewed"}
+{"key": "2001877", "en": "Repairs", "ko": "수리", "status": "reviewed"}
+{"key": "2001878", "en": "Health Care", "ko": "의료", "status": "reviewed"}
+{"key": "2002163", "en": "Logistic", "ko": "물류", "status": "reviewed"}
+{"key": "2002402", "en": "All public needs", "ko": "모든 공공 욕구", "status": "reviewed"}
+{"key": "2001886", "en": "Interacting", "ko": "상호작용 중", "status": "reviewed"}
+{"key": "2001884", "en": "Loading cargo", "ko": "화물 싣는 중", "status": "reviewed"}
+{"key": "2001885", "en": "Unloading cargo", "ko": "화물 내리는 중", "status": "reviewed"}
+{"key": "2001896", "en": "Delivering attached object", "ko": "연결된 대상 배달 중", "status": "reviewed"}
+{"key": "2001887", "en": "Delivering", "ko": "배달 중", "status": "reviewed"}
+{"key": "2001897", "en": "Attaching object", "ko": "대상 연결 중", "status": "reviewed"}
+{"key": "2001898", "en": "Detaching object", "ko": "대상 분리 중", "status": "reviewed"}
+{"key": "2001899", "en": "Attaching tracker", "ko": "추적기 부착 중", "status": "reviewed"}
+{"key": "2001901", "en": "Detaching tracker", "ko": "추적기 분리 중", "status": "reviewed"}
+{"key": "2002408", "en": "[GUIDNAME 2001896]", "ko": null, "status": "keep"}

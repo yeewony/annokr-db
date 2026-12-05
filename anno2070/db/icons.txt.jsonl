@@ -1,0 +1,483 @@
+{"key": "2500000", "en": "Wood", "ko": "목재", "status": "reviewed"}
+{"key": "2500001", "en": "Tools", "ko": "도구", "status": "reviewed"}
+{"key": "2500002", "en": "Vegetables", "ko": "채소", "status": "reviewed"}
+{"key": "2500003", "en": "Meat", "ko": "고기", "status": "reviewed"}
+{"key": "2500004", "en": "Fish", "ko": "생선", "status": "reviewed"}
+{"key": "2500005", "en": "Coal", "ko": "석탄", "status": "reviewed"}
+{"key": "2500006", "en": "Tea", "ko": "차", "status": "reviewed"}
+{"key": "2500007", "en": "Liquor", "ko": "증류주", "status": "reviewed"}
+{"key": "2500008", "en": "Iron Ore", "ko": "철광석", "status": "reviewed"}
+{"key": "2500009", "en": "Iron", "ko": "철", "status": "reviewed"}
+{"key": "2500010", "en": "Steel", "ko": "강철", "status": "reviewed"}
+{"key": "2500011", "en": "Uranium", "ko": "우라늄", "status": "reviewed"}
+{"key": "2500012", "en": "Fuel rods", "ko": "연료봉", "status": "reviewed"}
+{"key": "2500013", "en": "Algae", "ko": "해조류", "status": "reviewed"}
+{"key": "2500014", "en": "Building modules", "ko": "건축 모듈", "status": "reviewed"}
+{"key": "2500015", "en": "Glass", "ko": "유리", "status": "reviewed"}
+{"key": "2500016", "en": "Concrete", "ko": "콘크리트", "status": "reviewed"}
+{"key": "2500017", "en": "Carbon", "ko": "카본", "status": "reviewed"}
+{"key": "2500018", "en": "Pasta dishes", "ko": "파스타 요리", "status": "reviewed"}
+{"key": "2500019", "en": "Health food", "ko": "건강식품", "status": "reviewed"}
+{"key": "2500020", "en": "Convenience Food", "ko": "즉석식품", "status": "reviewed"}
+{"key": "2500021", "en": "Luxury meal", "ko": "고급 요리", "status": "reviewed"}
+{"key": "2500022", "en": "Functional food", "ko": "기능성 식품", "status": "reviewed"}
+{"key": "2500023", "en": "Bio drinks", "ko": "바이오 음료", "status": "reviewed"}
+{"key": "2500024", "en": "Champagne", "ko": "샴페인", "status": "reviewed"}
+{"key": "2500025", "en": "Functional drinks", "ko": "에너지 음료", "status": "reviewed"}
+{"key": "2500026", "en": "Plastics", "ko": "합성수지", "status": "reviewed"}
+{"key": "2500027", "en": "Jewelery", "ko": "장신구", "status": "reviewed"}
+{"key": "2500028", "en": "Pharmaceuticals", "ko": "의약품", "status": "reviewed"}
+{"key": "2500029", "en": "Communicator", "ko": "통신기", "status": "reviewed"}
+{"key": "2500030", "en": "3D Projector", "ko": "3D 프로젝터", "status": "reviewed"}
+{"key": "2500031", "en": "Service bots", "ko": "서비스 로봇", "status": "reviewed"}
+{"key": "2500032", "en": "Copper", "ko": "구리", "status": "reviewed"}
+{"key": "2500033", "en": "Limestone", "ko": "석회암", "status": "reviewed"}
+{"key": "2500034", "en": "Sand", "ko": "모래", "status": "reviewed"}
+{"key": "2500035", "en": "Crude oil", "ko": "원유", "status": "reviewed"}
+{"key": "2500036", "en": "Oil", "ko": "석유", "status": "reviewed"}
+{"key": "2500037", "en": "Microchips", "ko": "마이크로칩", "status": "reviewed"}
+{"key": "2500038", "en": "Sugar", "ko": "설탕", "status": "reviewed"}
+{"key": "2500039", "en": "Rare-earth elements", "ko": "희토류", "status": "reviewed"}
+{"key": "2500041", "en": "Diamonds", "ko": "다이아몬드", "status": "reviewed"}
+{"key": "2500042", "en": "Super flavor", "ko": "향미 증진제", "status": "reviewed"}
+{"key": "2500043", "en": "Plastic", "ko": "플라스틱", "status": "reviewed"}
+{"key": "2500044", "en": "Explosives", "ko": "폭약", "status": "reviewed"}
+{"key": "2500045", "en": "Lobster", "ko": "바닷가재", "status": "reviewed"}
+{"key": "2500046", "en": "Truffle", "ko": "트러플", "status": "reviewed"}
+{"key": "2500047", "en": "Grapes", "ko": "포도", "status": "reviewed"}
+{"key": "2500048", "en": "Gold nuggets", "ko": "금덩이", "status": "reviewed"}
+{"key": "2500049", "en": "Gold", "ko": "금괴", "status": "reviewed"}
+{"key": "2500050", "en": "Omega acids", "ko": "오메가 지방산", "status": "reviewed"}
+{"key": "2500051", "en": "Secret ingredients", "ko": "비밀 재료", "status": "reviewed"}
+{"key": "2500052", "en": "Sea salt", "ko": "바닷소금", "status": "reviewed"}
+{"key": "2500053", "en": "Rice", "ko": "쌀", "status": "reviewed"}
+{"key": "2500054", "en": "Fruits", "ko": "과일", "status": "reviewed"}
+{"key": "2500055", "en": "Milk", "ko": "우유", "status": "reviewed"}
+{"key": "2500056", "en": "Durum wheat", "ko": "듀럼밀", "status": "reviewed"}
+{"key": "2500057", "en": "Pasta", "ko": "파스타", "status": "reviewed"}
+{"key": "2500058", "en": "Corn", "ko": "옥수수", "status": "reviewed"}
+{"key": "2500059", "en": "Biopolymers", "ko": "바이오폴리머", "status": "reviewed"}
+{"key": "2500060", "en": "Caffeine", "ko": "카페인", "status": "reviewed"}
+{"key": "2500061", "en": "Kerosene", "ko": "등유", "status": "reviewed"}
+{"key": "2500062", "en": "Weapons", "ko": "무기", "status": "reviewed"}
+{"key": "2500063", "en": "Heavy weapons", "ko": "중화기", "status": "reviewed"}
+{"key": "2500064", "en": "High-tech weapons", "ko": "첨단 무기", "status": "reviewed"}
+{"key": "2500065", "en": "Manganese nodules", "ko": "망간 단괴", "status": "reviewed"}
+{"key": "2500066", "en": "Granules", "ko": "과립", "status": "reviewed"}
+{"key": "2501000", "en": "Food", "ko": "식량", "status": "reviewed"}
+{"key": "2501001", "en": "Community", "ko": "커뮤니티", "status": "reviewed"}
+{"key": "2501002", "en": "Activity", "ko": "활동", "status": "reviewed"}
+{"key": "2501003", "en": "Lifestyle", "ko": "생활 방식", "status": "reviewed"}
+{"key": "2501004", "en": "Drink", "ko": "음료", "status": "reviewed"}
+{"key": "2501005", "en": "Information", "ko": "정보", "status": "reviewed"}
+{"key": "2501006", "en": "Participation", "ko": "참여", "status": "reviewed"}
+{"key": "2501007", "en": "Drinks", "ko": "음료", "status": "reviewed"}
+{"key": "2502000", "en": "Vegetables", "ko": "채소", "status": "reviewed"}
+{"key": "2502001", "en": "Tea", "ko": "차", "status": "reviewed"}
+{"key": "2502002", "en": "Potatoes", "ko": "감자", "status": "reviewed"}
+{"key": "2502003", "en": "Algae", "ko": "해조류", "status": "reviewed"}
+{"key": "2502004", "en": "Coffee", "ko": "커피", "status": "reviewed"}
+{"key": "2502006", "en": "Corn", "ko": "옥수수", "status": "reviewed"}
+{"key": "2502007", "en": "Diamonds", "ko": "다이아몬드", "status": "reviewed"}
+{"key": "2502008", "en": "Fruit", "ko": "과일", "status": "reviewed"}
+{"key": "2502009", "en": "Durum wheat", "ko": "듀럼밀", "status": "reviewed"}
+{"key": "2502011", "en": "Manganese nodules", "ko": "망간 단괴", "status": "reviewed"}
+{"key": "2502012", "en": "Rice", "ko": "쌀", "status": "reviewed"}
+{"key": "2502013", "en": "Soy", "ko": "대두", "status": "reviewed"}
+{"key": "2502014", "en": "Sugar beets", "ko": "사탕무", "status": "reviewed"}
+{"key": "2502015", "en": "Trufle", "ko": "트러플", "status": "reviewed"}
+{"key": "2502017", "en": "Create Fertility", "ko": "비옥도 생성", "status": "reviewed"}
+{"key": "2502018", "en": "Exospores", "ko": "외생 포자", "status": "reviewed"}
+{"key": "2502019", "en": "Black Smoker", "ko": "블랙 스모커", "status": "reviewed"}
+{"key": "2502020", "en": "Wine", "ko": "와인", "status": "reviewed"}
+{"key": "2502021", "en": "[GUIDNAME 2500048]", "ko": null, "status": "keep"}
+{"key": "2502022", "en": "[GUIDNAME 2500032]", "ko": null, "status": "keep"}
+{"key": "2502023", "en": "[GUIDNAME 2500011]", "ko": null, "status": "keep"}
+{"key": "2502024", "en": "[GUIDNAME 2500008]", "ko": null, "status": "keep"}
+{"key": "2503000", "en": "Field", "ko": "밭", "status": "reviewed"}
+{"key": "2503001", "en": "Coal deposit", "ko": "석탄 매장지", "status": "reviewed"}
+{"key": "2503002", "en": "Ocean", "ko": "바다", "status": "reviewed"}
+{"key": "2503003", "en": "Forest", "ko": "숲", "status": "reviewed"}
+{"key": "2503004", "en": "Fertile land", "ko": "비옥한 땅", "status": "reviewed"}
+{"key": "2503005", "en": "Wind", "ko": "바람", "status": "reviewed"}
+{"key": "2503006", "en": "Purified air", "ko": "정화된 공기", "status": "reviewed"}
+{"key": "2503007", "en": "Uranium deposit", "ko": "우라늄 매장지", "status": "reviewed"}
+{"key": "2503008", "en": "Iron deposit", "ko": "철광석 매장지", "status": "reviewed"}
+{"key": "2503009", "en": "Waters", "ko": "수역", "status": "reviewed"}
+{"key": "2503010", "en": "Shields", "ko": "보호막", "status": "reviewed"}
+{"key": "2503011", "en": "Copper deposit", "ko": "구리 매장지", "status": "reviewed"}
+{"key": "2503012", "en": "Limestone deposit", "ko": "석회암 매장지", "status": "reviewed"}
+{"key": "2503013", "en": "Gold deposit", "ko": "금 매장지", "status": "reviewed"}
+{"key": "2503014", "en": "Basalt deposit", "ko": "현무암 매장지", "status": "reviewed"}
+{"key": "2503015", "en": "Recyclable materials", "ko": "재활용 자원", "status": "reviewed"}
+{"key": "2504000", "en": "<icon type=\"autosize\" /> Acid soil", "ko": "<icon type=\"autosize\" /> 산성 토양", "status": "reviewed"}
+{"key": "2504001", "en": "<icon type=\"autosize\" /> Fertile soil", "ko": "<icon type=\"autosize\" /> 비옥한 토양", "status": "reviewed"}
+{"key": "2504002", "en": "<icon type=\"autosize\" /> Energy shortage", "ko": "<icon type=\"autosize\" /> 에너지 부족", "status": "reviewed"}
+{"key": "2504003", "en": "<icon type=\"autosize\" /> Fire", "ko": "<icon type=\"autosize\" /> 화재", "status": "reviewed"}
+{"key": "2504004", "en": "<icon type=\"autosize\" /> Disease", "ko": "<icon type=\"autosize\" /> 질병", "status": "reviewed"}
+{"key": "2504005", "en": "<icon type=\"autosize\" /> Crime", "ko": "<icon type=\"autosize\" /> 범죄", "status": "reviewed"}
+{"key": "2504006", "en": "<icon type=\"autosize\" /> Ready to advance", "ko": "<icon type=\"autosize\" /> 승격 준비 완료", "status": "reviewed"}
+{"key": "2504007", "en": "<icon type=\"autosize\" /> Smog", "ko": "<icon type=\"autosize\" /> 스모그", "status": "reviewed"}
+{"key": "2504008", "en": "<icon type=\"autosize\" /> Spa climate", "ko": "<icon type=\"autosize\" /> 휴양 기후", "status": "reviewed"}
+{"key": "2504009", "en": "<icon type=\"autosize\" /> Oil spil", "ko": "<icon type=\"autosize\" /> 원유 유출", "status": "reviewed"}
+{"key": "2504010", "en": "<icon type=\"autosize\" /> Insufficient space", "ko": "<icon type=\"autosize\" /> 공간 부족", "status": "reviewed"}
+{"key": "2504011", "en": "<icon type=\"autosize\" /> Energy shortage", "ko": "<icon type=\"autosize\" /> 에너지 부족", "status": "reviewed"}
+{"key": "2504012", "en": "<icon type=\"autosize\" /> Energy shortage", "ko": "<icon type=\"autosize\" /> 에너지 부족", "status": "reviewed"}
+{"key": "2504013", "en": "<icon type=\"autosize\" /> Energy shortage", "ko": "<icon type=\"autosize\" /> 에너지 부족", "status": "reviewed"}
+{"key": "2504014", "en": "<icon type=\"autosize\" /> Protests", "ko": "<icon type=\"autosize\" /> 시위", "status": "reviewed"}
+{"key": "2504015", "en": "<icon type=\"autosize\" /> EMP", "ko": "<icon type=\"autosize\" /> EMP", "status": "reviewed"}
+{"key": "2504016", "en": "<icon type=\"autosize\" /> Smog", "ko": "<icon type=\"autosize\" /> 스모그", "status": "reviewed"}
+{"key": "2504017", "en": "<icon type=\"autosize\" /> Radioactive contamination", "ko": "<icon type=\"autosize\" /> 방사능 오염", "status": "reviewed"}
+{"key": "2600006", "en": "Accept", "ko": "수락", "status": "reviewed"}
+{"key": "2600007", "en": "Reject", "ko": "거절", "status": "reviewed"}
+{"key": "2600016", "en": "Show unsersea", "ko": "수중 보기", "status": "reviewed"}
+{"key": "2600017", "en": "Warning", "ko": "경고", "status": "reviewed"}
+{"key": "2600018", "en": "Information", "ko": "정보", "status": "reviewed"}
+{"key": "2600047", "en": "New message", "ko": "새 메시지", "status": "reviewed"}
+{"key": "2600048", "en": "New message", "ko": "새 메시지", "status": "reviewed"}
+{"key": "2600069", "en": "Action Point Rate Low", "ko": "행동 포인트 생성률 낮음", "status": "reviewed"}
+{"key": "2600070", "en": "Action Point Rate Middle", "ko": "행동 포인트 생성률 중간", "status": "reviewed"}
+{"key": "2600071", "en": "Action Point Rate High", "ko": "행동 포인트 생성률 높음", "status": "reviewed"}
+{"key": "2600108", "en": "Action Point Rate VeryHigh", "ko": "행동 포인트 생성률 매우 높음", "status": "reviewed"}
+{"key": "2600079", "en": "Drop-down arrow", "ko": "드롭다운 화살표", "status": "reviewed"}
+{"key": "2600091", "en": "Collapse arrow", "ko": "접기 화살표", "status": "reviewed"}
+{"key": "2600123", "en": "Portrait", "ko": "초상화", "status": "reviewed"}
+{"key": "2600124", "en": "Title", "ko": "칭호", "status": "reviewed"}
+{"key": "2600125", "en": "Color", "ko": "색상", "status": "reviewed"}
+{"key": "2600126", "en": "Ecos 2D", "ko": "에코 2D", "status": "reviewed"}
+{"key": "2600127", "en": "Tycoons 2D", "ko": "타이쿤 2D", "status": "reviewed"}
+{"key": "2600128", "en": "Techs 2D", "ko": "테크 2D", "status": "reviewed"}
+{"key": "2600135", "en": "Military", "ko": "군사", "status": "reviewed"}
+{"key": "2600169", "en": "Ship", "ko": "함선", "status": "reviewed"}
+{"key": "2600172", "en": "Action Point Rate 1", "ko": "행동 포인트 생성률 1", "status": "reviewed"}
+{"key": "2600173", "en": "Action Point Rate decreasing", "ko": "행동 포인트 생성률 감소", "status": "reviewed"}
+{"key": "2600174", "en": "Aircraft", "ko": "항공기", "status": "reviewed"}
+{"key": "2600175", "en": "Vehicle", "ko": "유닛", "status": "reviewed"}
+{"key": "2600176", "en": "Submarine", "ko": "잠수정", "status": "reviewed"}
+{"key": "2600177", "en": "Warehouse (Item icon)", "ko": "창고(아이템 아이콘)", "status": "reviewed"}
+{"key": "2600178", "en": "general-purpose Item", "ko": "범용 아이템", "status": "reviewed"}
+{"key": "2600195", "en": "Speed", "ko": "속도", "status": "reviewed"}
+{"key": "2600196", "en": "Trade duties", "ko": "무역 관세", "status": "reviewed"}
+{"key": "2600197", "en": "Number of Cargo holds", "ko": "화물칸 수", "status": "reviewed"}
+{"key": "2600198", "en": "Housing space", "ko": "주거 공간", "status": "reviewed"}
+{"key": "2600199", "en": "Additional Transportation unit", "ko": "추가 운송 단위", "status": "reviewed"}
+{"key": "2600200", "en": "Influence area", "ko": "영향 범위", "status": "reviewed"}
+{"key": "2600201", "en": "Attack range", "ko": "공격 사거리", "status": "reviewed"}
+{"key": "2600202", "en": "Slowdown", "ko": "감속", "status": "reviewed"}
+{"key": "2600203", "en": "Satisfaction", "ko": "만족도", "status": "reviewed"}
+{"key": "2600204", "en": "Chance of discovery", "ko": "발견 확률", "status": "reviewed"}
+{"key": "2600205", "en": "Moving in period", "ko": "입주 기간", "status": "reviewed"}
+{"key": "2600206", "en": "Chance of success", "ko": "성공 확률", "status": "reviewed"}
+{"key": "2600207", "en": "Explosive power", "ko": "폭발력", "status": "reviewed"}
+{"key": "2600208", "en": "Cooldown", "ko": "재사용 대기", "status": "reviewed"}
+{"key": "2600209", "en": "Duration of effect of EMP", "ko": "EMP 효과 지속 시간", "status": "reviewed"}
+{"key": "2600210", "en": "Shield regeneration", "ko": "보호막 재생", "status": "reviewed"}
+{"key": "2600211", "en": "EMP", "ko": "EMP", "status": "reviewed"}
+{"key": "2600212", "en": "Blueprint", "ko": "설계도", "status": "reviewed"}
+{"key": "2600224", "en": "Expedition", "ko": "탐험", "status": "reviewed"}
+{"key": "2600225", "en": "Cease-fire", "ko": "휴전", "status": "reviewed"}
+{"key": "2600226", "en": "Halt in expansion", "ko": "확장 중단", "status": "reviewed"}
+{"key": "2600227", "en": "Diplomatic immunity", "ko": "외교 면책권", "status": "reviewed"}
+{"key": "2600228", "en": "Ultimatum", "ko": "최후통첩", "status": "reviewed"}
+{"key": "2600229", "en": "Credit", "ko": "대출", "status": "reviewed"}
+{"key": "2600230", "en": "Investment", "ko": "투자", "status": "reviewed"}
+{"key": "2600231", "en": "Peace agreement", "ko": "평화 협정", "status": "reviewed"}
+{"key": "2600232", "en": "City protection agreement", "ko": "도시 보호 협정", "status": "reviewed"}
+{"key": "2600233", "en": "E.V.E.", "ko": null, "status": "keep"}
+{"key": "2600234", "en": "Nuclear contamination", "ko": "핵 오염", "status": "reviewed"}
+{"key": "2600235", "en": "Illness", "ko": "질병", "status": "reviewed"}
+{"key": "2600249", "en": "Bug Reporter", "ko": "버그 제보", "status": "reviewed"}
+{"key": "2600332", "en": "Island share filters", "ko": "섬 지분 필터", "status": "reviewed"}
+{"key": "2600333", "en": "Island share ", "ko": "섬 지분", "status": "reviewed"}
+{"key": "2600034", "en": "Next Warehouse", "ko": "다음 창고", "status": "reviewed"}
+{"key": "2600035", "en": "Next Ship", "ko": "다음 함선", "status": "reviewed"}
+{"key": "2600014", "en": "Inhabitants", "ko": "주민", "status": "reviewed"}
+{"key": "2600049", "en": "Global Ecobalance", "ko": "전체 생태 균형", "status": "reviewed"}
+{"key": "2600050", "en": "Island Ecobalance", "ko": "섬 생태 균형", "status": "reviewed"}
+{"key": "2600036", "en": "Back", "ko": "뒤로", "status": "reviewed"}
+{"key": "2600037", "en": "Load game", "ko": "게임 불러오기", "status": "reviewed"}
+{"key": "2600038", "en": "Configuration", "ko": "설정", "status": "reviewed"}
+{"key": "2600039", "en": "Exit Game", "ko": "게임 종료", "status": "reviewed"}
+{"key": "2600040", "en": "Profile", "ko": "프로필", "status": "reviewed"}
+{"key": "2600041", "en": "Messages", "ko": "메시지", "status": "reviewed"}
+{"key": "2600042", "en": "Community", "ko": "커뮤니티", "status": "reviewed"}
+{"key": "2600043", "en": "Campaign", "ko": "캠페인", "status": "reviewed"}
+{"key": "2600044", "en": "Chat", "ko": "채팅", "status": "reviewed"}
+{"key": "2600045", "en": "Friends List", "ko": "친구 목록", "status": "reviewed"}
+{"key": "2600046", "en": "Close Full-screen menu", "ko": "전체 화면 메뉴 닫기", "status": "reviewed"}
+{"key": "2600058", "en": "New Messages", "ko": "새 메시지", "status": "reviewed"}
+{"key": "2600072", "en": "Order", "ko": "정렬", "status": "reviewed"}
+{"key": "2600073", "en": "Ignore List", "ko": "차단 목록", "status": "reviewed"}
+{"key": "2600074", "en": "Recent Contacts", "ko": "최근 연락처", "status": "reviewed"}
+{"key": "2600076", "en": "Goods View", "ko": "물품 보기", "status": "reviewed"}
+{"key": "2600077", "en": "Resource View", "ko": "자원 보기", "status": "reviewed"}
+{"key": "2600078", "en": "Ecobalance", "ko": "생태 균형", "status": "reviewed"}
+{"key": "2600080", "en": "Chat Tab", "ko": "채팅 탭", "status": "reviewed"}
+{"key": "2600084", "en": "Minimize window", "ko": "창 최소화", "status": "reviewed"}
+{"key": "2600085", "en": "Close window", "ko": "창 닫기", "status": "reviewed"}
+{"key": "2600121", "en": "Delete", "ko": "삭제", "status": "reviewed"}
+{"key": "2600122", "en": "Inverted delete", "ko": "삭제 반전", "status": "reviewed"}
+{"key": "2600139", "en": "Twitter", "ko": "트위터", "status": "reviewed"}
+{"key": "2600140", "en": "Domination Chapter", "ko": "지배 챕터", "status": "reviewed"}
+{"key": "2600158", "en": "Uplay", "ko": "Uplay", "status": "keep"}
+{"key": "2600161", "en": "Expanding Third party", "ko": "확장 중인 제3세력", "status": "reviewed"}
+{"key": "2600165", "en": "Home screen", "ko": "홈 화면", "status": "reviewed"}
+{"key": "2600166", "en": "Data log", "ko": "데이터 기록", "status": "reviewed"}
+{"key": "2600191", "en": "Facebook", "ko": "페이스북", "status": "reviewed"}
+{"key": "2600194", "en": "Selected", "ko": "선택됨", "status": "reviewed"}
+{"key": "2600217", "en": "Global chat", "ko": "전체 채팅", "status": "reviewed"}
+{"key": "2600218", "en": "World Event", "ko": "월드 이벤트", "status": "reviewed"}
+{"key": "2600238", "en": "Host", "ko": "호스트", "status": "reviewed"}
+{"key": "2600239", "en": "Player", "ko": "플레이어", "status": "reviewed"}
+{"key": "2600241", "en": "Briefing", "ko": "브리핑", "status": "reviewed"}
+{"key": "2600246", "en": "Invite player", "ko": "플레이어 초대", "status": "reviewed"}
+{"key": "2600253", "en": "Make lobby public", "ko": "로비 공개하기", "status": "reviewed"}
+{"key": "2600254", "en": "Lobby public", "ko": "공개 로비", "status": "reviewed"}
+{"key": "2600256", "en": "Next", "ko": "다음", "status": "reviewed"}
+{"key": "2600263", "en": "World Event Medal 1", "ko": "월드 이벤트 메달 1", "status": "reviewed"}
+{"key": "2600264", "en": "World Event Medal 2", "ko": "월드 이벤트 메달 2", "status": "reviewed"}
+{"key": "2600265", "en": "World Event Medal 3", "ko": "월드 이벤트 메달 3", "status": "reviewed"}
+{"key": "2600266", "en": "World Event Medal 4", "ko": "월드 이벤트 메달 4", "status": "reviewed"}
+{"key": "2600268", "en": "Senate", "ko": "상원", "status": "reviewed"}
+{"key": "2600269", "en": "World Council", "ko": "세계 평의회", "status": "reviewed"}
+{"key": "2600270", "en": "Offline", "ko": "오프라인", "status": "reviewed"}
+{"key": "2600271", "en": "Online", "ko": "온라인", "status": "reviewed"}
+{"key": "2600274", "en": "Not your savegame", "ko": "다른 사람의 저장 파일", "status": "reviewed"}
+{"key": "2600277", "en": "Domination mode", "ko": "지배 모드", "status": "reviewed"}
+{"key": "2600278", "en": "Session active", "ko": "세션 진행 중", "status": "reviewed"}
+{"key": "2600279", "en": "Session ended", "ko": "세션 종료됨", "status": "reviewed"}
+{"key": "2600301", "en": "World Event 2 Medaille 1", "ko": "월드 이벤트 2 메달 1", "status": "reviewed"}
+{"key": "2600302", "en": "World Event 2 Medaille 2", "ko": "월드 이벤트 2 메달 2", "status": "reviewed"}
+{"key": "2600303", "en": "World Event 2 Medaille 3", "ko": "월드 이벤트 2 메달 3", "status": "reviewed"}
+{"key": "2600304", "en": "World Event 2 Medaille 4", "ko": "월드 이벤트 2 메달 4", "status": "reviewed"}
+{"key": "2600305", "en": "Session waiting", "ko": "세션 대기 중", "status": "reviewed"}
+{"key": "2600306", "en": "World Event 02", "ko": "월드 이벤트 02", "status": "reviewed"}
+{"key": "2600308", "en": "Incompatible version", "ko": "호환되지 않는 버전", "status": "reviewed"}
+{"key": "2600310", "en": "World Event 3 Medal 1", "ko": "월드 이벤트 3 메달 1", "status": "reviewed"}
+{"key": "2600311", "en": "World Event 3 Medal 2", "ko": "월드 이벤트 3 메달 2", "status": "reviewed"}
+{"key": "2600312", "en": "World Event 3 Medal 3", "ko": "월드 이벤트 3 메달 3", "status": "reviewed"}
+{"key": "2600313", "en": "World Event 3 Medal 4", "ko": "월드 이벤트 3 메달 4", "status": "reviewed"}
+{"key": "2600318", "en": "World Event 1 Medal Disabled", "ko": "월드 이벤트 1 메달 비활성", "status": "reviewed"}
+{"key": "2600319", "en": "World Event 2 Medal Disabled", "ko": "월드 이벤트 2 메달 비활성", "status": "reviewed"}
+{"key": "2600320", "en": "World Event 3 Medal Disabled", "ko": "월드 이벤트 3 메달 비활성", "status": "reviewed"}
+{"key": "2600322", "en": "Surrender Domination session", "ko": "지배 모드 세션 항복", "status": "reviewed"}
+{"key": "2600327", "en": "World Event 4 Medaille 1", "ko": "월드 이벤트 4 메달 1", "status": "reviewed"}
+{"key": "2600328", "en": "World Event 4 Medaille 2", "ko": "월드 이벤트 4 메달 2", "status": "reviewed"}
+{"key": "2600329", "en": "World Event 4 Medaille 3", "ko": "월드 이벤트 4 메달 3", "status": "reviewed"}
+{"key": "2600330", "en": "World Event 4 Medaille 4", "ko": "월드 이벤트 4 메달 4", "status": "reviewed"}
+{"key": "2600331", "en": "World Event 4 Medaille Disabled", "ko": "월드 이벤트 4 메달 비활성", "status": "reviewed"}
+{"key": "2600334", "en": "Addon", "ko": "확장팩", "status": "reviewed"}
+{"key": "2600335", "en": "Stop", "ko": "정지", "status": "reviewed"}
+{"key": "2600336", "en": "Play/Pause", "ko": "재생/일시 정지", "status": "reviewed"}
+{"key": "2600346", "en": "World Event 5 Medaille 1", "ko": "월드 이벤트 5 메달 1", "status": "reviewed"}
+{"key": "2600347", "en": "World Event 5 Medaille 2", "ko": "월드 이벤트 5 메달 2", "status": "reviewed"}
+{"key": "2600348", "en": "World Event 5 Medaille 3", "ko": "월드 이벤트 5 메달 3", "status": "reviewed"}
+{"key": "2600349", "en": "World Event 5 Medaille 4", "ko": "월드 이벤트 5 메달 4", "status": "reviewed"}
+{"key": "2600350", "en": "World Event 5 Medaille Disabled", "ko": "월드 이벤트 5 메달 비활성", "status": "reviewed"}
+{"key": "2600102", "en": "Achievement Normal", "ko": "일반 업적", "status": "reviewed"}
+{"key": "2600103", "en": "Achievement Expert", "ko": "전문가 업적", "status": "reviewed"}
+{"key": "2600104", "en": "Achievement Hidden", "ko": "숨겨진 업적", "status": "reviewed"}
+{"key": "2600280", "en": "Inhabitants worldwide", "ko": "전 세계 주민", "status": "reviewed"}
+{"key": "2600281", "en": "Credits", "ko": "크레딧", "status": "reviewed"}
+{"key": "2600282", "en": "Quests", "ko": "퀘스트", "status": "reviewed"}
+{"key": "2600283", "en": "Ecos", "ko": "에코", "status": "reviewed"}
+{"key": "2600284", "en": "Tycoons", "ko": "타이쿤", "status": "reviewed"}
+{"key": "2600285", "en": "Techs", "ko": "테크", "status": "reviewed"}
+{"key": "2600286", "en": "Developments", "ko": "발전", "status": "reviewed"}
+{"key": "2600287", "en": "Points", "ko": "점수", "status": "reviewed"}
+{"key": "2600288", "en": "Credits from trade", "ko": "무역으로 번 크레딧", "status": "reviewed"}
+{"key": "2600289", "en": "Goods", "ko": "물품", "status": "reviewed"}
+{"key": "2600290", "en": "Team base", "ko": "팀 기지", "status": "reviewed"}
+{"key": "2600291", "en": "Balance", "ko": "수지", "status": "reviewed"}
+{"key": "2600292", "en": "Items", "ko": "아이템", "status": "reviewed"}
+{"key": "2600293", "en": "Modules", "ko": "모듈", "status": "reviewed"}
+{"key": "2600294", "en": "Diplomacy points", "ko": "외교 점수", "status": "reviewed"}
+{"key": "2600295", "en": "Military points", "ko": "군사 점수", "status": "reviewed"}
+{"key": "2600296", "en": "Energy balance", "ko": "에너지 수지", "status": "reviewed"}
+{"key": "2600297", "en": "Ecobalance", "ko": "생태 균형", "status": "reviewed"}
+{"key": "2600340", "en": "Techs Stufe 3", "ko": "테크 3단계", "status": "reviewed"}
+{"key": "2600004", "en": "Move", "ko": "이동", "status": "reviewed"}
+{"key": "2600002", "en": "Maintenance costs", "ko": "유지비", "status": "reviewed"}
+{"key": "2600003", "en": "Shut down production", "ko": "생산 중단됨", "status": "reviewed"}
+{"key": "2600052", "en": "Hit points", "ko": "내구도", "status": "reviewed"}
+{"key": "2600005", "en": "Dive", "ko": "잠수", "status": "reviewed"}
+{"key": "2600061", "en": "Inhabitants", "ko": "주민", "status": "reviewed"}
+{"key": "2600062", "en": "Tax income", "ko": "세금 수입", "status": "reviewed"}
+{"key": "2600065", "en": "Energy costs", "ko": "에너지 비용", "status": "reviewed"}
+{"key": "2600066", "en": "Statistics", "ko": "통계", "status": "reviewed"}
+{"key": "2600063", "en": "Lay out Fields", "ko": "경작지 배치", "status": "reviewed"}
+{"key": "2600064", "en": "Auto-Reforestation", "ko": "자동 재조림", "status": "reviewed"}
+{"key": "2600068", "en": "Production running", "ko": "생산 중", "status": "reviewed"}
+{"key": "2600081", "en": "Support Building inactive", "ko": "지원 건물 비활성", "status": "reviewed"}
+{"key": "2600082", "en": "Danger of explosion", "ko": "폭발 위험", "status": "reviewed"}
+{"key": "2600083", "en": "Time required", "ko": "소요 시간", "status": "reviewed"}
+{"key": "2600087", "en": "Combat behavior", "ko": "전투 행동", "status": "reviewed"}
+{"key": "2600088", "en": "Patrol", "ko": "순찰", "status": "reviewed"}
+{"key": "2600090", "en": "Takeover", "ko": "인수", "status": "reviewed"}
+{"key": "2600092", "en": "Aircraft tanking", "ko": "항공기 급유 중", "status": "reviewed"}
+{"key": "2600093", "en": "Airport Fuel Gauge", "ko": "공항 등유 게이지", "status": "reviewed"}
+{"key": "2600094", "en": "Trade Items price level 1", "ko": "거래 아이템 가격 1단계", "status": "reviewed"}
+{"key": "2600095", "en": "Price dumping", "ko": "가격 덤핑", "status": "reviewed"}
+{"key": "2600096", "en": "Quantity of Goods", "ko": "물품 수량", "status": "reviewed"}
+{"key": "2600097", "en": "Pause Patrol", "ko": "순찰 일시 정지", "status": "reviewed"}
+{"key": "2600098", "en": "End Patrol", "ko": "순찰 종료", "status": "reviewed"}
+{"key": "2600099", "en": "Activate Ozone generator", "ko": "오존메이커 가동", "status": "reviewed"}
+{"key": "2600100", "en": "Production stopped", "ko": "생산 정지됨", "status": "reviewed"}
+{"key": "2600101", "en": "Attack power", "ko": "공격력", "status": "reviewed"}
+{"key": "2600109", "en": "Unit limit", "ko": "유닛 한도", "status": "reviewed"}
+{"key": "2600110", "en": "Immediate Trade", "ko": "즉시 거래", "status": "reviewed"}
+{"key": "2600111", "en": "Repair", "ko": "수리", "status": "reviewed"}
+{"key": "2600116", "en": "Goods capacity per Slot", "ko": "칸당 물품 용량", "status": "reviewed"}
+{"key": "2600117", "en": "Resource count", "ko": "자원량", "status": "reviewed"}
+{"key": "2600118", "en": "Infinite", "ko": "무한", "status": "reviewed"}
+{"key": "2600136", "en": "Goods slot", "ko": "물품 칸", "status": "reviewed"}
+{"key": "2600137", "en": "Item Slot Ship", "ko": "함선 아이템 칸", "status": "reviewed"}
+{"key": "2600138", "en": "Item Slot Airship", "ko": "비행선 아이템 칸", "status": "reviewed"}
+{"key": "2600157", "en": "Special Delivery", "ko": "특별 배송", "status": "reviewed"}
+{"key": "2600159", "en": "Shield energy", "ko": "보호막 에너지", "status": "reviewed"}
+{"key": "2600160", "en": "Goods quantity/Price", "ko": "물품 수량/가격", "status": "reviewed"}
+{"key": "2600163", "en": "Pause Route", "ko": "경로 일시 정지", "status": "reviewed"}
+{"key": "2600164", "en": "Quit Route", "ko": "경로 종료", "status": "reviewed"}
+{"key": "2600167", "en": "Quantity of Goods", "ko": "물품 수량", "status": "reviewed"}
+{"key": "2600168", "en": "Shipyard assembly point", "ko": "조선소 집결지", "status": "reviewed"}
+{"key": "2600192", "en": "Select next Ship for Trade", "ko": "다음 거래 함선 선택", "status": "reviewed"}
+{"key": "2600193", "en": "Select previous Ship for Trade", "ko": "이전 거래 함선 선택", "status": "reviewed"}
+{"key": "2600213", "en": "Research in progress", "ko": "연구 중", "status": "reviewed"}
+{"key": "2600214", "en": "Surface", "ko": "부상", "status": "reviewed"}
+{"key": "2600215", "en": "Resource", "ko": "자원", "status": "reviewed"}
+{"key": "2600219", "en": "Ark", "ko": "방주", "status": "reviewed"}
+{"key": "2600237", "en": "Ship undamaged", "ko": "함선 손상 없음", "status": "reviewed"}
+{"key": "2600240", "en": "Special Building active", "ko": "특수 건물 가동 중", "status": "reviewed"}
+{"key": "2600242", "en": "Trade Items price level 2", "ko": "거래 아이템 가격 2단계", "status": "reviewed"}
+{"key": "2600243", "en": "Trade Items price level 3", "ko": "거래 아이템 가격 3단계", "status": "reviewed"}
+{"key": "2600244", "en": "Combat drone", "ko": "전투 드론", "status": "reviewed"}
+{"key": "2600245", "en": "Quality filter", "ko": "품질 필터", "status": "reviewed"}
+{"key": "2600247", "en": "Trade", "ko": "거래", "status": "reviewed"}
+{"key": "2600250", "en": "Energy shortage", "ko": "에너지 부족", "status": "reviewed"}
+{"key": "2600257", "en": "Ship set sail", "ko": "함선 출항", "status": "reviewed"}
+{"key": "2600258", "en": "Sell Ship", "ko": "함선 판매", "status": "reviewed"}
+{"key": "2600259", "en": "Quality filter level 0", "ko": "품질 필터 0단계", "status": "reviewed"}
+{"key": "2600260", "en": "Quality filter level 1", "ko": "품질 필터 1단계", "status": "reviewed"}
+{"key": "2600261", "en": "Quality filter level 2", "ko": "품질 필터 2단계", "status": "reviewed"}
+{"key": "2600262", "en": "Quality filter level 3", "ko": "품질 필터 3단계", "status": "reviewed"}
+{"key": "2600273", "en": "Continuous disabled", "ko": "연속 비활성", "status": "reviewed"}
+{"key": "2600307", "en": "Immediate collection", "ko": "즉시 수거", "status": "reviewed"}
+{"key": "2600315", "en": "Energy transfer", "ko": "에너지 전송", "status": "reviewed"}
+{"key": "2600316", "en": "Energy transfer receipt", "ko": "에너지 전송 수신", "status": "reviewed"}
+{"key": "2600317", "en": "Energy transfer filters", "ko": "에너지 전송 필터", "status": "reviewed"}
+{"key": "2600321", "en": "Missile attack", "ko": "미사일 공격", "status": "reviewed"}
+{"key": "2600323", "en": "Lighthouse Lighting 1", "ko": "등대 조명 1", "status": "reviewed"}
+{"key": "2600324", "en": "Lighthouse Lighting 2", "ko": "등대 조명 2", "status": "reviewed"}
+{"key": "2600325", "en": "Lighthouse Lighting 3", "ko": "등대 조명 3", "status": "reviewed"}
+{"key": "2600326", "en": "Lighthouse Lighting 4", "ko": "등대 조명 4", "status": "reviewed"}
+{"key": "2600337", "en": "Jump to Island", "ko": "섬으로 이동", "status": "reviewed"}
+{"key": "2600339", "en": "Docking", "ko": "도킹", "status": "reviewed"}
+{"key": "2600000", "en": "Build menu", "ko": "건설 메뉴", "status": "reviewed"}
+{"key": "2600001", "en": "Demolish", "ko": "철거", "status": "reviewed"}
+{"key": "2600030", "en": "Diplomacy", "ko": "외교", "status": "reviewed"}
+{"key": "2600031", "en": "Strategic map", "ko": "전략 지도", "status": "reviewed"}
+{"key": "2600032", "en": "Attainments", "ko": "성과", "status": "reviewed"}
+{"key": "2600033", "en": "Options", "ko": "옵션", "status": "reviewed"}
+{"key": "2600051", "en": "Quests", "ko": "퀘스트", "status": "reviewed"}
+{"key": "2600067", "en": "Pipette", "ko": "스포이트", "status": "reviewed"}
+{"key": "2600141", "en": "Object List", "ko": "오브젝트 목록", "status": "reviewed"}
+{"key": "2600142", "en": "Other menus", "ko": "기타 메뉴", "status": "reviewed"}
+{"key": "2600143", "en": "Functions", "ko": "기능", "status": "reviewed"}
+{"key": "2600144", "en": "Mission Ranking", "ko": "임무 평가", "status": "reviewed"}
+{"key": "2600171", "en": "Infrastructure", "ko": "기반 시설", "status": "reviewed"}
+{"key": "2600216", "en": "Central menu", "ko": "중앙 메뉴", "status": "reviewed"}
+{"key": "2600267", "en": "Server connection", "ko": "서버 연결", "status": "reviewed"}
+{"key": "2600276", "en": "Tech underwater Building", "ko": "테크 수중 건물", "status": "reviewed"}
+{"key": "2600298", "en": "Eco Ornamental buildings", "ko": "에코 장식 건물", "status": "reviewed"}
+{"key": "2600299", "en": "Tycoon Ornamental buildings", "ko": "타이쿤 장식 건물", "status": "reviewed"}
+{"key": "2600300", "en": "Tech Ornamental buildings", "ko": "테크 장식 건물", "status": "reviewed"}
+{"key": "2600309", "en": "Notes", "ko": "메모", "status": "reviewed"}
+{"key": "2600341", "en": "Eco underwater Building", "ko": "에코 수중 건물", "status": "reviewed"}
+{"key": "2600342", "en": "Tycoon underwater Building", "ko": "타이쿤 수중 건물", "status": "reviewed"}
+{"key": "2600343", "en": "Tech underwater Building 1", "ko": "테크 수중 건물 1", "status": "reviewed"}
+{"key": "2600344", "en": "Tech underwater Building 2", "ko": "테크 수중 건물 2", "status": "reviewed"}
+{"key": "2600345", "en": "Tech underwater Building 3", "ko": "테크 수중 건물 3", "status": "reviewed"}
+{"key": "2600025", "en": "Ecos", "ko": "에코", "status": "reviewed"}
+{"key": "2600026", "en": "Tycoons", "ko": "타이쿤", "status": "reviewed"}
+{"key": "2600027", "en": "Techs", "ko": "테크", "status": "reviewed"}
+{"key": "2600028", "en": "Neos", "ko": "네오스", "status": "reviewed"}
+{"key": "2600029", "en": "Infrastructure", "ko": "기반 시설", "status": "reviewed"}
+{"key": "2600019", "en": "Positive Senate effect", "ko": "상원 긍정 효과", "status": "reviewed"}
+{"key": "2600020", "en": "Negative Senate effect", "ko": "상원 부정 효과", "status": "reviewed"}
+{"key": "2600053", "en": "Max. Tons", "ko": "최대 톤", "status": "reviewed"}
+{"key": "2600054", "en": "10 Tons", "ko": "10톤", "status": "reviewed"}
+{"key": "2600055", "en": "1 Ton", "ko": "1톤", "status": "reviewed"}
+{"key": "2600057", "en": "Max. Capacity", "ko": "최대 용량", "status": "reviewed"}
+{"key": "2600059", "en": "Transfer", "ko": "이송", "status": "reviewed"}
+{"key": "2600060", "en": "Expand", "ko": "확장", "status": "reviewed"}
+{"key": "2600112", "en": "Increase Stock of Goods", "ko": "물품 재고 늘리기", "status": "reviewed"}
+{"key": "2600220", "en": "Civilization level 1", "ko": "문명 단계 1", "status": "reviewed"}
+{"key": "2600221", "en": "Civilization level 2", "ko": "문명 단계 2", "status": "reviewed"}
+{"key": "2600222", "en": "Civilization level 3", "ko": "문명 단계 3", "status": "reviewed"}
+{"key": "2600223", "en": "Civilization level 4", "ko": "문명 단계 4", "status": "reviewed"}
+{"key": "2600251", "en": "Buy Goods", "ko": "물품 구매", "status": "reviewed"}
+{"key": "2600252", "en": "Sell Goods", "ko": "물품 판매", "status": "reviewed"}
+{"key": "2600255", "en": "Apply passive Trade price to all Goods", "ko": "모든 물품에 수동 거래 가격 적용", "status": "reviewed"}
+{"key": "2600012", "en": "Energy", "ko": "에너지", "status": "reviewed"}
+{"key": "2600013", "en": "Credits", "ko": "크레딧", "status": "reviewed"}
+{"key": "2600015", "en": "Balance", "ko": "수지", "status": "reviewed"}
+{"key": "2600170", "en": "Licenses", "ko": "라이선스", "status": "reviewed"}
+{"key": "2600021", "en": "Create Screenshot", "ko": "스크린샷 찍기", "status": "reviewed"}
+{"key": "2600022", "en": "Reduce game speed", "ko": "게임 속도 낮추기", "status": "reviewed"}
+{"key": "2600023", "en": "Increase game speed", "ko": "게임 속도 높이기", "status": "reviewed"}
+{"key": "2600024", "en": "Pause game", "ko": "게임 일시 정지", "status": "reviewed"}
+{"key": "2600145", "en": "Move Camera left", "ko": "카메라 왼쪽 이동", "status": "reviewed"}
+{"key": "2600146", "en": "Move Camera right", "ko": "카메라 오른쪽 이동", "status": "reviewed"}
+{"key": "2600147", "en": "close camera distance", "ko": "가까운 카메라 거리", "status": "reviewed"}
+{"key": "2600148", "en": "long camera distance", "ko": "먼 카메라 거리", "status": "reviewed"}
+{"key": "2600149", "en": "medium camera distance", "ko": "중간 카메라 거리", "status": "reviewed"}
+{"key": "2600150", "en": "Postcard view", "ko": "엽서 보기", "status": "reviewed"}
+{"key": "2600151", "en": "Quick load", "ko": "빠른 불러오기", "status": "reviewed"}
+{"key": "2600152", "en": "Quick save", "ko": "빠른 저장", "status": "reviewed"}
+{"key": "2600153", "en": "Scroll through inactive Ships", "ko": "대기 중인 함선 순환", "status": "reviewed"}
+{"key": "2600154", "en": "Build Fleet", "ko": "함대 편성", "status": "reviewed"}
+{"key": "2600155", "en": "Select Ark", "ko": "방주 선택", "status": "reviewed"}
+{"key": "2600156", "en": "Clear Selection", "ko": "선택 해제", "status": "reviewed"}
+{"key": "2600275", "en": "Underwater camera", "ko": "수중 카메라", "status": "reviewed"}
+{"key": "2600056", "en": "Upgrade rights", "ko": "승격권", "status": "reviewed"}
+{"key": "2600086", "en": "Upgrade", "ko": "승격", "status": "reviewed"}
+{"key": "2600113", "en": "Number of Inhabitants in Building", "ko": "건물 내 주민 수", "status": "reviewed"}
+{"key": "2600114", "en": "Island-wide number of Inhabitants of the same Level of civilization", "ko": "섬 전체의 같은 문명 단계 주민 수", "status": "reviewed"}
+{"key": "2600115", "en": "Eco Residences Island-wide", "ko": "섬 전체 에코 주택", "status": "reviewed"}
+{"key": "2600119", "en": "Tycoon Residences Island-wide", "ko": "섬 전체 타이쿤 주택", "status": "reviewed"}
+{"key": "2600120", "en": "Tech Residences Island-wide", "ko": "섬 전체 테크 주택", "status": "reviewed"}
+{"key": "2600179", "en": "Dissatisfied Inhabitants", "ko": "불만족한 주민", "status": "reviewed"}
+{"key": "2600236", "en": "Residence", "ko": "주택", "status": "reviewed"}
+{"key": "2600248", "en": "Inhabitants advancing", "ko": "주민 승격", "status": "reviewed"}
+{"key": "2600272", "en": "Upgrade rights blocked", "ko": "승격권 차단됨", "status": "reviewed"}
+{"key": "2600314", "en": "Satisfied Inhabitants", "ko": "만족한 주민", "status": "reviewed"}
+{"key": "2600129", "en": "Trade route - endless", "ko": "무역 경로 - 무한 반복", "status": "reviewed"}
+{"key": "2600130", "en": "Trade route - simple", "ko": "무역 경로 - 1회", "status": "reviewed"}
+{"key": "2600131", "en": "Trade route - waiting", "ko": "무역 경로 - 대기", "status": "reviewed"}
+{"key": "2600132", "en": "Island filter: Surface", "ko": "섬 필터: 수상", "status": "reviewed"}
+{"key": "2600134", "en": "Island filter: All", "ko": "섬 필터: 전체", "status": "reviewed"}
+{"key": "2600133", "en": "Island filter: Underwater", "ko": "섬 필터: 수중", "status": "reviewed"}
+{"key": "2600162", "en": "Black Market Trader Strategic map", "ko": "암시장 상인 전략 지도", "status": "reviewed"}
+{"key": "2600180", "en": "Route efficiency high", "ko": "경로 효율 높음", "status": "reviewed"}
+{"key": "2600181", "en": "Route efficiency moderate", "ko": "경로 효율 보통", "status": "reviewed"}
+{"key": "2600182", "en": "Route efficiency low", "ko": "경로 효율 낮음", "status": "reviewed"}
+{"key": "2600183", "en": "Ship underway", "ko": "함선 이동 중", "status": "reviewed"}
+{"key": "2600184", "en": "Ship stopped", "ko": "함선 정지", "status": "reviewed"}
+{"key": "2600185", "en": "Military filter", "ko": "군사 필터", "status": "reviewed"}
+{"key": "2600186", "en": "Ecobalance filter", "ko": "생태 균형 필터", "status": "reviewed"}
+{"key": "2600187", "en": "Goods filter", "ko": "물품 필터", "status": "reviewed"}
+{"key": "2600188", "en": "Fertility filter", "ko": "비옥도 필터", "status": "reviewed"}
+{"key": "2600189", "en": "Parties filter", "ko": "세력 필터", "status": "reviewed"}
+{"key": "2600190", "en": "Ship filter", "ko": "함선 필터", "status": "reviewed"}
+{"key": "2505000", "en": "Green Offensive", "ko": "그린 오펜시브", "status": "reviewed"}
+{"key": "2505001", "en": "Sokow Transnational", "ko": "소코우 트랜스내셔널", "status": "reviewed"}
+{"key": "2505002", "en": "E.T.O.", "ko": null, "status": "keep"}
+{"key": "2505003", "en": "Barracuda League", "ko": "바라쿠다 리그", "status": "reviewed"}
+{"key": "2505004", "en": "Neo Skullz", "ko": "네오 스컬즈", "status": "reviewed"}
+{"key": "2505005", "en": "Westgate Security Corp.", "ko": "웨스트게이트 시큐리티", "status": "reviewed"}
+{"key": "2505006", "en": "E.V.E.", "ko": null, "status": "keep"}
+{"key": "2505007", "en": "Black Market Trader", "ko": "암시장 상인", "status": "reviewed"}
+{"key": "2505008", "en": "Rival", "ko": "경쟁자", "status": "reviewed"}
+{"key": "2505009", "en": "Supporter", "ko": "후원자", "status": "reviewed"}
+{"key": "2505010", "en": "Mad Scientist", "ko": "미친 과학자", "status": "reviewed"}
+{"key": "2505011", "en": "Scientist", "ko": "과학자", "status": "reviewed"}

@@ -1,0 +1,509 @@
+{"key": "ISLAND_EDITOR_2", "en": "IslandEditor²", "ko": "IslandEditor²", "status": "reviewed"}
+{"key": "AssetForm", "en": "Assets", "ko": "에셋", "status": "reviewed"}
+{"key": "TerrainTextureForm", "en": "Texturen", "ko": "텍스처", "status": "reviewed"}
+{"key": "TerrainHeightForm", "en": "Höhen", "ko": "높이", "status": "reviewed"}
+{"key": "ObjectForm", "en": "Objekte", "ko": "오브젝트", "status": "reviewed"}
+{"key": "BrushForm", "en": "Pinsel", "ko": "브러시", "status": "reviewed"}
+{"key": "SprayToolForm", "en": "SprayTool", "ko": null, "status": "keep"}
+{"key": "ThirdPartySlotForm", "en": "Dritte Parteien", "ko": "제3세력", "status": "reviewed"}
+{"key": "ObjectGroupForm", "en": "Objektgruppen", "ko": "오브젝트 그룹", "status": "reviewed"}
+{"key": "SurfSettingsForm", "en": "Brandung", "ko": "파도", "status": "reviewed"}
+{"key": "SandbankSettingsForm", "en": "Sandverwehungen", "ko": "모래톱", "status": "reviewed"}
+{"key": "RiverSettingsForm", "en": "Flüsse", "ko": "강", "status": "reviewed"}
+{"key": "LakeSettingsForm", "en": "Seen", "ko": "호수", "status": "reviewed"}
+{"key": "FogbankSettingsForm", "en": "Bodennebel", "ko": "지면 안개", "status": "reviewed"}
+{"key": "SanityCheckForm", "en": "Sanity check", "ko": "무결성 검사", "status": "reviewed"}
+{"key": "LightForm", "en": "Lichteinstellungen", "ko": "조명 설정", "status": "reviewed"}
+{"key": "AmbientMapForm", "en": "AmbientMap Einstellungen", "ko": "앰비언트 맵 설정", "status": "reviewed"}
+{"key": "AIPointForm", "en": "KI-Punkte", "ko": "AI 지점", "status": "reviewed"}
+{"key": "ChunkCheckForm", "en": "Chunk check", "ko": "청크 검사", "status": "reviewed"}
+{"key": "AIUniquePattern", "en": "AI unique pattern", "ko": "AI 고유 패턴", "status": "reviewed"}
+{"key": "AnimalRouteForm", "en": "Tier Routen", "ko": "동물 경로", "status": "reviewed"}
+{"key": "SettingsForm", "en": "Einstellungen", "ko": "설정", "status": "reviewed"}
+{"key": "ObjectSettingsForm", "en": "Objekt Eigenschaften", "ko": "오브젝트 속성", "status": "reviewed"}
+{"key": "NewTerrainTextureForm", "en": "Textur Eigenschaften", "ko": "텍스처 속성", "status": "reviewed"}
+{"key": "AutosaveForm", "en": "Autosave Einstellungen", "ko": "자동 저장 설정", "status": "reviewed"}
+{"key": "FILE", "en": "&Datei", "ko": "&파일", "status": "reviewed"}
+{"key": "NEW_ISLAND", "en": "&Neue Insel", "ko": "&새 섬", "status": "reviewed"}
+{"key": "OPEN_ISLAND", "en": "&Insel öffnen...", "ko": "&섬 열기...", "status": "reviewed"}
+{"key": "ISLAND_SETTINGS", "en": "Insel &Eigenschaften", "ko": "섬 &속성", "status": "reviewed"}
+{"key": "SAVE_ISLAND", "en": "Insel &speichern", "ko": "섬 &저장", "status": "reviewed"}
+{"key": "SAVE_ISLAND_AS", "en": "Insel speichern unter...", "ko": "섬 다른 이름으로 저장...", "status": "reviewed"}
+{"key": "CLOSE_ISLAND", "en": "Insel schließen", "ko": "섬 닫기", "status": "reviewed"}
+{"key": "RECENT_FILES", "en": "Zuletzt verwendete Dateien", "ko": "최근 사용한 파일", "status": "reviewed"}
+{"key": "IMPORT_HEIGHTMAP", "en": "Höhenkarte importieren...", "ko": "높이 맵 가져오기...", "status": "reviewed"}
+{"key": "EXPORT_HEIGHTMAP", "en": "Höhenkarte exportieren...", "ko": "높이 맵 내보내기...", "status": "reviewed"}
+{"key": "QUIT", "en": "&Beenden", "ko": "&종료", "status": "reviewed"}
+{"key": "IMPORT_ISLAND", "en": "&Insel importieren...", "ko": "&섬 가져오기...", "status": "reviewed"}
+{"key": "EDIT", "en": "&Bearbeiten", "ko": "&편집", "status": "reviewed"}
+{"key": "UNDO", "en": "&Rückgängig", "ko": "&실행 취소", "status": "reviewed"}
+{"key": "REDO", "en": "&Wiederherstellen", "ko": "&다시 실행", "status": "reviewed"}
+{"key": "RENDERING", "en": "&Rendering", "ko": "&렌더링", "status": "reviewed"}
+{"key": "TERRAIN_TILES_FINAL", "en": "&Terrain Tiles/Final\\tSpace", "ko": "&지형 타일/최종\\tSpace", "status": "reviewed"}
+{"key": "SHOW_OBJECTS", "en": "&Objekte anzeigen", "ko": "&오브젝트 표시", "status": "reviewed"}
+{"key": "SHOW_WATER", "en": "&Wasser anzeigen", "ko": "&물 표시", "status": "reviewed"}
+{"key": "SIMPLE_WATER", "en": "S&parwasser", "ko": "&간이 수면", "status": "reviewed"}
+{"key": "SHOW_MINIMAP", "en": "&Minimap anzeigen", "ko": "&미니맵 표시", "status": "reviewed"}
+{"key": "SHOW_INFLUENCE", "en": "&Einflußbereiche anzeigen", "ko": "&영향 범위 표시", "status": "reviewed"}
+{"key": "ENABLE_CLOUDS", "en": "W&olken", "ko": "&구름", "status": "reviewed"}
+{"key": "ENABLE_SHADOWS", "en": "&Schatten", "ko": "&그림자", "status": "reviewed"}
+{"key": "ENABLE_FOG", "en": "&Nebel", "ko": "&안개", "status": "reviewed"}
+{"key": "ENABLE_REFLECTION", "en": "Wasser-&Reflektion", "ko": "수면 &반사", "status": "reviewed"}
+{"key": "ENABLE_REFRACTION", "en": "Wasser-&Brechung", "ko": "수면 &굴절", "status": "reviewed"}
+{"key": "ENABLE_TERRAIN_NORMALMAPPING", "en": "Terrain Normalmapping", "ko": "지형 노멀 매핑", "status": "reviewed"}
+{"key": "SHOW_REFLECTION_TEXTURE", "en": "Reflektionstextur anzeigen", "ko": "반사 텍스처 표시", "status": "reviewed"}
+{"key": "SHOW_REFRACTION_TEXTURE", "en": "Brechungstextur anzeigen", "ko": "굴절 텍스처 표시", "status": "reviewed"}
+{"key": "SHOW_UNDERWATER", "en": "Unterwasser anzeigen", "ko": "수중 표시", "status": "reviewed"}
+{"key": "ENABLE_DEPTH_OF_FIELD", "en": "Tiefenunschärfe", "ko": "피사계 심도", "status": "reviewed"}
+{"key": "ENABLE_SUNRAYS", "en": "Sonnenstrahlen", "ko": "태양 광선", "status": "reviewed"}
+{"key": "SHOW_GRASS", "en": "Gras anzeigen", "ko": "풀 표시", "status": "reviewed"}
+{"key": "OPTIONS", "en": "&Optionen", "ko": "&옵션", "status": "reviewed"}
+{"key": "BUILD_SETTINGS", "en": "Bauregeln", "ko": "건설 규칙", "status": "reviewed"}
+{"key": "CHECK_BASE_OBJECT", "en": "Basisobjekt prüfen", "ko": "기본 오브젝트 검사", "status": "reviewed"}
+{"key": "CHECK_ISLAND_BLOCKINGS", "en": "Insel Baublocker beachten", "ko": "섬 건설 차단 적용", "status": "reviewed"}
+{"key": "CHECK_OBJECT_BLOCKINGS", "en": "Objekt Baublocker beachten", "ko": "오브젝트 건설 차단 적용", "status": "reviewed"}
+{"key": "CHECK_INFLUENCE", "en": "Einfluß prüfen", "ko": "영향 범위 검사", "status": "reviewed"}
+{"key": "CHECK_WATER", "en": "Wasser prüfen", "ko": "물 검사", "status": "reviewed"}
+{"key": "CHECK_PLAIN_GROUND", "en": "Ebenen Untergrund prüfen", "ko": "평지 검사", "status": "reviewed"}
+{"key": "CHECK_ALL", "en": "Alles auswählen", "ko": "모두 선택", "status": "reviewed"}
+{"key": "CHECK_NONE", "en": "Nichts auswählen", "ko": "모두 선택 해제", "status": "reviewed"}
+{"key": "SHOW_WORLD_GRID", "en": "&Hintergrundgrid anzeigen", "ko": "&배경 격자 표시", "status": "reviewed"}
+{"key": "SHOW_TERRAIN_GRID", "en": "Terrain&grid anzeigen", "ko": "지형 &격자 표시", "status": "reviewed"}
+{"key": "SHOW_CHUNK_BORDERS", "en": "&Chunkgrenzen anzeigen", "ko": "&청크 경계 표시", "status": "reviewed"}
+{"key": "SHOW_FLAT_TERRAIN", "en": "&Ebene Untergrund anzeigen", "ko": "&평지 표시", "status": "reviewed"}
+{"key": "SHOW_BUILD_BLOCKER", "en": "&Baublocker anzeigen", "ko": "&건설 차단 표시", "status": "reviewed"}
+{"key": "SHOW_PATH_BLOCKER", "en": "&Pfadblocker anzeigen", "ko": "&경로 차단 표시", "status": "reviewed"}
+{"key": "SHOW_SUBMARINE_BLOCKER", "en": "&U-Boote", "ko": "&잠수정", "status": "reviewed"}
+{"key": "SHOW_AIRPLANE_BLOCKER", "en": "&Flugzeuge", "ko": "&항공기", "status": "reviewed"}
+{"key": "SHOW_SMALL_MOINTAIN_BLOCKER", "en": "&Kleine Berge", "ko": "&작은 산", "status": "reviewed"}
+{"key": "SHOW_LARGE_MOINTAIN_BLOCKER", "en": "&Große Berge", "ko": "&큰 산", "status": "reviewed"}
+{"key": "SHOW_CAM_SHAPES", "en": "Kamera Blocker anzeigen", "ko": "카메라 차단 표시", "status": "reviewed"}
+{"key": "SHOW_DESERT_SHAPES", "en": "&Wüstenregionen anzeigen", "ko": "&사막 지역 표시", "status": "reviewed"}
+{"key": "SHOW_THIRD_PARTY_SLOTS", "en": "Dritte Pateien Slots anzeigen", "ko": "제3세력 슬롯 표시", "status": "reviewed"}
+{"key": "SHOW_OBJECT_NAMES", "en": "Objektnamen anzeigen", "ko": "오브젝트 이름 표시", "status": "reviewed"}
+{"key": "SHOW_OBJECT_GROUPS", "en": "Objektgruppen anzeigen", "ko": "오브젝트 그룹 표시", "status": "reviewed"}
+{"key": "SHOW_WATER_GRAPH", "en": "Wassergraph anzeigen", "ko": "물 그래프 표시", "status": "reviewed"}
+{"key": "SHOW_CURSOR_INFO", "en": "Cursorinfos anzeigen", "ko": "커서 정보 표시", "status": "reviewed"}
+{"key": "SHOW_FPS", "en": "Bilder pro Sekunde anzeigen", "ko": "초당 프레임 수 표시", "status": "reviewed"}
+{"key": "SNAP_TO_GRID", "en": "Snap to grid", "ko": "격자에 맞춤", "status": "reviewed"}
+{"key": "ENABLE_CURRENT_OBJECT_COLORING", "en": "Objekte an der Maus einfärben", "ko": "마우스 아래 오브젝트 색 입히기", "status": "reviewed"}
+{"key": "QUALITY_PROFILE", "en": "Qualitätsprofil", "ko": "품질 프로필", "status": "reviewed"}
+{"key": "QUALITY_LOW", "en": "Niedrig", "ko": "낮음", "status": "reviewed"}
+{"key": "QUALITY_MEDIUM", "en": "Mittel", "ko": "중간", "status": "reviewed"}
+{"key": "QUALITY_HIGH", "en": "Hoch", "ko": "높음", "status": "reviewed"}
+{"key": "QUALITY_VERY_HIGH", "en": "Sehr hoch", "ko": "매우 높음", "status": "reviewed"}
+{"key": "DIRECTX_VERSION", "en": "DirectX Version", "ko": "DirectX 버전", "status": "reviewed"}
+{"key": "COLOR_TESTDATA_OBJECTS", "en": "TestData Objekte einfärben", "ko": "TestData 오브젝트 색 입히기", "status": "reviewed"}
+{"key": "CAMERA", "en": "&Kamera", "ko": "&카메라", "status": "reviewed"}
+{"key": "UNDERWATER_NEAR", "en": "Unterwasser nah", "ko": "수중 근거리", "status": "reviewed"}
+{"key": "UNDERWATER_FAR", "en": "Unterwasser weit", "ko": "수중 원거리", "status": "reviewed"}
+{"key": "ULTRANEAR", "en": "&Sehr nah", "ko": "&아주 가까이", "status": "reviewed"}
+{"key": "NEAR", "en": "&Nah", "ko": "&가까이", "status": "reviewed"}
+{"key": "NORMAL", "en": "Normal", "ko": "보통", "status": "reviewed"}
+{"key": "FAR", "en": "&Weit", "ko": "&멀리", "status": "reviewed"}
+{"key": "POSTCARD_VIEW", "en": "&Postkartenansicht", "ko": "&엽서 시점", "status": "reviewed"}
+{"key": "FOV_UNDERWATER_NEAR", "en": "FoV Unterwasser nah", "ko": "FoV 수중 근거리", "status": "reviewed"}
+{"key": "FOV_UNDERWATER_FAR", "en": "FoV Unterwasser weit", "ko": "FoV 수중 원거리", "status": "reviewed"}
+{"key": "FOV_ULTRANEAR", "en": "FoV &Sehr nah", "ko": "FoV &아주 가까이", "status": "reviewed"}
+{"key": "FOV_NEAR", "en": "FoV &Nah", "ko": "FoV &가까이", "status": "reviewed"}
+{"key": "FOV_NORMAL", "en": "FoV N&ormal", "ko": "FoV &보통", "status": "reviewed"}
+{"key": "FOV_FAR", "en": "FoV &Weit", "ko": "FoV &멀리", "status": "reviewed"}
+{"key": "FOV_POSTCARD_VIEW", "en": "FoV &Postkartenansicht", "ko": "FoV &엽서 시점", "status": "reviewed"}
+{"key": "TOP_DOWN_CAMERA", "en": "Top-Down Kamera", "ko": "탑다운 카메라", "status": "reviewed"}
+{"key": "CAMERA_ON_TERRAIN", "en": "Kamera auf Terrain fixiert", "ko": "카메라를 지형에 고정", "status": "reviewed"}
+{"key": "CONSTRAIN_CAMERA", "en": "Kamera begrenzen", "ko": "카메라 범위 제한", "status": "reviewed"}
+{"key": "TOOLS", "en": "&Tools", "ko": "&도구", "status": "reviewed"}
+{"key": "SANITY_CHECK", "en": "Sanity-Check", "ko": "오류 점검", "status": "reviewed"}
+{"key": "LIGHT_TOOL", "en": "Lichteinstellungen", "ko": "조명 설정", "status": "reviewed"}
+{"key": "AMBIENT_MAP_TOOL", "en": "AmbientMap Einstellungen", "ko": "앰비언트 맵 설정", "status": "reviewed"}
+{"key": "SHORTCUT_SETTING", "en": "Einstellungen Shortcuts", "ko": "단축키 설정", "status": "reviewed"}
+{"key": "AIPOINT_TOOL", "en": "&KI-Punkte", "ko": "&AI 지점", "status": "reviewed"}
+{"key": "CHUNK_CHECK", "en": "&Chunk-Check", "ko": "&청크 검사", "status": "reviewed"}
+{"key": "AIUNIQUEPATTERN", "en": "AI unique pattern", "ko": "AI 고유 패턴", "status": "reviewed"}
+{"key": "AUTOSAVE_SETTING", "en": "Autosave Einstellungen", "ko": "자동 저장 설정", "status": "reviewed"}
+{"key": "HELP", "en": "&Hilfe", "ko": "&도움말", "status": "reviewed"}
+{"key": "ABOUT", "en": "Über", "ko": "정보", "status": "reviewed"}
+{"key": "OK", "en": "Ok", "ko": "확인", "status": "reviewed"}
+{"key": "CANCEL", "en": "Abbruch", "ko": "취소", "status": "reviewed"}
+{"key": "ERROR", "en": "Fehler", "ko": "오류", "status": "reviewed"}
+{"key": "WARNING", "en": "Warnung", "ko": "경고", "status": "reviewed"}
+{"key": "NAME_ALREADY_EXISTS", "en": "Name existiert bereits", "ko": "이미 있는 이름입니다", "status": "reviewed"}
+{"key": "PLAYER_0", "en": "Spieler 0", "ko": "플레이어 0", "status": "reviewed"}
+{"key": "PLAYER_1", "en": "Spieler 1", "ko": "플레이어 1", "status": "reviewed"}
+{"key": "PLAYER_2", "en": "Spieler 2", "ko": "플레이어 2", "status": "reviewed"}
+{"key": "PLAYER_3", "en": "Spieler 3", "ko": "플레이어 3", "status": "reviewed"}
+{"key": "PLAYER_4", "en": "Spieler 4", "ko": "플레이어 4", "status": "reviewed"}
+{"key": "PLAYER_5", "en": "Spieler 5", "ko": "플레이어 5", "status": "reviewed"}
+{"key": "PLAYER_6", "en": "Spieler 6", "ko": "플레이어 6", "status": "reviewed"}
+{"key": "PLAYER_7", "en": "Spieler 7", "ko": "플레이어 7", "status": "reviewed"}
+{"key": "PLAYER_8", "en": "Spieler 8", "ko": "플레이어 8", "status": "reviewed"}
+{"key": "PLAYER_9", "en": "Spieler 9", "ko": "플레이어 9", "status": "reviewed"}
+{"key": "PLAYER_10", "en": "Spieler 10", "ko": "플레이어 10", "status": "reviewed"}
+{"key": "PLAYER_11", "en": "Spieler 11", "ko": "플레이어 11", "status": "reviewed"}
+{"key": "PLAYER_12", "en": "Spieler 12", "ko": "플레이어 12", "status": "reviewed"}
+{"key": "PLAYER_13", "en": "Spieler 13", "ko": "플레이어 13", "status": "reviewed"}
+{"key": "PLAYER_14", "en": "Spieler 14", "ko": "플레이어 14", "status": "reviewed"}
+{"key": "NEUTRAL_PLAYER", "en": "Neutraler Spieler", "ko": "중립 플레이어", "status": "reviewed"}
+{"key": "EDIT_MODE_OBJECTS", "en": "Objekte editieren", "ko": "오브젝트 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_TERRAIN_HEIGHTS", "en": "Terrainhöhe editieren", "ko": "지형 높이 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_TERRAIN_TEXTURES", "en": "Terraintextur editieren", "ko": "지형 텍스처 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_BUILDBLOCKER", "en": "Baublocker editieren", "ko": "건설 차단 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_PATHBLOCKER", "en": "Pfadblocker editieren", "ko": "경로 차단 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_ISLAND_SHAPE", "en": "Inselform editieren", "ko": "섬 모양 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_CHUNK_RESOLUTION", "en": "Chunkauflösung einstellen", "ko": "청크 해상도 설정", "status": "reviewed"}
+{"key": "EDIT_MODE_SURF", "en": "Brandung editieren", "ko": "해안 파도 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_DESERTSHAPES", "en": "Wüstenregionen editieren", "ko": "사막 지역 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_COASTBUILDINGLINES", "en": "Baupositionen für Küstengebäude editieren", "ko": "해안 건물 건설 위치 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_LAKES", "en": "Seen editieren", "ko": "호수 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_RIVERS", "en": "Flüsse editieren", "ko": "강 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_SANDBANKS", "en": "Sandverwehungen editieren", "ko": "모래 더미 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_FOGBANKS", "en": "Bodennebel editieren", "ko": "지면 안개 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_TERRAIN_NORMAL_SPLINES", "en": "Terrain Normalen editieren", "ko": "지형 노멀 편집", "status": "reviewed"}
+{"key": "EDIT_MODE_SPRAY_TOOL", "en": "Spray Tool", "ko": "스프레이 도구", "status": "reviewed"}
+{"key": "EDIT_MODE_OBJECT_LIST", "en": "Objektlisten", "ko": "오브젝트 목록", "status": "reviewed"}
+{"key": "EDIT_MODE_OBJECT_GROUPS", "en": "Objektgruppen", "ko": "오브젝트 그룹", "status": "reviewed"}
+{"key": "EDIT_MODE_RECORD", "en": "Aufbaulisten", "ko": "배치 목록", "status": "reviewed"}
+{"key": "EDIT_MODE_ANIMAL_ROUTE", "en": "Tier Routen", "ko": "동물 경로", "status": "reviewed"}
+{"key": "EDIT_MODE_BRUSHES", "en": "Pinsel", "ko": "브러시", "status": "reviewed"}
+{"key": "T_NEW_ISLAND", "en": "Neue Insel", "ko": "새 섬", "status": "reviewed"}
+{"key": "T_OPEN_ISLAND", "en": "Insel öffnen...", "ko": "섬 열기...", "status": "reviewed"}
+{"key": "T_SAVE_ISLAND", "en": "Insel speichern", "ko": "섬 저장", "status": "reviewed"}
+{"key": "T_EDIT_MODE_OBJECTS", "en": "Objekte editieren", "ko": "오브젝트 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_TERRAIN_HEIGHTS", "en": "Terrainhöhe editieren", "ko": "지형 높이 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_TERRAIN_TEXTURES", "en": "Terraintextur editieren", "ko": "지형 텍스처 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_BUILDBLOCKER", "en": "Baublocker editieren", "ko": "건설 차단 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_PATHBLOCKER", "en": "Pfadblocker editieren", "ko": "경로 차단 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_ISLAND_SHAPE", "en": "Inselform editieren", "ko": "섬 모양 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_CHUNK_RESOLUTION", "en": "Chunkauflösung einstellen", "ko": "청크 해상도 설정", "status": "reviewed"}
+{"key": "T_EDIT_MODE_SURF", "en": "Brandung editieren", "ko": "해안 파도 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_CAMSHAPES", "en": "Kamera Blocker editieren", "ko": "카메라 차단 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_DESERTSHAPES", "en": "Wüstenregionen editieren", "ko": "사막 지역 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_COASTBUILDINGLINES", "en": "Baupositionen für Küstengebäude editieren", "ko": "해안 건물 건설 위치 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_LAKES", "en": "Seen editieren", "ko": "호수 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_RIVERS", "en": "Flüsse editieren", "ko": "강 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_SANDBANKS", "en": "Sandverwehungen editieren", "ko": "모래 더미 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_FOGBANKS", "en": "Bodennebel editieren", "ko": "지면 안개 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_TERRAIN_NORMAL_SPLINES", "en": "Terrain Normalen editieren", "ko": "지형 노멀 편집", "status": "reviewed"}
+{"key": "T_EDIT_MODE_THIRD_PARTY_SLOTS", "en": "Dritte Parteien", "ko": "제3세력", "status": "reviewed"}
+{"key": "T_EDIT_MODE_VOLCANOS", "en": "Vulkan", "ko": "화산", "status": "reviewed"}
+{"key": "DISTANCE_SCALE_NEAR", "en": "Entfernungsskalierung nah", "ko": "거리 배율(근거리)", "status": "reviewed"}
+{"key": "DISTANCE_SCALE_FAR", "en": "Entfernungsskalierung weit", "ko": "거리 배율(원거리)", "status": "reviewed"}
+{"key": "SHOW_MIPMAP_VISUALIZATION", "en": "Mip Map Darstellung", "ko": "밉맵 표시", "status": "reviewed"}
+{"key": "ISLAND_SIZE", "en": "Inselgröße", "ko": "섬 크기", "status": "reviewed"}
+{"key": "CLIME", "en": "Klimazone", "ko": "기후대", "status": "reviewed"}
+{"key": "DIFFICULTY", "en": "Schwierigkeit", "ko": "난이도", "status": "reviewed"}
+{"key": "EASY", "en": "Leicht", "ko": "쉬움", "status": "reviewed"}
+{"key": "MEDIUM", "en": "Mittel", "ko": "보통", "status": "reviewed"}
+{"key": "HARD", "en": "Schwer", "ko": "어려움", "status": "reviewed"}
+{"key": "SEND_EXPLORATION_MESSAGE", "en": "Aufklärungsnachricht", "ko": "정찰 메시지", "status": "reviewed"}
+{"key": "NORTH", "en": "Standard", "ko": "표준", "status": "reviewed"}
+{"key": "SOUTH", "en": "Unterwasser", "ko": "수중", "status": "reviewed"}
+{"key": "ASSET_LIST", "en": "Assetliste", "ko": "에셋 목록", "status": "reviewed"}
+{"key": "SELECTABLE", "en": "Selektierbar", "ko": "선택 가능", "status": "reviewed"}
+{"key": "ADD", "en": "Hinzufügen", "ko": "추가", "status": "reviewed"}
+{"key": "REMOVE", "en": "Entfernen", "ko": "제거", "status": "reviewed"}
+{"key": "CUSTOM_ASSET_PALETTE", "en": "Benutzerdefinierte Asset-Palette", "ko": "사용자 에셋 팔레트", "status": "reviewed"}
+{"key": "VISIBLE", "en": "Sichtbar", "ko": "보임", "status": "reviewed"}
+{"key": "REPLACE_SELECTION", "en": "Auswahl Ersetzen", "ko": "선택 항목 바꾸기", "status": "reviewed"}
+{"key": "TEXTURE_LIST", "en": "Texturliste", "ko": "텍스처 목록", "status": "reviewed"}
+{"key": "TEXTURE_PALETTE", "en": "Benutzerdefinierte Textur-Palette", "ko": "사용자 텍스처 팔레트", "status": "reviewed"}
+{"key": "PICK_THRESHOLD", "en": "Picking Alphagrenze", "ko": "선택 알파 임계값", "status": "reviewed"}
+{"key": "ALLOW_EDITING", "en": "Editieren erlauben", "ko": "편집 허용", "status": "reviewed"}
+{"key": "REVERSE_SORTING", "en": "Sortierung umkehren", "ko": "역순 정렬", "status": "reviewed"}
+{"key": "BRUSH", "en": "Pinsel", "ko": "브러시", "status": "reviewed"}
+{"key": "RADIUS", "en": "Radius", "ko": "반지름", "status": "reviewed"}
+{"key": "DIAMETER", "en": "Durchmesser", "ko": "지름", "status": "reviewed"}
+{"key": "FALLOFF", "en": "Kantenschärfe", "ko": "가장자리 선명도", "status": "reviewed"}
+{"key": "STRENGTH", "en": "Stärke", "ko": "강도", "status": "reviewed"}
+{"key": "BRUSH_LIST", "en": "Pinselliste", "ko": "브러시 목록", "status": "reviewed"}
+{"key": "SHOW_NAMED_OBJECTS_ONLY", "en": "Nur Objekte mit Namen anzeigen", "ko": "이름 있는 오브젝트만 표시", "status": "reviewed"}
+{"key": "OBJECT_LIST", "en": "Objektliste", "ko": "오브젝트 목록", "status": "reviewed"}
+{"key": "SELECT", "en": "Selektieren", "ko": "선택", "status": "reviewed"}
+{"key": "DELETE", "en": "Löschen", "ko": "삭제", "status": "reviewed"}
+{"key": "UPDATE", "en": "Aktualisieren", "ko": "갱신", "status": "reviewed"}
+{"key": "OBJECT", "en": "Objekt", "ko": "오브젝트", "status": "reviewed"}
+{"key": "COUNT", "en": "Anzahl", "ko": "개수", "status": "reviewed"}
+{"key": "VARIATION", "en": "Variation", "ko": "변형", "status": "reviewed"}
+{"key": "PLAYER_ID", "en": "Spieler", "ko": "플레이어", "status": "reviewed"}
+{"key": "NAME", "en": "Name", "ko": "이름", "status": "reviewed"}
+{"key": "HEIGHT_TOOL", "en": "Höhenwerkzeug", "ko": "높이 도구", "status": "reviewed"}
+{"key": "TYPE", "en": "Typ", "ko": "유형", "status": "reviewed"}
+{"key": "HEIGHT", "en": "Höhe", "ko": "높이", "status": "reviewed"}
+{"key": "HEIGHT_TOOLS", "en": "Höhenwerkzeuge", "ko": "높이 도구", "status": "reviewed"}
+{"key": "RAISE", "en": "Anheben / Absenken", "ko": "올리기 / 내리기", "status": "reviewed"}
+{"key": "SET_TO", "en": "Höhe setzen", "ko": "높이 지정", "status": "reviewed"}
+{"key": "SMOOTHEN", "en": "Glätten", "ko": "부드럽게", "status": "reviewed"}
+{"key": "RAISE_TO", "en": "Anheben bis", "ko": "목표까지 올리기", "status": "reviewed"}
+{"key": "LOWER_TO", "en": "Absenken bis", "ko": "목표까지 내리기", "status": "reviewed"}
+{"key": "SPRAY_TOOL_BRUSH_SETTINGS", "en": "SprayTool Einstellungen", "ko": "스프레이 도구 설정", "status": "reviewed"}
+{"key": "ST_TYPE", "en": "Typ", "ko": "유형", "status": "reviewed"}
+{"key": "ST_DENSITY", "en": "Dichte", "ko": "밀도", "status": "reviewed"}
+{"key": "ST_SCALE", "en": "Skalierung", "ko": "배율", "status": "reviewed"}
+{"key": "ST_RND_SCALE", "en": "Skalierugs-Varianz", "ko": "배율 편차", "status": "reviewed"}
+{"key": "ST_PAINT_OVER_EXISTING", "en": "Existierende Objekte übermalen", "ko": "기존 오브젝트 위에 칠하기", "status": "reviewed"}
+{"key": "ST_TYPE_PAINT", "en": "Objekte setzen", "ko": "오브젝트 배치", "status": "reviewed"}
+{"key": "ST_TYPE_REPLACE_GROUP", "en": "Objekte aus Gruppe ersetzen", "ko": "그룹의 오브젝트 교체", "status": "reviewed"}
+{"key": "ST_TYPE_REPLACE_ALL", "en": "Alle Objekte ersetzen", "ko": "모든 오브젝트 교체", "status": "reviewed"}
+{"key": "ST_TYPE_SCALE_GROUP", "en": "Objekte aus Gruppe skalieren", "ko": "그룹의 오브젝트 크기 조절", "status": "reviewed"}
+{"key": "ST_TYPE_SCALE_ALL", "en": "Alle Objekte skalieren", "ko": "모든 오브젝트 크기 조절", "status": "reviewed"}
+{"key": "ST_TYPE_DELETE_GROUP", "en": "Objekte aus Gruppe löschen", "ko": "그룹의 오브젝트 삭제", "status": "reviewed"}
+{"key": "ST_TYPE_DELETE_ALL", "en": "Alle Objekte löschen", "ko": "모든 오브젝트 삭제", "status": "reviewed"}
+{"key": "SPRAY_OBJECT_GROUPS", "en": "Objektgruppen", "ko": "오브젝트 그룹", "status": "reviewed"}
+{"key": "PERCENT", "en": "Prozent", "ko": "퍼센트", "status": "reviewed"}
+{"key": "ADD_GROUP", "en": "Gruppe hinzufügen", "ko": "그룹 추가", "status": "reviewed"}
+{"key": "EDIT_GROUP", "en": "Gruppe editieren", "ko": "그룹 편집", "status": "reviewed"}
+{"key": "DELETE_GROUP", "en": "Gruppe löschen", "ko": "그룹 삭제", "status": "reviewed"}
+{"key": "DELETE_NAMED_GROUP", "en": "Gruppe \"{0}\" löschen?", "ko": "\"{0}\" 그룹을 삭제하시겠습니까?", "status": "reviewed"}
+{"key": "DELETE_ASSET", "en": "Asset aus Gruppe löschen", "ko": "그룹에서 에셋 삭제", "status": "reviewed"}
+{"key": "GROUPS", "en": "Gruppen", "ko": "그룹", "status": "reviewed"}
+{"key": "GROUP_NAME", "en": "Gruppenname", "ko": "그룹 이름", "status": "reviewed"}
+{"key": "ADD_TEXTURE", "en": "Textur hinzufügen", "ko": "텍스처 추가", "status": "reviewed"}
+{"key": "EDIT_TEXTURE", "en": "Textur bearbeiten", "ko": "텍스처 편집", "status": "reviewed"}
+{"key": "DELETE_TEXTURE", "en": "Textur löschen", "ko": "텍스처 삭제", "status": "reviewed"}
+{"key": "LOCK_TEXTURE", "en": "Textur gesperrt", "ko": "텍스처 잠김", "status": "reviewed"}
+{"key": "SHOW_TEXTURE", "en": "Textur sichtbar", "ko": "텍스처 보임", "status": "reviewed"}
+{"key": "SHOW_ONLY_THIS_TEXTURE", "en": "Nur diese Textur anzeigen", "ko": "이 텍스처만 표시", "status": "reviewed"}
+{"key": "SHOW_ALL_TEXTURES", "en": "Alle Texturen anzeigen", "ko": "모든 텍스처 표시", "status": "reviewed"}
+{"key": "ADD_CATEGORY", "en": "Kategorie hinzufügen", "ko": "카테고리 추가", "status": "reviewed"}
+{"key": "EDIT_CATEGORY", "en": "Kategorie bearbeiten", "ko": "카테고리 편집", "status": "reviewed"}
+{"key": "DELETE_CATEGORY", "en": "Kategorie löschen", "ko": "카테고리 삭제", "status": "reviewed"}
+{"key": "DELETE_PALETTE_ASSET", "en": "Asset-Eintrag aus Palette entfernen", "ko": "팔레트에서 에셋 항목 제거", "status": "reviewed"}
+{"key": "DELETE_PALETTE_TEXTURE", "en": "Textur-Eintrag aus Palette entfernen", "ko": "팔레트에서 텍스처 항목 제거", "status": "reviewed"}
+{"key": "ADD_HEIGHT_TOOL", "en": "Höhenwerkzeug hinzufügen", "ko": "높이 도구 추가", "status": "reviewed"}
+{"key": "EDIT_HEIGHT_TOOL", "en": "Höhenwerkzeug editieren", "ko": "높이 도구 편집", "status": "reviewed"}
+{"key": "DELETE_HEIGHT_TOOL", "en": "Höhenwerkzeug löschen", "ko": "높이 도구 삭제", "status": "reviewed"}
+{"key": "ADD_BRUSH", "en": "Pinsel hinzufügen", "ko": "브러시 추가", "status": "reviewed"}
+{"key": "EDIT_BRUSH", "en": "Pinsel bearbeiten", "ko": "브러시 편집", "status": "reviewed"}
+{"key": "DELETE_BRUSH", "en": "Pinsel löschen", "ko": "브러시 삭제", "status": "reviewed"}
+{"key": "CATEGORY_NAME", "en": "Name", "ko": "이름", "status": "reviewed"}
+{"key": "DELETE_NAMED_CATEGORY", "en": "Kategorie \"{0}\" löschen?", "ko": "\"{0}\" 카테고리를 삭제하시겠습니까?", "status": "reviewed"}
+{"key": "NEW_BRUSH", "en": "Neuer Pinsel", "ko": "새 브러시", "status": "reviewed"}
+{"key": "NEW_HEIGHT_TOOL", "en": "Neues Höhenwerkzeug", "ko": "새 높이 도구", "status": "reviewed"}
+{"key": "GUID", "en": "GUID", "ko": "GUID", "status": "reviewed"}
+{"key": "SPLATID", "en": "SplatID", "ko": null, "status": "keep"}
+{"key": "TEXTURE_FILE", "en": "Textur", "ko": "텍스처", "status": "reviewed"}
+{"key": "NORMALMAP_FILE", "en": "Normalmap", "ko": "노멀 맵", "status": "reviewed"}
+{"key": "PARALLAX_FILE", "en": "Parallaxmap", "ko": "패럴랙스 맵", "status": "reviewed"}
+{"key": "MAPPING_PROFILE", "en": "Mapping Profil", "ko": "매핑 프로필", "status": "reviewed"}
+{"key": "INVISIBLE", "en": "Unsichtbar", "ko": "숨김", "status": "reviewed"}
+{"key": "MAP_TO_GUID", "en": "Gemappt auf", "ko": "매핑 대상", "status": "reviewed"}
+{"key": "MEAN_COLOR", "en": "Minimapfarbe", "ko": "미니맵 색", "status": "reviewed"}
+{"key": "GRASS_MESH", "en": "Gras Objekt", "ko": "풀 오브젝트", "status": "reviewed"}
+{"key": "GRASS_TEXTURE", "en": "Gras Textur", "ko": "풀 텍스처", "status": "reviewed"}
+{"key": "HEADER_TEXTURE", "en": "Textur", "ko": "텍스처", "status": "reviewed"}
+{"key": "HEADER_TEXTURE_ALPHA", "en": "Textur-Alpha", "ko": "텍스처 알파", "status": "reviewed"}
+{"key": "HEADER_NORMALMAP", "en": "Normalmap", "ko": "노멀 맵", "status": "reviewed"}
+{"key": "HEADER_NORMALMAP_ALPHA", "en": "Normalmap-Alpha", "ko": "노멀 맵 알파", "status": "reviewed"}
+{"key": "HEADER_PARALLAX", "en": "Parallaxmap", "ko": "패럴랙스 맵", "status": "reviewed"}
+{"key": "HEADER_PARALLAX_ALPHA", "en": "Parallaxmap-Alpha", "ko": "패럴랙스 맵 알파", "status": "reviewed"}
+{"key": "HEADER_GRASS", "en": "Gras", "ko": "풀", "status": "reviewed"}
+{"key": "HEADER_GRASS_ALPHA", "en": "Gras-Alpha", "ko": "풀 알파", "status": "reviewed"}
+{"key": "ENTER_OBJECT_NAME", "en": "Objektnamen festlegen", "ko": "오브젝트 이름 지정", "status": "reviewed"}
+{"key": "OBJECT_NAME", "en": "Name:", "ko": "이름:", "status": "reviewed"}
+{"key": "ISLAND_FILENAME_FILTER", "en": "Anno4 Inseln (*.isd)|*.isd|Alle Dateien (*.*)|*.*", "ko": "Anno4 섬 (*.isd)|*.isd|모든 파일 (*.*)|*.*", "status": "reviewed"}
+{"key": "GROUND_TEXTURE_FILTER", "en": "PNG Dateien (*.png)|*.png|Alle Dateien (*.*)|*.*", "ko": "PNG 파일 (*.png)|*.png|모든 파일 (*.*)|*.*", "status": "reviewed"}
+{"key": "HEIGHTMAP_FILTER", "en": "BMP Dateien (*.bmp)|*.bmp|Alle Dateien (*.*)|*.*", "ko": "BMP 파일 (*.bmp)|*.bmp|모든 파일 (*.*)|*.*", "status": "reviewed"}
+{"key": "MESH_FILTER", "en": "Mesh Dateien (*.rdm)|*.rdm|Alle Dateien (*.*)|*.*", "ko": "메시 파일 (*.rdm)|*.rdm|모든 파일 (*.*)|*.*", "status": "reviewed"}
+{"key": "UNSAVED_CHANGES", "en": "Ungespeicherte Änderungen", "ko": "저장하지 않은 변경 사항", "status": "reviewed"}
+{"key": "WANT_TO_SAVE_CHANGES", "en": "Wollen sie die Änderungen speichern?", "ko": "변경 사항을 저장하시겠습니까?", "status": "reviewed"}
+{"key": "CHANGE_PLAYER_ID", "en": "SpielerID ändern", "ko": "플레이어 ID 변경", "status": "reviewed"}
+{"key": "WANT_TO_CHANGE_PLAYER_I", "en": "Wollen sie die SpielerID der selektierten Objekte ändern?", "ko": "선택한 오브젝트의 플레이어 ID를 바꾸시겠습니까?", "status": "reviewed"}
+{"key": "LIGHT_TYPE_DIRECTION", "en": "Typ && Richtung", "ko": "유형 && 방향", "status": "reviewed"}
+{"key": "LIGHT_TYPE", "en": "Lichttyp", "ko": "조명 유형", "status": "reviewed"}
+{"key": "LIGHT_POSITION", "en": "Position", "ko": "위치", "status": "reviewed"}
+{"key": "LIGHT_DIRECTION", "en": "Richtung", "ko": "방향", "status": "reviewed"}
+{"key": "LIGHT_POINT", "en": "Punkt", "ko": "점광원", "status": "reviewed"}
+{"key": "LIGHT_DIRECTIONAL", "en": "Richtung", "ko": "방향광", "status": "reviewed"}
+{"key": "LIGHT_SPOT", "en": "Spot", "ko": "스폿광", "status": "reviewed"}
+{"key": "LIGHT_COLOR", "en": "Farbe", "ko": "색", "status": "reviewed"}
+{"key": "LIGHT_DIFFUSE", "en": "Diffus", "ko": "확산광", "status": "reviewed"}
+{"key": "LIGHT_AMBIENT", "en": "Ambient", "ko": "주변광", "status": "reviewed"}
+{"key": "LIGHT_SPECULAR", "en": "Spekular", "ko": "반사광", "status": "reviewed"}
+{"key": "LIGHT_PARAMETERS", "en": "Parameter", "ko": "매개변수", "status": "reviewed"}
+{"key": "LIGHT_RANGE", "en": "Range", "ko": "범위", "status": "reviewed"}
+{"key": "LIGHT_THETA", "en": "Theta", "ko": "세타", "status": "reviewed"}
+{"key": "LIGHT_PHI", "en": "Phi", "ko": "파이", "status": "reviewed"}
+{"key": "LIGHT_FALLOFF", "en": "Falloff", "ko": "감쇠 경사", "status": "reviewed"}
+{"key": "LIGHT_ATTENUATION0", "en": "Attenuation 0", "ko": "감쇠 0", "status": "reviewed"}
+{"key": "LIGHT_ATTENUATION1", "en": "Attenuation 1", "ko": "감쇠 1", "status": "reviewed"}
+{"key": "LIGHT_ATTENUATION2", "en": "Attenuation 2", "ko": "감쇠 2", "status": "reviewed"}
+{"key": "LIGHT_CAMERA_PARAMETERS", "en": "Kameraparameter", "ko": "카메라 파라미터", "status": "reviewed"}
+{"key": "LIGHT_BOUND_TO_CAMERA", "en": "An Kamera befestigt", "ko": "카메라에 고정", "status": "reviewed"}
+{"key": "LIGHT_CAMERA_ROT_OFFSET", "en": "Kameraoffset", "ko": "카메라 오프셋", "status": "reviewed"}
+{"key": "RESET", "en": "Zurücksetzen", "ko": "초기화", "status": "reviewed"}
+{"key": "SAVE", "en": "Speichern", "ko": "저장", "status": "reviewed"}
+{"key": "ASSIGN", "en": "Zuweisen", "ko": "지정", "status": "reviewed"}
+{"key": "AMBIENT_MAP_SETTINGS", "en": "AmbientMap Einstellungen", "ko": "앰비언트 맵 설정", "status": "reviewed"}
+{"key": "GLOBAL_AMBIENT_MAPS", "en": "Globale AmbientMaps", "ko": "전역 앰비언트 맵", "status": "reviewed"}
+{"key": "GLOBAL", "en": "Global", "ko": "전역", "status": "reviewed"}
+{"key": "LIGHT", "en": "Licht", "ko": "조명", "status": "reviewed"}
+{"key": "SETTINGS", "en": "Einstellungen", "ko": "설정", "status": "reviewed"}
+{"key": "COLOR", "en": "Farbe", "ko": "색", "status": "reviewed"}
+{"key": "WATERPOLLUTION", "en": "Dystopia/Neutral/Utopia", "ko": "디스토피아/중립/유토피아", "status": "reviewed"}
+{"key": "WAVES", "en": "Wellen", "ko": "파도", "status": "reviewed"}
+{"key": "POWER", "en": "Faktor", "ko": "계수", "status": "reviewed"}
+{"key": "GLOBAL_SETTINGS", "en": "Globale Einstellungen", "ko": "전역 설정", "status": "reviewed"}
+{"key": "DIFFUSE_COLOR", "en": "Diffuse Farbe", "ko": "디퓨즈 색", "status": "reviewed"}
+{"key": "AMBIENT_COLOR", "en": "Ambiente Farbe", "ko": "앰비언트 색", "status": "reviewed"}
+{"key": "BLUR_STRENGTH", "en": "Blur-Stärke", "ko": "블러 강도", "status": "reviewed"}
+{"key": "DEFAULT_NORTH_ISLAND_SETTING", "en": "Default Nordinsel Einstellung", "ko": "북쪽 섬 기본 설정", "status": "reviewed"}
+{"key": "DEFAULT_SOUTH_ISLAND_SETTING", "en": "Default Südinsel Einstellung", "ko": "남쪽 섬 기본 설정", "status": "reviewed"}
+{"key": "POSITION", "en": "Position", "ko": "위치", "status": "reviewed"}
+{"key": "POSITION_X", "en": "Position X", "ko": "위치 X", "status": "reviewed"}
+{"key": "POSITION_Y", "en": "Position Y", "ko": "위치 Y", "status": "reviewed"}
+{"key": "SETTING", "en": "Einstellung", "ko": "설정", "status": "reviewed"}
+{"key": "CAMERA_ROTATION_OFFSET", "en": "Licht-Kamera Offset", "ko": "조명-카메라 오프셋", "status": "reviewed"}
+{"key": "MOOD_COLOR", "en": "Stimmungsfarbe", "ko": "분위기 색", "status": "reviewed"}
+{"key": "MOOD_COLOR_STRENGTH", "en": "Stärke Stimmungsfarbe", "ko": "분위기 색 강도", "status": "reviewed"}
+{"key": "POLLUTION_TEST", "en": "Verschmutzung (Test)", "ko": "오염(테스트)", "status": "reviewed"}
+{"key": "INV_CLOUD_SHADOWS", "en": "Inverse Cloud-Shadows", "ko": "구름 그림자 반전", "status": "reviewed"}
+{"key": "UTOPIA", "en": "Utopie", "ko": "유토피아", "status": "reviewed"}
+{"key": "DYSTOPIA", "en": "Dystopie", "ko": "디스토피아", "status": "reviewed"}
+{"key": "ATMOSPHERE", "en": "Atmosphäre", "ko": "대기", "status": "reviewed"}
+{"key": "DENSITY", "en": "Dichte", "ko": "밀도", "status": "reviewed"}
+{"key": "TURBIDITY", "en": "Turbidity", "ko": "탁도", "status": "reviewed"}
+{"key": "G", "en": "g", "ko": null, "status": "keep"}
+{"key": "SCATTER_START", "en": "Start der Streuung", "ko": "산란 시작", "status": "reviewed"}
+{"key": "SUN_COLOR", "en": "Sonnenfarbe", "ko": "태양 색", "status": "reviewed"}
+{"key": "FOG_HORIZON", "en": "Nebel Horizont", "ko": "안개 지평선", "status": "reviewed"}
+{"key": "FOG_ZENITH", "en": "Nebel Zenith", "ko": "안개 천정", "status": "reviewed"}
+{"key": "SUN_INNER_ANGLE", "en": "Sonne Innenwinkel", "ko": "태양 안쪽 각도", "status": "reviewed"}
+{"key": "SUN_OUTER_ANGLE", "en": "Sonne Außenwinkel", "ko": "태양 바깥쪽 각도", "status": "reviewed"}
+{"key": "SUN_FALL_OFF", "en": "Sonnenabschwächung", "ko": "태양 감쇠", "status": "reviewed"}
+{"key": "HORIZON_FALL_OFF", "en": "Abschwächung zum Zenith", "ko": "천정 방향 감쇠", "status": "reviewed"}
+{"key": "DISTANCE_FALL_OFF", "en": "Streuungsabschwächung", "ko": "산란 감쇠", "status": "reviewed"}
+{"key": "CLOUD_COLOR", "en": "Wolkenfarbe", "ko": "구름 색", "status": "reviewed"}
+{"key": "CLOUD_DENSITY", "en": "Wolkendichte", "ko": "구름 밀도", "status": "reviewed"}
+{"key": "SEA_WATER", "en": "Meerwasser", "ko": "바닷물", "status": "reviewed"}
+{"key": "WAVE_LENGTH_LARGE", "en": "Breite großer Wellen", "ko": "큰 파도 폭", "status": "reviewed"}
+{"key": "WAVE_LENGTH_MEDIUM", "en": "Breite kleiner Wellen", "ko": "작은 파도 폭", "status": "reviewed"}
+{"key": "WAVE_HEIGHT_LARGE", "en": "Höhe großer Wellen", "ko": "큰 파도 높이", "status": "reviewed"}
+{"key": "WAVE_HEIGHT_MEDIUM", "en": "Höhe kleiner Wellen", "ko": "작은 파도 높이", "status": "reviewed"}
+{"key": "WAVE_SPEED0_LARGE", "en": "Geschw. 1 großer Wellen", "ko": "큰 파도 속도 1", "status": "reviewed"}
+{"key": "WAVE_SPEED0_MEDIUM", "en": "Geschw. 1 kleiner Wellen", "ko": "작은 파도 속도 1", "status": "reviewed"}
+{"key": "WAVE_SPEED1_LARGE", "en": "Geschw. 2 großer Wellen", "ko": "큰 파도 속도 2", "status": "reviewed"}
+{"key": "WAVE_SPEED1_MEDIUM", "en": "Geschw. 2 kleiner Wellen", "ko": "작은 파도 속도 2", "status": "reviewed"}
+{"key": "WAVE_CHOPPINESS", "en": "Rauheit", "ko": "거칠기", "status": "reviewed"}
+{"key": "MAX_WATER_DEPTH", "en": "Max. Wassertiefe", "ko": "최대 수심", "status": "reviewed"}
+{"key": "LIGHT_ABSORPTION_EXPONENT", "en": "Licht Absorptions Exponent", "ko": "빛 흡수 지수", "status": "reviewed"}
+{"key": "LIGHT_DEPTH", "en": "Licht Tiefe", "ko": "빛 깊이", "status": "reviewed"}
+{"key": "VIEW_DEPTH", "en": "Sicht Tiefe", "ko": "시야 깊이", "status": "reviewed"}
+{"key": "VIEW_DEPTH_EXPONENT", "en": "Sicht Tiefe Exponent", "ko": "시야 깊이 지수", "status": "reviewed"}
+{"key": "SCATTERING", "en": "Streuung", "ko": "산란", "status": "reviewed"}
+{"key": "ABOVE_WATER", "en": "Über Wasser", "ko": "물 위", "status": "reviewed"}
+{"key": "UNDER_WATER", "en": "Unter Wasser", "ko": "물속", "status": "reviewed"}
+{"key": "DOF_FOCUS_DISTANCE", "en": "DOF Fokus Entfernung", "ko": "DOF 초점 거리", "status": "reviewed"}
+{"key": "LAKE_WATER", "en": "Seewasser", "ko": "호숫물", "status": "reviewed"}
+{"key": "WIND", "en": "Wind", "ko": "바람", "status": "reviewed"}
+{"key": "DIRECTION", "en": "Richtung", "ko": "방향", "status": "reviewed"}
+{"key": "STORM", "en": "Sturm", "ko": "폭풍", "status": "reviewed"}
+{"key": "CURRENT", "en": "Strömung", "ko": "흐름", "status": "reviewed"}
+{"key": "TORRENT", "en": "Reißender Strom", "ko": "급류", "status": "reviewed"}
+{"key": "CHUNK_RESOLUTION", "en": "Auflösung:", "ko": "해상도:", "status": "reviewed"}
+{"key": "WAVE_SETTINGS", "en": "Einstellungen", "ko": "설정", "status": "reviewed"}
+{"key": "MIN_WAVE_WIDTH", "en": "Minimale Wellenbreite", "ko": "최소 파도 폭", "status": "reviewed"}
+{"key": "MAX_WAVE_WIDTH", "en": "Maximale Wellenbreite", "ko": "최대 파도 폭", "status": "reviewed"}
+{"key": "MIN_WAVE_LENGTH", "en": "Minimale Wellenlänge", "ko": "최소 파장", "status": "reviewed"}
+{"key": "MAX_WAVE_LENGTH", "en": "Maximale Wellenlänge", "ko": "최대 파장", "status": "reviewed"}
+{"key": "MIN_WAVE_LIFETIME", "en": "Minimale Wellenlebensdauer", "ko": "최소 파도 수명", "status": "reviewed"}
+{"key": "MAX_WAVE_LIFETIME", "en": "Maximale Wellenlebensdauer", "ko": "최대 파도 수명", "status": "reviewed"}
+{"key": "HEIGHT_FACTOR", "en": "Höhenfaktor", "ko": "높이 계수", "status": "reviewed"}
+{"key": "MIN_WAVE_SPAWNDELAY", "en": "Minimale Zeit zwischen Wellen", "ko": "파도 사이 최소 시간", "status": "reviewed"}
+{"key": "MAX_WAVE_SPAWNDELAY", "en": "Maximale Zeit zwischen Wellen", "ko": "파도 사이 최대 시간", "status": "reviewed"}
+{"key": "SEED", "en": "Wellen pro Grid-Breite", "ko": "그리드 폭당 파도 수", "status": "reviewed"}
+{"key": "SPRAY", "en": "Gischt", "ko": "물보라", "status": "reviewed"}
+{"key": "ADD_SETTING", "en": "Hinzufügen", "ko": "추가", "status": "reviewed"}
+{"key": "DELETE_SETTING", "en": "Löschen", "ko": "삭제", "status": "reviewed"}
+{"key": "COPY_SETTING", "en": "Kopieren", "ko": "복사", "status": "reviewed"}
+{"key": "PASTE_SETTING", "en": "Einfügen", "ko": "붙여넣기", "status": "reviewed"}
+{"key": "REPLACE_SETTING", "en": "Ersetzen", "ko": "교체", "status": "reviewed"}
+{"key": "DELETE_NAMED_SETTING", "en": "Setting \"{0}\" löschen?", "ko": "\"{0}\" 설정을 삭제하시겠습니까?", "status": "reviewed"}
+{"key": "EDIT_SETTING", "en": "Editieren", "ko": "편집", "status": "reviewed"}
+{"key": "ITEMCOPY", "en": "_Kopie", "ko": null, "status": "keep"}
+{"key": "SETTING_NAME", "en": "Name", "ko": "이름", "status": "reviewed"}
+{"key": "SHORTCUTS", "en": "Shortcuts", "ko": "단축키", "status": "reviewed"}
+{"key": "ACTION", "en": "Aktion", "ko": "동작", "status": "reviewed"}
+{"key": "SHORTCUT", "en": "Shortcut", "ko": "단축키", "status": "reviewed"}
+{"key": "CLOSE", "en": "Schließen", "ko": "닫기", "status": "reviewed"}
+{"key": "TEXTURE", "en": "Textur", "ko": "텍스처", "status": "reviewed"}
+{"key": "MIN", "en": "Min", "ko": "최소", "status": "reviewed"}
+{"key": "MAX", "en": "Max", "ko": "최대", "status": "reviewed"}
+{"key": "TOTAL_TEXTURES_IN_CHUNK", "en": "Anzahl Texturen im Chunk", "ko": "청크의 텍스처 수", "status": "reviewed"}
+{"key": "LAKE_SETTINGS", "en": "Einstellungen", "ko": "설정", "status": "reviewed"}
+{"key": "ALPHA", "en": "Alpha", "ko": "알파", "status": "reviewed"}
+{"key": "MAX_DEPTH", "en": "Tiefe", "ko": "깊이", "status": "reviewed"}
+{"key": "LAKE_HEIGHT", "en": "Seehöhe", "ko": "호수 높이", "status": "reviewed"}
+{"key": "DAM_OFFSET", "en": "Damm Offset", "ko": "댐 오프셋", "status": "reviewed"}
+{"key": "RIVER_SETTINGS", "en": "Einstellungen", "ko": "설정", "status": "reviewed"}
+{"key": "RIVER_HEIGHT", "en": "Fluss Höhe", "ko": "강 높이", "status": "reviewed"}
+{"key": "RIVER_DEPTH", "en": "Fluss Tiefe", "ko": "강 깊이", "status": "reviewed"}
+{"key": "SANDBANK_SETTINGS", "en": "Einstellungen", "ko": "설정", "status": "reviewed"}
+{"key": "VELOCITY", "en": "Geschwindigkeit", "ko": "속도", "status": "reviewed"}
+{"key": "FOGBANK_SETTINGS", "en": "Einstellungen", "ko": "설정", "status": "reviewed"}
+{"key": "LIFETIME", "en": "Lebensdauer", "ko": "수명", "status": "reviewed"}
+{"key": "SIZE", "en": "Größe", "ko": "크기", "status": "reviewed"}
+{"key": "DEFLECTION", "en": "Ablenkung", "ko": "편향", "status": "reviewed"}
+{"key": "TRANSPARENCY", "en": "Transparenz", "ko": "투명도", "status": "reviewed"}
+{"key": "CHECK", "en": "Prüfen", "ko": "검사", "status": "reviewed"}
+{"key": "ADD_BUILDING", "en": "Gebäude setzen", "ko": "건물 놓기", "status": "reviewed"}
+{"key": "ADD_GATE", "en": "Tor setzen", "ko": "문 놓기", "status": "reviewed"}
+{"key": "ADD_STREET", "en": "Straße setzen", "ko": "도로 놓기", "status": "reviewed"}
+{"key": "ADD_SLOT", "en": "Slot Hinzufügen", "ko": "슬롯 추가", "status": "reviewed"}
+{"key": "REMOVE_SLOT", "en": "Slot löschen", "ko": "슬롯 삭제", "status": "reviewed"}
+{"key": "SLOT", "en": "Slot", "ko": "슬롯", "status": "reviewed"}
+{"key": "SLOT_BUILDING", "en": "Gebäude", "ko": "건물", "status": "reviewed"}
+{"key": "SLOT_GATE", "en": "Tor", "ko": "문", "status": "reviewed"}
+{"key": "SLOT_STREET", "en": "Straße", "ko": "도로", "status": "reviewed"}
+{"key": "GROUP", "en": "Gruppe", "ko": "그룹", "status": "reviewed"}
+{"key": "RecordingForm", "en": "Record Tool", "ko": "녹화 도구", "status": "reviewed"}
+{"key": "START", "en": "REC", "ko": "녹화", "status": "reviewed"}
+{"key": "STOP", "en": "Stop", "ko": "정지", "status": "reviewed"}
+{"key": "PLAY", "en": "Play", "ko": "재생", "status": "reviewed"}
+{"key": "INTERVAL", "en": "Intervall", "ko": "간격", "status": "reviewed"}
+{"key": "ADD_RECORDSET", "en": "Table create", "ko": "테이블 생성", "status": "reviewed"}
+{"key": "RENAME_RECORDSET", "en": "Table name", "ko": "테이블 이름", "status": "reviewed"}
+{"key": "DELETE_RECORDSET", "en": "Table delete", "ko": "테이블 삭제", "status": "reviewed"}
+{"key": "NAME_OBJECT", "en": "Object name", "ko": "오브젝트 이름", "status": "reviewed"}
+{"key": "RECORDSET_VISIBLE", "en": "Table visible", "ko": "테이블 표시", "status": "reviewed"}
+{"key": "MAIN_RECORDSET_NODE", "en": "Startknoten", "ko": "시작 노드", "status": "reviewed"}
+{"key": "RECORD_IGNORE_COLLISSION", "en": "Ignore Blocking", "ko": "차단 무시", "status": "reviewed"}
+{"key": "RECORDSETITEM_COPY", "en": "Copy Item", "ko": "항목 복사", "status": "reviewed"}
+{"key": "RECORDSETITEM_CUT", "en": "Cut Item", "ko": "항목 자르기", "status": "reviewed"}
+{"key": "RECORDSETITEM_PASTE", "en": "Paste Item", "ko": "항목 붙여넣기", "status": "reviewed"}
+{"key": "RECORD_STREET_MARK", "en": "Mark Street", "ko": "도로 표시", "status": "reviewed"}
+{"key": "DELETE_NAMED_LIST", "en": "Liste \"{0}\" löschen?", "ko": "\"{0}\" 목록을 삭제하시겠습니까?", "status": "reviewed"}
+{"key": "DELETE_LIST", "en": "Table delete", "ko": "테이블 삭제", "status": "reviewed"}
+{"key": "DELETE_RECORDELEMENT", "en": "Object delete", "ko": "오브젝트 삭제", "status": "reviewed"}
+{"key": "ENTER_RECORDSET_NAME", "en": "Add Tablename", "ko": "테이블 이름 입력", "status": "reviewed"}
+{"key": "RECORDSET_NAME", "en": "Tablename:", "ko": "테이블 이름:", "status": "reviewed"}
+{"key": "RECORDSET_CENTRAL_POSITION", "en": "Zentrale Position", "ko": "중앙 위치", "status": "reviewed"}
+{"key": "RECORDSET_ALLWAYS_VISIBLE", "en": "Table visible", "ko": "테이블 표시", "status": "reviewed"}
+{"key": "RECORD_DEPENDENCYNAME", "en": "Tables link", "ko": "테이블 연결", "status": "reviewed"}
+{"key": "RECORD_SETON_WATER", "en": "Claim Water", "ko": "수면 점유", "status": "reviewed"}
+{"key": "PROPERTIES", "en": "Eigenschaften", "ko": "속성", "status": "reviewed"}
+{"key": "MULTISELECTION", "en": "Multiselektion", "ko": "다중 선택", "status": "reviewed"}
+{"key": "INSTANCING_OBJECTS", "en": "Instancing Objekte", "ko": "인스턴싱 오브젝트", "status": "reviewed"}
+{"key": "ROTATED_INSTANCING_OBJECTS", "en": "Rotierte Instancing Objekte", "ko": "회전된 인스턴싱 오브젝트", "status": "reviewed"}
+{"key": "INSTANCING", "en": "Instancing", "ko": "인스턴싱", "status": "reviewed"}
+{"key": "FILENAME", "en": "Datei", "ko": "파일", "status": "reviewed"}
+{"key": "LAYERS", "en": "Ebenen", "ko": "레이어", "status": "reviewed"}
+{"key": "SHOW_ALL_LAYERS", "en": "Alle Ebenen anzeigen", "ko": "모든 레이어 표시", "status": "reviewed"}
+{"key": "AUTOMATIC_GRID", "en": "Automatisches Raster", "ko": "자동 격자", "status": "reviewed"}
+{"key": "HEIGHT_OFFSET", "en": "Höhenverschiebung", "ko": "높이 오프셋", "status": "reviewed"}
+{"key": "CALCULATE", "en": "Berechnen", "ko": "계산", "status": "reviewed"}
+{"key": "CELL_SIZE", "en": "Zellengröße", "ko": "셀 크기", "status": "reviewed"}
+{"key": "DEEP", "en": "Tiefe", "ko": "깊이", "status": "reviewed"}
+{"key": "MIN_DEEP", "en": "Min. Tiefe", "ko": "최소 깊이", "status": "reviewed"}
+{"key": "WATER_LAYER_CORAL_FISH", "en": "Korallen", "ko": "산호", "status": "reviewed"}
+{"key": "WATER_LAYER_SHARK", "en": "Haie", "ko": "상어", "status": "reviewed"}
+{"key": "WATER_LAYER_SWARM", "en": "Schwärme", "ko": "물고기 떼", "status": "reviewed"}
+{"key": "BIRD_LAYER", "en": "Vögel", "ko": "새", "status": "reviewed"}
+{"key": "BIRD_LAYER_WATER_RANGE", "en": "Vögel in Wassernähe", "ko": "물가의 새", "status": "reviewed"}
+{"key": "DEEP_SEA", "en": "Tiefsee", "ko": "심해", "status": "reviewed"}
+{"key": "GridSettingsForm", "en": "(Höhen)Pfadblocker", "ko": "(높이) 경로 차단기", "status": "reviewed"}
+{"key": "PATHBLOCKER", "en": "Pfadblocker (Einheiten)", "ko": "경로 차단기(유닛)", "status": "reviewed"}
+{"key": "HEIGHTPATHBLOCKER", "en": "Höhenblocker (U-Boote oder Luftschiffe)", "ko": "높이 차단기(잠수정 또는 비행선)", "status": "reviewed"}
+{"key": "SHOW_BLOCKING_PLANE", "en": "Blocker Ebene anzeigen", "ko": "차단 평면 표시", "status": "reviewed"}
+{"key": "SHOW_ALL_PATH_BLOCKINGS", "en": "Alle Blocker anzeigen", "ko": "모든 차단기 표시", "status": "reviewed"}
+{"key": "ENABLE", "en": "Aktivieren", "ko": "활성화", "status": "reviewed"}
+{"key": "MINUTES", "en": "Minuten", "ko": "분", "status": "reviewed"}

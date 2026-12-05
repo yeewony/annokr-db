@@ -1,0 +1,396 @@
+{"key": "3002996", "en": "[GUIDNAME 5100007]", "ko": null, "status": "keep"}
+{"key": "3000033", "en": "[GUIDNAME 5100007]", "ko": null, "status": "keep"}
+{"key": "3000482", "en": "[GUIDNAME 5100131]", "ko": null, "status": "keep"}
+{"key": "3000483", "en": "[GUIDNAME 5100132]", "ko": null, "status": "keep"}
+{"key": "3000564", "en": "[GUIDNAME 5100136]", "ko": null, "status": "keep"}
+{"key": "3000565", "en": "[GUIDNAME 5100137]", "ko": null, "status": "keep"}
+{"key": "3000566", "en": "[GUIDNAME 5100138]", "ko": null, "status": "keep"}
+{"key": "3000066", "en": "[GUIDNAME 5100031]", "ko": null, "status": "keep"}
+{"key": "3000560", "en": "[GUIDNAME 5100133]", "ko": null, "status": "keep"}
+{"key": "3000561", "en": "[GUIDNAME 5100134]", "ko": null, "status": "keep"}
+{"key": "3000567", "en": "[GUIDNAME 5100139]", "ko": null, "status": "keep"}
+{"key": "3000568", "en": "[GUIDNAME 5100140]", "ko": null, "status": "keep"}
+{"key": "3000569", "en": "[GUIDNAME 5100141]", "ko": null, "status": "keep"}
+{"key": "3000573", "en": "NO LOCA TestSession1", "ko": null, "status": "keep"}
+{"key": "3000574", "en": "NO LOCA TestSession2", "ko": null, "status": "keep"}
+{"key": "3000575", "en": "NO LOCA TestSession3", "ko": null, "status": "keep"}
+{"key": "3000805", "en": "Guilt Trip", "ko": "죄책감", "status": "reviewed"}
+{"key": "3000806", "en": "Stuck", "ko": "발 묶임", "status": "reviewed"}
+{"key": "3000807", "en": "Deal with the Devil", "ko": "악마와의 거래", "status": "reviewed"}
+{"key": "3000808", "en": "Personal Fleet", "ko": "개인 함대", "status": "reviewed"}
+{"key": "3000809", "en": "Military Cooperation", "ko": "군사 협력", "status": "reviewed"}
+{"key": "3000810", "en": "Skeleton Crew", "ko": "최소 인원", "status": "reviewed"}
+{"key": "3000811", "en": "Arms Trade", "ko": "무기 거래", "status": "reviewed"}
+{"key": "3000812", "en": "Just a Small Fish", "ko": "그저 잔챙이", "status": "reviewed"}
+{"key": "3000813", "en": "Making a Killing", "ko": "떼돈 벌기", "status": "reviewed"}
+{"key": "3000783", "en": "Shortcut", "ko": "지름길", "status": "reviewed"}
+{"key": "3000784", "en": "Recycling", "ko": "재활용", "status": "reviewed"}
+{"key": "3000785", "en": "The Opportunist", "ko": "기회주의자", "status": "reviewed"}
+{"key": "3002848", "en": "Officially Sanctioned", "ko": "공식 승인", "status": "reviewed"}
+{"key": "3002849", "en": "Hazard Pay", "ko": "위험 수당", "status": "reviewed"}
+{"key": "3002850", "en": "Posing As the Saviour", "ko": "구원자 행세", "status": "reviewed"}
+{"key": "3000418", "en": "The Better Defense", "ko": "최선의 방어", "status": "reviewed"}
+{"key": "3000641", "en": "Military Intervention", "ko": "군사 개입", "status": "reviewed"}
+{"key": "3000642", "en": "Ruining the Countryside", "ko": "망가지는 시골", "status": "reviewed"}
+{"key": "3000643", "en": "Outlaws", "ko": "무법자들", "status": "reviewed"}
+{"key": "3000644", "en": "Bottleneck", "ko": "병목", "status": "reviewed"}
+{"key": "3000645", "en": "Dangerous Innovations", "ko": "위험한 혁신", "status": "reviewed"}
+{"key": "3000646", "en": "Bounty Hunter", "ko": "현상금 사냥꾼", "status": "reviewed"}
+{"key": "3000647", "en": "Self-Defense", "ko": "자기방어", "status": "reviewed"}
+{"key": "3000648", "en": "Friendly Fire", "ko": "아군 사격", "status": "reviewed"}
+{"key": "3000780", "en": "Irresponsible Business", "ko": "무책임한 사업", "status": "reviewed"}
+{"key": "3000781", "en": "Cost-Cutting", "ko": "비용 절감", "status": "reviewed"}
+{"key": "3000782", "en": "Profiling", "ko": "이름 알리기", "status": "reviewed"}
+{"key": "3002866", "en": "Metal Skeleton", "ko": "금속 뼈대", "status": "reviewed"}
+{"key": "3002867", "en": "Undermining Monopolies", "ko": "독점 흔들기", "status": "reviewed"}
+{"key": "3002868", "en": "Squandering", "ko": "낭비", "status": "reviewed"}
+{"key": "3002869", "en": "Two Mines, One Stone", "ko": "돌 하나로 기뢰 둘", "status": "reviewed"}
+{"key": "3002870", "en": "Disarmament", "ko": "무장 해제", "status": "reviewed"}
+{"key": "3002871", "en": "Humanitarian", "ko": "인도주의자", "status": "reviewed"}
+{"key": "3001612", "en": "Empty Threats", "ko": "공허한 위협", "status": "reviewed"}
+{"key": "3001620", "en": "A Sign of Goodwill", "ko": "선의의 표시", "status": "reviewed"}
+{"key": "3001621", "en": "Dead in the Water", "ko": "오도 가도 못함", "status": "reviewed"}
+{"key": "3000845", "en": "Fire at Will", "ko": "자유 사격", "status": "reviewed"}
+{"key": "3000846", "en": "Bang for your Buck", "ko": "본전 뽑기", "status": "reviewed"}
+{"key": "3000847", "en": "Guns Blazing", "ko": "맹렬한 포화", "status": "reviewed"}
+{"key": "3000848", "en": "Generous Offer", "ko": "후한 제안", "status": "reviewed"}
+{"key": "3000849", "en": "Have Your Back", "ko": "뒤는 맡겨", "status": "reviewed"}
+{"key": "3000850", "en": "Commander", "ko": "사령관", "status": "reviewed"}
+{"key": "3000851", "en": "Lesser Evil", "ko": "차악", "status": "reviewed"}
+{"key": "3000852", "en": "Kicking When Down", "ko": "쓰러진 자 걷어차기", "status": "reviewed"}
+{"key": "3000853", "en": "Hook, Line and Sinker", "ko": "보기 좋게 걸려듦", "status": "reviewed"}
+{"key": "3000854", "en": "Repairs 2.0", "ko": "수리 2.0", "status": "reviewed"}
+{"key": "3000855", "en": "Looking out for You", "ko": "든든한 보호", "status": "reviewed"}
+{"key": "3000856", "en": "Showing Responsibility", "ko": "책임감", "status": "reviewed"}
+{"key": "3000857", "en": "Shepherd", "ko": "양치기", "status": "reviewed"}
+{"key": "3000858", "en": "Fast & Fully Guarded", "ko": "신속하고 철통같이", "status": "reviewed"}
+{"key": "3000859", "en": "Slow and Steady", "ko": "느려도 꾸준히", "status": "reviewed"}
+{"key": "3000860", "en": "In Theory", "ko": "이론상으로는", "status": "reviewed"}
+{"key": "3000861", "en": "Diva", "ko": "디바", "status": "reviewed"}
+{"key": "3000862", "en": "Brand New Day", "ko": "새로운 날", "status": "reviewed"}
+{"key": "3001613", "en": "White Flag", "ko": "백기", "status": "reviewed"}
+{"key": "3001622", "en": "Safari", "ko": "사파리", "status": "reviewed"}
+{"key": "3001624", "en": "Non-Combatants in Crossfire", "ko": "교전 속 민간인", "status": "reviewed"}
+{"key": "3001884", "en": "Switching Sides", "ko": "변절", "status": "reviewed"}
+{"key": "3001885", "en": "It's Not Over Yet", "ko": "아직 안 끝났다", "status": "reviewed"}
+{"key": "3001886", "en": "Successor", "ko": "후계자", "status": "reviewed"}
+{"key": "3001106", "en": "[GUIDNAME 3000805]", "ko": null, "status": "keep"}
+{"key": "3001107", "en": "[GUIDNAME 3000806]", "ko": null, "status": "keep"}
+{"key": "3001108", "en": "[GUIDNAME 3000807]", "ko": null, "status": "keep"}
+{"key": "3001109", "en": "[GUIDNAME 3000808]", "ko": null, "status": "keep"}
+{"key": "3001110", "en": "[GUIDNAME 3000809]", "ko": null, "status": "keep"}
+{"key": "3001111", "en": "[GUIDNAME 3000810]", "ko": null, "status": "keep"}
+{"key": "3001112", "en": "[GUIDNAME 3000811]", "ko": null, "status": "keep"}
+{"key": "3001113", "en": "[GUIDNAME 3000812]", "ko": null, "status": "keep"}
+{"key": "3001114", "en": "[GUIDNAME 3000813]", "ko": null, "status": "keep"}
+{"key": "3001103", "en": "[GUIDNAME 3000783]", "ko": null, "status": "keep"}
+{"key": "3001104", "en": "[GUIDNAME 3000784]", "ko": null, "status": "keep"}
+{"key": "3001105", "en": "[GUIDNAME 3000785]", "ko": null, "status": "keep"}
+{"key": "3002851", "en": "[GUIDNAME 3002848]", "ko": null, "status": "keep"}
+{"key": "3002852", "en": "[GUIDNAME 3002849]", "ko": null, "status": "keep"}
+{"key": "3002853", "en": "[GUIDNAME 3002850]", "ko": null, "status": "keep"}
+{"key": "3001091", "en": "[GUIDNAME 3000418]", "ko": null, "status": "keep"}
+{"key": "3001092", "en": "[GUIDNAME 3000641]", "ko": null, "status": "keep"}
+{"key": "3001093", "en": "[GUIDNAME 3000642]", "ko": null, "status": "keep"}
+{"key": "3001094", "en": "[GUIDNAME 3000643]", "ko": null, "status": "keep"}
+{"key": "3001095", "en": "[GUIDNAME 3000644]", "ko": null, "status": "keep"}
+{"key": "3001096", "en": "[GUIDNAME 3000645]", "ko": null, "status": "keep"}
+{"key": "3001097", "en": "[GUIDNAME 3000646]", "ko": null, "status": "keep"}
+{"key": "3001098", "en": "[GUIDNAME 3000647]", "ko": null, "status": "keep"}
+{"key": "3001099", "en": "[GUIDNAME 3000648]", "ko": null, "status": "keep"}
+{"key": "3001100", "en": "[GUIDNAME 3000780]", "ko": null, "status": "keep"}
+{"key": "3001101", "en": "[GUIDNAME 3000781]", "ko": null, "status": "keep"}
+{"key": "3001102", "en": "[GUIDNAME 3000782]", "ko": null, "status": "keep"}
+{"key": "3002872", "en": "[GUIDNAME 3002866]", "ko": null, "status": "keep"}
+{"key": "3002873", "en": "[GUIDNAME 3002867]", "ko": null, "status": "keep"}
+{"key": "3002874", "en": "[GUIDNAME 3002868]", "ko": null, "status": "keep"}
+{"key": "3002875", "en": "[GUIDNAME 3002869]", "ko": null, "status": "keep"}
+{"key": "3002876", "en": "[GUIDNAME 3002870]", "ko": null, "status": "keep"}
+{"key": "3002877", "en": "[GUIDNAME 3002871]", "ko": null, "status": "keep"}
+{"key": "3001851", "en": "[GUIDNAME 3001612]", "ko": null, "status": "keep"}
+{"key": "3001862", "en": "[GUIDNAME 3001620]", "ko": null, "status": "keep"}
+{"key": "3001873", "en": "[GUIDNAME 3001621]", "ko": null, "status": "keep"}
+{"key": "3001115", "en": "[GUIDNAME 3000845]", "ko": null, "status": "keep"}
+{"key": "3001116", "en": "[GUIDNAME 3000846]", "ko": null, "status": "keep"}
+{"key": "3001117", "en": "[GUIDNAME 3000847]", "ko": null, "status": "keep"}
+{"key": "3001118", "en": "[GUIDNAME 3000848]", "ko": null, "status": "keep"}
+{"key": "3001119", "en": "[GUIDNAME 3000849]", "ko": null, "status": "keep"}
+{"key": "3001120", "en": "[GUIDNAME 3000850]", "ko": null, "status": "keep"}
+{"key": "3001121", "en": "[GUIDNAME 3000851]", "ko": null, "status": "keep"}
+{"key": "3001122", "en": "[GUIDNAME 3000852]", "ko": null, "status": "keep"}
+{"key": "3001123", "en": "[GUIDNAME 3000853]", "ko": null, "status": "keep"}
+{"key": "3001124", "en": "[GUIDNAME 3000854]", "ko": null, "status": "keep"}
+{"key": "3001125", "en": "[GUIDNAME 3000855]", "ko": null, "status": "keep"}
+{"key": "3001126", "en": "[GUIDNAME 3000856]", "ko": null, "status": "keep"}
+{"key": "3001127", "en": "[GUIDNAME 3000857]", "ko": null, "status": "keep"}
+{"key": "3001128", "en": "[GUIDNAME 3000858]", "ko": null, "status": "keep"}
+{"key": "3001129", "en": "[GUIDNAME 3000859]", "ko": null, "status": "keep"}
+{"key": "3001130", "en": "[GUIDNAME 3000860]", "ko": null, "status": "keep"}
+{"key": "3001131", "en": "[GUIDNAME 3000861]", "ko": null, "status": "keep"}
+{"key": "3001132", "en": "[GUIDNAME 3000862]", "ko": null, "status": "keep"}
+{"key": "3001887", "en": "[GUIDNAME 3001613]", "ko": null, "status": "keep"}
+{"key": "3001909", "en": "[GUIDNAME 3001622]", "ko": null, "status": "keep"}
+{"key": "3001920", "en": "[GUIDNAME 3001624]", "ko": null, "status": "keep"}
+{"key": "3001932", "en": "[GUIDNAME 3001884]", "ko": null, "status": "keep"}
+{"key": "3001943", "en": "[GUIDNAME 3001885]", "ko": null, "status": "keep"}
+{"key": "3001954", "en": "[GUIDNAME 3001886]", "ko": null, "status": "keep"}
+{"key": "3001148", "en": "[GUIDNAME 3000805]", "ko": null, "status": "keep"}
+{"key": "3001149", "en": "[GUIDNAME 3000806]", "ko": null, "status": "keep"}
+{"key": "3001150", "en": "[GUIDNAME 3000807]", "ko": null, "status": "keep"}
+{"key": "3001151", "en": "[GUIDNAME 3000808]", "ko": null, "status": "keep"}
+{"key": "3001152", "en": "[GUIDNAME 3000809]", "ko": null, "status": "keep"}
+{"key": "3001153", "en": "[GUIDNAME 3000810]", "ko": null, "status": "keep"}
+{"key": "3001154", "en": "[GUIDNAME 3000811]", "ko": null, "status": "keep"}
+{"key": "3001155", "en": "[GUIDNAME 3000812]", "ko": null, "status": "keep"}
+{"key": "3001156", "en": "[GUIDNAME 3000813]", "ko": null, "status": "keep"}
+{"key": "3001145", "en": "[GUIDNAME 3000783]", "ko": null, "status": "keep"}
+{"key": "3001146", "en": "[GUIDNAME 3000784]", "ko": null, "status": "keep"}
+{"key": "3001147", "en": "[GUIDNAME 3000785]", "ko": null, "status": "keep"}
+{"key": "3002854", "en": "[GUIDNAME 3002848]", "ko": null, "status": "keep"}
+{"key": "3002855", "en": "[GUIDNAME 3002849]", "ko": null, "status": "keep"}
+{"key": "3002856", "en": "[GUIDNAME 3002850]", "ko": null, "status": "keep"}
+{"key": "3001133", "en": "[GUIDNAME 3000418]", "ko": null, "status": "keep"}
+{"key": "3001134", "en": "[GUIDNAME 3000641]", "ko": null, "status": "keep"}
+{"key": "3001135", "en": "[GUIDNAME 3000642]", "ko": null, "status": "keep"}
+{"key": "3001136", "en": "[GUIDNAME 3000643]", "ko": null, "status": "keep"}
+{"key": "3001137", "en": "[GUIDNAME 3000644]", "ko": null, "status": "keep"}
+{"key": "3001138", "en": "[GUIDNAME 3000645]", "ko": null, "status": "keep"}
+{"key": "3001139", "en": "[GUIDNAME 3000646]", "ko": null, "status": "keep"}
+{"key": "3001140", "en": "[GUIDNAME 3000647]", "ko": null, "status": "keep"}
+{"key": "3001141", "en": "[GUIDNAME 3000648]", "ko": null, "status": "keep"}
+{"key": "3001142", "en": "[GUIDNAME 3000780]", "ko": null, "status": "keep"}
+{"key": "3001143", "en": "[GUIDNAME 3000781]", "ko": null, "status": "keep"}
+{"key": "3001144", "en": "[GUIDNAME 3000782]", "ko": null, "status": "keep"}
+{"key": "3002878", "en": "[GUIDNAME 3002866]", "ko": null, "status": "keep"}
+{"key": "3002879", "en": "[GUIDNAME 3002867]", "ko": null, "status": "keep"}
+{"key": "3002880", "en": "[GUIDNAME 3002868]", "ko": null, "status": "keep"}
+{"key": "3002881", "en": "[GUIDNAME 3002869]", "ko": null, "status": "keep"}
+{"key": "3002882", "en": "[GUIDNAME 3002870]", "ko": null, "status": "keep"}
+{"key": "3002883", "en": "[GUIDNAME 3002871]", "ko": null, "status": "keep"}
+{"key": "3001852", "en": "[GUIDNAME 3001612]", "ko": null, "status": "keep"}
+{"key": "3001863", "en": "[GUIDNAME 3001620]", "ko": null, "status": "keep"}
+{"key": "3001874", "en": "[GUIDNAME 3001621]", "ko": null, "status": "keep"}
+{"key": "3001157", "en": "[GUIDNAME 3000845]", "ko": null, "status": "keep"}
+{"key": "3001158", "en": "[GUIDNAME 3000846]", "ko": null, "status": "keep"}
+{"key": "3001159", "en": "[GUIDNAME 3000847]", "ko": null, "status": "keep"}
+{"key": "3001160", "en": "[GUIDNAME 3000848]", "ko": null, "status": "keep"}
+{"key": "3001161", "en": "[GUIDNAME 3000849]", "ko": null, "status": "keep"}
+{"key": "3001162", "en": "[GUIDNAME 3000850]", "ko": null, "status": "keep"}
+{"key": "3001163", "en": "[GUIDNAME 3000851]", "ko": null, "status": "keep"}
+{"key": "3001164", "en": "[GUIDNAME 3000852]", "ko": null, "status": "keep"}
+{"key": "3001165", "en": "[GUIDNAME 3000853]", "ko": null, "status": "keep"}
+{"key": "3001166", "en": "[GUIDNAME 3000854]", "ko": null, "status": "keep"}
+{"key": "3001167", "en": "[GUIDNAME 3000855]", "ko": null, "status": "keep"}
+{"key": "3001168", "en": "[GUIDNAME 3000856]", "ko": null, "status": "keep"}
+{"key": "3001169", "en": "[GUIDNAME 3000857]", "ko": null, "status": "keep"}
+{"key": "3001170", "en": "[GUIDNAME 3000858]", "ko": null, "status": "keep"}
+{"key": "3001171", "en": "[GUIDNAME 3000859]", "ko": null, "status": "keep"}
+{"key": "3001172", "en": "[GUIDNAME 3000860]", "ko": null, "status": "keep"}
+{"key": "3001173", "en": "[GUIDNAME 3000861]", "ko": null, "status": "keep"}
+{"key": "3001174", "en": "[GUIDNAME 3000862]", "ko": null, "status": "keep"}
+{"key": "3001888", "en": "[GUIDNAME 3001613]", "ko": null, "status": "keep"}
+{"key": "3001910", "en": "[GUIDNAME 3001622]", "ko": null, "status": "keep"}
+{"key": "3001921", "en": "[GUIDNAME 3001624]", "ko": null, "status": "keep"}
+{"key": "3001933", "en": "[GUIDNAME 3001884]", "ko": null, "status": "keep"}
+{"key": "3001944", "en": "[GUIDNAME 3001885]", "ko": null, "status": "keep"}
+{"key": "3001955", "en": "[GUIDNAME 3001886]", "ko": null, "status": "keep"}
+{"key": "3000826", "en": "Fake It till You Make It", "ko": "성공할 때까지 허세", "status": "reviewed"}
+{"key": "3000827", "en": "Take Arms", "ko": "무기를 들어라", "status": "reviewed"}
+{"key": "3000828", "en": "People Pleaser", "ko": "모두에게 좋은 사람", "status": "reviewed"}
+{"key": "3000829", "en": "Small Fish", "ko": "잔챙이", "status": "reviewed"}
+{"key": "3000830", "en": "Volunteer", "ko": "자원자", "status": "reviewed"}
+{"key": "3000831", "en": "Boosting Troops", "ko": "병력 증강", "status": "reviewed"}
+{"key": "3000835", "en": "Confidence", "ko": "자신감", "status": "reviewed"}
+{"key": "3000833", "en": "Almost Pacifist", "ko": "거의 평화주의자", "status": "reviewed"}
+{"key": "3000834", "en": "Sent on an Errand", "ko": "심부름", "status": "reviewed"}
+{"key": "3000796", "en": "By a Whisker", "ko": "간발의 차", "status": "reviewed"}
+{"key": "3000797", "en": "Worst Timing", "ko": "최악의 타이밍", "status": "reviewed"}
+{"key": "3000798", "en": "Desperate Measures", "ko": "극약 처방", "status": "reviewed"}
+{"key": "3002857", "en": "Overrun", "ko": "압도당함", "status": "reviewed"}
+{"key": "3002858", "en": "No More Violence", "ko": "폭력은 이제 그만", "status": "reviewed"}
+{"key": "3002859", "en": "Water Guard", "ko": "해상 경비대", "status": "reviewed"}
+{"key": "3000719", "en": "[GUIDNAME 3000418]", "ko": null, "status": "keep"}
+{"key": "3000720", "en": "[GUIDNAME 3000641]", "ko": null, "status": "keep"}
+{"key": "3000721", "en": "[GUIDNAME 3000642]", "ko": null, "status": "keep"}
+{"key": "3000722", "en": "[GUIDNAME 3000643]", "ko": null, "status": "keep"}
+{"key": "3000723", "en": "[GUIDNAME 3000644]", "ko": null, "status": "keep"}
+{"key": "3000724", "en": "[GUIDNAME 3000645]", "ko": null, "status": "keep"}
+{"key": "3000725", "en": "[GUIDNAME 3000646]", "ko": null, "status": "keep"}
+{"key": "3000726", "en": "[GUIDNAME 3000647]", "ko": null, "status": "keep"}
+{"key": "3000727", "en": "[GUIDNAME 3000648]", "ko": null, "status": "keep"}
+{"key": "3000793", "en": "[GUIDNAME 3000780]", "ko": null, "status": "keep"}
+{"key": "3000794", "en": "[GUIDNAME 3000781]", "ko": null, "status": "keep"}
+{"key": "3000795", "en": "[GUIDNAME 3000782]", "ko": null, "status": "keep"}
+{"key": "3002884", "en": "[GUIDNAME 3002866]", "ko": null, "status": "keep"}
+{"key": "3002885", "en": "[GUIDNAME 3002867]", "ko": null, "status": "keep"}
+{"key": "3002886", "en": "[GUIDNAME 3002868]", "ko": null, "status": "keep"}
+{"key": "3002887", "en": "[GUIDNAME 3002869]", "ko": null, "status": "keep"}
+{"key": "3002888", "en": "[GUIDNAME 3002870]", "ko": null, "status": "keep"}
+{"key": "3002889", "en": "[GUIDNAME 3002871]", "ko": null, "status": "keep"}
+{"key": "3001856", "en": "[GUIDNAME 3001612]", "ko": null, "status": "keep"}
+{"key": "3001867", "en": "[GUIDNAME 3001620]", "ko": null, "status": "keep"}
+{"key": "3001878", "en": "[GUIDNAME 3001621]", "ko": null, "status": "keep"}
+{"key": "3000881", "en": "Holding the Lines", "ko": "전선 사수", "status": "reviewed"}
+{"key": "3000882", "en": "Taken by Surprise", "ko": "기습", "status": "reviewed"}
+{"key": "3000883", "en": "Sleeping Giant", "ko": "잠자는 거인", "status": "reviewed"}
+{"key": "3000884", "en": "Friends of Nature", "ko": "자연의 벗", "status": "reviewed"}
+{"key": "3000885", "en": "Give Them Nothing", "ko": "한 치도 양보 없이", "status": "reviewed"}
+{"key": "3000886", "en": "Into the Fire", "ko": "불 속으로", "status": "reviewed"}
+{"key": "3000887", "en": "Intervention", "ko": "개입", "status": "reviewed"}
+{"key": "3000888", "en": "Certified Ingenuity", "ko": "검증된 독창성", "status": "reviewed"}
+{"key": "3000889", "en": "No Prisoners", "ko": "포로는 없다", "status": "reviewed"}
+{"key": "3000890", "en": "After You", "ko": "먼저 가십시오", "status": "reviewed"}
+{"key": "3000891", "en": "Fatigue", "ko": "피로", "status": "reviewed"}
+{"key": "3000892", "en": "Maintenance", "ko": "정비", "status": "reviewed"}
+{"key": "3000893", "en": "Friendly Reminder", "ko": "친절한 알림", "status": "reviewed"}
+{"key": "3000894", "en": "Bullet Repellant", "ko": "방탄", "status": "reviewed"}
+{"key": "3000895", "en": "Shift up a Gear", "ko": "한 단계 가속", "status": "reviewed"}
+{"key": "3000896", "en": "Explosive Alarms", "ko": "폭발 경보", "status": "reviewed"}
+{"key": "3000897", "en": "Just One More Step", "ko": "딱 한 걸음만 더", "status": "reviewed"}
+{"key": "3000898", "en": "Collateral Damage", "ko": "부수적 피해", "status": "reviewed"}
+{"key": "3001892", "en": "Dangerous Affiliations", "ko": "위험한 인맥", "status": "reviewed"}
+{"key": "3001914", "en": "Acts of Heroism", "ko": "영웅적 행동", "status": "reviewed"}
+{"key": "3001925", "en": "Hypothermia", "ko": "저체온증", "status": "reviewed"}
+{"key": "3001937", "en": "Hide Your Scientists", "ko": "과학자를 숨겨라", "status": "reviewed"}
+{"key": "3001948", "en": "High and Dry", "ko": "고립무원", "status": "reviewed"}
+{"key": "3001959", "en": "Extra-terrestrial Matter", "ko": "외계 물질", "status": "reviewed"}
+{"key": "3000938", "en": "[GUIDNAME 3000826]", "ko": null, "status": "keep"}
+{"key": "3000939", "en": "[GUIDNAME 3000827]", "ko": null, "status": "keep"}
+{"key": "3000940", "en": "[GUIDNAME 3000828]", "ko": null, "status": "keep"}
+{"key": "3000941", "en": "[GUIDNAME 3000829]", "ko": null, "status": "keep"}
+{"key": "3000942", "en": "[GUIDNAME 3000830]", "ko": null, "status": "keep"}
+{"key": "3000943", "en": "[GUIDNAME 3000831]", "ko": null, "status": "keep"}
+{"key": "3000944", "en": "[GUIDNAME 3000835]", "ko": null, "status": "keep"}
+{"key": "3000945", "en": "[GUIDNAME 3000833]", "ko": null, "status": "keep"}
+{"key": "3000946", "en": "[GUIDNAME 3000834]", "ko": null, "status": "keep"}
+{"key": "3000935", "en": "[GUIDNAME 3000796]", "ko": null, "status": "keep"}
+{"key": "3000936", "en": "[GUIDNAME 3000797]", "ko": null, "status": "keep"}
+{"key": "3000937", "en": "[GUIDNAME 3000798]", "ko": null, "status": "keep"}
+{"key": "3002860", "en": "[GUIDNAME 3002857]", "ko": null, "status": "keep"}
+{"key": "3002861", "en": "[GUIDNAME 3002858]", "ko": null, "status": "keep"}
+{"key": "3002862", "en": "[GUIDNAME 3002859]", "ko": null, "status": "keep"}
+{"key": "3000923", "en": "[GUIDNAME 3000418]", "ko": null, "status": "keep"}
+{"key": "3000924", "en": "[GUIDNAME 3000641]", "ko": null, "status": "keep"}
+{"key": "3000925", "en": "[GUIDNAME 3000642]", "ko": null, "status": "keep"}
+{"key": "3000926", "en": "[GUIDNAME 3000643]", "ko": null, "status": "keep"}
+{"key": "3000927", "en": "[GUIDNAME 3000644]", "ko": null, "status": "keep"}
+{"key": "3000928", "en": "[GUIDNAME 3000645]", "ko": null, "status": "keep"}
+{"key": "3000929", "en": "[GUIDNAME 3000646]", "ko": null, "status": "keep"}
+{"key": "3000930", "en": "[GUIDNAME 3000647]", "ko": null, "status": "keep"}
+{"key": "3000931", "en": "[GUIDNAME 3000648]", "ko": null, "status": "keep"}
+{"key": "3000932", "en": "[GUIDNAME 3000780]", "ko": null, "status": "keep"}
+{"key": "3000933", "en": "[GUIDNAME 3000781]", "ko": null, "status": "keep"}
+{"key": "3000934", "en": "[GUIDNAME 3000782]", "ko": null, "status": "keep"}
+{"key": "3002890", "en": "[GUIDNAME 3002866]", "ko": null, "status": "keep"}
+{"key": "3002891", "en": "[GUIDNAME 3002867]", "ko": null, "status": "keep"}
+{"key": "3002892", "en": "[GUIDNAME 3002868]", "ko": null, "status": "keep"}
+{"key": "3002896", "en": "[GUIDNAME 3002869]", "ko": null, "status": "keep"}
+{"key": "3002897", "en": "[GUIDNAME 3002870]", "ko": null, "status": "keep"}
+{"key": "3002898", "en": "[GUIDNAME 3002871]", "ko": null, "status": "keep"}
+{"key": "3001857", "en": "[GUIDNAME 3001612]", "ko": null, "status": "keep"}
+{"key": "3001868", "en": "[GUIDNAME 3001620]", "ko": null, "status": "keep"}
+{"key": "3001879", "en": "[GUIDNAME 3001621]", "ko": null, "status": "keep"}
+{"key": "3000947", "en": "[GUIDNAME 3000881]", "ko": null, "status": "keep"}
+{"key": "3000948", "en": "[GUIDNAME 3000882]", "ko": null, "status": "keep"}
+{"key": "3000949", "en": "[GUIDNAME 3000883]", "ko": null, "status": "keep"}
+{"key": "3000950", "en": "[GUIDNAME 3000884]", "ko": null, "status": "keep"}
+{"key": "3000951", "en": "[GUIDNAME 3000885]", "ko": null, "status": "keep"}
+{"key": "3000952", "en": "[GUIDNAME 3000886]", "ko": null, "status": "keep"}
+{"key": "3000953", "en": "[GUIDNAME 3000887]", "ko": null, "status": "keep"}
+{"key": "3000954", "en": "[GUIDNAME 3000888]", "ko": null, "status": "keep"}
+{"key": "3000955", "en": "[GUIDNAME 3000889]", "ko": null, "status": "keep"}
+{"key": "3000956", "en": "[GUIDNAME 3000890]", "ko": null, "status": "keep"}
+{"key": "3000957", "en": "[GUIDNAME 3000891]", "ko": null, "status": "keep"}
+{"key": "3000958", "en": "[GUIDNAME 3000892]", "ko": null, "status": "keep"}
+{"key": "3000959", "en": "[GUIDNAME 3000893]", "ko": null, "status": "keep"}
+{"key": "3000960", "en": "[GUIDNAME 3000894]", "ko": null, "status": "keep"}
+{"key": "3000961", "en": "[GUIDNAME 3000895]", "ko": null, "status": "keep"}
+{"key": "3000962", "en": "[GUIDNAME 3000896]", "ko": null, "status": "keep"}
+{"key": "3000963", "en": "[GUIDNAME 3000897]", "ko": null, "status": "keep"}
+{"key": "3000964", "en": "[GUIDNAME 3000898]", "ko": null, "status": "keep"}
+{"key": "3001893", "en": "[GUIDNAME 3001892]", "ko": null, "status": "keep"}
+{"key": "3001915", "en": "[GUIDNAME 3001914]", "ko": null, "status": "keep"}
+{"key": "3001926", "en": "[GUIDNAME 3001925]", "ko": null, "status": "keep"}
+{"key": "3001938", "en": "[GUIDNAME 3001937]", "ko": null, "status": "keep"}
+{"key": "3001949", "en": "[GUIDNAME 3001948]", "ko": null, "status": "keep"}
+{"key": "3001960", "en": "[GUIDNAME 3001959]", "ko": null, "status": "keep"}
+{"key": "3000980", "en": "[GUIDNAME 3000826]", "ko": null, "status": "keep"}
+{"key": "3000981", "en": "[GUIDNAME 3000827]", "ko": null, "status": "keep"}
+{"key": "3000982", "en": "[GUIDNAME 3000828]", "ko": null, "status": "keep"}
+{"key": "3000983", "en": "[GUIDNAME 3000829]", "ko": null, "status": "keep"}
+{"key": "3000984", "en": "[GUIDNAME 3000830]", "ko": null, "status": "keep"}
+{"key": "3000985", "en": "[GUIDNAME 3000831]", "ko": null, "status": "keep"}
+{"key": "3000986", "en": "[GUIDNAME 3000835]", "ko": null, "status": "keep"}
+{"key": "3000987", "en": "[GUIDNAME 3000833]", "ko": null, "status": "keep"}
+{"key": "3000988", "en": "[GUIDNAME 3000834]", "ko": null, "status": "keep"}
+{"key": "3000977", "en": "[GUIDNAME 3000796]", "ko": null, "status": "keep"}
+{"key": "3000978", "en": "[GUIDNAME 3000797]", "ko": null, "status": "keep"}
+{"key": "3000979", "en": "[GUIDNAME 3000798]", "ko": null, "status": "keep"}
+{"key": "3002863", "en": "[GUIDNAME 3002857]", "ko": null, "status": "keep"}
+{"key": "3002864", "en": "[GUIDNAME 3002858]", "ko": null, "status": "keep"}
+{"key": "3002865", "en": "[GUIDNAME 3002859]", "ko": null, "status": "keep"}
+{"key": "3000965", "en": "[GUIDNAME 3000418]", "ko": null, "status": "keep"}
+{"key": "3000966", "en": "[GUIDNAME 3000641]", "ko": null, "status": "keep"}
+{"key": "3000967", "en": "[GUIDNAME 3000642]", "ko": null, "status": "keep"}
+{"key": "3000968", "en": "[GUIDNAME 3000643]", "ko": null, "status": "keep"}
+{"key": "3000969", "en": "[GUIDNAME 3000644]", "ko": null, "status": "keep"}
+{"key": "3000970", "en": "[GUIDNAME 3000645]", "ko": null, "status": "keep"}
+{"key": "3000971", "en": "[GUIDNAME 3000646]", "ko": null, "status": "keep"}
+{"key": "3000972", "en": "[GUIDNAME 3000647]", "ko": null, "status": "keep"}
+{"key": "3000973", "en": "[GUIDNAME 3000648]", "ko": null, "status": "keep"}
+{"key": "3000974", "en": "[GUIDNAME 3000780]", "ko": null, "status": "keep"}
+{"key": "3000975", "en": "[GUIDNAME 3000781]", "ko": null, "status": "keep"}
+{"key": "3000976", "en": "[GUIDNAME 3000782]", "ko": null, "status": "keep"}
+{"key": "3002893", "en": "[GUIDNAME 3002866]", "ko": null, "status": "keep"}
+{"key": "3002894", "en": "[GUIDNAME 3002867]", "ko": null, "status": "keep"}
+{"key": "3002895", "en": "[GUIDNAME 3002868]", "ko": null, "status": "keep"}
+{"key": "3002899", "en": "[GUIDNAME 3002869]", "ko": null, "status": "keep"}
+{"key": "3002900", "en": "[GUIDNAME 3002870]", "ko": null, "status": "keep"}
+{"key": "3002901", "en": "[GUIDNAME 3002871]", "ko": null, "status": "keep"}
+{"key": "3001858", "en": "[GUIDNAME 3001612]", "ko": null, "status": "keep"}
+{"key": "3001869", "en": "[GUIDNAME 3001620]", "ko": null, "status": "keep"}
+{"key": "3001880", "en": "[GUIDNAME 3001621]", "ko": null, "status": "keep"}
+{"key": "3000989", "en": "[GUIDNAME 3000881]", "ko": null, "status": "keep"}
+{"key": "3000990", "en": "[GUIDNAME 3000882]", "ko": null, "status": "keep"}
+{"key": "3000991", "en": "[GUIDNAME 3000883]", "ko": null, "status": "keep"}
+{"key": "3000992", "en": "[GUIDNAME 3000884]", "ko": null, "status": "keep"}
+{"key": "3000993", "en": "[GUIDNAME 3000885]", "ko": null, "status": "keep"}
+{"key": "3000994", "en": "[GUIDNAME 3000886]", "ko": null, "status": "keep"}
+{"key": "3000995", "en": "[GUIDNAME 3000887]", "ko": null, "status": "keep"}
+{"key": "3000996", "en": "[GUIDNAME 3000888]", "ko": null, "status": "keep"}
+{"key": "3000997", "en": "[GUIDNAME 3000889]", "ko": null, "status": "keep"}
+{"key": "3000998", "en": "[GUIDNAME 3000890]", "ko": null, "status": "keep"}
+{"key": "3000999", "en": "[GUIDNAME 3000891]", "ko": null, "status": "keep"}
+{"key": "3001000", "en": "[GUIDNAME 3000892]", "ko": null, "status": "keep"}
+{"key": "3001001", "en": "[GUIDNAME 3000893]", "ko": null, "status": "keep"}
+{"key": "3001002", "en": "[GUIDNAME 3000894]", "ko": null, "status": "keep"}
+{"key": "3001003", "en": "[GUIDNAME 3000895]", "ko": null, "status": "keep"}
+{"key": "3001004", "en": "[GUIDNAME 3000896]", "ko": null, "status": "keep"}
+{"key": "3001005", "en": "[GUIDNAME 3000897]", "ko": null, "status": "keep"}
+{"key": "3001006", "en": "[GUIDNAME 3000898]", "ko": null, "status": "keep"}
+{"key": "3001894", "en": "[GUIDNAME 3001892]", "ko": null, "status": "keep"}
+{"key": "3001916", "en": "[GUIDNAME 3001914]", "ko": null, "status": "keep"}
+{"key": "3001927", "en": "[GUIDNAME 3001925]", "ko": null, "status": "keep"}
+{"key": "3001939", "en": "[GUIDNAME 3001937]", "ko": null, "status": "keep"}
+{"key": "3001950", "en": "[GUIDNAME 3001948]", "ko": null, "status": "keep"}
+{"key": "3001961", "en": "[GUIDNAME 3001959]", "ko": null, "status": "keep"}
+{"key": "3002749", "en": "[GUIDNAME 1001642]", "ko": null, "status": "keep"}
+{"key": "3002750", "en": "[GUIDNAME 1001643]", "ko": null, "status": "keep"}
+{"key": "3002751", "en": "[GUIDNAME 1001644]", "ko": null, "status": "keep"}
+{"key": "3002796", "en": "[GUIDNAME 5100007]", "ko": null, "status": "keep"}
+{"key": "3002829", "en": "[GUIDNAME 5100136]", "ko": null, "status": "keep"}
+{"key": "3002830", "en": "[GUIDNAME 5100031]", "ko": null, "status": "keep"}
+{"key": "3002831", "en": "[GUIDNAME 5100139]", "ko": null, "status": "keep"}
+{"key": "3002995", "en": "[GUIDNAME 5100007]", "ko": null, "status": "keep"}
+{"key": "3003264", "en": "[GUIDNAME 5100007]", "ko": null, "status": "keep"}
+{"key": "3003267", "en": "[GUIDNAME 5100131]", "ko": null, "status": "keep"}
+{"key": "3003268", "en": "[GUIDNAME 5100132]", "ko": null, "status": "keep"}
+{"key": "3003269", "en": "[GUIDNAME 5100136]", "ko": null, "status": "keep"}
+{"key": "3003270", "en": "[GUIDNAME 5100137]", "ko": null, "status": "keep"}
+{"key": "3003271", "en": "[GUIDNAME 5100138]", "ko": null, "status": "keep"}
+{"key": "3003272", "en": "[GUIDNAME 5100031]", "ko": null, "status": "keep"}
+{"key": "3003273", "en": "[GUIDNAME 5100133]", "ko": null, "status": "keep"}
+{"key": "3003274", "en": "[GUIDNAME 5100134]", "ko": null, "status": "keep"}
+{"key": "3003275", "en": "[GUIDNAME 5100139]", "ko": null, "status": "keep"}
+{"key": "3003276", "en": "[GUIDNAME 5100140]", "ko": null, "status": "keep"}
+{"key": "3003277", "en": "[GUIDNAME 5100141]", "ko": null, "status": "keep"}

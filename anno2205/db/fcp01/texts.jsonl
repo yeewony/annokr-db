@@ -1,0 +1,100 @@
+{"key": "10000114", "en": "<font [MINIMAPDOT_COLOR 2001947]>Iridium</font> generator", "ko": "<font [MINIMAPDOT_COLOR 2001947]>이리듐</font> 발전기", "status": "reviewed"}
+{"key": "10000115", "en": "[GUIDNAME 10000114]", "ko": null, "status": "keep"}
+{"key": "10000116", "en": "[GUIDNAME 10000114]", "ko": null, "status": "keep"}
+{"key": "10000118", "en": "[NOTIFICATION_CHARACTER_NAME] is leaving his treasure in good hands.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 보물을 믿을 만한 사람에게 맡깁니다.", "status": "reviewed"}
+{"key": "10000119", "en": "[NOTIFICATION_CHARACTER_NAME] always keeps his side of the deal.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 언제나 거래 약속을 지킵니다.", "status": "reviewed"}
+{"key": "10000120", "en": "[NOTIFICATION_CHARACTER_NAME] expresses his deep gratitude.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 깊은 감사를 표합니다.", "status": "reviewed"}
+{"key": "10000177", "en": "[NOTIFICATION_CHARACTER_NAME] thanks you for taking care of the Fat Lady.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 팻 레이디를 돌봐 준 데 감사합니다.", "status": "reviewed"}
+{"key": "10000040", "en": "If you got your grabby hands on this log... I really must've bit the grass. Pay attention, I recorded this for your benefit! For this treasure hunt you're gonna need a treasure map. I hid it in that crevice just up north...", "ko": "네 욕심 많은 손에 이 기록이 들어갔다면... 난 정말로 골로 간 모양이군. 잘 들어, 너 좋으라고 녹음한 거니까! 이 보물찾기엔 보물 지도가 필요할 거야. 바로 북쪽 틈새에 숨겨 뒀지...", "status": "reviewed"}
+{"key": "10000041", "en": "Hah, this log triggered so you found it! Or at least its tracker, that's how I know. You better got the map too, cause you need the numbers mumbo jumbo on it to find my stash.", "ko": "하, 이 기록이 작동했으니 네가 찾아낸 거군! 아니면 적어도 추적기라도 찾았거나. 그래서 아는 거야. 지도도 챙기는 게 좋을걸. 내 은닉처를 찾으려면 거기 적힌 알쏭달쏭한 숫자들이 필요하거든.", "status": "reviewed"}
+{"key": "10000042", "en": "Be grateful, I'm leaving you the fruits of multiple lifetimes of work. That's why the location's undocumented, don't want the nosey buggers finding it.", "ko": "고맙게 여기라고. 몇 평생에 걸친 일의 결실을 남겨 주는 거니까. 그래서 위치도 기록에 안 남겼어. 참견쟁이 녀석들이 찾아내면 곤란하거든.", "status": "reviewed"}
+{"key": "10000043", "en": "You know where to look, right? Underwater warehouses are for the ages, they said! Or maybe y'all are underwater yourselves now?", "ko": "어디를 찾아야 할지 알지? 수중 창고는 영원히 간다고들 했지! 아니면 이젠 너희도 다 물에 잠겼나?", "status": "reviewed"}
+{"key": "10000044", "en": "So how's the future? Still fighting them tsunamis and high tide? Not expecting an answer, just let an old man wax philosophical. But you better build something that lasts.", "ko": "그래, 미래는 어때? 아직도 쓰나미랑 만조와 싸우고 있나? 대답을 바라는 건 아니야. 늙은이가 철학 좀 늘어놓게 둬. 그래도 오래가는 걸 짓는 게 좋을 거다.", "status": "reviewed"}
+{"key": "10000045", "en": "Underwater earthquakes are only getting worse. Had to abandon my own treasures. Not safe, they said! Well now at least there's you to take care of them.", "ko": "해저 지진은 갈수록 심해지기만 해. 내 보물도 버리고 떠나야 했지. 안전하지 않다나! 뭐, 이제 적어도 네가 맡아 줄 테니까.", "status": "reviewed"}
+{"key": "10000046", "en": "...this thing recording? Right! You're back! Thought I had just one? Not when there are whole cities down there! So, you got something shiny, and I want my Lady safe.", "ko": "...이거 녹음되고 있나? 좋아! 돌아왔군! 하나뿐인 줄 알았어? 저 아래에 도시가 통째로 있는데 그럴 리가! 그래, 넌 반짝이는 걸 얻었고, 난 내 레이디가 무사했으면 해.", "status": "reviewed"}
+{"key": "10000047", "en": "You're listening to this log that means... I'm not around to take care of my ship. You ain't getting a peep on the second stash until I'm sure she's fine! Incentive, ya see?", "ko": "이 기록을 듣고 있다는 건... 내가 더는 내 배를 돌볼 수 없다는 뜻이지. 그 녀석이 멀쩡하다는 걸 확인하기 전엔 두 번째 은닉처에 대해 한마디도 못 들을 줄 알아! 동기 부여라고, 알겠지?", "status": "reviewed"}
+{"key": "10000048", "en": "Salt water can do something fierce to a nuclear generator, and it never was all that stable. But she's fine, isn't she? A year or three wouldn't harm her!", "ko": "소금물은 원자력 발전기에 꽤 고약한 짓을 할 수 있지. 원래도 그리 안정적인 물건은 아니었고. 그래도 그 녀석은 괜찮지? 한 해, 아니 세 해쯤이야 끄떡없을 거야!", "status": "reviewed"}
+{"key": "10000049", "en": "Alright, whatever you just did caused a power surge. How's that for clairvoyance? Just kidding. Alright, I'm convinced, the location-... is-... got it? ...", "ko": "좋아, 네가 방금 뭘 했든 전력이 확 치솟았어. 어때, 천리안 같지? 농담이야. 좋아, 믿어 주지. 위치는-... 바로-... 알겠어? ...", "status": "reviewed"}
+{"key": "10000050", "en": "... Alright, I'm convinced, the location is south of here, got it? My ship's a vessel for the ages, whatever hiccups you've fixed, they're not gonna bring her down. You there yet?", "ko": "... 좋아, 믿어 주지. 위치는 여기서 남쪽이야, 알겠어? 내 배는 영원히 갈 물건이라고. 네가 무슨 잔고장을 고쳤든 그 정도로 가라앉진 않아. 아직 도착 안 했어?", "status": "reviewed"}
+{"key": "10000051", "en": "The sea's been rumbling again, but they said not to worry. I bet they're causing this! Holing up at the bottom of the Ebashi trench like sardines in a tin is messing with their heads!", "ko": "바다가 또 우르릉거리는데, 걱정 말라더군. 분명 그 녀석들 짓이야! 에바시 해구 바닥에 통조림 속 정어리처럼 틀어박혀 있으니 머리가 이상해진 거라고!", "status": "reviewed"}
+{"key": "10000052", "en": "That's it, that's my treasure! Not much use to me anymore... I can't reach it, the hatches caved in. That'll happen to those Tech weirdos too, sooner or later.", "ko": "바로 그거야, 그게 내 보물이야! 이젠 나한테 별 쓸모도 없지만... 손이 닿질 않아. 해치가 무너졌거든. 그 테크 괴짜들도 언젠가는 그렇게 될 거다.", "status": "reviewed"}
+{"key": "10000054", "en": "I bet you thought you'd seen the last of me! Alright, I got one more. Didn't wanna give this one up, but you gotta do me one more favor in return.", "ko": "다시는 내 소리 못 들을 줄 알았지! 좋아, 하나 더 있어. 이건 내놓고 싶지 않았는데, 대신 부탁 하나만 더 들어줘야겠어.", "status": "reviewed"}
+{"key": "10000055", "en": "This one's a bit tricky, so listen up. People these days have the attention span of ants. It's 2085 and we're still stuck on earth! If I was... Right, right, where was I? Ah, the storage.", "ko": "이번 건 좀 까다로우니까 잘 들어. 요즘 사람들은 집중력이 개미만도 못하다니까. 2085년인데 아직도 지구에 갇혀 있잖아! 내가 만약... 아, 그래그래, 어디까지 했더라? 아, 창고.", "status": "reviewed"}
+{"key": "10000056", "en": "Locks are the parts that rust first, so just in case, there's a failsafe. Nice of me to record it, right? It's split in three parts, so you don't flood the whole thing by accident.", "ko": "자물쇠는 제일 먼저 녹스는 부품이라, 만일을 대비해 안전장치를 해 뒀지. 녹음까지 해 주다니 나 참 친절하지? 세 부분으로 나뉘어 있으니 실수로 통째로 물에 잠기게 할 일은 없을 거야.", "status": "reviewed"}
+{"key": "10000057", "en": "Computer says you got them modules. Not sure about the power supply these days, but those Techs told me it'll last a good century! Don't trust them as far as I can throw'em, though.", "ko": "컴퓨터 말로는 모듈을 손에 넣었다는군. 요즘 전력 공급이 어떤지는 모르겠지만, 그 테크 녀석들 말로는 족히 백 년은 간다더라! 그래도 난 그 녀석들 하나도 안 믿어.", "status": "reviewed"}
+{"key": "10000058", "en": "See, all fine and dandy. There are some neat defense mechanisms, too. Be sure to get the module order right! I had to duck for cover a few times before...", "ko": "봐, 다 멀쩡하잖아. 꽤 쓸 만한 방어 장치도 있어. 모듈 순서를 꼭 맞게 넣어! 나도 전에 몇 번 엎드려 숨어야 했거든...", "status": "reviewed"}
+{"key": "10000059", "en": "Those defense subs scorched the hull a few times, too. But I always reset it in the nick of time. Oh the irony if my own security sank my ship one day!", "ko": "그 방어 잠수함들이 선체를 몇 번 그을리기도 했지. 그래도 늘 아슬아슬하게 초기화했어. 내 보안 장치가 언젠가 내 배를 가라앉힌다면 그것참 아이러니겠군!", "status": "reviewed"}
+{"key": "10000060", "en": "Doors still locked? Well listen up. One day the Lady's gonna run outta fuel. And I want to keep her going till the sodding end of the world. So you refuel her... and I'll give you the key.", "ko": "문이 아직 잠겼어? 그럼 잘 들어. 언젠가 레이디는 연료가 바닥날 거야. 난 그 녀석이 망할 세상 끝날 때까지 계속 움직였으면 해. 그러니 연료를 채워 줘... 그럼 열쇠를 주지.", "status": "reviewed"}
+{"key": "10000061", "en": "There you go, my haul is yours. It's not like I'll need it where I'm headed... or am now, I s'pose. But my Lady, she's gonna be around long after I'm gone.", "ko": "자, 내 노획물은 이제 네 거야. 내가 가는 곳에선... 아니, 이미 와 있는 곳이겠군. 거기선 필요 없을 테니까. 하지만 내 레이디는 내가 떠난 뒤에도 오래오래 남아 있을 거야.", "status": "reviewed"}
+{"key": "10000142", "en": "Project stage 1 completed", "ko": "프로젝트 1단계 완료", "status": "reviewed"}
+{"key": "10000143", "en": "Trenchcoat's First Warehouse salvaged", "ko": "트렌치코트의 첫 번째 창고 인양됨", "status": "reviewed"}
+{"key": "10000144", "en": "First Iridium generator activated", "ko": "첫 번째 이리듐 발전기 가동됨", "status": "reviewed"}
+{"key": "10000145", "en": "Project stage 2 completed", "ko": "프로젝트 2단계 완료", "status": "reviewed"}
+{"key": "10000146", "en": "Trenchcoat's Second Warehouse salvaged", "ko": "트렌치코트의 두 번째 창고 인양됨", "status": "reviewed"}
+{"key": "10000147", "en": "Second Iridium generator activated", "ko": "두 번째 이리듐 발전기 가동됨", "status": "reviewed"}
+{"key": "10000148", "en": "Project stage 3 completed", "ko": "프로젝트 3단계 완료", "status": "reviewed"}
+{"key": "10000149", "en": "Trenchcoat's Third Warehouse salvaged", "ko": "트렌치코트의 세 번째 창고 인양됨", "status": "reviewed"}
+{"key": "10000150", "en": "Third Iridium generator activated", "ko": "세 번째 이리듐 발전기 가동됨", "status": "reviewed"}
+{"key": "10000262", "en": "The badly damaged log describes [NOTIFICATION_CHARACTER_NAME]'s secret hideaway.", "ko": "심하게 손상된 기록에 [NOTIFICATION_CHARACTER_NAME] 님의 비밀 은신처가 적혀 있습니다.", "status": "reviewed"}
+{"key": "10000263", "en": "[NOTIFICATION_CHARACTER_NAME] wants you to fulfill his last wish.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 자신의 마지막 소원을 들어 달라고 합니다.", "status": "reviewed"}
+{"key": "10000122", "en": "\"[GUIDNAME 10000151]\"", "ko": null, "status": "keep"}
+{"key": "10000123", "en": "Reach a Corporation Level of 10 to decode the next log.", "ko": "다음 기록을 해독하려면 기업 등급 10에 도달하십시오.", "status": "reviewed"}
+{"key": "10000124", "en": "Reach a Corporation Level of 20 to decode the next log.", "ko": "다음 기록을 해독하려면 기업 등급 20에 도달하십시오.", "status": "reviewed"}
+{"key": "10000125", "en": "\"[GUIDNAME 10000198]\"", "ko": null, "status": "keep"}
+{"key": "10000126", "en": "Fulfill an old friend's last wish and recover his sunken treasures.", "ko": "옛 친구의 마지막 소원을 들어주고 가라앉은 보물을 회수하십시오.", "status": "reviewed"}
+{"key": "10000081", "en": "Bordering a towering mountain range, this fertile valley opens up to a shallow coastal strip. Its cliffs and treacherous sandbanks have long been the ultimate embankment for a fleet of rusty shipwrecks holding secrets from days past.", "ko": "우뚝 솟은 산맥과 맞닿은 이 비옥한 계곡은 얕은 해안 지대로 이어집니다. 이곳의 절벽과 위험한 모래톱은 오래전부터 지난날의 비밀을 품은 녹슨 난파선 무리의 마지막 안식처였습니다.", "status": "reviewed"}
+{"key": "10000291", "en": "Bordering a towering mountain range, this fertile valley opens up to a spacious coastal strip.", "ko": "우뚝 솟은 산맥과 맞닿은 이 비옥한 계곡은 넓은 해안 지대로 이어집니다.", "status": "reviewed"}
+{"key": "10000219", "en": "Cargo ship missing without a trace", "ko": "화물선, 흔적도 없이 실종", "status": "reviewed"}
+{"key": "10000220", "en": "Factory accident lowers production", "ko": "공장 사고로 생산량 감소", "status": "reviewed"}
+{"key": "10000221", "en": "Falls short of production goals", "ko": "생산 목표 미달", "status": "reviewed"}
+{"key": "10000222", "en": "Power shortage brings down production", "ko": "전력 부족으로 생산 차질", "status": "reviewed"}
+{"key": "10000223", "en": "Power outage pauses production", "ko": "정전으로 생산 일시 중단", "status": "reviewed"}
+{"key": "10000224", "en": "Bulk purchase", "ko": "대량 구매", "status": "reviewed"}
+{"key": "10000225", "en": "Walk-out at key facilities to delay shipments until Tuesday", "ko": "주요 시설 파업, 화요일까지 출하 지연", "status": "reviewed"}
+{"key": "10000226", "en": "Unfortunate transportation accident, several workers wounded", "ko": "불운한 운송 사고, 노동자 여럿 부상", "status": "reviewed"}
+{"key": "10000227", "en": "Working drones down due to yet unknown causes", "ko": "원인 불명으로 작업 드론 가동 중단", "status": "reviewed"}
+{"key": "10000228", "en": "Malfunctioning drones going on rampage", "ko": "오작동 드론 난동", "status": "reviewed"}
+{"key": "10000229", "en": "Software virus brings down production", "ko": "소프트웨어 바이러스로 생산 차질", "status": "reviewed"}
+{"key": "10000230", "en": "Hackers halt production as systems reboot", "ko": "해커 공격으로 시스템 재부팅, 생산 중단", "status": "reviewed"}
+{"key": "10000231", "en": "Increased working hours lead to strike", "ko": "근무 시간 증가로 파업 발생", "status": "reviewed"}
+{"key": "10000232", "en": "Controversial working policies drop efficiency", "ko": "논란의 근무 정책으로 효율 저하", "status": "reviewed"}
+{"key": "10000233", "en": "Buyout", "ko": "인수", "status": "reviewed"}
+{"key": "10000234", "en": "Taking advantage of increased demand for goods", "ko": "물품 수요 증가를 기회로 활용", "status": "reviewed"}
+{"key": "10000235", "en": "Critical incident: military software on working drones requires shutdown of facilities, no casualties reported", "ko": "중대 사고: 작업 드론의 군용 소프트웨어로 시설 가동 중단, 사상자 보고 없음", "status": "reviewed"}
+{"key": "10000236", "en": "Health and safety violation ends in facility shutdown", "ko": "보건·안전 규정 위반으로 시설 폐쇄", "status": "reviewed"}
+{"key": "10000237", "en": "Long lost cargo ship arrived, crew claim \"nothing out of the ordinary\"", "ko": "오랫동안 실종됐던 화물선 도착, 선원들 \"별일 없었다\" 주장", "status": "reviewed"}
+{"key": "10000238", "en": "Software upgrade increases production efficency", "ko": "소프트웨어 업그레이드로 생산 효율 증가", "status": "reviewed"}
+{"key": "10000239", "en": "Unpredicted over production", "ko": "예상치 못한 과잉 생산", "status": "reviewed"}
+{"key": "10000240", "en": "Technological advancements take root", "ko": "기술 발전 정착", "status": "reviewed"}
+{"key": "10000241", "en": "Scientific breakthrough leads to increased output", "ko": "과학적 돌파구로 생산량 증가", "status": "reviewed"}
+{"key": "10000242", "en": "Drone upgrade increases production", "ko": "드론 업그레이드로 생산량 증가", "status": "reviewed"}
+{"key": "10000243", "en": "Strategic overstocking", "ko": "전략적 과잉 비축", "status": "reviewed"}
+{"key": "10000244", "en": "Revised working policies satisfy workers, increase production", "ko": "근무 정책 개정에 노동자 만족, 생산량 증가", "status": "reviewed"}
+{"key": "10000245", "en": "Long-term investment pays off", "ko": "장기 투자 결실", "status": "reviewed"}
+{"key": "10000246", "en": "Minor investment with huge impact by anonymous investor", "ko": "익명 투자자의 소액 투자, 큰 효과", "status": "reviewed"}
+{"key": "10000247", "en": "Flooding the markets, Big Five competitors threatening sanctions", "ko": "시장에 물량 공세, 빅 파이브 경쟁사들 제재 경고", "status": "reviewed"}
+{"key": "10000248", "en": "Highly anticipated energy modules decrease production cost immensely", "ko": "기대를 모은 에너지 모듈로 생산 비용 대폭 절감", "status": "reviewed"}
+{"key": "10000249", "en": "State-of-the-art advancements automation decreases working hours to 30 hour week", "ko": "최첨단 자동화 발전으로 근무 시간 주 30시간으로 단축", "status": "reviewed"}
+{"key": "10000250", "en": "Experimental social engineering techniques decrease stress, improve productivity", "ko": "실험적 사회 공학 기법으로 스트레스 감소, 생산성 향상", "status": "reviewed"}
+{"key": "10000251", "en": "Faster production cycles expected after facility inauguration", "ko": "시설 준공 후 생산 주기 단축 전망", "status": "reviewed"}
+{"key": "10000252", "en": "Storage halls damaged, desperate to sell off goods", "ko": "보관 창고 손상으로 물품 급매", "status": "reviewed"}
+{"key": "10000253", "en": "Rare reprimand by antitrust division issued", "ko": "반독점 당국, 이례적 경고 발령", "status": "reviewed"}
+{"key": "10000254", "en": "Newest acquisition more fruitful than expected", "ko": "최근 인수, 기대 이상의 성과", "status": "reviewed"}
+{"key": "10000255", "en": "Price skyrocketing", "ko": "가격 폭등", "status": "reviewed"}
+{"key": "10000256", "en": "Price rising", "ko": "가격 상승 중", "status": "reviewed"}
+{"key": "10000257", "en": "Price increase anticipated", "ko": "가격 인상 예상", "status": "reviewed"}
+{"key": "10000258", "en": "Price dropping to new lows", "ko": "가격 사상 최저로 하락 중", "status": "reviewed"}
+{"key": "10000259", "en": "Price dropping", "ko": "가격 하락 중", "status": "reviewed"}
+{"key": "10000260", "en": "Price declines", "ko": "가격 하락", "status": "reviewed"}
+{"key": "10000261", "en": "Price decline imminent", "ko": "가격 하락 임박", "status": "reviewed"}
+{"key": "10000218", "en": "BREAKING NEWS:", "ko": "속보:", "status": "reviewed"}
+{"key": "10000283", "en": "Wildwater Bay Update released", "ko": "와일드워터 만 업데이트 출시", "status": "reviewed"}
+{"key": "10000284", "en": "Expand into the Wildwater Bay", "ko": "와일드워터 만으로 확장하십시오", "status": "reviewed"}
+{"key": "10000285", "en": "Meet an old friend", "ko": "옛 친구를 만나십시오", "status": "reviewed"}
+{"key": "10000286", "en": "Give your cities a face lift", "ko": "도시의 모습을 새롭게 바꾸십시오", "status": "reviewed"}
+{"key": "10000287", "en": "You own the free update", "ko": "무료 업데이트 보유 중", "status": "reviewed"}
+{"key": "10000288", "en": "Build a continental metropolis", "ko": "대륙의 대도시를 건설하십시오", "status": "reviewed"}
+{"key": "10000289", "en": "Succeed in a new sector project", "ko": "새 섹터 프로젝트를 완수하십시오", "status": "reviewed"}
+{"key": "10000290", "en": "and more...", "ko": "그 외 다수...", "status": "reviewed"}
+{"key": "10000213", "en": "Voices from the Past", "ko": "과거의 목소리", "status": "reviewed"}
+{"key": "10000212", "en": "Complete the sector project in Wildwater Bay.", "ko": "와일드워터 만의 섹터 프로젝트를 완료하십시오.", "status": "reviewed"}

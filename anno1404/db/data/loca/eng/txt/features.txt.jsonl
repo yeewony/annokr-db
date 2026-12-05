@@ -1,0 +1,18 @@
+{"key": "80000100", "en": "Wie findest Du das Spielfeature der Aufträge im Allgemeinen?", "ko": null, "status": "skip"}
+{"key": "80000101", "en": "Was findest Du an den Aufträgen besonders positiv?", "ko": null, "status": "skip"}
+{"key": "80000102", "en": "Was findest Du an den Aufträgen besonders negativ?", "ko": null, "status": "skip"}
+{"key": "80000103", "en": "Du hast bisher noch keinen Auftrag erfüllt. Gibt es einen Grund dafür?", "ko": null, "status": "skip"}
+{"key": "80000110", "en": "Wie gut gefällt Dir das Spielfeature Ruhm im Allgemeinen?", "ko": null, "status": "skip"}
+{"key": "80000111", "en": "Was findest Du am Spielfeature Ruhm besonders positiv?", "ko": "게임 기능 '명예'에서 특히 좋은 점은 무엇인가요?", "status": "reviewed"}
+{"key": "80000112", "en": "Was findest Du am Spielfeature Ruhm besonders negativ?", "ko": "게임 기능 '명예'에서 특히 나쁜 점은 무엇인가요?", "status": "reviewed"}
+{"key": "80000113", "en": "Du hast bisher noch keinen Ruhm eingesetzt. Gibt es einen Grund dafür?", "ko": null, "status": "skip"}
+{"key": "80000120", "en": "Wie gut gefällt Dir das Spielfeature Orient im Allgemeinen?", "ko": null, "status": "skip"}
+{"key": "80000121", "en": "Was findest Du am Orient besonders positiv?", "ko": "동방에서 특히 좋은 점은 무엇인가요?", "status": "reviewed"}
+{"key": "80000122", "en": "Was findest Du am Orient besonders negativ?", "ko": "동방에서 특히 나쁜 점은 무엇인가요?", "status": "reviewed"}
+{"key": "80000123", "en": "Du hast bisher noch keine Orientsiedlung errichtet. Gibt es einen Grund dafür?", "ko": null, "status": "skip"}
+{"key": "80000130", "en": "Wie gut gefällt Dir das Spielfeature Items im Allgemeinen?", "ko": null, "status": "skip"}
+{"key": "80000131", "en": "Was findest Du an den Items besonders positiv?", "ko": "아이템에서 특히 좋은 점은 무엇인가요?", "status": "reviewed"}
+{"key": "80000132", "en": "Was findest Du an den Items besonders negativ?", "ko": "아이템에서 특히 나쁜 점은 무엇인가요?", "status": "reviewed"}
+{"key": "80000133", "en": "Du hast bisher noch kein Item genutzt. Gibt es einen Grund dafür?", "ko": null, "status": "skip"}
+{"key": "80000141", "en": "Was findest Du an den Handelsrouten besonders positiv?", "ko": "무역 경로에서 특히 좋은 점은 무엇인가요?", "status": "reviewed"}
+{"key": "80000142", "en": "Was findest Du an den Handelsrouten besonders negativ?", "ko": "무역 경로에서 특히 나쁜 점은 무엇인가요?", "status": "reviewed"}

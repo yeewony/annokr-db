@@ -1,0 +1,9 @@
+{"key": "2200101", "en": "<tr><td class=\"achievementConditionCol\">%s</td><td class=\"rightAligned\">%s/%s</td></tr>", "ko": null, "status": "keep"}
+{"key": "2200102", "en": "en-US", "ko": "en-US", "status": "reviewed"}
+{"key": "2200103", "en": "\"?*/[]\\:|<>", "ko": null, "status": "keep"}
+{"key": "2200106", "en": "Ubisoft Game Launcher has not been found. Please reinstall ANNO 2070.", "ko": "Ubisoft 게임 런처를 찾을 수 없습니다. ANNO 2070을 다시 설치하십시오.", "status": "reviewed"}
+{"key": "2200107", "en": "Ubisoft Game Launcher Error", "ko": "Ubisoft 게임 런처 오류", "status": "reviewed"}
+{"key": "2200108", "en": "[]<>", "ko": null, "status": "keep"}
+{"key": "2200100", "en": "English_United Kingdom.1252", "ko": "English_United Kingdom.1252", "status": "reviewed"}
+{"key": "2200104", "en": "en", "ko": "en", "status": "reviewed"}
+{"key": "2200105", "en": "eng", "ko": "eng", "status": "reviewed"}

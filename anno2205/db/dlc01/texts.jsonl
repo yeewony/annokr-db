@@ -1,0 +1,77 @@
+{"key": "7000354", "en": "Arctic Custodians", "ko": "북극 수호단", "status": "reviewed"}
+{"key": "7001754", "en": "[NOTIFICATION_CHARACTER_NAME] is confident you'll succeed.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 귀사가 성공하리라 확신합니다.", "status": "reviewed"}
+{"key": "7001755", "en": "[NOTIFICATION_CHARACTER_NAME] thanks you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 감사를 표합니다.", "status": "reviewed"}
+{"key": "7001756", "en": "[NOTIFICATION_CHARACTER_NAME] is wary of your facilities' environmental impact.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 시설이 환경에 미치는 영향을 경계합니다.", "status": "reviewed"}
+{"key": "7001757", "en": "[NOTIFICATION_CHARACTER_NAME] worries about your fuel consumption.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 연료 소비를 걱정합니다.", "status": "reviewed"}
+{"key": "7001758", "en": "[NOTIFICATION_CHARACTER_NAME] eyes your mine critically.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 광산을 못마땅하게 바라봅니다.", "status": "reviewed"}
+{"key": "7001759", "en": "[NOTIFICATION_CHARACTER_NAME] is relieved to see you back.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀하의 복귀에 안도합니다.", "status": "reviewed"}
+{"key": "7001760", "en": "[NOTIFICATION_CHARACTER_NAME] is relieved to see you back.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀하의 복귀에 안도합니다.", "status": "reviewed"}
+{"key": "7001764", "en": "[NOTIFICATION_CHARACTER_NAME] oversees the pump construction.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 펌프 건설을 감독합니다.", "status": "reviewed"}
+{"key": "7001765", "en": "[NOTIFICATION_CHARACTER_NAME] is confused about the delay.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 지연에 당혹스러워합니다.", "status": "reviewed"}
+{"key": "7001766", "en": "[NOTIFICATION_CHARACTER_NAME] reports that the pump is operational.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 펌프가 가동 중이라고 보고합니다.", "status": "reviewed"}
+{"key": "7001767", "en": "[NOTIFICATION_CHARACTER_NAME] makes sure the draining goes smoothly.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 배수가 순조롭게 진행되도록 살핍니다.", "status": "reviewed"}
+{"key": "7001768", "en": "[NOTIFICATION_CHARACTER_NAME] is waiting for you to finish up the drainage.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 배수 마무리를 기다립니다.", "status": "reviewed"}
+{"key": "7001769", "en": "[NOTIFICATION_CHARACTER_NAME] confirms that the area is ready for construction.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이 지역에 건설할 준비가 되었다고 확인합니다.", "status": "reviewed"}
+{"key": "7000410", "en": "Chilly winds sweep over the wide lowlands of the Vanha Plains where the Arctic ice makes way for softwood forests and gnat-stricken marshes. A vast Seed Vault storing genetic data of long extinct species is but one treasure this area holds.", "ko": "북극의 얼음이 물러난 자리에 침엽수림과 날벌레 들끓는 습지가 펼쳐진 반하 평원의 너른 저지대로 찬 바람이 휩쓸고 지나갑니다. 오래전 멸종한 종들의 유전 정보를 보관한 거대한 종자 저장고는 이 지역이 품은 보물 중 하나일 뿐입니다.", "status": "reviewed"}
+{"key": "7001447", "en": "Attract Executives in the Temperate Region to unlock this sector", "ko": "온대 지역에서 임원을 확보하면 이 섹터가 열립니다", "status": "reviewed"}
+{"key": "7001450", "en": "Required DLC Unlock", "ko": "DLC 필요", "status": "reviewed"}
+{"key": "7001451", "en": "Unlock Precondition", "ko": "잠금 해제 조건", "status": "reviewed"}
+{"key": "7001452", "en": "Required Executives", "ko": "필요 임원", "status": "reviewed"}
+{"key": "7001453", "en": "Your Executives", "ko": "보유 임원", "status": "reviewed"}
+{"key": "7001910", "en": "Tundra DLC available", "ko": "툰드라 DLC 이용 가능", "status": "reviewed"}
+{"key": "7001911", "en": "Explore the Vanha Plains", "ko": "반하 평원 탐험", "status": "reviewed"}
+{"key": "7001912", "en": "Transform marshes into arable land", "ko": "습지를 농지로 개간", "status": "reviewed"}
+{"key": "7001913", "en": "Discover a dangerous legacy", "ko": "위험한 유산 발견", "status": "reviewed"}
+{"key": "7001914", "en": "Establish new production chains", "ko": "새 생산 사슬 구축", "status": "reviewed"}
+{"key": "7001915", "en": "Boost your global economy", "ko": "글로벌 경제 강화", "status": "reviewed"}
+{"key": "7001916", "en": "Purchase now", "ko": "지금 구매", "status": "reviewed"}
+{"key": "7001992", "en": "You just got the Tundra DLC", "ko": "툰드라 DLC를 획득했습니다", "status": "reviewed"}
+{"key": "7001993", "en": "Enjoy the new epic landscape", "ko": "웅장한 새 풍경을 즐기십시오", "status": "reviewed"}
+{"key": "7001994", "en": "Achieve success in a new sector project", "ko": "새 섹터 프로젝트를 성공시키십시오", "status": "reviewed"}
+{"key": "7001995", "en": "and more ...", "ko": "그 밖에도 ...", "status": "reviewed"}
+{"key": "7001424", "en": "Drainage Pump", "ko": "배수 펌프", "status": "reviewed"}
+{"key": "7001836", "en": "\"For light bulbs? What are those?\"", "ko": "\"전구용? 그게 뭔데?\"", "status": "reviewed"}
+{"key": "7001837", "en": "\"Smaller than the eye can see.\"", "ko": "\"눈에 보이지 않을 만큼 작다.\"", "status": "reviewed"}
+{"key": "7001838", "en": "\"Humankind's reliable sidekick.\"", "ko": "\"인류의 믿음직한 조수.\"", "status": "reviewed"}
+{"key": "7001839", "en": "\"Doctors literally in your blood.\"", "ko": "\"말 그대로 핏속의 의사.\"", "status": "reviewed"}
+{"key": "7001840", "en": "\"Ignore the smell.\"", "ko": "\"냄새는 무시하십시오.\"", "status": "reviewed"}
+{"key": "7001841", "en": "\"Ordinary, but astonishingly nutritious.\"", "ko": "\"평범하지만 놀랄 만큼 영양 만점.\"", "status": "reviewed"}
+{"key": "7001842", "en": "\"Warm and now odor-free.\"", "ko": "\"따뜻하고, 이제 냄새도 없다.\"", "status": "reviewed"}
+{"key": "7001843", "en": "\"Water and cold-repellent.\"", "ko": "\"방수, 방한.\"", "status": "reviewed"}
+{"key": "7001844", "en": "\"Agents of life.\"", "ko": "\"생명의 매개체.\"", "status": "reviewed"}
+{"key": "7001845", "en": "\"Not quite air.\"", "ko": "\"공기 같지만 공기는 아닌.\"", "status": "reviewed"}
+{"key": "7001890", "en": "Does not work with a [GUIDCATEGORY_SELECTED] at this moment", "ko": "현재 [GUIDCATEGORY_SELECTED]에서는 작동하지 않습니다", "status": "reviewed"}
+{"key": "7001852", "en": "Proceed with Dr. Esther Nylund's Sector Project in the Tundra", "ko": "툰드라에서 에스터 닐룬드 박사의 섹터 프로젝트를 진행하십시오", "status": "reviewed"}
+{"key": "7001893", "en": "Provides moss for further processing.", "ko": "가공에 쓸 이끼를 공급합니다.", "status": "reviewed"}
+{"key": "7001897", "en": "Provides vitamin drinks needed by your employees.", "ko": "직원에게 필요한 비타민 음료를 공급합니다.", "status": "reviewed"}
+{"key": "7001899", "en": "Provides tungsten for further processing.", "ko": "가공에 쓸 텅스텐을 공급합니다.", "status": "reviewed"}
+{"key": "7001900", "en": "Uses tungsten to produce nanochips for further processing.", "ko": "텅스텐으로 가공용 나노칩을 생산합니다.", "status": "reviewed"}
+{"key": "7001901", "en": "Uses nanochips and cobalt to produce smartdrones demanded by your employees.", "ko": "나노칩과 코발트로 직원이 원하는 스마트 드론을 생산합니다.", "status": "reviewed"}
+{"key": "7001902", "en": "Provides natural gas for further processing.", "ko": "가공에 쓸 천연가스를 공급합니다.", "status": "reviewed"}
+{"key": "7001903", "en": "Uses moss and bioresin to produce biocatalysts for further processing.", "ko": "이끼와 바이오 수지로 가공용 생체 촉매를 생산합니다.", "status": "reviewed"}
+{"key": "7001904", "en": "Uses cobalt and natural gas to produce aerogel for further processing.", "ko": "코발트와 천연가스로 가공용 에어로겔을 생산합니다.", "status": "reviewed"}
+{"key": "7001905", "en": "Uses moss and water to produce wool for further processing.", "ko": "이끼와 물로 가공용 양모를 생산합니다.", "status": "reviewed"}
+{"key": "7001906", "en": "Uses wool and flax fibers to produce all-weather parkas demanded by your employees.", "ko": "양모와 아마 섬유로 직원이 원하는 전천후 파카를 생산합니다.", "status": "reviewed"}
+{"key": "7001907", "en": "Uses nanochips and synthcells to produce medibots demanded by your employees.", "ko": "나노칩과 합성 세포로 직원이 원하는 메디봇을 생산합니다.", "status": "reviewed"}
+{"key": "7001908", "en": "Provides energy to power factories by consuming natural gas.", "ko": "천연가스를 소비해 공장에 쓸 에너지를 공급합니다.", "status": "reviewed"}
+{"key": "7001998", "en": "Dries out marshes and provides access to adjacent building grounds.", "ko": "습지를 말려 인접한 건설 부지를 쓸 수 있게 합니다.", "status": "reviewed"}
+{"key": "7001544", "en": "Preservation Society", "ko": "보존 협회", "status": "reviewed"}
+{"key": "7001545", "en": "Complete the sector project in Vanha Plains.", "ko": "반하 평원의 섹터 프로젝트를 완료하십시오.", "status": "reviewed"}
+{"key": "7001546", "en": "Quiet Work Environment", "ko": "조용한 근무 환경", "status": "reviewed"}
+{"key": "7001547", "en": "Settle Tundra Scientists in one of your cities.", "ko": "도시 한 곳에 툰드라 과학자를 정착시키십시오.", "status": "reviewed"}
+{"key": "7001548", "en": "Hedgehopper", "ko": "초저공 비행사", "status": "reviewed"}
+{"key": "7001549", "en": "Complete 10 Assignments for your Vanha Plains employees.", "ko": "반하 평원 직원의 의뢰 10개를 완료하십시오.", "status": "reviewed"}
+{"key": "7001550", "en": "I lost my glasses down there", "ko": "거기 안경 빠뜨렸는데", "status": "reviewed"}
+{"key": "7001551", "en": "Drain a swamp.", "ko": "습지 하나를 배수하십시오.", "status": "reviewed"}
+{"key": "7001552", "en": "I. Drink. Your. Smoothie.", "ko": "내가. 네. 스무디를. 마신다.", "status": "reviewed"}
+{"key": "7001553", "en": "Drain all swamps in Vanha Plains.", "ko": "반하 평원의 모든 습지를 배수하십시오.", "status": "reviewed"}
+{"key": "7001554", "en": "Industrial Adulteration", "ko": "산업의 불순물", "status": "reviewed"}
+{"key": "7001555", "en": "Construct a Tundra Module in every region.", "ko": "모든 지역에 툰드라 모듈을 건설하십시오.", "status": "reviewed"}
+{"key": "7001556", "en": "What's That Smell?", "ko": "이게 무슨 냄새야?", "status": "reviewed"}
+{"key": "7001557", "en": "Construct 10 Musk-ox Ranches in Vanha Plains.", "ko": "반하 평원에 사향소 목장 10개를 건설하십시오.", "status": "reviewed"}
+{"key": "7001558", "en": "Eden's End", "ko": "에덴의 종말", "status": "reviewed"}
+{"key": "7001559", "en": "Construct 10 Drilling Rigs in Vanha Plains.", "ko": "반하 평원에 시추 장비 10개를 건설하십시오.", "status": "reviewed"}
+{"key": "7001560", "en": "It's a Kind of Magic", "ko": "일종의 마법", "status": "reviewed"}
+{"key": "7001561", "en": "Produce Biocatalysts and Aerogel.", "ko": "생체 촉매와 에어로겔을 생산하십시오.", "status": "reviewed"}
+{"key": "7001562", "en": "Globalization... Complete", "ko": "세계화... 완료", "status": "reviewed"}
+{"key": "7001563", "en": "Run 10 transfer routes out of Vanha Plains.", "ko": "반하 평원에서 출발하는 수송 경로 10개를 운영하십시오.", "status": "reviewed"}

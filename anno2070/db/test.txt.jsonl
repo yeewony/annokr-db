@@ -1,0 +1,486 @@
+{"key": "399001", "en": "Black markettrader-delivery", "ko": null, "status": "skip"}
+{"key": "399002", "en": "<font color=\"FF00FF\">ThirdParty-Quest</font>", "ko": null, "status": "skip"}
+{"key": "399003", "en": "<font color=\"FF00FF\">DecisionQuest</font>", "ko": null, "status": "skip"}
+{"key": "399004", "en": "<font color=\"FF00FF\">Geben sie [QUEST_SENDER] 20 Tonnen Werkzeug.</font>", "ko": null, "status": "skip"}
+{"key": "399005", "en": "<font color=\"FF00FF\">Eco-Häuser errichten</font>", "ko": null, "status": "skip"}
+{"key": "399006", "en": "<font color=\"FF00FF\">Tycoon-Häuser errichten</font>", "ko": null, "status": "skip"}
+{"key": "399007", "en": "<font color=\"FF00FF\">Vom Aussterben bedroht</font>", "ko": null, "status": "skip"}
+{"key": "399008", "en": "<font color=\"FF00FF\">Bären-Fondue</font>", "ko": null, "status": "skip"}
+{"key": "399009", "en": "<font color=\"FF00FF\">[QUEST_SENDER]:Gib mir lieber die Bären. Ich würde gerne Bären-Fondue essen, das wäre mir auch einiges wert.</font>", "ko": null, "status": "skip"}
+{"key": "399010", "en": "<font color=\"FF00FF\">[QUEST_SENDER]:Auf eurer Insel wurden einige Bären gesichtet die einer Art angehören die vom Aussterben bedroht ist. Übergebt sie uns und es wird euer Schaden nicht sein.</font>", "ko": null, "status": "skip"}
+{"key": "399011", "en": "<font color=\"FF00FF\">[QUEST_SENDER] träumt davon wieder Bärenfondue essen zu können. Leider sind ihm die Bären ausgegangen und die auf eurer Insel wären ihm einiges wert.</font>", "ko": null, "status": "skip"}
+{"key": "399012", "en": "<font color=\"FF00FF\">Handelsrennen(Luft)</font>", "ko": null, "status": "skip"}
+{"key": "399013", "en": "<font color=\"FF00FF\">Schmuggel-Quest</font>", "ko": null, "status": "skip"}
+{"key": "399014", "en": "<font color=\"FF00FF\">TestAchievement</font>", "ko": null, "status": "skip"}
+{"key": "399015", "en": "<font color=\"FF00FF\">Hilferuf</font>", "ko": null, "status": "skip"}
+{"key": "399016", "en": "<font color=\"FF00FF\">Baumfreund</font>", "ko": null, "status": "skip"}
+{"key": "399017", "en": "<font color=\"FF00FF\">WareQuestTest</font>", "ko": null, "status": "skip"}
+{"key": "399018", "en": "<font color=\"FF00FF\">Treibgut aufsammeln</font>", "ko": null, "status": "skip"}
+{"key": "399019", "en": "<font color=\"FF00FF\">Flottenquest</font>", "ko": null, "status": "skip"}
+{"key": "399020", "en": "<font color=\"FF00FF\">Quest Item</font>", "ko": null, "status": "skip"}
+{"key": "399021", "en": "<font color=\"FF00FF\">Häusle baue</font>", "ko": null, "status": "skip"}
+{"key": "399022", "en": "<font color=\"FF00FF\">Handelsrennen(unter Wasser)</font>", "ko": null, "status": "skip"}
+{"key": "399023", "en": "<font color=\"FF00FF\">Unterwasser-Kartographie</font>", "ko": null, "status": "skip"}
+{"key": "399024", "en": "<font color=\"FF00FF\">EcoBalanceQuest</font>", "ko": null, "status": "skip"}
+{"key": "399025", "en": "<font color=\"FF00FF\">CreateProductionBuildingsQuest</font>", "ko": null, "status": "skip"}
+{"key": "399026", "en": "<font color=\"FF00FF\">ShipBlockade PlayerKontor</font>", "ko": null, "status": "skip"}
+{"key": "399027", "en": "<font color=\"FF00FF\">TestNamePool</font>", "ko": null, "status": "skip"}
+{"key": "399028", "en": "<font color=\"FF00FF\">Schautzsuche</font>", "ko": null, "status": "skip"}
+{"key": "399029", "en": "<font color=\"FF00FF\">LightTracking</font>", "ko": null, "status": "skip"}
+{"key": "399030", "en": "<font color=\"FF00FF\">Underwater Trading Race Test</font>", "ko": null, "status": "skip"}
+{"key": "399031", "en": "<font color=\"FF00FF\">Underwater Smuggler</font>", "ko": null, "status": "skip"}
+{"key": "399032", "en": "<font color=\"FF00FF\">GenericRecoveryQuest</font>", "ko": null, "status": "skip"}
+{"key": "399033", "en": "<font color=\"FF00FF\">StorytextPool Jana Rodriguez</font>", "ko": null, "status": "skip"}
+{"key": "399034", "en": "<font color=\"FF00FF\">Komme was wolle</font>", "ko": null, "status": "skip"}
+{"key": "399035", "en": "<font color=\"FF00FF\">„Ganz gleich ob angegriffen oder verunglückt. Ich brauche diese Fracht!“</font>", "ko": null, "status": "skip"}
+{"key": "399036", "en": "<font color=\"FF00FF\">Der Preis der Gier</font>", "ko": null, "status": "skip"}
+{"key": "399037", "en": "<font color=\"FF00FF\">„ Das geschieht den gierigen Profithaien recht! Jetzt müssen wir nur das Meer von diesem Unrat befreien!“</font>", "ko": null, "status": "skip"}
+{"key": "399038", "en": "<font color=\"FF00FF\">Nicht vermisst</font>", "ko": null, "status": "skip"}
+{"key": "399039", "en": "<font color=\"FF00FF\">„Diese Stürme sind das einzige was man in der Tiefe nicht vermisst hat. Retten wir was zu retten ist.“</font>", "ko": null, "status": "skip"}
+{"key": "399040", "en": "<font color=\"FF00FF\">StoryTextPool Rufus Throne</font>", "ko": null, "status": "skip"}
+{"key": "399041", "en": "<font color=\"FF00FF\">Millitante Blumen</font>", "ko": null, "status": "skip"}
+{"key": "399042", "en": "<font color=\"FF00FF\">„Wie sollen wir schwarze Zahlen schreiben, wenn meine stümperhaften Kapitäne bei jeder Fall Fracht verlieren?“</font>", "ko": null, "status": "skip"}
+{"key": "399043", "en": "<font color=\"FF00FF\">Tückische Wellen</font>", "ko": null, "status": "skip"}
+{"key": "399044", "en": "<font color=\"FF00FF\">„Wie sollen wir schwarze Zahlen schreiben, wenn meine stümperhaften Kapitäne bei jeder Fall Fracht verlieren?“</font>", "ko": null, "status": "skip"}
+{"key": "399045", "en": "<font color=\"FF00FF\">Schuld ist...</font>", "ko": null, "status": "skip"}
+{"key": "399046", "en": "<font color=\"FF00FF\">„Wieder die alte Leier. An ihrer Inkompetenz liegt es, nicht an minderwertiger Ausrüstung. Stümper!“</font>", "ko": null, "status": "skip"}
+{"key": "399047", "en": "<font color=\"FF00FF\">Warenhandel</font>", "ko": null, "status": "skip"}
+{"key": "399048", "en": "<font color=\"FF00FF\">Profi-Schmuggler</font>", "ko": null, "status": "skip"}
+{"key": "399049", "en": "<font color=\"FF00FF\">GenericTreasureHunt</font>", "ko": null, "status": "skip"}
+{"key": "399050", "en": "<font color=\"FF00FF\">Müllsuche </font>", "ko": null, "status": "skip"}
+{"key": "399051", "en": "<font color=\"FF00FF\">„Auf einer dieser Inseln muss der Giftmüll versteckt sein!“</font>", "ko": null, "status": "skip"}
+{"key": "399052", "en": "<font color=\"FF00FF\">Dringliche Informationen </font>", "ko": null, "status": "skip"}
+{"key": "399053", "en": "<font color=\"FF00FF\">„Wir brauchen unbedingt Informationen bevor wir den neuen Stützpunkt errichten!“</font>", "ko": null, "status": "skip"}
+{"key": "399054", "en": "<font color=\"FF00FF\">Aufgebundener Bär</font>", "ko": null, "status": "skip"}
+{"key": "399055", "en": "<font color=\"FF00FF\">„Einen richtigen Bären wollen sie gesehen haben. Kann das wirklich stimmen?“</font>", "ko": null, "status": "skip"}
+{"key": "399056", "en": "<font color=\"FF00FF\">Der Preis bin ich </font>", "ko": null, "status": "skip"}
+{"key": "399057", "en": "<font color=\"FF00FF\">„Sobald die Erzader lokalisiert ist, werden wir die Preise angeheben!“</font>", "ko": null, "status": "skip"}
+{"key": "399058", "en": "<font color=\"FF00FF\">Fester Grund</font>", "ko": null, "status": "skip"}
+{"key": "399059", "en": "<font color=\"FF00FF\">„Der Prototyp des neuen Kohlekraftwerks braucht festen Untergrund.“ </font>", "ko": null, "status": "skip"}
+{"key": "399060", "en": "<font color=\"FF00FF\">Nautische Optimierung </font>", "ko": null, "status": "skip"}
+{"key": "399061", "en": "<font color=\"FF00FF\">„Mit diesen Karten werden unsere Handelsrouten optimieren können.“</font>", "ko": null, "status": "skip"}
+{"key": "399062", "en": "<font color=\"FF00FF\">GenericSmuggler</font>", "ko": null, "status": "skip"}
+{"key": "399063", "en": "<font color=\"FF00FF\">Generic Picture Puzzle </font>", "ko": null, "status": "skip"}
+{"key": "399064", "en": "<font color=\"FF00FF\">Generic Light Tracking </font>", "ko": null, "status": "skip"}
+{"key": "399065", "en": "<font color=\"FF00FF\">Vermisst</font>", "ko": null, "status": "skip"}
+{"key": "399066", "en": "<font color=\"FF00FF\">\"Das Radar hat sie vor Tagen von den Schirmen verloren\"</font>", "ko": null, "status": "skip"}
+{"key": "399068", "en": "<font color=\"FF00FF\">RewardPool</font>", "ko": null, "status": "skip"}
+{"key": "399069", "en": "<font color=\"FF00FF\">QuestReward</font>", "ko": null, "status": "skip"}
+{"key": "399070", "en": "<font color=\"FF00FF\">GenericStoryTexts</font>", "ko": null, "status": "skip"}
+{"key": "399071", "en": "<font color=\"FF00FF\">Was zu retten ist</font>", "ko": null, "status": "skip"}
+{"key": "399072", "en": "<font color=\"FF00FF\">Alles was bleibt</font>", "ko": null, "status": "skip"}
+{"key": "399073", "en": "<font color=\"FF00FF\">\"Nichts als Treibgut hat der Sturm zurückgelassen. Aber  das soll gerettet werden.\"</font>", "ko": null, "status": "skip"}
+{"key": "399074", "en": "<font color=\"FF00FF\">Letzte Ehre</font>", "ko": null, "status": "skip"}
+{"key": "399075", "en": "<font color=\"FF00FF\">Baugrund</font>", "ko": null, "status": "skip"}
+{"key": "399076", "en": "<font color=\"FF00FF\">Sicherer Grund</font>", "ko": null, "status": "skip"}
+{"key": "399077", "en": "<font color=\"FF00FF\">Grundsteinlegung </font>", "ko": null, "status": "skip"}
+{"key": "399078", "en": "<font color=\"FF00FF\">\"Mehr Standortinformation sind unabdingbar, für den neuen Stützpunkt.\"</font>", "ko": null, "status": "skip"}
+{"key": "399079", "en": "<font color=\"FF00FF\">Verschluckt von der Dunkelheit</font>", "ko": null, "status": "skip"}
+{"key": "399080", "en": "<font color=\"FF00FF\">In der Tiefe</font>", "ko": null, "status": "skip"}
+{"key": "399081", "en": "<font color=\"FF00FF\">Gesunken</font>", "ko": null, "status": "skip"}
+{"key": "399082", "en": "<font color=\"FF00FF\">\"Die Sonden müssen in die Tiefsee gerissen worden sein.\"</font>", "ko": null, "status": "skip"}
+{"key": "399083", "en": "<font color=\"FF00FF\">Seenot</font>", "ko": null, "status": "skip"}
+{"key": "399084", "en": "<font color=\"FF00FF\">Sturmschäden</font>", "ko": null, "status": "skip"}
+{"key": "399085", "en": "<font color=\"FF00FF\">Kalt erwischt</font>", "ko": null, "status": "skip"}
+{"key": "399086", "en": "<font color=\"FF00FF\">\"Der Sturm hat sie vollkommen überrascht. Die Zeit drängt.\"</font>", "ko": null, "status": "skip"}
+{"key": "399087", "en": "<font color=\"FF00FF\">Geheimlieferung</font>", "ko": null, "status": "skip"}
+{"key": "399088", "en": "<font color=\"FF00FF\">Im Verborgenen </font>", "ko": null, "status": "skip"}
+{"key": "399089", "en": "<font color=\"FF00FF\">Paketdienst</font>", "ko": null, "status": "skip"}
+{"key": "399090", "en": "<font color=\"FF00FF\">\"Das Paket muss sein Ziel erreichen…und zwar unbemerkt.\" </font>", "ko": null, "status": "skip"}
+{"key": "399091", "en": "<font color=\"FF00FF\">Industrie Spionage </font>", "ko": null, "status": "skip"}
+{"key": "399092", "en": "<font color=\"FF00FF\">Gestohlene Technologie</font>", "ko": null, "status": "skip"}
+{"key": "399093", "en": "<font color=\"FF00FF\">Karpern</font>", "ko": null, "status": "skip"}
+{"key": "399094", "en": "<font color=\"FF00FF\">\"An Bord sind unsere geheimsten Technologien.\"</font>", "ko": null, "status": "skip"}
+{"key": "399095", "en": "<font color=\"FF00FF\">Auf der Flucht </font>", "ko": null, "status": "skip"}
+{"key": "399096", "en": "<font color=\"FF00FF\">Versteckspiel</font>", "ko": null, "status": "skip"}
+{"key": "399097", "en": "<font color=\"FF00FF\">Untergetaucht </font>", "ko": null, "status": "skip"}
+{"key": "399098", "en": "<font color=\"FF00FF\">\"Jetzt haben wir ihn! Das Versteckspiel hat endgülig ein Ende.\"</font>", "ko": null, "status": "skip"}
+{"key": "399099", "en": "<font color=\"FF00FF\">Relikte der Vergangenheit</font>", "ko": null, "status": "skip"}
+{"key": "399100", "en": "<font color=\"FF00FF\">Zeitkapsel</font>", "ko": null, "status": "skip"}
+{"key": "399101", "en": "<font color=\"FF00FF\">Zeitzeuge</font>", "ko": null, "status": "skip"}
+{"key": "399102", "en": "<font color=\"FF00FF\">\"Jahrzehnte wusste niemand darum und  jetzt sind wir so nah dran.\"</font>", "ko": null, "status": "skip"}
+{"key": "399103", "en": "<font color=\"FF00FF\">Generic VehicleRescue</font>", "ko": null, "status": "skip"}
+{"key": "399104", "en": "<font color=\"FF00FF\">Generic MapIsland</font>", "ko": null, "status": "skip"}
+{"key": "399105", "en": "<font color=\"FF00FF\">Generic Trading Race</font>", "ko": null, "status": "skip"}
+{"key": "399106", "en": "<font color=\"FF00FF\">FarmQuest</font>", "ko": null, "status": "skip"}
+{"key": "399112", "en": "<font color=\"FF00FF\">Explorer</font>", "ko": null, "status": "skip"}
+{"key": "399113", "en": "<font color=\"FF00FF\">Datenbank-Eintrag #0001: Straßenanschluss</font>", "ko": null, "status": "skip"}
+{"key": "399114", "en": "<font color=\"FF00FF\">Kriegserklärung</font>", "ko": null, "status": "skip"}
+{"key": "399115", "en": "<font color=\"FF00FF\">Frieden anbieten</font>", "ko": null, "status": "skip"}
+{"key": "399116", "en": "<font color=\"FF00FF\">Insel besiedeln</font>", "ko": null, "status": "skip"}
+{"key": "399117", "en": "<font color=\"FF00FF\">IslandQuestTest</font>", "ko": null, "status": "skip"}
+{"key": "399118", "en": "<font color=\"FF00FF\">ObjectnameTest</font>", "ko": null, "status": "skip"}
+{"key": "300000", "en": "<font color=\"FF00FF\">Pirate Headquarter Test</font>", "ko": null, "status": "skip"}
+{"key": "300001", "en": "<font color=\"FF00FF\">BlackMartketTraderHeadquarter</font>", "ko": null, "status": "skip"}
+{"key": "300002", "en": "<font color=\"FF00FF\">TestExpeditionItem</font>", "ko": null, "status": "skip"}
+{"key": "300004", "en": "<font color=\"FF00FF\">TestDetonatorItem</font>", "ko": null, "status": "skip"}
+{"key": "300005", "en": "<font color=\"FF00FF\">TestMilitaryUpgradeItem</font>", "ko": null, "status": "skip"}
+{"key": "300007", "en": "<font color=\"FF00FF\">TestItem</font>", "ko": null, "status": "skip"}
+{"key": "300008", "en": "<font color=\"FF00FF\">TestHijackerItem</font>", "ko": null, "status": "skip"}
+{"key": "300010", "en": "<font color=\"FF00FF\">overharbour_props</font>", "ko": null, "status": "skip"}
+{"key": "300009", "en": "<font color=\"FF00FF\">ThirdParty repair building test</font>", "ko": null, "status": "skip"}
+{"key": "300011", "en": "<font color=\"FF00FF\">testsubmarinewarship</font>", "ko": null, "status": "skip"}
+{"key": "300012", "en": "<font color=\"FF00FF\">testwarship2</font>", "ko": null, "status": "skip"}
+{"key": "300013", "en": "<font color=\"FF00FF\">testwarship3</font>", "ko": null, "status": "skip"}
+{"key": "300014", "en": "<font color=\"FF00FF\">seed_testitem</font>", "ko": null, "status": "skip"}
+{"key": "300015", "en": "<font color=\"FF00FF\">SeaMineTest</font>", "ko": null, "status": "skip"}
+{"key": "300016", "en": "<font color=\"FF00FF\">SenateEffectTest</font>", "ko": null, "status": "skip"}
+{"key": "300017", "en": "<font color=\"FF00FF\">SocketUpgradeTest</font>", "ko": null, "status": "skip"}
+{"key": "300018", "en": "<font color=\"FF00FF\">UseItemInAreaTest</font>", "ko": null, "status": "skip"}
+{"key": "300019", "en": "<font color=\"FF00FF\">TestWorldPatronAction</font>", "ko": null, "status": "skip"}
+{"key": "301000", "en": "<font color=\"FF00FF\">Ey, willst du Stress oder was ?</font>", "ko": null, "status": "skip"}
+{"key": "301001", "en": "<font color=\"FF00FF\">[THIRDPARTY_SENDER_PLAYER]:Diesen Bewohnern darfst du nicht trauen. Wie wäre es wenn du stattdessen mir das Werkzeug überlässt ?</font>", "ko": null, "status": "skip"}
+{"key": "301002", "en": "<font color=\"FF00FF\">Wir bräuchten Werkzeug für unsere Hütten. Kannst du uns das besorgen ?</font>", "ko": null, "status": "skip"}
+{"key": "301003", "en": "<font color=\"FF00FF\">Bist du bereit für den Warenaustausch ?<br/>Die Bewohner wollen dich eh nur übers Ohr ziehen.</font>", "ko": null, "status": "skip"}
+{"key": "301004", "en": "<font color=\"FF00FF\">Gute Entscheidung. Du wirst es nicht bereuen</font>", "ko": null, "status": "skip"}
+{"key": "301005", "en": "<font color=\"FF00FF\">Ist das Werkzeug für uns ?</font>", "ko": null, "status": "skip"}
+{"key": "301006", "en": "<font color=\"FF00FF\">Juhu! Nun können wir unsere Hütten ausbauen</font>", "ko": null, "status": "skip"}
+{"key": "301007", "en": "<font color=\"FF00FF\">[THIRDPARTY_SENDER_PLAYER] : Das war ein großer Fehler! Piraten sollte man nicht trauen.</font>", "ko": null, "status": "skip"}
+{"key": "301008", "en": "<font color=\"FF00FF\">[THIRDPARTY_SENDER_PLAYER] : Du lässt dich also von deinen Bewohnern verarschen... Naja da muss ich mir wohl einen intelligenteren Partner suchen.</font>", "ko": null, "status": "skip"}
+{"key": "301009", "en": "<font color=\"FF00FF\">[THIRDPARTY_SENDER_PLAYER] fühlt sich von ihnen geschmeichelt.</font>", "ko": null, "status": "skip"}
+{"key": "301010", "en": "<font color=\"FF00FF\">[THIRDPARTY_SENDER_PLAYER] ist nicht gewillt die Aktion auszuführen</font>", "ko": null, "status": "skip"}
+{"key": "301011", "en": "<font color=\"FF00FF\">[THIRDPARTY_SENDER_PLAYER] ist erzürnt über ihre Kriegserklärung.</font>", "ko": null, "status": "skip"}
+{"key": "301012", "en": "TP TestPlayer", "ko": null, "status": "skip"}
+{"key": "301013", "en": "<font color=\"FF00FF\"></font>", "ko": null, "status": "skip"}
+{"key": "301014", "en": "<font color=\"FF00FF\">Test Pirate</font>", "ko": null, "status": "skip"}
+{"key": "302000", "en": "<div class=\"newsheader\"><div><headercategory>[NEWS_CATEGORY]</headercategory></div><div class=\"newsname\"></div></div><div class=\"newsbody\">Multiplayer Game async!</div>", "ko": null, "status": "skip"}
+{"key": "303000", "en": "yalalala", "ko": null, "status": "skip"}
+{"key": "303001", "en": "lulululuaaa", "ko": null, "status": "skip"}
+{"key": "303002", "en": "yayayaya", "ko": null, "status": "skip"}
+{"key": "303100", "en": "Story-Quest", "ko": null, "status": "skip"}
+{"key": "303101", "en": "Story-Quest starting.", "ko": null, "status": "skip"}
+{"key": "303102", "en": "<font color=\"FF00FF\">Hiermit endet die Storyquest</font>", "ko": null, "status": "skip"}
+{"key": "303103", "en": "<font color=\"FF00FF\">Der Quest-Heinz</font>", "ko": null, "status": "skip"}
+{"key": "303104", "en": "Build school", "ko": null, "status": "skip"}
+{"key": "303105", "en": "<font color=\"FF00FF\">Baue Tycoon-Gebäude</font>", "ko": null, "status": "skip"}
+{"key": "303109", "en": "Recycling", "ko": null, "status": "skip"}
+{"key": "303110", "en": "[QUEST_SENDER] wants you to deliver the collected Rubble.", "ko": null, "status": "skip"}
+{"key": "303111", "en": "Deliver [QUEST_GETWARES] to [QUEST_SENDER]'s Ark.", "ko": null, "status": "skip"}
+{"key": "303112", "en": "Old Technologies", "ko": null, "status": "skip"}
+{"key": "303113", "en": "Scrap Iron", "ko": null, "status": "skip"}
+{"key": "304100", "en": "<font color=\"FF00FF\">Ballon</font>", "ko": null, "status": "skip"}
+{"key": "310000", "en": "Easy", "ko": null, "status": "skip"}
+{"key": "310001", "en": "Medium", "ko": null, "status": "skip"}
+{"key": "310002", "en": "<font color=\"FF00FF\">Challenge Me!</font>", "ko": null, "status": "skip"}
+{"key": "310005", "en": "<font color=\"FF00FF\">Cooperativ</font>", "ko": null, "status": "skip"}
+{"key": "310006", "en": "HARD", "ko": null, "status": "skip"}
+{"key": "310007", "en": "<font color=\"FF00FF\">TestScenario</font>", "ko": null, "status": "skip"}
+{"key": "311012", "en": "<font color=\"FF00FF\">[ACHIEVEMENT_WINCONDITIONS]</font>", "ko": null, "status": "skip"}
+{"key": "311014", "en": "<font color=\"FF00FF\">[GUIDNAME 310000]</font>", "ko": null, "status": "skip"}
+{"key": "311015", "en": "<font color=\"FF00FF\">[GUIDNAME 310001]</font>", "ko": null, "status": "skip"}
+{"key": "311016", "en": "<font color=\"FF00FF\">[GUIDNAME 310006]</font>", "ko": null, "status": "skip"}
+{"key": "311002", "en": "Players", "ko": null, "status": "skip"}
+{"key": "311001", "en": "Waiting for players...", "ko": null, "status": "skip"}
+{"key": "311003", "en": "Chat", "ko": null, "status": "skip"}
+{"key": "311004", "en": "Starting game", "ko": null, "status": "skip"}
+{"key": "311005", "en": "Enter a name for this game", "ko": null, "status": "skip"}
+{"key": "311006", "en": "Enter name", "ko": null, "status": "skip"}
+{"key": "311007", "en": "Available games", "ko": null, "status": "skip"}
+{"key": "311008", "en": "Join", "ko": null, "status": "skip"}
+{"key": "311009", "en": "Waiting for host...", "ko": null, "status": "skip"}
+{"key": "312021", "en": "<mailtext><p><font color=\"FF00FF\">Hey Du,</font></p><p><font color=\"FF00FF\">[GUIDNAME 312024]</font> <font color=\"FF00FF\">[GUIDNAME 312025]</font> <font color=\"FF00FF\"></font> <font color=\"FF00FF\"></font> <font color=\"FF00FF\"></font></p><p><font color=\"FF00FF\">[GUIDNAME 1005764]</font></p></mailtext>", "ko": null, "status": "skip"}
+{"key": "312022", "en": "<mailtext><p><font color=\"FF00FF\">Hey Du,</font></p><p><font color=\"FF00FF\">Schau mal die Mail hier</font></p><p><font color=\"FF00FF\">[GUIDNAME 312023]</font></p><p><font color=\"FF00FF\">[GUIDNAME 312021]</font></p><p><font color=\"FF00FF\">[GUIDNAME 1005764]</font></p></mailtext>", "ko": null, "status": "skip"}
+{"key": "312023", "en": "blablublalala<table><tr><td class=\"mailheader\">[GUIDNAME 1005924]</td><td><font color=\"FF00FF\">Mir</font></td></tr><tr><td class=\"mailheader\">[GUIDNAME 1005761]</td><td><font color=\"FF00FF\">Dich</font></td></tr><tr><td class=\"mailheader\">[GUIDNAME 1005925]</td><td><font color=\"FF00FF\">1.2.3456</font></td></tr><tr><td class=\"mailheader\">[GUIDNAME 1005762]</td><td><font color=\"FF00FF\">Geänderter Termin am Montag</font></td></tr></table>", "ko": null, "status": "skip"}
+{"key": "312024", "en": "<p><font color=\"FF00FF\"></font></p><p><font color=\"FF00FF\">texttext</font></p><p><font color=\"FF00FF\">keine liste</font></p>", "ko": null, "status": "skip"}
+{"key": "312025", "en": "<p><font color=\"FF00FF\"></font></p><p><font color=\"FF00FF\">noch ein test 02</font></p><p><font color=\"FF00FF\"></font></p>", "ko": null, "status": "skip"}
+{"key": "3354115", "en": "Mission 01", "ko": null, "status": "skip"}
+{"key": "3354116", "en": "Mission 02", "ko": null, "status": "skip"}
+{"key": "3354117", "en": "Mission 03", "ko": null, "status": "skip"}
+{"key": "3354118", "en": "Mission 04", "ko": null, "status": "skip"}
+{"key": "3354119", "en": "Mission 05", "ko": null, "status": "skip"}
+{"key": "3354225", "en": "World Event 00", "ko": null, "status": "skip"}
+{"key": "3354226", "en": "<font color=\"FF00FF\">[GUIDNAME 3052124]</font>", "ko": null, "status": "skip"}
+{"key": "3354255", "en": "Pirates Sabotage Item", "ko": null, "status": "skip"}
+{"key": "3354630", "en": "<font color=\"FF00FF\">WE01_M03_TechRewardPool</font>", "ko": null, "status": "skip"}
+{"key": "3354663", "en": "Pirates Hacktool", "ko": null, "status": "skip"}
+{"key": "3354662", "en": "Secret Codes", "ko": null, "status": "skip"}
+{"key": "3354699", "en": "<font color=\"FF00FF\">WorldEvent Aquanaut ItemPool</font>", "ko": null, "status": "skip"}
+{"key": "3354700", "en": "<font color=\"FF00FF\">Piraten_TargetSearch</font>", "ko": null, "status": "skip"}
+{"key": "3354701", "en": "<font color=\"FF00FF\">ToolSupportOff</font>", "ko": null, "status": "skip"}
+{"key": "3354666", "en": "<font color=\"FF00FF\">UseItemQuest01</font>", "ko": null, "status": "skip"}
+{"key": "3354667", "en": "<font color=\"FF00FF\">UseItemQuest02</font>", "ko": null, "status": "skip"}
+{"key": "3354668", "en": "<font color=\"FF00FF\">UseItemQuest03</font>", "ko": null, "status": "skip"}
+{"key": "3354111", "en": "The Decision", "ko": null, "status": "skip"}
+{"key": "3354112", "en": "\"Coordinates reached. Surfacing maneuvers completed.\"", "ko": null, "status": "skip"}
+{"key": "3354113", "en": "[QUEST_EXECUTOR] wants you to get in touch with the different Factions.", "ko": null, "status": "skip"}
+{"key": "3354501", "en": "Destination reached. Communication channels opened.", "ko": null, "status": "skip"}
+{"key": "3354121", "en": "The Eco Tactic", "ko": null, "status": "skip"}
+{"key": "3354122", "en": "[QUEST_SENDER] wants to resolve the conflict peacefully.", "ko": null, "status": "skip"}
+{"key": "3354123", "en": "[QUEST_SENDER] asks for a peaceful solution.", "ko": null, "status": "skip"}
+{"key": "3354502", "en": "[QUEST_SENDER] is disappointed to see that you decided against a peaceful solution.", "ko": null, "status": "skip"}
+{"key": "3354504", "en": "And here I thought you would support a peaceful solution! I will not watch while you go down that path...", "ko": null, "status": "skip"}
+{"key": "3354506", "en": "[QUEST_SENDER] looks forward to working with you.", "ko": null, "status": "skip"}
+{"key": "3354231", "en": "Eco Story Quest", "ko": null, "status": "skip"}
+{"key": "3354232", "en": "\"We shouldn't provoke the Pirates even more. If we meet their demands, they're sure to leave us in peace.\"", "ko": null, "status": "skip"}
+{"key": "3354233", "en": "[QUEST_SENDER] wants you to meet the Pirates' demands.", "ko": null, "status": "skip"}
+{"key": "3354522", "en": "I bet these pirates are reasonable enough to not follow through with their threat if we make some concessions.", "ko": null, "status": "skip"}
+{"key": "3354523", "en": "[QUEST_SENDER] is satisfied to see that your tactic worked.", "ko": null, "status": "skip"}
+{"key": "3354524", "en": "See? Simple Solution! Just approach people with an open mind.", "ko": null, "status": "skip"}
+{"key": "3354151", "en": "The Tycoon Tactic", "ko": null, "status": "skip"}
+{"key": "3354152", "en": "[QUEST_SENDER] suggests defeating the Pirates by force of arms.", "ko": null, "status": "skip"}
+{"key": "3354153", "en": "[QUEST_SENDER] wants to use force.", "ko": null, "status": "skip"}
+{"key": "3354507", "en": "[QUEST_SENDER] is satisfied to see that you plan on dealing with the matter his way.", "ko": null, "status": "skip"}
+{"key": "3354509", "en": "[QUEST_SENDER] thinks that you are a weakling.", "ko": null, "status": "skip"}
+{"key": "3354511", "en": "You'll soon see that it was a mistake to rule out the military option.", "ko": null, "status": "skip"}
+{"key": "3354241", "en": "Tycoon Story Quest", "ko": null, "status": "skip"}
+{"key": "3354242", "en": "\"There's only one language these Pirates understand: Weapons.\"", "ko": null, "status": "skip"}
+{"key": "3354243", "en": "[QUEST_SENDER] wants you to use force against the Pirates.", "ko": null, "status": "skip"}
+{"key": "3354244", "en": "[QUEST_SENDER] congratulates you on your victory.", "ko": null, "status": "skip"}
+{"key": "3354525", "en": "A preemptive strike will solve this issue very quickly.", "ko": null, "status": "skip"}
+{"key": "3354526", "en": "Excellent. I knew that operation \"Shock and Awe\" would save the day!", "ko": null, "status": "skip"}
+{"key": "3354181", "en": "The Tech Tactic", "ko": null, "status": "skip"}
+{"key": "3354182", "en": "[QUEST_SENDER] thinks the only solution is to sabotage the Pirates.", "ko": null, "status": "skip"}
+{"key": "3354183", "en": "[QUEST_SENDER] would like to sabotage the Pirates.", "ko": null, "status": "skip"}
+{"key": "3354508", "en": "[QUEST_SENDER] congratulates you on your decision.", "ko": null, "status": "skip"}
+{"key": "3354510", "en": "[QUEST_SENDER] is disappointed to see that you have chosen a different solution.", "ko": null, "status": "skip"}
+{"key": "3354512", "en": "Your refusal of the my proposition is most regrettable. Nevertheless, good luck with that other plan.", "ko": null, "status": "skip"}
+{"key": "3354251", "en": "Tech Story Quest", "ko": null, "status": "skip"}
+{"key": "3354252", "en": "\"It would be naive to give in to the Pirates' demands. We should show them that they don't have a chance against our technology.\"", "ko": null, "status": "skip"}
+{"key": "3354253", "en": "[QUEST_SENDER] wants you to sabotage the Pirates.", "ko": null, "status": "skip"}
+{"key": "3354254", "en": "[QUEST_SENDER] is satisfied with himself and his tactics.", "ko": null, "status": "skip"}
+{"key": "3354527", "en": "As expected! These agitators are no match for science!", "ko": null, "status": "skip"}
+{"key": "3354528", "en": "We should evaluate the situation carefully and play to our technological strength.", "ko": null, "status": "skip"}
+{"key": "3354693", "en": "Foundation", "ko": null, "status": "skip"}
+{"key": "3354694", "en": "\"First step: Establish a base of operations.\"", "ko": null, "status": "skip"}
+{"key": "3354695", "en": "[QUEST_SENDER] wants you to claim an island.", "ko": null, "status": "skip"}
+{"key": "3354696", "en": "[QUEST_SENDER] checks on your warehouse.", "ko": null, "status": "skip"}
+{"key": "3354697", "en": "We will need a base on the ground.", "ko": null, "status": "skip"}
+{"key": "3354698", "en": "Good. Let's advance to the next step of the plan...", "ko": null, "status": "skip"}
+{"key": "3354131", "en": "Famine", "ko": null, "status": "skip"}
+{"key": "3354132", "en": "\"While you're stuffing yourselves on your Arks, we're starving. Bring us fresh provisions, then we'll talk.\"", "ko": null, "status": "skip"}
+{"key": "3354134", "en": "Well, it's a start...", "ko": null, "status": "skip"}
+{"key": "3354500", "en": "Don't try to fool us... These nukes can be launchd anytime!", "ko": null, "status": "skip"}
+{"key": "3354141", "en": "A Small Donation", "ko": null, "status": "skip"}
+{"key": "3354142", "en": "\"Thanks for the Fish, but that's not enough. Now we want to see money ... and we want to see it fast!\"", "ko": null, "status": "skip"}
+{"key": "3354143", "en": "[QUEST_SENDER] demands [QUEST_MONEYTOPAY] from you", "ko": null, "status": "skip"}
+{"key": "3354144", "en": "Looks like we have a deal. See you next time!", "ko": null, "status": "skip"}
+{"key": "3354161", "en": "Rations for the Troops", "ko": null, "status": "skip"}
+{"key": "3354162", "en": "\"The Ships need to be reprovisioned before they can set out.\"", "ko": null, "status": "skip"}
+{"key": "3354163", "en": "[QUEST_SENDER] wants you to supply his Troops with [QUEST_GETWARES].", "ko": null, "status": "skip"}
+{"key": "3354164", "en": "[QUEST_SENDER] thanks you for the [QUEST_GETWARES].", "ko": null, "status": "skip"}
+{"key": "3354171", "en": "Military Strike", "ko": null, "status": "skip"}
+{"key": "3354172", "en": "\"Our fleet will make short work of those Pirates.\"", "ko": null, "status": "skip"}
+{"key": "3354173", "en": "[QUEST_SENDER] wants you to destroy the designated Pirate buildings.", "ko": null, "status": "skip"}
+{"key": "3354174", "en": "[QUEST_SENDER] is pleased with the victory.", "ko": null, "status": "skip"}
+{"key": "3354191", "en": "Modifications", "ko": null, "status": "skip"}
+{"key": "3354192", "en": "\"Help us to upgrade our Sky Spotters.\"", "ko": null, "status": "skip"}
+{"key": "3354201", "en": "Hostile Takeover", "ko": null, "status": "skip"}
+{"key": "3354202", "en": "\"With the help of the Sky Spotter you should be able to take control of the Pirates' Warehouse.\"", "ko": null, "status": "skip"}
+{"key": "3354203", "en": "[QUEST_SENDER] wants you to take over the Pirates' Warehouse.", "ko": null, "status": "skip"}
+{"key": "3354204", "en": "[QUEST_SENDER] is thrilled at how well everything worked.", "ko": null, "status": "skip"}
+{"key": "3354211", "en": "The Sabotage Software", "ko": null, "status": "skip"}
+{"key": "3354212", "en": "\"A new sabotage software was developed out at that looted Outpost Delta. Maybe we can find something useful there!\"", "ko": null, "status": "skip"}
+{"key": "3354213", "en": "[QUEST_SENDER] wants you to check the designated area for any useful remains.", "ko": null, "status": "skip"}
+{"key": "3354214", "en": "[QUEST_SENDER] is thrilled about the possibilities the [GUIDNAME 3052154] opens up.", "ko": null, "status": "skip"}
+{"key": "3354221", "en": "Sabotage", "ko": null, "status": "skip"}
+{"key": "3354222", "en": "\"If we're quick enough, we can take out the [GUIDNAME 10133] without encountering any resistance.\"", "ko": null, "status": "skip"}
+{"key": "3354223", "en": "[QUEST_SENDER] wants you to sabotage the [GUIDNAME 10133].", "ko": null, "status": "skip"}
+{"key": "3354224", "en": "[QUEST_SENDER] is excited about the [GUIDNAME 3052154]'s effect.", "ko": null, "status": "skip"}
+{"key": "3354670", "en": "No time, no time", "ko": null, "status": "skip"}
+{"key": "3354671", "en": "[QUEST_SENDER] absentmindedly hands you the [GUIDNAME 3052562].", "ko": null, "status": "skip"}
+{"key": "3354672", "en": "\"Dr. Devi sent you? Alright, you are going to need this.\"", "ko": null, "status": "skip"}
+{"key": "3354673", "en": "[QUEST_SENDER] glances up from his work.", "ko": null, "status": "skip"}
+{"key": "3354674", "en": "[QUEST_SENDER] continues his studies.", "ko": null, "status": "skip"}
+{"key": "3354691", "en": "[QUEST_SENDER] asks if you want to load the [GUIDNAME 3052562] into your ship.", "ko": null, "status": "skip"}
+{"key": "3354264", "en": "The Shipyard", "ko": null, "status": "skip"}
+{"key": "3354265", "en": "\"The Ships need a safe Harbor in which emergency repairs and modifications can be made​​.\"", "ko": null, "status": "skip"}
+{"key": "3354266", "en": "[QUEST_SENDER] demands that you build a [GUIDNAME 10096].", "ko": null, "status": "skip"}
+{"key": "3354267", "en": "[QUEST_SENDER] is satisfied with your [GUIDNAME 10096].", "ko": null, "status": "skip"}
+{"key": "3354268", "en": "The Fleet", "ko": null, "status": "skip"}
+{"key": "3354269", "en": "\"We still need a few things before the Ships can head out.\"", "ko": null, "status": "skip"}
+{"key": "3354270", "en": "[QUEST_SENDER] wants you to help him with the following: [GUIDNAME 3052172] and [GUIDNAME 3052176].", "ko": null, "status": "skip"}
+{"key": "3354272", "en": "[QUEST_SENDER] gives you the Ships.", "ko": null, "status": "skip"}
+{"key": "3354273", "en": "Provisions", "ko": null, "status": "skip"}
+{"key": "3354274", "en": "\"Launching an offensive without adequate provisions would be suicide.\"", "ko": null, "status": "skip"}
+{"key": "3354277", "en": "Ships' Armor", "ko": null, "status": "skip"}
+{"key": "3354278", "en": "\"With a bit of Steel we could reinforce the Ships ...\"", "ko": null, "status": "skip"}
+{"key": "3354285", "en": "Preparations", "ko": null, "status": "skip"}
+{"key": "3354286", "en": "\"We still have to make some preparations before we start.\"", "ko": null, "status": "skip"}
+{"key": "3354287", "en": "[QUEST_SENDER] wants you to help him with the following tasks: [GUIDNAME 3052201] and [GUIDNAME 3052202].", "ko": null, "status": "skip"}
+{"key": "3354288", "en": "[QUEST_SENDER] is ready to give you the [GUIDNAME 20016].", "ko": null, "status": "skip"}
+{"key": "3354302", "en": "Corrections", "ko": null, "status": "skip"}
+{"key": "3354304", "en": "\"There are still some bugs here that need to be corrected.\"", "ko": null, "status": "skip"}
+{"key": "3354303", "en": "Iron ore", "ko": null, "status": "skip"}
+{"key": "3354305", "en": "\"Our Scientists can develop some useful alloys using this ore.\"", "ko": null, "status": "skip"}
+{"key": "3354294", "en": "It's In The Mix", "ko": null, "status": "skip"}
+{"key": "3354295", "en": "\"OK, now, this isn't going to be easy. But with my help, it should be no problem.\"", "ko": null, "status": "skip"}
+{"key": "3354296", "en": "[QUEST_SENDER] wants you to help him with the following tasks: [GUIDNAME 3052213] and [GUIDNAME 3052217].", "ko": null, "status": "skip"}
+{"key": "3354297", "en": "[QUEST_SENDER] gives you the [GUIDNAME 3052154].", "ko": null, "status": "skip"}
+{"key": "3354314", "en": "Equipment", "ko": null, "status": "skip"}
+{"key": "3354315", "en": "\"We can make some of the equipment ourselves, but not all.\"", "ko": null, "status": "skip"}
+{"key": "3354318", "en": "A Search", "ko": null, "status": "skip"}
+{"key": "3354319", "en": "\"We need to find that Relic.\"", "ko": null, "status": "skip"}
+{"key": "3354310", "en": "Hidden", "ko": null, "status": "skip"}
+{"key": "3354311", "en": "\"Somewhere in this Region there's supposed to be a Ship equipped with Stealth technology which went down.\"", "ko": null, "status": "skip"}
+{"key": "3354312", "en": "[QUEST_SENDER] wants you to search for the Ship.", "ko": null, "status": "skip"}
+{"key": "3354313", "en": "[QUEST_SENDER] thinks the technology is extremely useful.", "ko": null, "status": "skip"}
+{"key": "3354677", "en": "Intercepted", "ko": null, "status": "skip"}
+{"key": "3354678", "en": "[QUEST_SENDER] transfers the pirates' launch codes to you.", "ko": null, "status": "skip"}
+{"key": "3354679", "en": "\"The pirates use very primitive protection on their data network.\"", "ko": null, "status": "skip"}
+{"key": "3354680", "en": "[QUEST_SENDER] intercepted the launch codes for the pirate nukes.", "ko": null, "status": "skip"}
+{"key": "3354681", "en": "[QUEST_SENDER] vanishes behind his documents.", "ko": null, "status": "skip"}
+{"key": "3354684", "en": "The laboratory of Dr. Devi", "ko": null, "status": "skip"}
+{"key": "3354685", "en": "[QUEST_SENDER] asks you to bring the [GUIDNAME 3052561]  to his ark.", "ko": null, "status": "skip"}
+{"key": "3354686", "en": "\"Good, you have the codes! We'll be able to shut down the nukes with these.\"", "ko": null, "status": "skip"}
+{"key": "3354687", "en": "[QUEST_SENDER] is pleased to see how fast you acquired the [GUIDNAME 3052561].", "ko": null, "status": "skip"}
+{"key": "3354688", "en": "[QUEST_SENDER] will be finished in a second....", "ko": null, "status": "skip"}
+{"key": "3354260", "en": "Pocket Money", "ko": null, "status": "skip"}
+{"key": "3354261", "en": "\"My fingers are itching to press the button. Money could get rid of that itch ...\"", "ko": null, "status": "skip"}
+{"key": "3354262", "en": "[QUEST_SENDER] demands [QUEST_MONEYTOPAY] from you.", "ko": null, "status": "skip"}
+{"key": "3354263", "en": "[QUEST_SENDER] says thank you.", "ko": null, "status": "skip"}
+{"key": "3354545", "en": "We have families to feed... large families...", "ko": null, "status": "skip"}
+{"key": "3354546", "en": "See? That wasn't so hard, wasn't it? It's just money.", "ko": null, "status": "skip"}
+{"key": "3354256", "en": "Fleet Ships", "ko": null, "status": "skip"}
+{"key": "3354257", "en": "\"We need a few Tools to get our Ships back up to speed.\"", "ko": null, "status": "skip"}
+{"key": "3354258", "en": "[QUEST_SENDER] demands [QUEST_GETWARES] from you so that he can repair his Ships.", "ko": null, "status": "skip"}
+{"key": "3354259", "en": "[QUEST_SENDER] grins as he promises not to use these Ships for any raids.", "ko": null, "status": "skip"}
+{"key": "3354543", "en": "Some of our ships were damaged in the last... erm, storm.", "ko": null, "status": "skip"}
+{"key": "3354544", "en": "Thanks. These are just fishing boats. No threat to anyone, really!", "ko": null, "status": "skip"}
+{"key": "3354529", "en": "Investment", "ko": null, "status": "skip"}
+{"key": "3354530", "en": "\"Please, how about a small donation? We'll invest the money well!\"", "ko": null, "status": "skip"}
+{"key": "3354531", "en": "[QUEST_SENDER] wants you to invest [QUEST_MONEYTOPAY] for a good cause.", "ko": null, "status": "skip"}
+{"key": "3354532", "en": "[QUEST_SENDER] is thrilled at your willingness to help.", "ko": null, "status": "skip"}
+{"key": "3354541", "en": "We've got a sweet deal going here. But one of our... investors jumped ship. Interested?", "ko": null, "status": "skip"}
+{"key": "3354542", "en": "Your helpfulness is nai... erm, nice.", "ko": null, "status": "skip"}
+{"key": "3354322", "en": "Cease Fire!", "ko": null, "status": "skip"}
+{"key": "3354336", "en": "\"Those Pirates are getting serious - we have to force them to accept a peace somehow!\"", "ko": null, "status": "skip"}
+{"key": "3354349", "en": "[QUEST_SENDER] asks you to use the Diplomatic action [GUIDNAME 2026] on the Pirates.", "ko": null, "status": "skip"}
+{"key": "3354362", "en": "[QUEST_SENDER] is relieved that the Pirates not attacking any more - for now.", "ko": null, "status": "skip"}
+{"key": "3354627", "en": "[THIRDPARTY_SENDER_PLAYER] contemptuously agrees to put down his Weapons for a while.", "ko": null, "status": "skip"}
+{"key": "3354323", "en": "The Fleet", "ko": null, "status": "skip"}
+{"key": "3354337", "en": "\"Unfortunately, I can't spare any ships. You will have to build your own Fleet.\"", "ko": null, "status": "skip"}
+{"key": "3354350", "en": "[QUEST_SENDER] wants you to build a Fleet of Start ships.", "ko": null, "status": "skip"}
+{"key": "3354363", "en": "[QUEST_SENDER] is impressed by your Fleet.", "ko": null, "status": "skip"}
+{"key": "3354325", "en": "The Airport", "ko": null, "status": "skip"}
+{"key": "3354339", "en": "\"The [GUIDNAME 20016] needs a little backup on this Mission. You'll have to tkae care of it yourself.\"", "ko": null, "status": "skip"}
+{"key": "3354352", "en": "[QUEST_SENDER] wants you to build a [GUIDNAME 10127].", "ko": null, "status": "skip"}
+{"key": "3354365", "en": "[QUEST_SENDER] is satisfied with your work.", "ko": null, "status": "skip"}
+{"key": "3354326", "en": "Air superiority", "ko": null, "status": "skip"}
+{"key": "3354340", "en": "\"Now you can start producing Choppers.\"", "ko": null, "status": "skip"}
+{"key": "3354353", "en": "[QUEST_SENDER] wants you to produce [QUEST_AMOUNT] [GUIDNAME 20014].", "ko": null, "status": "skip"}
+{"key": "3354366", "en": "[QUEST_SENDER] is satisfied to see that [GUIDNAME 20014] production has been completed.", "ko": null, "status": "skip"}
+{"key": "3354549", "en": "Specialists", "ko": null, "status": "skip"}
+{"key": "3354550", "en": "While you were looking after building those Choppers, I trained a team of Specialists. Now that's teamwork, right?", "ko": null, "status": "skip"}
+{"key": "3354551", "en": "[QUEST_SENDER] wants you to pick the [GUIDNAME ] up from him.", "ko": null, "status": "skip"}
+{"key": "3354552", "en": "[QUEST_SENDER] congratulates you on the operational [GUIDNAME 20014].", "ko": null, "status": "skip"}
+{"key": "3354628", "en": "\"With the help of the Sky Spotter you should be able to take control of the Pirates' Warehouse.\"", "ko": null, "status": "skip"}
+{"key": "3354629", "en": "[QUEST_SENDER] wants you to take over the Pirates' Warehouses.", "ko": null, "status": "skip"}
+{"key": "3354328", "en": "DIY", "ko": null, "status": "skip"}
+{"key": "3354342", "en": "We still need a lost Relic before we can finish the sabotage software. For this Mission we'll need a [GUIDNAME 20000].", "ko": null, "status": "skip"}
+{"key": "3354355", "en": "[QUEST_SENDER]  wants you to help him with the following tasks: [GUIDNAME 3052228] and [GUIDNAME 3052229].", "ko": null, "status": "skip"}
+{"key": "3354368", "en": "[QUEST_SENDER] congratulates you on your successful production of the sabotage software.", "ko": null, "status": "skip"}
+{"key": "3354329", "en": "Hidden Away", "ko": null, "status": "skip"}
+{"key": "3354343", "en": "\"We should scour these Islands for the Relic.\"", "ko": null, "status": "skip"}
+{"key": "3354356", "en": "[QUEST_SENDER] asks you to search the Islands for the Relic.", "ko": null, "status": "skip"}
+{"key": "3354369", "en": "[QUEST_SENDER] is glad you have found the Relic.", "ko": null, "status": "skip"}
+{"key": "3354330", "en": "Under Water", "ko": null, "status": "skip"}
+{"key": "3354344", "en": "\"The other Relic appears to be in a sunken Building.\"", "ko": null, "status": "skip"}
+{"key": "3354357", "en": "[QUEST_SENDER] has evidence of a sunken Building.", "ko": null, "status": "skip"}
+{"key": "3354370", "en": "[QUEST_SENDER] asks you to deliver the Relic to your Academy.", "ko": null, "status": "skip"}
+{"key": "3354332", "en": "Pirate Technology", "ko": null, "status": "skip"}
+{"key": "3354346", "en": "\"If we get one of the Pirate ships in our hands, I could build you a useful Jammer.\"", "ko": null, "status": "skip"}
+{"key": "3354359", "en": "[QUEST_SENDER] suggests boarding a [GUIDNAME 20066].", "ko": null, "status": "skip"}
+{"key": "3354372", "en": "[QUEST_SENDER] congratulates you on your successful foray.", "ko": null, "status": "skip"}
+{"key": "3354334", "en": "Valuable Goods", "ko": null, "status": "skip"}
+{"key": "3354347", "en": "\"The price of Glass is phenomenal - we should get into the business.\"", "ko": null, "status": "skip"}
+{"key": "3354360", "en": "I'd like to become an honest man, doing business. A birdie told me there's money in glass trade.", "ko": null, "status": "skip"}
+{"key": "3354373", "en": "Thanks. I like doing business with you.", "ko": null, "status": "skip"}
+{"key": "3354335", "en": "Credits", "ko": null, "status": "skip"}
+{"key": "3354348", "en": "\"There is something wrong with our Finances again.\"", "ko": null, "status": "skip"}
+{"key": "3354361", "en": "Somehow... we're all out of money again.", "ko": null, "status": "skip"}
+{"key": "3354374", "en": "Better poor than dead, eh?", "ko": null, "status": "skip"}
+{"key": "3354375", "en": "A Little Peace", "ko": null, "status": "skip"}
+{"key": "3354388", "en": "\"As long as we're at war with the Pirates, we can't do anything else.\"", "ko": null, "status": "skip"}
+{"key": "3354404", "en": "[QUEST_SENDER] wants you to use Diplomacy to reach a peace with the Pirates.", "ko": null, "status": "skip"}
+{"key": "3354418", "en": "[QUEST_SENDER] is pleased with the Peace treaty.", "ko": null, "status": "skip"}
+{"key": "3354376", "en": "Naval Battle", "ko": null, "status": "skip"}
+{"key": "3354389", "en": "\"We're going to need a number of [GUIDNAME 20061] to deal with the Pirates here.\"", "ko": null, "status": "skip"}
+{"key": "3354405", "en": "[QUEST_SENDER] demands that you build a Fleet of [GUIDNAME 20061].", "ko": null, "status": "skip"}
+{"key": "3354419", "en": "[QUEST_SENDER] contentedly looks over your Fleet.", "ko": null, "status": "skip"}
+{"key": "3354378", "en": "Suicide Mission", "ko": null, "status": "skip"}
+{"key": "3354391", "en": "\"Our Choppers were nothing but cannon fodder here. We should produce Bombers as an escort.\"", "ko": null, "status": "skip"}
+{"key": "3354407", "en": "[QUEST_SENDER] suggest that you produce [QUEST_AMOUNT] [GUIDNAME 20027].", "ko": null, "status": "skip"}
+{"key": "3354421", "en": "[QUEST_SENDER] congratulates you on your [GUIDNAME 20027].", "ko": null, "status": "skip"}
+{"key": "3354379", "en": "To The Rescue", "ko": null, "status": "skip"}
+{"key": "3354392", "en": "\"A Ship was damaged close to a Pirate Outpost. You have to save it!\"", "ko": null, "status": "skip"}
+{"key": "3354409", "en": "[QUEST_SENDER] wants you to save the damaged Ship and recover the Goods on board.", "ko": null, "status": "skip"}
+{"key": "3354422", "en": "[QUEST_SENDER] congratulates you on the successful rescue operation.", "ko": null, "status": "skip"}
+{"key": "3354380", "en": "Submerged", "ko": null, "status": "skip"}
+{"key": "3354393", "en": "\"We have records of a sunken Research facility. We should have a look there for any useful documents we can find.\"", "ko": null, "status": "skip"}
+{"key": "3354410", "en": "[QUEST_SENDER] wants you to look for the lost Relic.", "ko": null, "status": "skip"}
+{"key": "3354382", "en": "Dangerous Search", "ko": null, "status": "skip"}
+{"key": "3354399", "en": "\"The Pirates have set up small Outposts on almost every Island. We must be very careful while looking for the Relic.\"", "ko": null, "status": "skip"}
+{"key": "3354413", "en": "[QUEST_SENDER] warns you to be cautious.", "ko": null, "status": "skip"}
+{"key": "3354427", "en": "[QUEST_SENDER] is pleased that the search was successful without major incident.", "ko": null, "status": "skip"}
+{"key": "3354383", "en": "The Pirate Ship", "ko": null, "status": "skip"}
+{"key": "3354400", "en": "\"The Pirates beat us to it. The Relic we were looking for is located on one of their Ships.\"", "ko": null, "status": "skip"}
+{"key": "3354414", "en": "[QUEST_SENDER] wants you to board the Pirate Ship.", "ko": null, "status": "skip"}
+{"key": "3354428", "en": "[QUEST_SENDER] congratulates you on the successful operation.", "ko": null, "status": "skip"}
+{"key": "3354386", "en": "Domestic Help", "ko": null, "status": "skip"}
+{"key": "3354402", "en": "\"Are we supposed to clean up the mess from the last party ourselves, or what?\"", "ko": null, "status": "skip"}
+{"key": "3354587", "en": "Thanks for your ccoperation. Well, I would have preferred Yana in a maid outfit, but this is the cleaner solution. Heh.", "ko": null, "status": "skip"}
+{"key": "3354607", "en": "Great party last night... as great as the leftover mess. Some mindless robot slaves to clean up would be nice. Or you could hand Yana a broom an send her over. No unreasonable requests here, no sirree!", "ko": null, "status": "skip"}
+{"key": "3354387", "en": "More Money", "ko": null, "status": "skip"}
+{"key": "3354403", "en": "\"This whole money thing is hard to understand. One minute it's there, the next it's gone.\"", "ko": null, "status": "skip"}
+{"key": "3354588", "en": "Your generous offer is most welcome!", "ko": null, "status": "skip"}
+{"key": "3354608", "en": "We'd like a small donation. Just to keep our living standard, you know.", "ko": null, "status": "skip"}
+{"key": "3354432", "en": "Peace Treaties", "ko": null, "status": "skip"}
+{"key": "3354449", "en": "\"We need a Peace treaty with these Pirates. The bloodshed has to stop!\"", "ko": null, "status": "skip"}
+{"key": "3354466", "en": "[QUEST_SENDER] points out the importance of this peace to you.", "ko": null, "status": "skip"}
+{"key": "3354483", "en": "[QUEST_SENDER] is thrilled with your work.", "ko": null, "status": "skip"}
+{"key": "3354433", "en": "Sustainable", "ko": null, "status": "skip"}
+{"key": "3354450", "en": "\"This peace must be permanently guaranteed. There is no alternative.\"", "ko": null, "status": "skip"}
+{"key": "3354467", "en": "[QUEST_SENDER] wants you to secure the Peace treaty.", "ko": null, "status": "skip"}
+{"key": "3354484", "en": "[QUEST_SENDER] is happy now that peace is here to stay.", "ko": null, "status": "skip"}
+{"key": "3354434", "en": "Self-protection", "ko": null, "status": "skip"}
+{"key": "3354451", "en": "\"Although we don't want to provoke the Pirates, we can't just sit around idly while they blow our Buildings to pieces.\"", "ko": null, "status": "skip"}
+{"key": "3354468", "en": "[QUEST_SENDER] wants you to protect your Harbor buildings.", "ko": null, "status": "skip"}
+{"key": "3354485", "en": "[QUEST_SENDER] casts a satisfied eye on your new Harbor facilities.", "ko": null, "status": "skip"}
+{"key": "3354435", "en": "Freight", "ko": null, "status": "skip"}
+{"key": "3354452", "en": "\"We cannot afford to lose these goods to the Pirates - peace efforts or not.\"", "ko": null, "status": "skip"}
+{"key": "3354469", "en": "[QUEST_SENDER] wants you to protect your Trade routes.", "ko": null, "status": "skip"}
+{"key": "3354486", "en": "[QUEST_SENDER] is relieved to know that the Merchant shipping is now safe.", "ko": null, "status": "skip"}
+{"key": "3354436", "en": "End Strike", "ko": null, "status": "skip"}
+{"key": "3354453", "en": "\"Destroy this Pirate rabble. Completely.\"", "ko": null, "status": "skip"}
+{"key": "3354470", "en": "[QUEST_SENDER] wants you to destroy all of the Pirate Buildings in the region.", "ko": null, "status": "skip"}
+{"key": "3354487", "en": "[QUEST_SENDER] is satisfied with the manner in which you completed the task.", "ko": null, "status": "skip"}
+{"key": "3354437", "en": "New Recruits", "ko": null, "status": "skip"}
+{"key": "3354454", "en": "\"If we save the Ship, maybe we can persuade the Boarding crew on board to work for us.\"", "ko": null, "status": "skip"}
+{"key": "3354471", "en": "[QUEST_SENDER] wants you to help the Ship.", "ko": null, "status": "skip"}
+{"key": "3354488", "en": "[QUEST_SENDER] thinks that the Boarding crew will prove very useful. ", "ko": null, "status": "skip"}
+{"key": "3354438", "en": "Surprise attack", "ko": null, "status": "skip"}
+{"key": "3354455", "en": "\"A Ship is supposed to have sunk in this region with a Detonator on board. Bring it to me!\"", "ko": null, "status": "skip"}
+{"key": "3354631", "en": "[QUEST_SENDER] asks you to contact the [GUIDNAME 2330025].", "ko": null, "status": "skip"}
+{"key": "3354632", "en": "\"We are going to need the Aquanaut's help to shut down the nuclear threat without attracting attention.\"", "ko": null, "status": "skip"}
+{"key": "3354633", "en": "Navigate your [GUIDNAME 20000] to the indicated area.", "ko": null, "status": "skip"}
+{"key": "3354635", "en": "The Aquanaut", "ko": null, "status": "skip"}
+{"key": "3354636", "en": "Hidden below", "ko": null, "status": "skip"}
+{"key": "3354637", "en": "[QUEST_SENDER] prepared electronic counter-measures in this area.", "ko": null, "status": "skip"}
+{"key": "3354638", "en": "\"I positioned defensive AIs in these ruins. They'll have the pirate data in their crack-logs.\"", "ko": null, "status": "skip"}
+{"key": "3354639", "en": "[QUEST_SENDER] is now able to acquire more launch codes should you need them..", "ko": null, "status": "skip"}
+{"key": "3354642", "en": "Operation Enigma", "ko": null, "status": "skip"}
+{"key": "3354643", "en": "[QUEST_SENDER] reminds of you of the importance of this operation.", "ko": null, "status": "skip"}
+{"key": "3354645", "en": "\"The encryption of the rocket control is too strong. We need those codes!\"", "ko": null, "status": "skip"}
+{"key": "3354646", "en": "[QUEST_SENDER] informs you that you now have all code segments.", "ko": null, "status": "skip"}
+{"key": "3354669", "en": "[QUEST_SENDER] want you to steal from the marked [GUIDNAME 20060].", "ko": null, "status": "skip"}
+{"key": "3354648", "en": "Academical solution", "ko": null, "status": "skip"}
+{"key": "3354649", "en": "[QUEST_SENDER] asks you to use the captured codes to create a hacking tool in your academy.", "ko": null, "status": "skip"}
+{"key": "3354651", "en": "\"Great, you got the codes. Now all we need is an interfacing tool.\"", "ko": null, "status": "skip"}
+{"key": "3354652", "en": "[QUEST_SENDER] is impressed with your engineering skills.", "ko": null, "status": "skip"}
+{"key": "3354664", "en": "Build an [GUIDNAME 10077] and use it to construct a [GUIDNAME 3052562].", "ko": null, "status": "skip"}
+{"key": "3354654", "en": "Covert operation", "ko": null, "status": "skip"}
+{"key": "3354655", "en": "[QUEST_SENDER] assigns you the task of bringing the  [GUIDNAME 3052562] in close proximity to the missile bases.", "ko": null, "status": "skip"}
+{"key": "3354657", "en": "\"We got the tools, now we need to get past those scanner units and employ them near the nukes.\"", "ko": null, "status": "skip"}
+{"key": "3354658", "en": "[QUEST_SENDER] commends you on your thoughtful approach.", "ko": null, "status": "skip"}
+{"key": "3354660", "en": "[QUEST_SENDER] notices that your covert operation has failed.", "ko": null, "status": "skip"}
+{"key": "3354665", "en": "[QUEST_SENDER] asks you to active the [GUIDNAME 3052562] near the [GUIDNAME 10113].", "ko": null, "status": "skip"}
+{"key": "3354447", "en": "What Pirates Want", "ko": null, "status": "skip"}
+{"key": "3354464", "en": "\"We hear you can do the coolest things with this Holograph. Bring us one of those things!\"", "ko": null, "status": "skip"}
+{"key": "3354601", "en": "Thanks, we can't wait to test the things. I hope you remembered to include the movies from our wishlist.", "ko": null, "status": "skip"}
+{"key": "3354622", "en": "We pirates are human too! And have human needs. Some of these holographic projecthings would surely soothe our nerves some. ", "ko": null, "status": "skip"}
+{"key": "3354448", "en": "Your Money or Your Life", "ko": null, "status": "skip"}
+{"key": "3354465", "en": "\"If you don't want us to press the button, we need to see money ... a lot of money ...\"", "ko": null, "status": "skip"}
+{"key": "3354482", "en": "[QUEST_SENDER] demands an outrageously high amount of Tribute from you.", "ko": null, "status": "skip"}
+{"key": "3354499", "en": "[QUEST_SENDER] has a great deal of trouble staying cool in the face of all that money.", "ko": null, "status": "skip"}
+{"key": "3354602", "en": "I did not think you'd actually agree to that... [laughs]", "ko": null, "status": "skip"}
+{"key": "3354623", "en": "I'd really, really hate to press that little", "ko": null, "status": "skip"}

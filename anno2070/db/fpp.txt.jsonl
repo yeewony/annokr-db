@@ -1,0 +1,262 @@
+{"key": "200000", "en": "Welcome to GLOBAL TRUST INC.", "ko": "글로벌 트러스트에 오신 것을 환영합니다.", "status": "reviewed"}
+{"key": "200097", "en": "<font color=\"FF00FF\">balancing</font>", "ko": "<font color=\"FF00FF\">balancing</font>", "status": "keep"}
+{"key": "200031", "en": "Global Trust Inc. cares - for you!", "ko": "글로벌 트러스트가 당신을 보살핍니다!", "status": "reviewed"}
+{"key": "200032", "en": "Follow [QUEST_SENDER]'s instructions to build up your settlement.", "ko": "[QUEST_SENDER]의 지시에 따라 정착지를 건설하십시오.", "status": "reviewed"}
+{"key": "200046", "en": "<font color=\"FF00FF\">Also dann: In medias res. --- Nur keine Panik, ich greife Ihnen unter die Arme.</font>", "ko": "<font color=\"FF00FF\">자, 그럼 바로 본론으로 들어가겠습니다. --- 당황하지 마십시오. 제가 도와드리겠습니다.</font>", "status": "reviewed"}
+{"key": "200047", "en": "<font color=\"FF00FF\">[THIRDPARTY_SENDER_PLAYER] wird Sie beim Aufbau Ihrer Tycoon-Niederlassung anleiten.</font>", "ko": "<font color=\"FF00FF\">[THIRDPARTY_SENDER_PLAYER]이(가) 타이쿤 지사 건설을 안내할 것입니다.</font>", "status": "reviewed"}
+{"key": "200001", "en": "Return to civilization", "ko": "문명으로의 귀환", "status": "reviewed"}
+{"key": "200067", "en": "Erect the following buildings:", "ko": "다음 건물을 건설하십시오:", "status": "reviewed"}
+{"key": "200048", "en": "First we'll have to tame this wilderness! We need room for the workers' barracks and the power plant. Get to it! Time is money!", "ko": "먼저 이 황무지부터 길들여야 합니다! 노동자 숙소와 발전소를 지을 공간이 필요합니다. 어서 시작하십시오! 시간은 돈입니다!", "status": "reviewed"}
+{"key": "200074", "en": "[THIRDPARTY_SENDER_PLAYER] explains the basics of building a settlement to you.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 정착지 건설의 기초를 설명합니다.", "status": "reviewed"}
+{"key": "200069", "en": "<font color=\"FF00FF\">[QUEST_WINCONDITION_OBJECTS]</font>", "ko": null, "status": "keep"}
+{"key": "200049", "en": "Ah, the first GLOBAL TRUST INC. staff are reporting for work. Exciting, isn't it?", "ko": "아, 첫 글로벌 트러스트 직원들이 출근했군요. 흥미진진하지 않습니까?", "status": "reviewed"}
+{"key": "200068", "en": "<font color=\"FF00FF\">Stadtzentrum (intern)</font>", "ko": "<font color=\"FF00FF\">Stadtzentrum (intern)</font>", "status": "keep"}
+{"key": "200004", "en": "<font color=\"FF00FF\">Trautes Heim (intern)</font>", "ko": "<font color=\"FF00FF\">Trautes Heim (intern)</font>", "status": "keep"}
+{"key": "200007", "en": "<font color=\"FF00FF\">Schätze des Meeres (intern)</font>", "ko": "<font color=\"FF00FF\">Schätze des Meeres (intern)</font>", "status": "keep"}
+{"key": "200010", "en": "Expanding the outpost", "ko": "전초 기지 확장", "status": "reviewed"}
+{"key": "200051", "en": "Not bad, for a start, but more staff will soon be arriving! Expansion is the order of the day!", "ko": "시작치고는 나쁘지 않군요. 하지만 곧 직원들이 더 도착할 겁니다! 지금은 확장이 최우선입니다!", "status": "reviewed"}
+{"key": "200076", "en": "[THIRDPARTY_SENDER_PLAYER] demands that you further expand the outpost.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 전초 기지를 더 확장하라고 요구합니다.", "status": "reviewed"}
+{"key": "200053", "en": "Excellent! I'm sure we'll be hearing more from you ...", "ko": "훌륭합니다! 앞으로 당신 소식을 더 많이 듣게 될 것 같군요…", "status": "reviewed"}
+{"key": "200070", "en": "<font color=\"FF00FF\">Vorratshaltung (intern)</font>", "ko": "<font color=\"FF00FF\">Vorratshaltung (intern)</font>", "status": "keep"}
+{"key": "200013", "en": "<font color=\"FF00FF\">Baumaterial Holz (intern)</font>", "ko": "<font color=\"FF00FF\">Baumaterial Holz (intern)</font>", "status": "keep"}
+{"key": "200016", "en": "<font color=\"FF00FF\">Tycoon Wohnhäuser (intern)</font>", "ko": "<font color=\"FF00FF\">Tycoon Wohnhäuser (intern)</font>", "status": "keep"}
+{"key": "200022", "en": "Lights on!", "ko": "불을 밝혀라!", "status": "reviewed"}
+{"key": "200055", "en": "Now we come to the important bit: the power supply! - The soil is rich in coal deposits. You should use them!", "ko": "이제 중요한 부분입니다. 바로 전력 공급이죠! - 이 땅에는 석탄 매장지가 풍부합니다. 활용하십시오!", "status": "reviewed"}
+{"key": "200079", "en": "[THIRDPARTY_SENDER_PLAYER] expects you to provide enough energy for the outpost.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 전초 기지에 충분한 에너지를 공급하길 기대합니다.", "status": "reviewed"}
+{"key": "200078", "en": "The coal plant is up and running? That went faster than I thought it would.", "ko": "석탄 발전소가 벌써 가동 중입니까? 생각보다 빠르군요.", "status": "reviewed"}
+{"key": "200019", "en": "<font color=\"FF00FF\">Brennstoff Kohle (intern)</font>", "ko": "<font color=\"FF00FF\">Brennstoff Kohle (intern)</font>", "status": "keep"}
+{"key": "200071", "en": "<font color=\"FF00FF\">Kohlekraftwerk (intern)</font>", "ko": "<font color=\"FF00FF\">Kohlekraftwerk (intern)</font>", "status": "keep"}
+{"key": "200028", "en": "A heart for employees", "ko": "직원을 아끼는 마음", "status": "reviewed"}
+{"key": "200057", "en": "Nothing against your fishery, but ... The staff is more interested in meat! --- A pub wouldn't be such a bad idea, either!", "ko": "어장이 나쁘다는 건 아니지만… 직원들은 고기를 더 원합니다! --- 술집도 나쁘지 않겠군요!", "status": "reviewed"}
+{"key": "200082", "en": "[THIRDPARTY_SENDER_PLAYER] expects you to provide the outpost staff with enough food and drink.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 전초 기지 직원들에게 충분한 음식과 음료를 공급하길 기대합니다.", "status": "reviewed"}
+{"key": "200080", "en": "Good food and a spot where they can get away from the daily grind ... Our staff's performance has always been close to our hearts!", "ko": "좋은 음식, 그리고 고된 일상에서 벗어날 수 있는 장소… 우리는 언제나 직원들의 업무 능력을 소중히 여겨 왔습니다!", "status": "reviewed"}
+{"key": "200025", "en": "<font color=\"FF00FF\">Fleisch macht satt! (intern)</font>", "ko": "<font color=\"FF00FF\">Fleisch macht satt! (intern)</font>", "status": "keep"}
+{"key": "200072", "en": "<font color=\"FF00FF\">Kneipe (intern)</font>", "ko": "<font color=\"FF00FF\">Kneipe (intern)</font>", "status": "keep"}
+{"key": "200073", "en": "<font color=\"FF00FF\">Felder (intern)</font>", "ko": "<font color=\"FF00FF\">Felder (intern)</font>", "status": "keep"}
+{"key": "200044", "en": "Escaped", "ko": "탈주", "status": "reviewed"}
+{"key": "200045", "en": "Catch the bear in your settlement.", "ko": "정착지에 있는 곰을 잡으십시오.", "status": "reviewed"}
+{"key": "200060", "en": "Help in need", "ko": "도움의 손길", "status": "reviewed"}
+{"key": "200061", "en": "If necessary, buy <icon type=\"autosize\" guid=\"2500001\"/> [QUEST_VALUE 1] t of [GUIDNAME 2500001]  for [QUEST_MONEYTOPAY] credits from [QUEST_SENDER]'s ship.", "ko": "필요하면 [QUEST_SENDER]의 함선에서 <icon type=\"autosize\" guid=\"2500001\"/> [GUIDNAME 2500001] [QUEST_VALUE 1]t을 [QUEST_MONEYTOPAY] 크레딧에 구입하십시오.", "status": "reviewed"}
+{"key": "200063", "en": "Well, big construction projects require a lot of tools! I'll help you out of this mess - this time.", "ko": "대규모 건설 사업에는 도구가 많이 들기 마련이죠! 이번만은 이 곤경에서 꺼내 드리겠습니다.", "status": "reviewed"}
+{"key": "200062", "en": "[THIRDPARTY_SENDER_PLAYER] is offereing to sell you [GUIDNAME 2500001] from his ship.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 자신의 함선에서 [GUIDNAME 2500001]를 팔겠다고 제안합니다.", "status": "reviewed"}
+{"key": "200065", "en": "Surely you would like to take advantage of my generous offer?", "ko": "제 너그러운 제안을 마다하실 리는 없겠지요?", "status": "reviewed"}
+{"key": "200064", "en": "[THIRDPARTY_SENDER_PLAYER] is offering you <icon type=\"autosize\" guid=\"2500001\"/> [QUEST_VALUE 1] t of [GUIDNAME 2500001]  for [QUEST_MONEYTOPAY] credits.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) <icon type=\"autosize\" guid=\"2500001\"/> [GUIDNAME 2500001] [QUEST_VALUE 1]t을 [QUEST_MONEYTOPAY] 크레딧에 팔겠다고 제안합니다.", "status": "reviewed"}
+{"key": "200034", "en": "Rules of civilization", "ko": "문명의 규칙", "status": "reviewed"}
+{"key": "200035", "en": "Always connect homes and public buildings using roads.", "ko": "주택과 공공 건물은 항상 도로로 연결하십시오.", "status": "reviewed"}
+{"key": "200058", "en": "Don't forget to provide the necessary infrastructure.", "ko": "필요한 기반 시설을 갖추는 것을 잊지 마십시오.", "status": "reviewed"}
+{"key": "200037", "en": "Merchandise collection", "ko": "물품 수거", "status": "reviewed"}
+{"key": "200038", "en": "Connect factories and Depots using roads to allow the collection of merchandise.", "ko": "물품을 수거할 수 있도록 생산 시설과 물류 창고를 도로로 연결하십시오.", "status": "reviewed"}
+{"key": "200042", "en": "Pastures and stalls", "ko": "목초지와 축사", "status": "reviewed"}
+{"key": "200043", "en": "Click the button in the Production plant menu to build Pastures and Stalls.", "ko": "생산 시설 메뉴의 버튼을 클릭해 목초지와 축사를 건설하십시오.", "status": "reviewed"}
+{"key": "200059", "en": "This meat-packing plant is ineffective! Always keep a sharp eye on your plants' productivity ...", "ko": "이 육가공 공장은 효율이 형편없군요! 항상 생산 시설의 생산성을 예의 주시하십시오…", "status": "reviewed"}
+{"key": "200083", "en": "[THIRDPARTY_SENDER_PLAYER] has noticed that you have not set up any Pigsties for meat production.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 고기 생산을 위한 양돈장이 하나도 없다는 것을 알아챘습니다.", "status": "reviewed"}
+{"key": "200085", "en": "Relocation", "ko": "위치 이전", "status": "reviewed"}
+{"key": "200086", "en": "Click the button in the Building menu to move the sawmill to a forested area.", "ko": "건물 메뉴의 버튼을 클릭해 제재소를 숲이 있는 곳으로 옮기십시오.", "status": "reviewed"}
+{"key": "200087", "en": "[THIRDPARTY_SENDER_PLAYER] has noticed that all the trees around the sawmill have been logged off.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 제재소 주변의 나무가 모두 베어졌다는 것을 알아챘습니다.", "status": "reviewed"}
+{"key": "200088", "en": "Your samill's productivity is sub-optimal at best. No wonder, considering that the whole area has already been logged off!", "ko": "제재소의 생산성이 아무리 좋게 봐도 최적과는 거리가 멉니다. 주변을 이미 다 벌목했으니 당연하지요!", "status": "reviewed"}
+{"key": "200089", "en": "Time is money", "ko": "시간은 돈이다", "status": "reviewed"}
+{"key": "200090", "en": "To produce more Wood, build:<br/>[QUEST_WINCONDITION_OBJECTS]", "ko": "목재를 더 생산하려면 다음을 건설하십시오:<br/>[QUEST_WINCONDITION_OBJECTS]", "status": "reviewed"}
+{"key": "200091", "en": "[THIRDPARTY_SENDER_PLAYER] recommends that you build sawmills to speed up the production of Wood.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 목재 생산 속도를 높이기 위해 제재소를 건설할 것을 권합니다.", "status": "reviewed"}
+{"key": "200092", "en": "More sawmills - more wood. A little trite, I'll admit, but true - amd important!", "ko": "제재소가 많을수록 목재도 많아집니다. 좀 진부하긴 하지만 사실이고, 중요합니다!", "status": "reviewed"}
+{"key": "200093", "en": "Environmental cost", "ko": "환경 비용", "status": "reviewed"}
+{"key": "200094", "en": "Buildings can affect the ecological balance on islands and the world in general either positively or negatively.", "ko": "건물은 섬과 세계 전체의 생태 균형에 긍정적으로든 부정적으로든 영향을 줄 수 있습니다.", "status": "reviewed"}
+{"key": "200095", "en": "[THIRDPARTY_SENDER_PLAYER] alleges that the impact of production on the environment is negligible.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 생산이 환경에 미치는 영향은 무시해도 될 수준이라고 주장합니다.", "status": "reviewed"}
+{"key": "200096", "en": "Don't worry about acid rain and dying forests. The economy is more important than the ecology!", "ko": "산성비나 숲이 죽어 가는 건 신경 쓰지 마십시오. 생태보다 경제가 더 중요합니다!", "status": "reviewed"}
+{"key": "200137", "en": "<font color=\"FF00FF\">[GUIDNAME 200037]</font>", "ko": null, "status": "keep"}
+{"key": "200141", "en": "[THIRDPARTY_SENDER_PLAYER] welcomes you to one of the new GLOBAL TRUST INC. company locations.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 글로벌 트러스트의 새 사업장 중 한 곳에 온 것을 환영합니다.", "status": "reviewed"}
+{"key": "200142", "en": "There you are - finally! As you can see, production has already commenced ... Here are the high points: The preliminary mining area is 35 km2. The area produces 78 million tons of lignite annually.", "ko": "드디어 오셨군요! 보시다시피 생산은 이미 시작됐습니다… 핵심만 말씀드리죠. 1차 채굴 구역은 35km2이고, 이 구역에서 해마다 갈탄 7800만 톤이 생산됩니다.", "status": "reviewed"}
+{"key": "200143", "en": "[THIRDPARTY_SENDER_PLAYER] leads you around the base and tells you that more workers will be arriving soon.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 기지를 안내하며 곧 노동자들이 더 도착할 거라고 알려 줍니다.", "status": "reviewed"}
+{"key": "200144", "en": "The first power plants are also up and running. But this is just the beginning! Thousands of new staff will be soon be arriving to help! They all need to be housed and cared for. A gigantic logistical undertaking!", "ko": "첫 발전소들도 이미 가동 중입니다. 하지만 이건 시작에 불과합니다! 곧 수천 명의 새 직원이 지원하러 도착할 겁니다! 이들 모두에게 거처를 마련하고 보살펴야 합니다. 엄청난 물류 사업이지요!", "status": "reviewed"}
+{"key": "200145", "en": "[THIRDPARTY_SENDER_PLAYER] expects you to start another branch office on the neighboring island and get production up and running.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 이웃 섬에 지사를 하나 더 세우고 생산을 가동하길 기대합니다.", "status": "reviewed"}
+{"key": "200146", "en": "Well, in media res, as they say! I'd best take you to your new workplace now! You are going to open up an important branch for the company. The geologists have already determined the ideal location. Right here!", "ko": "자, 흔히 말하듯 곧장 본론으로 들어가겠습니다! 바로 새 근무지로 모셔다 드리지요! 회사를 위해 중요한 지사를 세우게 될 겁니다. 지질학자들이 이미 최적의 위치를 찾아 두었습니다. 바로 여기입니다!", "status": "reviewed"}
+{"key": "200147", "en": "[THIRDPARTY_SENDER_PLAYER] inspects the new branch office with a patronizing air.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 거들먹거리는 태도로 새 지사를 둘러봅니다.", "status": "reviewed"}
+{"key": "200148", "en": "You've done quite well, so far. Listen to me, and you could go far!", "ko": "지금까지는 꽤 잘하셨습니다. 제 말만 잘 들으면 크게 성공할 수 있을 겁니다!", "status": "reviewed"}
+{"key": "200149", "en": "A ambiguous smile plays around [THIRDPARTY_SENDER_PLAYER]'s lips as he drives you down to the harbor.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 항구까지 데려다주는 동안 그의 입가에 묘한 미소가 떠오릅니다.", "status": "reviewed"}
+{"key": "200150", "en": "I think I shall have to give you an incentive to put a little more effort into your work here at GLOBAL TRUST INC..", "ko": "글로벌 트러스트를 위해 조금 더 분발하도록 동기를 부여해 드려야겠군요.", "status": "reviewed"}
+{"key": "200138", "en": "Your first assignment for GLOBAL TRUST INC. takes you to remote regions. There you are to get everything ready for the arrival of new GLOBAL TRUST INC. workers. <br/> The opportunity to earn your first spurs.", "ko": "글로벌 트러스트에서 맡은 첫 임무로 외딴 지역에 가게 됩니다. 그곳에서 새로 올 글로벌 트러스트 노동자들을 맞을 준비를 모두 마쳐야 합니다. <br/> 첫 공을 세울 기회입니다.", "status": "reviewed"}
+{"key": "200139", "en": "The Board has big plans. They require the acquisition of new branch office locations.", "ko": "이사회에는 큰 계획이 있습니다. 그러려면 새 지사 부지를 확보해야 합니다.", "status": "reviewed"}
+{"key": "200140", "en": "[GUIDNAME 2330003] is not easy to impress. But you mastered your assignment brilliantly and proved that you are competent and ambitious. You have climbed the first rung of the GLOBAL TRUST INC. ladder.", "ko": "[GUIDNAME 2330003]은 쉽게 감탄하는 사람이 아닙니다. 하지만 임무를 훌륭히 해내 유능하고 야심 있다는 것을 증명했습니다. 글로벌 트러스트 출세 사다리의 첫 칸에 올랐습니다.", "status": "reviewed"}
+{"key": "200151", "en": "This is your chance to strut your stuff! Use it well.", "ko": "실력을 보여 줄 기회입니다! 잘 활용하십시오.", "status": "reviewed"}
+{"key": "230000", "en": "Looking for Eden", "ko": "에덴을 찾아서", "status": "reviewed"}
+{"key": "230041", "en": "A matter of trust", "ko": "신뢰의 문제", "status": "reviewed"}
+{"key": "230042", "en": "Gain the trust of both [GUIDNAME 2330002] and the Eden Initiative.", "ko": "[GUIDNAME 2330002]와 에덴 이니셔티브의 신뢰를 얻으십시오.", "status": "reviewed"}
+{"key": "230047", "en": "The company knew that the Eden Initiative was working on different air filter concepts. And now their secret is ours! [satisfied laugh]", "ko": "회사는 에덴 이니셔티브가 여러 가지 공기 필터 개념을 연구하고 있다는 걸 알고 있었습니다. 이제 그 비밀은 우리 것입니다! [만족스러운 웃음]", "status": "reviewed"}
+{"key": "230044", "en": "Your success in the Eden Initiative assignment nets you a little bit of goodwill from [THIRDPARTY_SENDER_PLAYER].", "ko": "에덴 이니셔티브 임무에 성공해 [THIRDPARTY_SENDER_PLAYER]의 호감을 조금 얻었습니다.", "status": "reviewed"}
+{"key": "230001", "en": "E.V.E.", "ko": null, "status": "keep"}
+{"key": "230002", "en": "Select your Ark.", "ko": "방주를 선택하십시오.", "status": "reviewed"}
+{"key": "230045", "en": "I'll admit, I'm not entirely without self-interest in entrusting you with E.V.E.. I expect excellent work - from both of you.", "ko": "솔직히 E.V.E.를 맡기는 데 제 사적인 이해관계가 전혀 없지는 않습니다. 훌륭한 성과를 기대하겠습니다. 두 분 모두에게서 말입니다.", "status": "reviewed"}
+{"key": "230004", "en": "[THIRDPARTY_SENDER_PLAYER] suggests that you inspect your Ark right away.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 지금 바로 방주를 점검해 보라고 권합니다.", "status": "reviewed"}
+{"key": "230005", "en": "Anchors away", "ko": "닻을 올려라", "status": "reviewed"}
+{"key": "230006", "en": "Select your Trimaran.", "ko": "트리마란을 선택하십시오.", "status": "reviewed"}
+{"key": "230048", "en": "Captain's trimaran: ready. Please board now!", "ko": "사령관의 트리마란: 준비 완료. 지금 탑승하십시오!", "status": "reviewed"}
+{"key": "230008", "en": "[THIRDPARTY_SENDER_PLAYER] has prepared your trimaran for the coming assignment and asks you to go aboard.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 다음 임무를 위해 트리마란을 준비해 두고 탑승을 요청합니다.", "status": "reviewed"}
+{"key": "230009", "en": "Search for Eden", "ko": "에덴 탐색", "status": "reviewed"}
+{"key": "230010", "en": "Find the Eden Initiative base.", "ko": "에덴 이니셔티브의 기지를 찾으십시오.", "status": "reviewed"}
+{"key": "230049", "en": "Loading database --- GLOBAL TRUST INC. mission data loaded. Eden Initiative base located --- Direction: northwest.", "ko": "데이터베이스 불러오는 중 --- 글로벌 트러스트 임무 데이터 로드 완료. 에덴 이니셔티브 기지 위치 확인 --- 방향: 북서.", "status": "reviewed"}
+{"key": "230012", "en": "[THIRDPARTY_SENDER_PLAYER] was able to locate the Eden Initiative's island.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 에덴 이니셔티브의 섬 위치를 찾아냈습니다.", "status": "reviewed"}
+{"key": "230013", "en": "Alternative energy", "ko": "대체 에너지", "status": "reviewed"}
+{"key": "230014", "en": "Set up an environmentally friendly energy production:", "ko": "친환경 에너지 생산 체계를 갖추십시오:", "status": "reviewed"}
+{"key": "230050", "en": "Air sticking in your throat? No wonder! Your coal power plant is polluting everything! Build a few wind farms instead! Smells better!", "ko": "숨이 턱턱 막히죠? 당연해요! 석탄 발전소가 사방을 오염시키고 있으니까요! 대신 풍력 발전소를 몇 개 지으세요! 냄새도 훨씬 나아요!", "status": "reviewed"}
+{"key": "230016", "en": "[THIRDPARTY_SENDER_PLAYER] demands that you clean up the pollution you have caused.<br/>To be built:<br/> <icon type=\"autosize\" guid=\"10029\"/> [GUIDNAME 10029] <br/>To be deomlished:<br/> <icon type=\"autosize\" guid=\"10024\"/> [GUIDNAME 10024] <br/> <icon type=\"autosize\" guid=\"10025\"/> [GUIDNAME 10025]  <br/>", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 직접 일으킨 오염을 정리하라고 요구합니다.<br/>건설할 것:<br/> <icon type=\"autosize\" guid=\"10029\"/> [GUIDNAME 10029] <br/>철거할 것:<br/> <icon type=\"autosize\" guid=\"10024\"/> [GUIDNAME 10024] <br/> <icon type=\"autosize\" guid=\"10025\"/> [GUIDNAME 10025]  <br/>", "status": "reviewed"}
+{"key": "230060", "en": "<font color=\"FF00FF\">Windenergie (intern)</font>", "ko": "<font color=\"FF00FF\">Windenergie (intern)</font>", "status": "keep"}
+{"key": "230061", "en": "<font color=\"FF00FF\">Kohleabbau (intern)</font>", "ko": "<font color=\"FF00FF\">Kohleabbau (intern)</font>", "status": "keep"}
+{"key": "230062", "en": "<font color=\"FF00FF\">Kraftwerk (intern)</font>", "ko": "<font color=\"FF00FF\">Kraftwerk (intern)</font>", "status": "keep"}
+{"key": "230064", "en": "Destroy:<line><icon type=\"autosize\" guid=\"10024\"/> [GUIDNAME 10024]  [QUEST_VICTORYCONDITION_OBJECTSTOWIN_CURVALUE 0]</line>", "ko": "파괴:<line><icon type=\"autosize\" guid=\"10024\"/> [GUIDNAME 10024]  [QUEST_VICTORYCONDITION_OBJECTSTOWIN_CURVALUE 0]</line>", "status": "reviewed"}
+{"key": "230065", "en": "<font color=\"FF00FF\"><line><icon type=\"autosize\" guid=\"10025\"/> [GUIDNAME 10025]  [QUEST_VICTORYCONDITION_OBJECTSTOWIN_CURVALUE 0]</line></font>", "ko": null, "status": "keep"}
+{"key": "230017", "en": "Ozone ... what?", "ko": "오존… 뭐?", "status": "reviewed"}
+{"key": "230018", "en": "Improve your island's Ecobalance using [QUEST_SENDER]'s Ozone generator. <br/>[QUEST_WINCONDITION_OBJECTS]", "ko": "[QUEST_SENDER]의 오존메이커로 섬의 생태 균형을 개선하십시오. <br/>[QUEST_WINCONDITION_OBJECTS]", "status": "reviewed"}
+{"key": "230051", "en": "The air is still borderline. My boss told me to give you our ozone generator. I'm against it, but hey ...", "ko": "공기가 아직 아슬아슬해요. 상사가 우리 오존메이커를 넘겨주라네요. 저는 반대지만, 뭐…", "status": "reviewed"}
+{"key": "230019", "en": "[THIRDPARTY_SENDER_PLAYER] was told to give you the Ozone generator. It can be found in the Eco Construction menu.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 오존메이커를 제공하라는 지시를 받았습니다. 에코 건설 메뉴에서 찾을 수 있습니다.", "status": "reviewed"}
+{"key": "230052", "en": "Wow! The ozone generator works better than I thought! The ecobalance is stabilizing!", "ko": "와! 오존메이커가 생각보다 훨씬 잘 돌아가요! 생태 균형이 안정되고 있어요!", "status": "reviewed"}
+{"key": "230020", "en": "[THIRDPARTY_SENDER_PLAYER] is ecstatic about the air quality.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 공기 질에 크게 기뻐합니다.", "status": "reviewed"}
+{"key": "230021", "en": "Neighbourly help", "ko": "이웃 돕기", "status": "reviewed"}
+{"key": "230022", "en": "<font color=\"FF00FF\">Holzhuette (intern)</font>", "ko": "<font color=\"FF00FF\">Holzhuette (intern)</font>", "status": "keep"}
+{"key": "230025", "en": "<font color=\"FF00FF\">Aus biologischem Anbau (intern)</font>", "ko": "<font color=\"FF00FF\">Aus biologischem Anbau (intern)</font>", "status": "keep"}
+{"key": "230055", "en": "A couple of pioneers showed up today, but I'm out of room here. Can you take them in?", "ko": "오늘 개척민 몇 명이 왔는데, 여긴 자리가 없어요. 그쪽에서 받아 줄 수 있어요?", "status": "reviewed"}
+{"key": "230029", "en": "New immigrants", "ko": "새 이주민", "status": "reviewed"}
+{"key": "230030", "en": "<font color=\"FF00FF\">Holzhuette 2 (intern)</font>", "ko": "<font color=\"FF00FF\">Holzhuette 2 (intern)</font>", "status": "keep"}
+{"key": "230033", "en": "<font color=\"FF00FF\">Bildungsstätte (intern)</font>", "ko": "<font color=\"FF00FF\">Bildungsstätte (intern)</font>", "status": "keep"}
+{"key": "230057", "en": "Couldn't say why, myself, but the pioneers seem to like it over your way. There's another load here asking to move over to your island.", "ko": "왜인지는 모르겠지만, 개척민들이 그쪽을 마음에 들어 하나 봐요. 또 한 무리가 그쪽 섬으로 옮기고 싶다고 여기 와 있어요.", "status": "reviewed"}
+{"key": "230063", "en": "E.V.E.'s reserves", "ko": "E.V.E.의 비축품", "status": "reviewed"}
+{"key": "230066", "en": "[THIRDPARTY_SENDER_PLAYER] is selling [GUIDNAME 2500001] on her Ark.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 방주에서 [GUIDNAME 2500001]를 판매합니다.", "status": "reviewed"}
+{"key": "230067", "en": "If needed, buy <icon type=\"autosize\" guid=\"2500001\"/> [QUEST_VALUE 1] t of [GUIDNAME 2500001] at your Ark for [QUEST_MONEYTOPAY] Credits.", "ko": "필요하면 방주에서 <icon type=\"autosize\" guid=\"2500001\"/> [GUIDNAME 2500001] [QUEST_VALUE 1]t을 [QUEST_MONEYTOPAY] 크레딧에 구입하십시오.", "status": "reviewed"}
+{"key": "230053", "en": "Hands off that ozone generator! It's some kind of new prototype! Promising enough, but still a little touchy.", "ko": "그 오존메이커에서 손 떼요! 새로 나온 시제품이라고요! 가능성은 있지만 아직 좀 예민해요.", "status": "reviewed"}
+{"key": "230054", "en": "[THIRDPARTY_SENDER_PLAYER] chases you away from the vicinity of Ozone generator.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 오존메이커 근처에서 쫓아냅니다.", "status": "reviewed"}
+{"key": "230086", "en": "[THIRDPARTY_SENDER_PLAYER] considers the construction of Eco houses a smart move.", "ko": "[THIRDPARTY_SENDER_PLAYER]은(는) 에코 주택 건설이 현명한 선택이라고 생각합니다.", "status": "reviewed"}
+{"key": "230089", "en": "Do you really think I don't know that GLOBAL TRUST INC. sent you? Who cares! Here, everyone gets a chance. Whether they've earned it, or not.", "ko": "글로벌 트러스트가 보낸 걸 내가 모를 줄 알았어요? 상관없어요! 여기선 누구나 기회를 얻어요. 자격이 있든 없든요.", "status": "reviewed"}
+{"key": "230082", "en": "The Eden Inititiative has long been a thorn in GLOBAL TRUST INC.'s side. Your assignment is to infiltrate the environmentalist organization and find out what their plans are.", "ko": "에덴 이니셔티브는 오래전부터 글로벌 트러스트의 눈엣가시였습니다. 이 환경 단체에 잠입해 그들의 계획을 알아내십시오.", "status": "reviewed"}
+{"key": "230083", "en": "GLOBAL TRUST INC. finds the Eden Initiative's constant interference more than just a nuisance. An end should be put to that once and for all.", "ko": "글로벌 트러스트에게 에덴 이니셔티브의 끊임없는 간섭은 단순한 골칫거리 이상입니다. 이번에 확실히 끝장내야 합니다.", "status": "reviewed"}
+{"key": "230084", "en": "The Eden Initiative feels that it is their duty to protect the planet from exploiters such as those at GLOBAL TRUST INC..", "ko": "에덴 이니셔티브는 글로벌 트러스트 같은 착취자들로부터 지구를 지키는 것이 자신들의 의무라고 여깁니다.", "status": "reviewed"}
+{"key": "230085", "en": "You effortlessly deprived [GUIDNAME 2330002] and the Eden Initiative of one of their cherished secrets. That made a lasting impression on  [GUIDNAME 2330003] and will certainly not remain unrewarded.", "ko": "[GUIDNAME 2330002]와 에덴 이니셔티브가 소중히 지켜 온 비밀 하나를 손쉽게 빼냈습니다. 이 일은 [GUIDNAME 2330003]에게 깊은 인상을 남겼고, 분명 보상이 따를 것입니다.", "status": "reviewed"}
+{"key": "230087", "en": "This is a delicate matter, and you're the only one I can trust to get the job done.", "ko": "민감한 문제라, 이 일을 맡길 수 있는 사람은 당신뿐입니다.", "status": "reviewed"}
+{"key": "230088", "en": "Global Trust Inc. is like a plague of locusts. If the Eden Initiative doesn't stop them, who will?", "ko": "글로벌 트러스트는 메뚜기 떼나 다름없어요. 에덴 이니셔티브가 막지 않으면 누가 막겠어요?", "status": "reviewed"}
+{"key": "230068", "en": "Perfect timing! May I present to you: our Ark, Model LD6. Come! I want to introduce you to a friend of mine.", "ko": "딱 맞춰 오셨군요! 소개하지요. 우리 방주, LD6 모델입니다. 이리 오십시오! 제 친구를 소개해 드리고 싶습니다.", "status": "reviewed"}
+{"key": "230069", "en": "[THIRDPARTY_SENDER_PLAYER] gives you command of a brand new Ark.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 신형 방주의 지휘권을 넘겨줍니다.", "status": "reviewed"}
+{"key": "230070", "en": "Target coordinates reached. All systems online. Locating new captain! Hello! I am E.V.E.", "ko": "목표 좌표 도달. 모든 시스템 가동. 새 사령관 위치 확인 중! 안녕하십니까! 저는 E.V.E.입니다.", "status": "reviewed"}
+{"key": "230071", "en": "The Ark's artificial intelligence [THIRDPARTY_SENDER_PLAYER] awaits your commands.", "ko": "방주의 인공지능 [THIRDPARTY_SENDER_PLAYER]이(가) 명령을 기다립니다.", "status": "reviewed"}
+{"key": "230072", "en": "Now, about your assignment: Do you know the Eden Initiative? Starry-eyed idealists! We know they are working on a new air cleaning process. The company wants all the details. And you are going to find out what they are.", "ko": "자, 임무 얘기입니다. 에덴 이니셔티브를 아십니까? 몽상에 빠진 이상주의자들이죠! 그자들이 새로운 공기 정화 방식을 연구하고 있다는 걸 알고 있습니다. 회사는 그 세부 사항을 전부 원합니다. 그리고 그걸 알아내는 게 바로 당신 일입니다.", "status": "reviewed"}
+{"key": "230073", "en": "[THIRDPARTY_SENDER_PLAYER] wants you to infiltrate the Eden Initiative.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 에덴 이니셔티브에 잠입하라고 지시합니다.", "status": "reviewed"}
+{"key": "230074", "en": "E.V.E. has all the necessary information. She will help you with your assignment. Let Report back to me once you've taken care of the matter.", "ko": "E.V.E.가 필요한 정보를 모두 갖고 있습니다. 임무를 도울 겁니다. 일이 처리되면 제게 보고하십시오.", "status": "reviewed"}
+{"key": "230075", "en": "[THIRDPARTY_SENDER_PLAYER] expects you to do your job quickly.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 신속하게 일을 처리하길 기대합니다.", "status": "reviewed"}
+{"key": "230076", "en": "The ecosystem on your island is recovering. Isn't life much better now that those clouds from the power plants are gone?", "ko": "섬의 생태계가 회복되고 있어요. 발전소 매연이 사라지니까 살기가 훨씬 낫지 않아요?", "status": "reviewed"}
+{"key": "230077", "en": "[THIRDPARTY_SENDER_PLAYER] is impressed that you have cleaned up your environmental sins.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 환경에 저지른 죄를 깨끗이 씻어 낸 데 감명받습니다.", "status": "reviewed"}
+{"key": "230078", "en": "Maybe I was wrong about you and you're not one of those scheming exploiters after all.", "ko": "내가 잘못 봤나 봐요. 알고 보니 그 음흉한 착취자 무리는 아닌 것 같네요.", "status": "reviewed"}
+{"key": "230079", "en": "[THIRDPARTY_SENDER_PLAYER] would like to continue to work with you towards saving the planet.", "ko": "[THIRDPARTY_SENDER_PLAYER]은(는) 앞으로도 함께 지구를 구하는 일을 하고 싶어 합니다.", "status": "reviewed"}
+{"key": "230080", "en": "[laughs] She's starting to trust you? Great! That is going to prove very useful. Good work. GLOBAL TRUST INC. has big plans for you. Never forget that...", "ko": "[웃음] 그 여자가 당신을 믿기 시작했다고요? 좋습니다! 아주 쓸모가 있을 겁니다. 잘했습니다. 글로벌 트러스트는 당신에게 큰 계획을 갖고 있습니다. 그 점을 절대 잊지 마십시오…", "status": "reviewed"}
+{"key": "230081", "en": "[THIRDPARTY_SENDER_PLAYER] just can't resist making a sarcastic comment about [GUIDNAME 2330102] when he ensures your loyalty to GLOBAL TRUST INC..", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 글로벌 트러스트에 대한 충성을 다짐받으면서 [GUIDNAME 2330102]에 대해 빈정대는 말을 참지 못합니다.", "status": "reviewed"}
+{"key": "260000", "en": "Below the surface", "ko": "수면 아래", "status": "reviewed"}
+{"key": "260009", "en": "A decision with consequences", "ko": "중대한 결정", "status": "reviewed"}
+{"key": "260012", "en": "Decide whether you want to work for [GUIDNAME 2330200] or [GUIDNAME 2330201].", "ko": "[GUIDNAME 2330200]와 [GUIDNAME 2330201] 중 어느 쪽을 위해 일할지 결정하십시오.", "status": "reviewed"}
+{"key": "260001", "en": "The right place at the right time", "ko": "딱 맞는 때, 딱 맞는 곳", "status": "reviewed"}
+{"key": "260015", "en": "See [QUEST_EXECUTOR] about a diving unit.", "ko": "[QUEST_EXECUTOR]에게 잠수 장비에 대해 문의하십시오.", "status": "reviewed"}
+{"key": "260024", "en": "Database reconciliation black market trader complete. Probability of trader having a compatible dive unit: 87.3%. I suggest you talk to him", "ko": "암시장 상인 데이터베이스 대조 완료. 상인이 호환 잠수 장비를 보유했을 확률: 87.3%. 그와 이야기해 보시길 제안합니다", "status": "reviewed"}
+{"key": "260016", "en": "[THIRDPARTY_SENDER_PLAYER] recommends that you contact  [QUEST_EXECUTOR] about a diving unit.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 잠수 장비에 대해 [QUEST_EXECUTOR]에게 연락해 보라고 권합니다.", "status": "reviewed"}
+{"key": "260002", "en": "Done!", "ko": "거래 성사!", "status": "reviewed"}
+{"key": "260018", "en": "Deliver the following to [QUEST_SENDER]'s ship:<br/>[QUEST_GETWARES]", "ko": "[QUEST_SENDER]의 함선에 다음을 납품하십시오:<br/>[QUEST_GETWARES]", "status": "reviewed"}
+{"key": "260062", "en": "[QUEST_SENDER] gives you a decrepit dive unit.", "ko": "[QUEST_SENDER]이(가) 낡아빠진 잠수 장비를 건넵니다.", "status": "reviewed"}
+{"key": "260064", "en": "A dive unit? I'm sure something can be found. But ... first you gotta do something for me.", "ko": "잠수 장비? 뭐, 하나쯤은 찾을 수 있겠지. 근데… 먼저 나한테 해 줄 일이 있어.", "status": "reviewed"}
+{"key": "260003", "en": "Into the depths", "ko": "심연 속으로", "status": "reviewed"}
+{"key": "260017", "en": "Dive underwater in the trimaran and find [QUEST_EXECUTOR] in his deep sea laboratory.", "ko": "트리마란으로 잠수해 심해 연구소에 있는 [QUEST_EXECUTOR]을(를) 찾으십시오.", "status": "reviewed"}
+{"key": "260025", "en": "Modification complete. Trimaran ready to dive. Dr. Dimitri Below located.", "ko": "개조 완료. 트리마란 잠수 준비 완료. 디미트리 벨로프 박사 위치 확인.", "status": "reviewed"}
+{"key": "260021", "en": "[THIRDPARTY_SENDER_PLAYER] identified the coordinates of [QUEST_EXECUTOR]'s deep sea laboratory.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) [QUEST_EXECUTOR]의 심해 연구소 좌표를 알아냈습니다.", "status": "reviewed"}
+{"key": "260004", "en": "Conquering the deeps", "ko": "심해 정복", "status": "reviewed"}
+{"key": "260020", "en": "Open up an underwater island using:<br/> [QUEST_WINCONDITION_OBJECTS]", "ko": "다음을 이용해 수중 섬을 개척하십시오:<br/> [QUEST_WINCONDITION_OBJECTS]", "status": "reviewed"}
+{"key": "260037", "en": "There is a plateau nearby, perfectly suited for an algae farm. You can start immediately.", "ko": "근처에 해조류 양식장으로 딱 맞는 고원이 있습니다. 바로 시작하실 수 있습니다.", "status": "reviewed"}
+{"key": "260029", "en": "[THIRDPARTY_SENDER_PLAYER] knows of a nearby underwater island where you can produce the algae.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 근처에 해조류를 생산할 수 있는 수중 섬이 있다고 알려 줍니다.", "status": "reviewed"}
+{"key": "260006", "en": "For science", "ko": "과학을 위하여", "status": "reviewed"}
+{"key": "260026", "en": "You must be the new temp! I need algae - tons of algae! And regularly, too.", "ko": "새로 온 임시 직원이로군요! 해조류가 필요합니다. 몇 톤씩이나! 그것도 정기적으로 말입니다.", "status": "reviewed"}
+{"key": "260027", "en": "Absorbed in his research, [THIRDPARTY_SENDER_PLAYER]  confuses you with an employee and charges you with ensuring a regular supply of: [QUEST_GETWARES]", "ko": "연구에 몰두한 [THIRDPARTY_SENDER_PLAYER]이(가) 당신을 직원으로 착각하고 다음 물품을 정기적으로 공급하라고 맡깁니다: [QUEST_GETWARES]", "status": "reviewed"}
+{"key": "260028", "en": "Ah! My algae! Give them to me! And stop staring at my notes like that - they're none of your business!", "ko": "아! 제 해조류! 이리 주십시오! 그리고 제 기록을 그렇게 쳐다보지 마십시오. 당신이 상관할 일이 아닙니다!", "status": "reviewed"}
+{"key": "260063", "en": "Concerned about his confidential studies, [QUEST_SENDER] takes the algae before quickly brusing you off.", "ko": "비밀 연구가 신경 쓰인 [QUEST_SENDER]이(가) 해조류를 받자마자 서둘러 돌려보냅니다.", "status": "reviewed"}
+{"key": "260040", "en": "Decisions, decisions", "ko": "선택의 기로", "status": "reviewed"}
+{"key": "260041", "en": "[THIRDPARTY_SENDER_PLAYER] reminds you to deliver the scanned documents to either [GUIDNAME 2330103] or [GUIDNAME 2330102].", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 스캔한 문서를 [GUIDNAME 2330103]나 [GUIDNAME 2330102]에게 전달하라고 상기시킵니다.", "status": "reviewed"}
+{"key": "260042", "en": "I register two contracting entities. Request clarification.", "ko": "의뢰인 둘 확인. 결정을 요청합니다.", "status": "reviewed"}
+{"key": "260058", "en": "Deliver [GUIDNAME 2330104]'s papers to either [GUIDNAME 2330103] or [GUIDNAME 2330102].", "ko": "[GUIDNAME 2330104]의 문서를 [GUIDNAME 2330103]나 [GUIDNAME 2330102]에게 전달하십시오.", "status": "reviewed"}
+{"key": "260007", "en": "<font color=\"FF00FF\">[GUIDNAME 260040]</font>", "ko": null, "status": "keep"}
+{"key": "260023", "en": "You're passing documents on to those eco-activists? How am I supposed to explain that to the board? Your insubordination will not remain without consequences.", "ko": "그 서류를 환경 운동가들에게 넘기겠다는 겁니까? 이사회에 그걸 어떻게 설명하란 말입니까? 이런 불복종은 대가를 치르게 될 겁니다.", "status": "reviewed"}
+{"key": "260076", "en": "This mission is of extreme importance to Global Trust Inc.. I am certain I need not remind you of just where your loyalties lie.", "ko": "이 임무는 글로벌 트러스트에 극히 중요합니다. 누구에게 충성해야 하는지 굳이 상기시켜 드릴 필요는 없겠지요.", "status": "reviewed"}
+{"key": "260085", "en": "[THIRDPARTY_SENDER_PLAYER] strongly urges you to obtain those research papers for him.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 연구 문서를 구해 오라고 강하게 다그칩니다.", "status": "reviewed"}
+{"key": "260008", "en": "<font color=\"FF00FF\">[GUIDNAME 260040]</font>", "ko": null, "status": "keep"}
+{"key": "260022", "en": "I don't believe this! You're helping Global Trust Inc.? They want to use this technology to develop military cloaking systems! Thanks for the extra war and destruction!", "ko": "믿을 수가 없네요! 글로벌 트러스트를 돕는다고요? 그 사람들은 이 기술로 군사용 은폐 장치를 개발하려는 거예요! 전쟁과 파괴를 더 늘려 줘서 참 고맙네요!", "status": "reviewed"}
+{"key": "260077", "en": "This technology could save so many lives! Please: Don't let us down!", "ko": "이 기술로 정말 많은 생명을 구할 수 있어요! 제발, 우리를 실망시키지 마세요!", "status": "reviewed"}
+{"key": "260086", "en": "[THIRDPARTY_SENDER_PLAYER] hopes you will bring her the research papers.", "ko": "[THIRDPARTY_SENDER_PLAYER]은(는) 연구 문서를 가져다주길 바랍니다.", "status": "reviewed"}
+{"key": "260052", "en": "At his own game", "ko": "똑같은 수법으로", "status": "reviewed"}
+{"key": "260057", "en": "Registering insurmountable distrust from Dr. Below. Alternative approach required. Solution: use the micro-scanner ...", "ko": "벨로프 박사의 극복 불가능한 불신 감지. 대체 접근법 필요. 해결책: 마이크로 스캐너 사용…", "status": "reviewed"}
+{"key": "260053", "en": "[THIRDPARTY_SENDER_PLAYER] proposes taking a micro-scanner aboard to secretly scan the research documents.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 마이크로 스캐너를 싣고 가서 연구 문서를 몰래 스캔하자고 제안합니다.", "status": "reviewed"}
+{"key": "260054", "en": "Take [QUEST_SENDER]'s micro-scanner to Dr. Below with you. <br/>Scan the research papers and return to [QUEST_SENDER]. <br/> Don't let the S.A.A.T. patrols catch you.", "ko": "[QUEST_SENDER]의 마이크로 스캐너를 가지고 벨로프 박사에게 가십시오. <br/>연구 문서를 스캔한 뒤 [QUEST_SENDER]에게 돌아오십시오. <br/> S.A.A.T. 순찰대에게 들키지 마십시오.", "status": "reviewed"}
+{"key": "260056", "en": "What have we here? Nice toy! I'll have to have a closer look at this ...", "ko": "이게 뭡니까? 멋진 장난감이군요! 좀 더 자세히 살펴봐야겠습니다…", "status": "reviewed"}
+{"key": "260055", "en": "More intrigued than annoyed, [THIRDPARTY_SENDER_PLAYER] confiscates your micro-scanner.", "ko": "화가 났다기보다는 흥미가 생긴 [THIRDPARTY_SENDER_PLAYER]이(가) 마이크로 스캐너를 압수합니다.", "status": "reviewed"}
+{"key": "260084", "en": "According to my database, S.A.A.T. encodes all their documents. Decoding: only aboard the Ark.", "ko": "데이터베이스에 따르면 S.A.A.T.는 모든 문서를 암호화합니다. 해독: 방주에서만 가능.", "status": "reviewed"}
+{"key": "260083", "en": "If you bring them to her, [THIRDPARTY_SENDER_PLAYER] can decrypt the [GUIDNAME 260069].", "ko": "[GUIDNAME 260069]를 가져다주면 [THIRDPARTY_SENDER_PLAYER]이(가) 해독할 수 있습니다.", "status": "reviewed"}
+{"key": "260070", "en": "The micro-scanner is ready. Are you?", "ko": "마이크로 스캐너 준비 완료. 준비되셨습니까?", "status": "reviewed"}
+{"key": "260066", "en": "[THIRDPARTY_SENDER_PLAYER] is asking if you want to take the micro-scanner now.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 지금 마이크로 스캐너를 받을지 묻습니다.", "status": "reviewed"}
+{"key": "260059", "en": "Shall I start decoding the documents?", "ko": "문서 해독을 시작하겠습니까?", "status": "reviewed"}
+{"key": "260106", "en": "This mission is dangerous! Take care of yourself! And keep an eye out for the S.A.A.T. Patrol!", "ko": "위험한 임무입니다! 몸조심하십시오! 그리고 S.A.A.T. 순찰대를 경계하십시오!", "status": "reviewed"}
+{"key": "260061", "en": "[THIRDPARTY_SENDER_PLAYER] once again warns you about the patrol boats as she hands you the micro-scanner.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 마이크로 스캐너를 건네며 순찰선을 조심하라고 다시 한번 경고합니다.", "status": "reviewed"}
+{"key": "260060", "en": "Decrypting code ---- operation complet. The contents of these documents are truly ... amazing!", "ko": "코드 해독 중 ---- 작업 완료. 이 문서의 내용은 정말… 놀랍습니다!", "status": "reviewed"}
+{"key": "260105", "en": "[THIRDPARTY_SENDER_PLAYER] gives you the decoded documents.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 해독한 문서를 건넵니다.", "status": "reviewed"}
+{"key": "260082", "en": "As reward for the successful completion of your assignment, [THIRDPARTY_SENDER_PLAYER] gives you:<br/>[QUEST_VALUE 1] Credits.", "ko": "임무를 성공적으로 완수한 보상으로 [THIRDPARTY_SENDER_PLAYER]이(가) 다음을 줍니다:<br/>[QUEST_VALUE 1] 크레딧.", "status": "reviewed"}
+{"key": "260107", "en": "[THIRDPARTY_SENDER_PLAYER] wishes to begin decrypting the documents immediately.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 지금 바로 문서 해독을 시작하고 싶어 합니다.", "status": "reviewed"}
+{"key": "260047", "en": "Tools", "ko": "도구", "status": "reviewed"}
+{"key": "260049", "en": "If you need anything like, say, tools for example ... I'll be in the area for a while ...", "ko": "뭐 필요한 거 있으면, 이를테면 도구 같은 거… 한동안 이 근처에 있을 거야…", "status": "reviewed"}
+{"key": "260065", "en": "Transporting merchandise underwater", "ko": "수중 물품 운송", "status": "reviewed"}
+{"key": "260031", "en": "Dive", "ko": "잠수", "status": "reviewed"}
+{"key": "260033", "en": "Use the Dive button in your Trimaran menu to explore the undersea world.", "ko": "트리마란 메뉴의 잠수 버튼을 사용해 해저 세계를 탐험하십시오.", "status": "reviewed"}
+{"key": "260034", "en": "[THIRDPARTY_SENDER_PLAYER] explains how to use the Dive mode.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 잠수 모드 사용법을 설명합니다.", "status": "reviewed"}
+{"key": "260035", "en": "Receiving transmission from Mr. Thorne --- Content: \"Stop wasting time and dive!\" --- transmission ends. ", "ko": "손 씨로부터 통신 수신 --- 내용: \"시간 낭비 그만하고 잠수하십시오!\" --- 통신 종료.", "status": "reviewed"}
+{"key": "260032", "en": "Colonizing the sea", "ko": "바다 개척", "status": "reviewed"}
+{"key": "260036", "en": "You can take possession of Underwater islands using the Deep sea warehouse found in the Construction menu.", "ko": "건설 메뉴에 있는 심해 창고로 수중 섬을 차지할 수 있습니다.", "status": "reviewed"}
+{"key": "260046", "en": "\"Undersea warehouse\" construction module ready. Please supply site coordinates.", "ko": "\"심해 창고\" 건설 모듈 준비 완료. 건설 위치 좌표를 지정해 주십시오.", "status": "reviewed"}
+{"key": "260103", "en": "[THIRDPARTY_SENDER_PLAYER] explains how to build a Deep sea warehouse.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 심해 창고 건설 방법을 설명합니다.", "status": "reviewed"}
+{"key": "260043", "en": "Energy!", "ko": "에너지!", "status": "reviewed"}
+{"key": "260044", "en": "Use Geothermal power plants to provide energy to your Underwater islands.", "ko": "지열 발전소로 수중 섬에 에너지를 공급하십시오.", "status": "reviewed"}
+{"key": "260045", "en": "Warning! Aqua farm reaching critical energy level. I recommend the construction of geothermal power plants.", "ko": "경고! 아쿠아팜 에너지 위험 수준 도달. 지열 발전소 건설을 권장합니다.", "status": "reviewed"}
+{"key": "260104", "en": "[THIRDPARTY_SENDER_PLAYER] calls your attention to the lack of energy for your Aqua farm.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 아쿠아팜의 에너지 부족을 알립니다.", "status": "reviewed"}
+{"key": "260050", "en": "Full of vitamins", "ko": "비타민 가득", "status": "reviewed"}
+{"key": "260051", "en": "Use [GUIDNAME 10012] and [GUIDNAME 10019] to produce [GUIDNAME 2500002].", "ko": "[GUIDNAME 10012]과 [GUIDNAME 10019]을 이용해 [GUIDNAME 2500002]를 생산하십시오.", "status": "reviewed"}
+{"key": "260089", "en": "Dr. Dmitri Below. His research is of vital importance to the company. You know what you have to do..", "ko": "디미트리 벨로프 박사. 그의 연구는 회사에 매우 중요합니다. 무엇을 해야 할지는 아실 겁니다.", "status": "reviewed"}
+{"key": "260090", "en": "[THIRDPARTY_SENDER_PLAYER] demands that you steal the results of Dr. Below's research into nanotechnology. ", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 벨로프 박사의 나노 기술 연구 결과를 훔쳐 오라고 요구합니다.", "status": "reviewed"}
+{"key": "260091", "en": "Dr. Below's fantastic research. That's really why we're here. If the Eden Initiative could just get access to that ... we could do so much good!", "ko": "벨로프 박사의 굉장한 연구. 사실 우리가 여기 온 이유가 그거예요. 에덴 이니셔티브가 거기에 접근할 수만 있다면… 정말 좋은 일을 많이 할 수 있을 텐데!", "status": "reviewed"}
+{"key": "260092", "en": "[THIRDPARTY_SENDER_PLAYER] wants Dr. Below's research papers as well, so that they can be used to develop new medical therapies.", "ko": "[THIRDPARTY_SENDER_PLAYER]도 새로운 의료 치료법 개발에 쓰려고 벨로프 박사의 연구 문서를 원합니다.", "status": "reviewed"}
+{"key": "260093", "en": "Loading database --- Dr. Dimitri Below --- Current location: S.A.A.T. Undersea Station. Continental shelf, 194 meters below sea level. --- Dive unit required.", "ko": "데이터베이스 불러오는 중 --- 디미트리 벨로프 박사 --- 현재 위치: S.A.A.T. 해저 기지. 대륙붕, 해수면 아래 194m. --- 잠수 장비 필요.", "status": "reviewed"}
+{"key": "260094", "en": "[THIRDPARTY_SENDER_PLAYER] reports that Dr. Below's research lab is located somewhere on the ocean floor.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 벨로프 박사의 연구소가 해저 어딘가에 있다고 보고합니다.", "status": "reviewed"}
+{"key": "260095", "en": "Just happened to be in the area. Anyone need anything?", "ko": "마침 이 근처를 지나던 참이야. 뭐 필요한 사람?", "status": "reviewed"}
+{"key": "260096", "en": "As if by magic, the black market trader named [THIRDPARTY_SENDER_PLAYER] appears just in the nick of time.", "ko": "암시장 상인 [THIRDPARTY_SENDER_PLAYER]이(가) 마법처럼 때마침 나타납니다.", "status": "reviewed"}
+{"key": "260097", "en": "Elevated heart rate detected. Possible cause: emotional stress. If you wish to talk I am always here for you.", "ko": "심박수 상승 감지. 추정 원인: 정서적 스트레스. 이야기 상대가 필요하시면 저는 언제나 곁에 있습니다.", "status": "reviewed"}
+{"key": "260098", "en": "[THIRDPARTY_SENDER_PLAYER] tries to cheer you up after making such a serious decision.", "ko": "중대한 결정을 내린 뒤라 [THIRDPARTY_SENDER_PLAYER]이(가) 기운을 북돋워 주려 합니다.", "status": "reviewed"}
+{"key": "260099", "en": "Alert! Security protocol activated. Unidentified objects --- are approaching our position. It would seem that we have attracted someone's attention .", "ko": "경보! 보안 프로토콜 활성화. 미확인 물체 --- 우리 위치로 접근 중. 누군가의 주의를 끈 것 같습니다.", "status": "reviewed"}
+{"key": "260100", "en": "[THIRDPARTY_SENDER_PLAYER] warns you about some approaching unidentified objects.", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 미확인 물체들이 접근 중이라고 경고합니다.", "status": "reviewed"}
+{"key": "260101", "en": "System failure. Red Alert! Access to central computer denied. Registering external access ... I suddenly feel ... so strange ... my sisters ... they come ...", "ko": "시스템 장애. 적색 경보! 중앙 컴퓨터 접근 거부. 외부 접근 감지… 갑자기… 너무 이상한 기분이… 제 자매들이… 옵니다…", "status": "reviewed"}
+{"key": "260102", "en": "Surprised, [THIRDPARTY_SENDER_PLAYER] scans the unexpected arrivals ...", "ko": "[THIRDPARTY_SENDER_PLAYER]이(가) 놀라며 뜻밖의 방문자들을 스캔합니다…", "status": "reviewed"}
+{"key": "260078", "en": "Rumour has it that Dr. Dimitri Below, head of the Scientific Academy of Advanced Technologies (S.A.A.T.), has made some revolutionary discoveries in the field of nanotechnology. Everyone is dying to get their hands on his papers.<br/>However, Dr. Below has disappeared. ", "ko": "S.A.A.T.(Scientific Academy of Advanced Technologies)의 수장 디미트리 벨로프 박사가 나노기술 분야에서 혁신적인 발견을 했다는 소문이 돕니다. 모두가 그의 연구 자료를 손에 넣으려고 안달입니다.<br/>그런데 벨로프 박사가 자취를 감췄습니다.", "status": "reviewed"}
+{"key": "260079", "en": "GLOBAL TRUST INC. plans to use this new technology to become world leader in the military sector.", "ko": "글로벌 트러스트 Inc.는 이 신기술로 군수 분야에서 세계 정상에 오르려 합니다.", "status": "reviewed"}
+{"key": "260080", "en": "The Eden Initiative could use this research to cure diseases previously considered incurable, and therby revolutionize medicine as we know it.", "ko": "에덴 이니셔티브는 이 연구로 지금껏 불치병으로 여겨지던 병을 고쳐, 우리가 아는 의학을 송두리째 바꿀 수 있습니다.", "status": "reviewed"}
+{"key": "260081", "en": "S.A.A.T. is only interested in exploring the endless possibilities nanotechnology offers. All distractions are therefore considered absolutely intolerable.", "ko": "S.A.A.T.의 관심사는 오직 나노기술의 무한한 가능성을 탐구하는 것뿐입니다. 그러니 어떤 방해도 절대 용납하지 않습니다.", "status": "reviewed"}
+{"key": "260108", "en": "Get me those research documents. No matter what it costs!", "ko": "그 연구 자료를 가져오십시오. 대가가 얼마든 상관없습니다!", "status": "reviewed"}
+{"key": "260109", "en": "We must ensure that everyone has free access to this technology!", "ko": "모두가 이 기술을 자유롭게 쓸 수 있게 해야 합니다!", "status": "reviewed"}
+{"key": "260110", "en": "Everyone is always spying on me! My research is secret - and will remain so!", "ko": "다들 언제나 저를 염탐합니다! 제 연구는 비밀이고, 앞으로도 비밀일 겁니다!", "status": "reviewed"}
+{"key": "260112", "en": "You actually managed to get ahold of [GUIDNAME 2330004]'s secret research papers. But then you were forced to make an important decision. A decision that not only brought you new friends ... ", "ko": "결국 [GUIDNAME 2330004]의 비밀 연구 자료를 손에 넣었습니다. 하지만 그 뒤 중요한 결정을 내려야 했습니다. 그 결정으로 새 친구만 얻은 것은 아니었습니다...", "status": "reviewed"}
+{"key": "260067", "en": "Micro-scanner", "ko": "마이크로 스캐너", "status": "reviewed"}
+{"key": "260068", "en": "Top Secret!", "ko": "1급 기밀!", "status": "reviewed"}
+{"key": "260069", "en": "Scanned documents", "ko": "스캔한 문서", "status": "reviewed"}
+{"key": "299999", "en": "FPP Chapter", "ko": "FPP Chapter", "status": "keep"}
+{"key": "290000", "en": "<mailtext><p>Hello, [PLAYERNAME]!</p><p>It's time you took up your duties for your new employer GLOBAL TRUST INC.. I will inform you as to your new duties when you arrive.</p><p>Proceed immediately to your first job site. You will find the coordinates on your Mission overview map.</p><p>[GUIDNAME 290001]</p></mailtext>", "ko": "<mailtext><p>안녕하십니까, [PLAYERNAME]!</p><p>새 고용주 글로벌 트러스트 Inc.를 위해 일을 시작할 때입니다. 새 업무는 도착하면 알려 드리겠습니다.</p><p>즉시 첫 근무지로 가십시오. 좌표는 임무 개요 지도에 있습니다.</p><p>[GUIDNAME 290001]</p></mailtext>", "status": "reviewed"}
+{"key": "290001", "en": "Rufus Thorne<br/>CEO<br/><br/>GLOBAL TRUST INC. COMPANY<br/>Global Trust Inc. Lane 512-543<br/>66699 San Angeles<br/><br/>r.thorne@globaltrustinc.com", "ko": "루퍼스 손<br/>CEO<br/><br/>글로벌 트러스트 INC. 컴퍼니<br/>글로벌 트러스트 Inc. 레인 512-543<br/>66699 샌앤젤레스<br/><br/>r.thorne@globaltrustinc.com", "status": "reviewed"}
+{"key": "290002", "en": "Briefing", "ko": "작전 브리핑", "status": "reviewed"}
+{"key": "290003", "en": "Where the devil are you? I'm already here! Now get over here, right now!", "ko": "대체 어디 있는 겁니까? 저는 벌써 와 있습니다! 당장 이리 오십시오!", "status": "reviewed"}
+{"key": "290100", "en": "<p>I have some interesting news, [PLAYERNAME]!</p><p>The senate will be voting on an important draft bill soon.</p><p>The GLOBAL TRUST INC. board pulled a few strings. Don't ask how, but we made sure you are eligible to vote.</p><p>I expect loyality, [PLAYERNAME]! I'm relying on you.</p> <p>[GUIDNAME 290001]</p>", "ko": "<p>흥미로운 소식이 있습니다, [PLAYERNAME]!</p><p>곧 상원에서 중요한 법안을 표결합니다.</p><p>글로벌 트러스트 Inc. 이사회가 손을 좀 썼습니다. 어떻게 했는지는 묻지 마십시오. 아무튼 투표권을 얻게 해 두었습니다.</p><p>충성을 기대하겠습니다, [PLAYERNAME]! 믿고 있겠습니다.</p> <p>[GUIDNAME 290001]</p>", "status": "reviewed"}
+{"key": "290105", "en": "Education campaign in the senate", "ko": "상원 교육 캠페인", "status": "reviewed"}
+{"key": "290107", "en": "Congratulations! You are now a fully constituted member of the Senate!", "ko": "축하합니다! 이제 정식 상원 의원입니다!", "status": "reviewed"}
+{"key": "290101", "en": "GLOBAL TRUST INC. has applied to have the available funds awarded to the elite Banes University in order to optimize the training of new managers.", "ko": "글로벌 트러스트 Inc.는 신임 경영자 양성을 최적화하기 위해 가용 자금을 명문 베인스 대학교에 배정하자고 제안했습니다.", "status": "reviewed"}
+{"key": "290102", "en": "The Eden Initiative is committed to a complete reform of the educational system aimed at finally achieving social justice.", "ko": "에덴 이니셔티브는 마침내 사회 정의를 실현하기 위해 교육 제도를 완전히 개혁하자고 주장합니다.", "status": "reviewed"}
+{"key": "290103", "en": "S.A.A.T. stresses the importance of research and science and demands the funding of new research facilities.", "ko": "S.A.A.T.는 연구와 과학의 중요성을 강조하며 새 연구 시설에 자금을 지원하라고 요구합니다.", "status": "reviewed"}
+{"key": "290106", "en": "The Senate has money available to subsidize education.<br/>Which educational institution should be subsidized?", "ko": "상원에 교육 보조금으로 쓸 자금이 있습니다.<br/>어느 교육 기관을 지원하시겠습니까?", "status": "reviewed"}
+{"key": "290108", "en": "Education for all", "ko": "모두를 위한 교육", "status": "reviewed"}
+{"key": "290200", "en": "<p>Message received from the Senate office:</p><p>\"The vote on education subsidies is over. The current results and the next election dates can be viewed effective immediately.</p><p>For the Senate:</p><p>[GUIDNAME 290201]\"</p><p>End of message.</p>", "ko": "<p>상원 사무국에서 받은 메시지:</p><p>\"교육 보조금 표결이 끝났습니다. 지금부터 현재 결과와 다음 선거 일정을 확인할 수 있습니다.</p><p>상원을 대표하여:</p><p>[GUIDNAME 290201]\"</p><p>메시지 끝.</p>", "status": "reviewed"}
+{"key": "290201", "en": "Samantha Bright<br/>Senate Elections Office<br/><br/>Trust Plaza 19<br/>12345 Den Haag<br/><br/>info@world-senate.com", "ko": "서맨사 브라이트<br/>상원 선거관리국<br/><br/>트러스트 플라자 19<br/>12345 헤이그<br/><br/>info@world-senate.com", "status": "reviewed"}
+{"key": "290202", "en": "Senate election over", "ko": "상원 선거 종료", "status": "reviewed"}
+{"key": "290203", "en": "Receiving traansmission from the Senate. The results of the last vote are in.", "ko": "상원의 전송 수신 중. 지난 표결 결과가 나왔습니다.", "status": "reviewed"}
+{"key": "290300", "en": "<p>Congratulations, [PLAYERNAME]!</p><p>I was able to convince the board of directors to reward your efforts for the company.</p><p>Take a look at your Prestige overview. There's a surprise waiting for you there!</p><p>[GUIDNAME 290001] </p>", "ko": "<p>축하합니다, [PLAYERNAME]!</p><p>이사회를 설득해 회사를 위한 노고에 보상하도록 했습니다.</p><p>명성 개요를 확인해 보십시오. 깜짝 선물이 기다리고 있습니다!</p><p>[GUIDNAME 290001] </p>", "status": "reviewed"}
+{"key": "290301", "en": "GLOBAL TRUST INC. appreciation", "ko": "글로벌 트러스트 Inc.의 감사 표시", "status": "reviewed"}
+{"key": "290302", "en": "Clobal Care appreciates your efforts! With me at your back you could make it to the top.", "ko": "글로벌 트러스트 Inc.는 그간의 노고를 높이 평가합니다! 제가 뒤를 받쳐 주면 정상까지 오를 수 있을 겁니다.", "status": "reviewed"}
+{"key": "290004", "en": "<font color=\"FF00FF\">PR_BalancingAsset</font>", "ko": "<font color=\"FF00FF\">PR_BalancingAsset</font>", "status": "reviewed"}

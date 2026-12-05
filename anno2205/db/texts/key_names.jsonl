@@ -1,0 +1,112 @@
+{"key": "999256", "en": "Z", "ko": null, "status": "keep"}
+{"key": "999257", "en": "Y", "ko": null, "status": "keep"}
+{"key": "999258", "en": "Q", "ko": null, "status": "keep"}
+{"key": "999259", "en": "A", "ko": null, "status": "keep"}
+{"key": "999001", "en": "Escape", "ko": "Escape", "status": "reviewed"}
+{"key": "999002", "en": "PrintScreen", "ko": null, "status": "keep"}
+{"key": "999003", "en": "ScrollLock", "ko": null, "status": "keep"}
+{"key": "999004", "en": "F1", "ko": null, "status": "keep"}
+{"key": "999005", "en": "F2", "ko": null, "status": "keep"}
+{"key": "999006", "en": "F3", "ko": null, "status": "keep"}
+{"key": "999007", "en": "F4", "ko": null, "status": "keep"}
+{"key": "999008", "en": "F5", "ko": null, "status": "keep"}
+{"key": "999009", "en": "F6", "ko": null, "status": "keep"}
+{"key": "999010", "en": "F7", "ko": null, "status": "keep"}
+{"key": "999011", "en": "F8", "ko": null, "status": "keep"}
+{"key": "999012", "en": "F9", "ko": null, "status": "keep"}
+{"key": "999013", "en": "F10", "ko": null, "status": "keep"}
+{"key": "999014", "en": "F11", "ko": null, "status": "keep"}
+{"key": "999015", "en": "F12", "ko": null, "status": "keep"}
+{"key": "999016", "en": "`", "ko": null, "status": "keep"}
+{"key": "999017", "en": "Backspace", "ko": "Backspace", "status": "reviewed"}
+{"key": "999018", "en": "Tab", "ko": "Tab", "status": "reviewed"}
+{"key": "999019", "en": "CapsLock", "ko": null, "status": "keep"}
+{"key": "999020", "en": "Return", "ko": "Return", "status": "reviewed"}
+{"key": "999021", "en": "Shift", "ko": "Shift", "status": "reviewed"}
+{"key": "999022", "en": "Shift", "ko": "Shift", "status": "reviewed"}
+{"key": "999023", "en": "Ctrl", "ko": "Ctrl", "status": "reviewed"}
+{"key": "999024", "en": "Ctrl", "ko": "Ctrl", "status": "reviewed"}
+{"key": "999025", "en": "Alt", "ko": "Alt", "status": "reviewed"}
+{"key": "999026", "en": "Alt", "ko": "Alt", "status": "reviewed"}
+{"key": "999027", "en": "Windows", "ko": "Windows", "status": "reviewed"}
+{"key": "999028", "en": "Windows", "ko": "Windows", "status": "reviewed"}
+{"key": "999029", "en": "Space", "ko": "스페이스", "status": "reviewed"}
+{"key": "999030", "en": "Menu", "ko": "메뉴", "status": "reviewed"}
+{"key": "999031", "en": "1", "ko": null, "status": "keep"}
+{"key": "999032", "en": "2", "ko": null, "status": "keep"}
+{"key": "999033", "en": "3", "ko": null, "status": "keep"}
+{"key": "999034", "en": "4", "ko": null, "status": "keep"}
+{"key": "999035", "en": "5", "ko": null, "status": "keep"}
+{"key": "999036", "en": "6", "ko": null, "status": "keep"}
+{"key": "999037", "en": "7", "ko": null, "status": "keep"}
+{"key": "999038", "en": "8", "ko": null, "status": "keep"}
+{"key": "999039", "en": "9", "ko": null, "status": "keep"}
+{"key": "999040", "en": "0", "ko": null, "status": "keep"}
+{"key": "999041", "en": "A", "ko": null, "status": "keep"}
+{"key": "999042", "en": "B", "ko": null, "status": "keep"}
+{"key": "999043", "en": "C", "ko": null, "status": "keep"}
+{"key": "999044", "en": "D", "ko": null, "status": "keep"}
+{"key": "999045", "en": "E", "ko": null, "status": "keep"}
+{"key": "999046", "en": "F", "ko": null, "status": "keep"}
+{"key": "999047", "en": "G", "ko": null, "status": "keep"}
+{"key": "999048", "en": "H", "ko": null, "status": "keep"}
+{"key": "999049", "en": "I", "ko": null, "status": "keep"}
+{"key": "999050", "en": "J", "ko": null, "status": "keep"}
+{"key": "999051", "en": "K", "ko": null, "status": "keep"}
+{"key": "999052", "en": "L", "ko": null, "status": "keep"}
+{"key": "999053", "en": "M", "ko": null, "status": "keep"}
+{"key": "999054", "en": "N", "ko": null, "status": "keep"}
+{"key": "999055", "en": "O", "ko": null, "status": "keep"}
+{"key": "999056", "en": "P", "ko": null, "status": "keep"}
+{"key": "999057", "en": "Q", "ko": null, "status": "keep"}
+{"key": "999058", "en": "R", "ko": null, "status": "keep"}
+{"key": "999059", "en": "S", "ko": null, "status": "keep"}
+{"key": "999060", "en": "T", "ko": null, "status": "keep"}
+{"key": "999061", "en": "U", "ko": null, "status": "keep"}
+{"key": "999062", "en": "V", "ko": null, "status": "keep"}
+{"key": "999063", "en": "W", "ko": null, "status": "keep"}
+{"key": "999064", "en": "X", "ko": null, "status": "keep"}
+{"key": "999065", "en": "Y", "ko": null, "status": "keep"}
+{"key": "999066", "en": "Z", "ko": null, "status": "keep"}
+{"key": "999067", "en": "Insert", "ko": "Insert", "status": "reviewed"}
+{"key": "999068", "en": "Delete", "ko": "Delete", "status": "reviewed"}
+{"key": "999069", "en": "Home", "ko": "Home", "status": "reviewed"}
+{"key": "999070", "en": "End", "ko": "End", "status": "reviewed"}
+{"key": "999071", "en": "PageUp", "ko": null, "status": "keep"}
+{"key": "999072", "en": "PageDown", "ko": null, "status": "keep"}
+{"key": "999073", "en": "Left", "ko": "왼쪽", "status": "reviewed"}
+{"key": "999074", "en": "Right", "ko": "오른쪽", "status": "reviewed"}
+{"key": "999075", "en": "Up", "ko": "위", "status": "reviewed"}
+{"key": "999076", "en": "Down", "ko": "아래", "status": "reviewed"}
+{"key": "999077", "en": "Numlock", "ko": "Numlock", "status": "reviewed"}
+{"key": "999078", "en": "Keypad *", "ko": "키패드 *", "status": "reviewed"}
+{"key": "999079", "en": "Keypad /", "ko": "키패드 /", "status": "reviewed"}
+{"key": "999080", "en": "Keypad +", "ko": "키패드 +", "status": "reviewed"}
+{"key": "999081", "en": "Keypad -", "ko": "키패드 -", "status": "reviewed"}
+{"key": "999082", "en": "Keypad Enter", "ko": "키패드 Enter", "status": "reviewed"}
+{"key": "999083", "en": "Keypad Decimal", "ko": "키패드 .", "status": "reviewed"}
+{"key": "999084", "en": "Keypad 1", "ko": "키패드 1", "status": "reviewed"}
+{"key": "999085", "en": "Keypad 2", "ko": "키패드 2", "status": "reviewed"}
+{"key": "999086", "en": "Keypad 3", "ko": "키패드 3", "status": "reviewed"}
+{"key": "999087", "en": "Keypad 4", "ko": "키패드 4", "status": "reviewed"}
+{"key": "999088", "en": "Keypad 5", "ko": "키패드 5", "status": "reviewed"}
+{"key": "999089", "en": "Keypad 6", "ko": "키패드 6", "status": "reviewed"}
+{"key": "999090", "en": "Keypad 7", "ko": "키패드 7", "status": "reviewed"}
+{"key": "999091", "en": "Keypad 8", "ko": "키패드 8", "status": "reviewed"}
+{"key": "999092", "en": "Keypad 9", "ko": "키패드 9", "status": "reviewed"}
+{"key": "999093", "en": "Keypad 0", "ko": "키패드 0", "status": "reviewed"}
+{"key": "999094", "en": ",", "ko": null, "status": "keep"}
+{"key": "999095", "en": ".", "ko": null, "status": "keep"}
+{"key": "999096", "en": "+", "ko": null, "status": "keep"}
+{"key": "999097", "en": "-", "ko": null, "status": "keep"}
+{"key": "999098", "en": "#", "ko": null, "status": "keep"}
+{"key": "999099", "en": "<", "ko": null, "status": "keep"}
+{"key": "999100", "en": "´", "ko": null, "status": "keep"}
+{"key": "999101", "en": "ß", "ko": null, "status": "keep"}
+{"key": "999102", "en": "Ä", "ko": null, "status": "keep"}
+{"key": "999103", "en": "Ö", "ko": null, "status": "keep"}
+{"key": "999104", "en": "Ü", "ko": null, "status": "keep"}
+{"key": "999105", "en": "Ñ", "ko": null, "status": "keep"}
+{"key": "999106", "en": "Э", "ko": null, "status": "keep"}
+{"key": "999107", "en": "Ж", "ko": null, "status": "keep"}
+{"key": "999108", "en": "Х", "ko": null, "status": "keep"}

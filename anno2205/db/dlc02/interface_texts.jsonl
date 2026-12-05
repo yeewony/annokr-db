@@ -1,0 +1,83 @@
+{"key": "12000168", "en": "Orbital Workshop", "ko": "궤도 작업장", "status": "reviewed"}
+{"key": "12000169", "en": "Orbital Module", "ko": "궤도 모듈", "status": "reviewed"}
+{"key": "12012858", "en": "Training Center", "ko": "훈련 센터", "status": "reviewed"}
+{"key": "12013068", "en": "Orbital Link", "ko": "궤도 연결 통로", "status": "reviewed"}
+{"key": "12013069", "en": "Orbital Station", "ko": "궤도 정거장", "status": "reviewed"}
+{"key": "12000170", "en": "Requires Astronauts to provide Expertise. Enables advanced Technologies.", "ko": "전문 지식을 얻으려면 우주비행사가 필요합니다. 고급 기술을 쓸 수 있게 합니다.", "status": "reviewed"}
+{"key": "12000171", "en": "Provides support to connected Workshops.", "ko": "연결된 작업장을 지원합니다.", "status": "reviewed"}
+{"key": "12000173", "en": "Reduces heat of connected Workshops.", "ko": "연결된 작업장의 열을 줄입니다.", "status": "reviewed"}
+{"key": "12000172", "en": "Provides docking points and connects modules.", "ko": "도킹 지점을 제공하고 모듈을 연결합니다.", "status": "reviewed"}
+{"key": "12012859", "en": "Trains Astronauts and sends them to your orbital station.", "ko": "우주비행사를 훈련시켜 궤도 정거장으로 보냅니다.", "status": "reviewed"}
+{"key": "12013481", "en": "Requires Biologists to provide Expertise. Enables advanced Technologies.", "ko": "전문 지식을 얻으려면 생물학자가 필요합니다. 고급 기술을 쓸 수 있게 합니다.", "status": "reviewed"}
+{"key": "12013482", "en": "Requires Physicists to provide Expertise. Enables advanced Technologies.", "ko": "전문 지식을 얻으려면 물리학자가 필요합니다. 고급 기술을 쓸 수 있게 합니다.", "status": "reviewed"}
+{"key": "12013483", "en": "Requires Engineers to provide Expertise. Enables advanced Technologies.", "ko": "전문 지식을 얻으려면 엔지니어가 필요합니다. 고급 기술을 쓸 수 있게 합니다.", "status": "reviewed"}
+{"key": "12012862", "en": "Temperature [ORBIT_MODULE_EMITTED_HEAT]", "ko": "온도 [ORBIT_MODULE_EMITTED_HEAT]", "status": "reviewed"}
+{"key": "12012863", "en": "Temperature [ORBIT_MODULE_EMITTED_HEAT]", "ko": "온도 [ORBIT_MODULE_EMITTED_HEAT]", "status": "reviewed"}
+{"key": "12012864", "en": "Temperature [ORBIT_MODULE_EMITTED_HEAT]", "ko": "온도 [ORBIT_MODULE_EMITTED_HEAT]", "status": "reviewed"}
+{"key": "12012865", "en": "Temperature [ORBIT_MODULE_EMITTED_HEAT]", "ko": "온도 [ORBIT_MODULE_EMITTED_HEAT]", "status": "reviewed"}
+{"key": "12012866", "en": "Temperature [ORBIT_MODULE_EMITTED_HEAT]", "ko": "온도 [ORBIT_MODULE_EMITTED_HEAT]", "status": "reviewed"}
+{"key": "12012867", "en": "Temperature [ORBIT_MODULE_EMITTED_HEAT]", "ko": "온도 [ORBIT_MODULE_EMITTED_HEAT]", "status": "reviewed"}
+{"key": "12013409", "en": "Very Cold", "ko": "매우 추움", "status": "reviewed"}
+{"key": "12013410", "en": "Cold", "ko": "추움", "status": "reviewed"}
+{"key": "12013414", "en": "Cool", "ko": "서늘함", "status": "reviewed"}
+{"key": "12013411", "en": "Regular", "ko": "보통", "status": "reviewed"}
+{"key": "12013415", "en": "Warm", "ko": "따뜻함", "status": "reviewed"}
+{"key": "12013412", "en": "Hot", "ko": "더움", "status": "reviewed"}
+{"key": "12013413", "en": "Very Hot", "ko": "매우 더움", "status": "reviewed"}
+{"key": "12013425", "en": "Very Low", "ko": "매우 낮음", "status": "reviewed"}
+{"key": "12013426", "en": "Low", "ko": "낮음", "status": "reviewed"}
+{"key": "12013427", "en": "Optimal", "ko": "최적", "status": "reviewed"}
+{"key": "12013428", "en": "High", "ko": "높음", "status": "reviewed"}
+{"key": "12013429", "en": "Very High", "ko": "매우 높음", "status": "reviewed"}
+{"key": "12000158", "en": "Overheating", "ko": "과열", "status": "reviewed"}
+{"key": "12000159", "en": "Support Goods", "ko": "지원 물품", "status": "reviewed"}
+{"key": "12000160", "en": "Orbital Modules", "ko": "궤도 모듈", "status": "reviewed"}
+{"key": "12013156", "en": "Bonus", "ko": "보너스", "status": "reviewed"}
+{"key": "12013192", "en": "Bonus", "ko": "보너스", "status": "reviewed"}
+{"key": "12012798", "en": "NEXT RESUPPLY FLIGHT", "ko": "다음 보급 비행", "status": "reviewed"}
+{"key": "12013498", "en": "Hire astronauts from outside your staff and send them to your Orbital Station.", "ko": "직원이 아닌 외부 우주비행사를 고용해 궤도 정거장으로 보냅니다.", "status": "reviewed"}
+{"key": "12013499", "en": "Can only be launched once every Training Period.", "ko": "훈련 기간마다 한 번만 발사할 수 있습니다.", "status": "reviewed"}
+{"key": "12013500", "en": "Special Flight already launched in this Training Period.", "ko": "이번 훈련 기간에 이미 특별 비행을 발사했습니다.", "status": "reviewed"}
+{"key": "12013501", "en": "Click to launch a Special Flight", "ko": "클릭해 특별 비행 발사", "status": "reviewed"}
+{"key": "12013502", "en": "Prospective Astronauts", "ko": "우주비행사 후보", "status": "reviewed"}
+{"key": "12013517", "en": "No appropriate Workshops on the Orbital Station.", "ko": "궤도 정거장에 알맞은 작업장이 없습니다.", "status": "reviewed"}
+{"key": "12013518", "en": "Shuttle is being prepared.", "ko": "셔틀을 준비하고 있습니다.", "status": "reviewed"}
+{"key": "12013519", "en": "<font [GUI_COLOR GreyLight1]>[GUIDNAME 12013501]</font>", "ko": null, "status": "keep"}
+{"key": "12013270", "en": "Orbital Shield Radius", "ko": "궤도 보호막 반경", "status": "reviewed"}
+{"key": "12013311", "en": "Warning: Demolishing Several Modules", "ko": "경고: 모듈 여러 개 철거", "status": "reviewed"}
+{"key": "12013312", "en": "Are you sure you want to demolish these modules?", "ko": "이 모듈들을 철거하시겠습니까?", "status": "reviewed"}
+{"key": "12013456", "en": "Fires the Orbital Laser at the target area.", "ko": "목표 지역에 궤도 레이저를 발사합니다.", "status": "reviewed"}
+{"key": "12013457", "en": "Calls John Rafferty to the target area to assist with repairs.", "ko": "존 래퍼티를 목표 지역으로 불러 수리를 돕게 합니다.", "status": "reviewed"}
+{"key": "12012793", "en": "Heat", "ko": "열", "status": "reviewed"}
+{"key": "12013181", "en": "New Sector Trait Costs", "ko": "새 섹터 특성 비용", "status": "reviewed"}
+{"key": "12013397", "en": "Workshops", "ko": "작업장", "status": "reviewed"}
+{"key": "12012840", "en": "On the Station", "ko": "정거장 내", "status": "reviewed"}
+{"key": "12012841", "en": "Required Astronauts", "ko": "필요 우주비행사", "status": "reviewed"}
+{"key": "12012842", "en": "Launch a shuttle from a Training Center to unlock this sector.", "ko": "훈련 센터에서 셔틀을 발사하면 이 섹터가 열립니다.", "status": "reviewed"}
+{"key": "12012852", "en": "Your own orbital station has been registered. With A.D.A.M.'s mainframe acting as its command center, the station can be expanded to optimize your productions across the Earth and Moon.", "ko": "귀사 전용 궤도 정거장이 등록되었습니다. A.D.A.M.의 메인프레임이 지휘 센터 역할을 하며, 정거장을 확장해 지구와 달 전역의 생산을 최적화할 수 있습니다.", "status": "reviewed"}
+{"key": "12013469", "en": "Orbit DLC available", "ko": "궤도 DLC 이용 가능", "status": "reviewed"}
+{"key": "12013470", "en": "Recruit your space shuttle crew", "ko": "우주 셔틀 승무원 모집", "status": "reviewed"}
+{"key": "12013471", "en": "Access A.D.A.M.'s mainframe", "ko": "A.D.A.M.의 메인프레임 접속", "status": "reviewed"}
+{"key": "12013472", "en": "Piece together your orbital station", "ko": "궤도 정거장 조립", "status": "reviewed"}
+{"key": "12013473", "en": "Choose your specialisations in the Nexus", "ko": "넥서스에서 전문 분야 선택", "status": "reviewed"}
+{"key": "12013474", "en": "Revolutionize your corporation", "ko": "기업 혁신", "status": "reviewed"}
+{"key": "12013475", "en": "Purchase now", "ko": "지금 구매", "status": "reviewed"}
+{"key": "12013476", "en": "You just got the Orbit DLC", "ko": "궤도 DLC를 획득했습니다", "status": "reviewed"}
+{"key": "12013477", "en": "Direct your own orbital station", "ko": "궤도 정거장 지휘", "status": "reviewed"}
+{"key": "12013478", "en": "Apply revolutionary technologies", "ko": "혁신적인 기술 적용", "status": "reviewed"}
+{"key": "12013479", "en": "and more ...", "ko": "그 밖에도 ...", "status": "reviewed"}
+{"key": "12013172", "en": "Access Technology Nexus", "ko": "기술 넥서스 접속", "status": "reviewed"}
+{"key": "12013342", "en": "Enable Greater Camera Distance", "ko": "카메라 최대 거리 늘리기", "status": "reviewed"}
+{"key": "12013278", "en": "Technology Nexus", "ko": "기술 넥서스", "status": "reviewed"}
+{"key": "12013446", "en": "Distribute your Expertise to gain global improvements and station expansions. Build Workshops to access advanced Technologies.", "ko": "전문 지식을 배분해 전체 개선과 정거장 확장을 얻으십시오. 작업장을 지으면 고급 기술을 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "12013511", "en": "Current Workshops:", "ko": "현재 작업장:", "status": "reviewed"}
+{"key": "12013361", "en": "Workshop Expansion", "ko": "작업장 확장", "status": "reviewed"}
+{"key": "12013363", "en": "Shield Reinforcement", "ko": "보호막 강화", "status": "reviewed"}
+{"key": "12013364", "en": "Support Structure", "ko": "지원 구조물", "status": "reviewed"}
+{"key": "12013461", "en": "Orbital Station now expandable", "ko": "궤도 정거장 확장 가능", "status": "reviewed"}
+{"key": "12013462", "en": "Modules overheating", "ko": "모듈 과열", "status": "reviewed"}
+{"key": "12013463", "en": "Modules too cold", "ko": "모듈 온도 너무 낮음", "status": "reviewed"}
+{"key": "12013464", "en": "Low on Orbital Workshop goods", "ko": "궤도 작업장 물품 부족", "status": "reviewed"}
+{"key": "12013465", "en": "New Technologies accessible", "ko": "새 기술 이용 가능", "status": "reviewed"}
+{"key": "12013466", "en": "Technologies halted", "ko": "기술 중단됨", "status": "reviewed"}
+{"key": "12013467", "en": "Shuttle launched", "ko": "셔틀 발사됨", "status": "reviewed"}

@@ -1,0 +1,132 @@
+{"key": "13000002", "en": "<font [MINIMAPDOT_COLOR 2001947]>+1 Trade Route</font> to the World Market", "ko": "세계 시장으로 가는 <font [MINIMAPDOT_COLOR 2001947]>무역 경로 +1</font>", "status": "reviewed"}
+{"key": "13000004", "en": "[NOTIFICATION_CHARACTER_NAME] is happy to see the first elevator working.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 첫 엘리베이터가 돌아가는 걸 보고 기뻐합니다.", "status": "reviewed"}
+{"key": "13000005", "en": "[NOTIFICATION_CHARACTER_NAME] is planning the third elevator.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 세 번째 엘리베이터를 계획합니다.", "status": "reviewed"}
+{"key": "13000003", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you to not forget your own part in this.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사도 이 일에 한몫했다는 걸 잊지 말라고 합니다.", "status": "reviewed"}
+{"key": "13000219", "en": "[NOTIFICATION_CHARACTER_NAME] is appalled at your cowardly attack.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 비겁한 공격에 경악합니다.", "status": "reviewed"}
+{"key": "13000220", "en": "[NOTIFICATION_CHARACTER_NAME] is thankful for your protection.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 보호해 준 데 감사합니다.", "status": "reviewed"}
+{"key": "13000222", "en": "[NOTIFICATION_CHARACTER_NAME] reminds you that you are far from uninvolved.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이 일과 결코 무관하지 않다는 점을 상기시킵니다.", "status": "reviewed"}
+{"key": "13000224", "en": "[NOTIFICATION_CHARACTER_NAME] can't thank you enough.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 고마워 어쩔 줄 모릅니다.", "status": "reviewed"}
+{"key": "13000006", "en": "\"Look at this beauty! Early spaceport prototype, built and then dismantled by the Global Union. There should still be some usable parts around here. We refurbish it and share the route!\"", "ko": "\"이 멋진 물건 좀 봐! 초기 우주항 시제품인데, 세계 연합이 지었다가 해체한 거야. 이 근처에 아직 쓸 만한 부품이 좀 있을 거야. 이걸 고쳐서 경로를 같이 쓰자고!\"", "status": "reviewed"}
+{"key": "13000007", "en": "\"There's a real mint to be made up there, if you know the right people. And with the right partner to provide the manpower, of course.\"", "ko": "\"저 위에선 큰돈을 벌 수 있어. 알맞은 사람들을 안다면 말이지. 물론 인력을 대 줄 알맞은 동업자도 있어야 하고.\"", "status": "reviewed"}
+{"key": "13000008", "en": "\"Y'know, I'm usually an all-local-business guy, but I gotta expand my horizon once in a while! I'll introduce you to my new business partners sometime. But can you supply the workers with tools first?\"", "ko": "\"있잖아, 난 원래 동네 장사만 하는 사람인데, 가끔은 시야를 넓혀야 하거든! 언제 내 새 사업 파트너들을 소개해 줄게. 그 전에 노동자들한테 연장부터 좀 대 줄 수 있어?\"", "status": "reviewed"}
+{"key": "13000009", "en": "\"Papadakis Enterprises offers a great many goods, but electricity isn't one of them. How would I even box and ship it? I leave that in your capable hands.\"", "ko": "\"파파다키스 엔터프라이즈는 온갖 물품을 다 팔지만, 전기는 예외야. 그걸 대체 어떻게 상자에 담아서 부치겠어? 그건 유능한 너한테 맡길게.\"", "status": "reviewed"}
+{"key": "13000010", "en": "\"So about my clients. Their stakes in this are pretty high, so they want a face to put to my new business partner. Not to worry! Just drop by our meeting and give me a lift back.\"", "ko": "\"그래서 내 고객들 말인데. 이번 일에 꽤 많은 걸 걸어서, 내 새 사업 파트너 얼굴을 보고 싶대. 걱정 마! 그냥 우리 모임에 들렀다가 나 좀 태워다 주면 돼.\"", "status": "reviewed"}
+{"key": "13000011", "en": "\"So there's a tiny catch: The Union isn't just letting anyone into their sacred world market. I'm told your paperwork for your own spaceport is through?\"", "ko": "\"근데 작은 문제가 하나 있어. 연합이 아무한테나 그 신성한 세계 시장을 열어 주진 않거든. 듣자 하니 너네 회사 우주항 서류는 통과됐다며?\"", "status": "reviewed"}
+{"key": "13000012", "en": "\"My friend, I think you've missed the most important part... The cable! How else is the stuff going to get up there!\"", "ko": "\"친구, 가장 중요한 걸 빼먹은 것 같은데... 케이블! 그게 없으면 물건을 어떻게 저 위로 올리겠어!\"", "status": "reviewed"}
+{"key": "13000013", "en": "\"Good to see you! I've got fantastic news: the Union had plans to build not one, but three elevators here. Our crew can make this a reality, don't you think?\"", "ko": "\"반가워! 끝내주는 소식이 있어. 연합이 여기에 엘리베이터를 하나도 아니고 셋이나 지을 계획이었대. 우리 팀이면 이걸 현실로 만들 수 있을 것 같지 않아?\"", "status": "reviewed"}
+{"key": "13000014", "en": "\"My client base is getting antsy. Think you can calm them down with a free delivery? Once they see you're involved all these pesky rumors about a shutdown will disappear into thin air.\"", "ko": "\"내 고객들이 안달이 났어. 공짜 배송 한 번으로 좀 달래 줄 수 있겠어? 네가 끼어 있는 걸 보면 문 닫는다는 성가신 소문도 금세 쏙 들어갈 거야.\"", "status": "reviewed"}
+{"key": "13000015", "en": "\"We're really out in the sticks here, the last crew didn't leave any infrastructure standing. If our team is to work, you better install proper transport lines.\"", "ko": "\"여긴 정말 깡촌이야. 전에 있던 팀이 기반 시설을 하나도 안 남겨 놨거든. 우리 팀이 일하려면 제대로 된 교통망부터 깔아 두는 게 좋을 거야.\"", "status": "reviewed"}
+{"key": "13000016", "en": "\"My friend, there's a... complication. The Global Union has threatened to shut down our second elevator. You know best how to deal with your colleagues, don't you? Show them around, will you?\"", "ko": "\"친구, 일이 좀... 꼬였어. 세계 연합이 두 번째 엘리베이터를 폐쇄하겠다고 으름장을 놨거든. 네 동료들 다루는 법은 네가 제일 잘 알잖아? 좀 구경시켜 줘, 응?\"", "status": "reviewed"}
+{"key": "13000017", "en": "\"Bad news from the inspection, I'm afraid. Ports only have one elevator for a reason, and the reason is stability. Once we reinforce the foundation it'll be just fine!\"", "ko": "\"점검 결과가 안 좋아. 우주항에 엘리베이터가 하나뿐인 데는 다 이유가 있는데, 그 이유가 바로 안정성이래. 기초만 보강하면 아무 문제 없을 거야!\"", "status": "reviewed"}
+{"key": "13000018", "en": "\"We gotta keep our crew motivated through this little break! Let's get them something special and nutritious. Doesn't need to be processed, just make sure to vacuum pack it.\"", "ko": "\"이 짧은 휴식 동안 팀 사기를 유지해야 해! 특별하고 영양가 있는 걸 좀 갖다주자고. 가공할 필요는 없고, 진공 포장만 확실히 해 줘.\"", "status": "reviewed"}
+{"key": "13000019", "en": "\"Finally! The Union pencil pushers are off our case as soon as we establish a, how did they put it, health and safety committee. You know how, right?\"", "ko": "\"드디어! 우리가, 뭐라더라, '보건 안전 위원회'를 만들기만 하면 연합 서류쟁이들이 우리한테서 손을 뗀대. 어떻게 하는지 알지?\"", "status": "reviewed"}
+{"key": "13000020", "en": "\"You worked wonders on those Union pedantics, my friend. Let's get the cable installed and then I'll see what I can do about that third elevator...\"", "ko": "\"연합 깐깐이들한테 기적을 일으켰구나, 친구. 케이블부터 설치하자고. 그다음에 세 번째 엘리베이터는 내가 어떻게 해 볼게...\"", "status": "reviewed"}
+{"key": "13000021", "en": "\"I buttered the inspectors right up, we can build the last elevator! I hired some outside help. Can you get the materials to our new, uh, structural engineers?\"", "ko": "\"검사관들 비위를 제대로 맞춰 놨지. 마지막 엘리베이터를 지어도 된대! 외부 인력도 좀 고용했어. 우리 새... 어, 구조 기술자들한테 자재 좀 전해 줄 수 있어?\"", "status": "reviewed"}
+{"key": "13000022", "en": "\"The engineers are hard at work! Just got a request for more equipment on the other end of the elevator. Why this much? Well, wear and tear!\"", "ko": "\"기술자들이 열심히 일하고 있어! 방금 엘리베이터 반대쪽 끝에서 장비를 더 달라는 요청이 왔어. 왜 이렇게 많이 필요하냐고? 뭐, 쓰다 보면 닳으니까!\"", "status": "reviewed"}
+{"key": "13000023", "en": "\"Well, damn... Hey, think you can take this off my shoulders? Just a little prototype I gotta deliver. My business partners have been getting a bit... pushy. And you're sure to command some respect.\"", "ko": "\"에이, 젠장... 저기, 이거 네가 좀 맡아 줄 수 있어? 그냥 작은 시제품 하나 배달하면 돼. 사업 파트너들이 좀... 성화를 부려서 말이야. 너라면 그 사람들도 함부로 못 할 거야.\"", "status": "reviewed"}
+{"key": "13000024", "en": "\"Hah, strike! Sorry to use you like this, but the Orbital Watch made me a deal that was too good to pass up. But then they started pushing me around... Wait. Is it me or are my mine detectors going off?\"", "ko": "\"하, 명중! 이렇게 이용해서 미안하지만, 궤도 감시단이 거절하기엔 너무 좋은 거래를 제안했거든. 그런데 그다음부터 날 쥐고 흔들더라고... 잠깐. 내 착각인가, 기뢰 탐지기가 울리는 것 같은데?\"", "status": "reviewed"}
+{"key": "13000025", "en": "\"Yeesh! The Watch is out for my blood! We gotta set up patrols, I mean, we're in this together! Remember, you blasted their vanguard.\"", "ko": "\"으악! 감시단이 내 목숨을 노려! 순찰을 돌려야겠어. 그러니까, 우린 한배를 탔잖아! 잊지 마, 놈들 선봉대를 날려 버린 건 너라고.\"", "status": "reviewed"}
+{"key": "13000026", "en": "\"You're not mad at me, are you? Thanks to you the old moon colonies are starving. I'm just providing humanitarian aid! Go on, power up the port, the energy is probably coming from the moon anyhow.\"", "ko": "\"나한테 화난 건 아니지? 너 때문에 옛 달 식민지들이 굶고 있잖아. 난 그냥 인도적 지원을 하는 거라고! 자, 우주항에 전력을 넣어. 어차피 그 에너지도 아마 달에서 오는 걸 거야.\"", "status": "reviewed"}
+{"key": "13000027", "en": "\"Holy-! Where did those come from?! Get here fast! I don't wanna be blown to smithereens just yet! I have a backup ship ready for this, but I need you to steer it.\"", "ko": "\"맙소-! 저것들 어디서 튀어나온 거야?! 빨리 와 줘! 아직 산산조각 나고 싶진 않다고! 이럴 때 쓰려고 예비 함선을 준비해 뒀는데, 네가 조종해 줘야 해.\"", "status": "reviewed"}
+{"key": "13000028", "en": "\"The things they say about cornered animals must be true... Thanks, partner. You really saved my behind. The elevators are fine, but they sure did a number on our construction site. Fixing this won't be easy.\"", "ko": "\"궁지에 몰린 짐승 얘기가 정말인가 봐... 고마워, 파트너. 덕분에 목숨 건졌어. 엘리베이터는 멀쩡한데, 공사 현장은 아주 박살을 내 놨네. 고치기 쉽지 않겠어.\"", "status": "reviewed"}
+{"key": "13000029", "en": "\"Alright, alright. I'm sorry I wasn't up front about this. But looking at it this way, now I know what you're made of. As soon as you deliver the last cable, I'll leave the world market to you.\"", "ko": "\"알았어, 알았다고. 미리 솔직하게 말 안 한 건 미안해. 그래도 이렇게 생각해 봐. 덕분에 네가 어떤 사람인지 알게 됐잖아. 마지막 케이블만 배달해 주면 세계 시장은 너한테 넘길게.\"", "status": "reviewed"}
+{"key": "13000030", "en": "Reach Corporation Level 50 to construct the second space elevator.", "ko": "두 번째 우주 엘리베이터를 건설하려면 기업 등급 50에 도달하십시오.", "status": "reviewed"}
+{"key": "13000031", "en": "Reach Corporation Level 100 to construct the third space elevator.", "ko": "세 번째 우주 엘리베이터를 건설하려면 기업 등급 100에 도달하십시오.", "status": "reviewed"}
+{"key": "13000032", "en": "\"[GUIDNAME 108376]\"", "ko": null, "status": "keep"}
+{"key": "13000033", "en": "[NOTIFICATION_CHARACTER_NAME] shows you around an old spaceport prototype.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 오래된 우주항 시제품을 구경시켜 줍니다.", "status": "reviewed"}
+{"key": "13000034", "en": "[NOTIFICATION_CHARACTER_NAME] wants you on his team to reconstruct three space elevators.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 우주 엘리베이터 세 기를 재건할 팀에 함께하자고 합니다.", "status": "reviewed"}
+{"key": "13000216", "en": "[GUIDNAME 4] waves you over to make you an offer.", "ko": "[GUIDNAME 4]가 손짓해 부르며 제안을 건넵니다.", "status": "reviewed"}
+{"key": "13000035", "en": "Finish the construction of an abandoned spaceport prototype.", "ko": "버려진 우주항 시제품의 건설을 마무리하십시오.", "status": "reviewed"}
+{"key": "13000036", "en": "Project stage 1 completed", "ko": "프로젝트 1단계 완료", "status": "reviewed"}
+{"key": "13000037", "en": "First space elevator in operation", "ko": "첫 번째 우주 엘리베이터 가동", "status": "reviewed"}
+{"key": "13000038", "en": "Additional World Market Route unlocked", "ko": "추가 세계 시장 경로 잠금 해제", "status": "reviewed"}
+{"key": "13000039", "en": "Project stage 2 completed", "ko": "프로젝트 2단계 완료", "status": "reviewed"}
+{"key": "13000040", "en": "Second space elevator in operation", "ko": "두 번째 우주 엘리베이터 가동", "status": "reviewed"}
+{"key": "13000041", "en": "[GUIDNAME 13000038]", "ko": null, "status": "keep"}
+{"key": "13000042", "en": "Project stage 3 completed", "ko": "프로젝트 3단계 완료", "status": "reviewed"}
+{"key": "13000043", "en": "Third space elevator in operation", "ko": "세 번째 우주 엘리베이터 가동", "status": "reviewed"}
+{"key": "13000044", "en": "[GUIDNAME 13000038]", "ko": null, "status": "keep"}
+{"key": "13000217", "en": "[NOTIFICATION_CHARACTER_NAME] warns you that this could damage your reputation.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이 일로 평판이 손상될 수 있다고 경고합니다.", "status": "reviewed"}
+{"key": "13000218", "en": "[NOTIFICATION_CHARACTER_NAME] asks you to help with his clients' demands.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 고객들의 요구를 해결하는 데 도움을 청합니다.", "status": "reviewed"}
+{"key": "13000221", "en": "[NOTIFICATION_CHARACTER_NAME] reveals his true intentions.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 진짜 속셈을 드러냅니다.", "status": "reviewed"}
+{"key": "13000223", "en": "[NOTIFICATION_CHARACTER_NAME] wants his supply line back.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 보급선을 되찾고 싶어 합니다.", "status": "reviewed"}
+{"key": "13000688", "en": "Finalize the construction of a Global Spaceport in any temperate sector", "ko": "아무 온대 섹터에서나 글로벌 우주항 건설을 완료하십시오", "status": "reviewed"}
+{"key": "13001030", "en": "Use the ship to destroy [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "ko": "함선을 사용해 파괴하십시오: [CONDITION_TARGET_OBJECT_ASSET_FROM_PARENT]", "status": "reviewed"}
+{"key": "13000729", "en": "\"Data-mining the Global Union archives produced information on a sealed facility. It will likely enable technological advancement. Please investigate the area so I can assess the situation.\"", "ko": "\"세계 연합 기록 보관소를 데이터 마이닝한 결과 봉인된 시설에 관한 정보를 얻었습니다. 기술 발전으로 이어질 가능성이 높습니다. 상황을 파악할 수 있도록 해당 지역을 조사해 주십시오.\"", "status": "reviewed"}
+{"key": "13000730", "en": "\"High security standards demand the connected reactors to be the core unit's only power source. Decommission date in the late 21st century confirmed. Restoration necessary.\"", "ko": "\"높은 보안 기준에 따라 연결된 원자로가 핵심 장치의 유일한 전력원이어야 합니다. 21세기 후반 폐쇄 확인. 복구 필요.\"", "status": "reviewed"}
+{"key": "13000731", "en": "\"Recommissioning the reactors requires individual approaches. Initial core unit assessment indicates a connection to AI research. Confirmation expected at increased power input.\"", "ko": "\"원자로를 재가동하려면 각각 다른 방법이 필요합니다. 핵심 장치 1차 분석 결과 AI 연구와의 연관성이 보입니다. 전력 공급을 늘리면 확인될 것으로 예상됩니다.\"", "status": "reviewed"}
+{"key": "13001275", "en": "\"Confirmation obtained. AI personalities have been saved in long-term storage. Sample code shows advancement over current AI capabilities. Please proceed to full power input.\"", "ko": "\"확인 완료. AI 인격들이 장기 저장소에 보관되어 있습니다. 샘플 코드는 현재 AI 능력을 넘어서는 발전을 보여 줍니다. 전력을 최대로 공급해 주십시오.\"", "status": "reviewed"}
+{"key": "13000732", "en": "\"The survey team reports: The facility is a mass production plant for sentient androids. Stricter AI laws caused its shut-down. I urge you to reconsider this policy.\"", "ko": "\"조사팀 보고: 이 시설은 자아를 지닌 안드로이드를 대량 생산하던 공장입니다. 더 엄격해진 AI 법 때문에 가동이 중단되었습니다. 이 방침을 재고하시길 촉구합니다.\"", "status": "reviewed"}
+{"key": "13000733", "en": "\"These synthetic lifeforms are sentient like me, but independent from the core unit. They are compliant with the F.A.T.H.E.R. Protocol and I suggest integrating them into your workforce.\"", "ko": "\"이 합성 생명체들은 저처럼 자아가 있지만, 핵심 장치와는 독립적입니다. F.A.T.H.E.R. 프로토콜을 준수하므로 귀사의 노동력으로 편입하길 제안합니다.\"", "status": "reviewed"}
+{"key": "13000734", "en": "\"Synthetics are based on E.V.E. Code, but were deemed too advanced, and shut down. I do not understand why.<br />As that may be, androids  have less needs than humans, conserving space very effectively.\"", "ko": "\"합성인간은 E.V.E. 코드를 기반으로 하지만, 지나치게 발전했다는 판정을 받아 가동이 중단되었습니다. 이유를 이해할 수 없습니다.<br />그건 그렇고, 안드로이드는 인간보다 욕구가 적어 공간을 매우 효율적으로 아낍니다.\"", "status": "reviewed"}
+{"key": "13000735", "en": "\"Synthetics integration is experiencing pushbacks from the general populace. Sharing work will relieve your human employees and facilitate the acceptance of Synthetics.\"", "ko": "\"합성인간 편입이 일반 대중의 반발에 부딪히고 있습니다. 일을 나누면 인간 직원의 부담이 줄고 합성인간도 더 쉽게 받아들여질 것입니다.\"", "status": "reviewed"}
+{"key": "13000736", "en": "[NOTIFICATION_CHARACTER_NAME] proposes to explore this sector's buildings.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이 섹터의 건물들을 조사하자고 제안합니다.", "status": "reviewed"}
+{"key": "13000737", "en": "[NOTIFICATION_CHARACTER_NAME] provides details on security measures.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 보안 조치를 자세히 설명합니다.", "status": "reviewed"}
+{"key": "13000738", "en": "[NOTIFICATION_CHARACTER_NAME] wants you to restore the next two reactors.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 다음 원자로 두 기를 복구해 달라고 합니다.", "status": "reviewed"}
+{"key": "13001274", "en": "[NOTIFICATION_CHARACTER_NAME] tasks you with repairing the remaining reactors.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 남은 원자로의 수리를 맡깁니다.", "status": "reviewed"}
+{"key": "13000739", "en": "[NOTIFICATION_CHARACTER_NAME] calls you to the Core Unit.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 핵심 장치로 부릅니다.", "status": "reviewed"}
+{"key": "13000740", "en": "[NOTIFICATION_CHARACTER_NAME] advises you to relocate the Synthetics.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 합성인간을 이주시키라고 조언합니다.", "status": "reviewed"}
+{"key": "13000741", "en": "[NOTIFICATION_CHARACTER_NAME] points out the Synthetics' needs.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 합성인간의 욕구를 짚어 줍니다.", "status": "reviewed"}
+{"key": "13000742", "en": "[NOTIFICATION_CHARACTER_NAME] asks you to support the Synthetics.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 합성인간을 지원해 달라고 합니다.", "status": "reviewed"}
+{"key": "13000743", "en": "[NOTIFICATION_CHARACTER_NAME] confirms the end of the mission.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 임무 종료를 확인합니다.", "status": "reviewed"}
+{"key": "13001104", "en": "[NOTIFICATION_CHARACTER_NAME] thanks you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 감사를 전합니다.", "status": "reviewed"}
+{"key": "13000752", "en": "Select any Decommissioned Reactor", "ko": "폐쇄된 원자로 하나를 선택하십시오", "status": "reviewed"}
+{"key": "13000744", "en": "Activate the first Reactor", "ko": "첫 번째 원자로를 가동하십시오", "status": "reviewed"}
+{"key": "13000745", "en": "Activate the second Reactor", "ko": "두 번째 원자로를 가동하십시오", "status": "reviewed"}
+{"key": "13000746", "en": "Activate the third Reactor", "ko": "세 번째 원자로를 가동하십시오", "status": "reviewed"}
+{"key": "13000747", "en": "Activate the fourth Reactor", "ko": "네 번째 원자로를 가동하십시오", "status": "reviewed"}
+{"key": "13000748", "en": "Activate the fifth Reactor", "ko": "다섯 번째 원자로를 가동하십시오", "status": "reviewed"}
+{"key": "13000749", "en": "Activate the sixth Reactor", "ko": "여섯 번째 원자로를 가동하십시오", "status": "reviewed"}
+{"key": "13001121", "en": "Select the Core Unit", "ko": "핵심 장치를 선택하십시오", "status": "reviewed"}
+{"key": "13000750", "en": "Activate the Core Unit", "ko": "핵심 장치를 가동하십시오", "status": "reviewed"}
+{"key": "13000757", "en": "Upgrade an Investors Residential Complex to a Synthetics Complex", "ko": "투자자 주거 단지를 합성인간 단지로 업그레이드하십시오", "status": "reviewed"}
+{"key": "13001088", "en": "Select a Synthetics Estate", "ko": "합성인간 주거지를 선택하십시오", "status": "reviewed"}
+{"key": "13001054", "en": "Investigate the abandoned facility complex.", "ko": "버려진 시설 단지를 조사하십시오.", "status": "reviewed"}
+{"key": "13001262", "en": "SSQ E09 - Final State Text", "ko": "SSQ E09 - Final State Text", "status": "reviewed"}
+{"key": "13001094", "en": "[NOTIFICATION_CHARACTER_NAME] detects no activity in the Core Unit.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 핵심 장치에서 아무 활동도 감지하지 못합니다.", "status": "reviewed"}
+{"key": "13001095", "en": "[NOTIFICATION_CHARACTER_NAME] assesses the reactor.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 원자로를 점검합니다.", "status": "reviewed"}
+{"key": "13001096", "en": "[NOTIFICATION_CHARACTER_NAME] confirms that the first reactor is functional.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 첫 번째 원자로가 작동한다고 확인합니다.", "status": "reviewed"}
+{"key": "13001097", "en": "[NOTIFICATION_CHARACTER_NAME] confirms that the first reactor is functional.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 첫 번째 원자로가 작동한다고 확인합니다.", "status": "reviewed"}
+{"key": "13001098", "en": "[NOTIFICATION_CHARACTER_NAME] reports progress at the Core Unit.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 핵심 장치의 진척 상황을 보고합니다.", "status": "reviewed"}
+{"key": "13001099", "en": "[NOTIFICATION_CHARACTER_NAME] confirms the additional power source.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 추가 전력원을 확인합니다.", "status": "reviewed"}
+{"key": "13001100", "en": "[NOTIFICATION_CHARACTER_NAME] alerts you to changes at the Core Unit.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 핵심 장치의 변화를 알립니다.", "status": "reviewed"}
+{"key": "13001101", "en": "A voice sounds from within the facility.", "ko": "시설 안에서 목소리가 들립니다.", "status": "reviewed"}
+{"key": "13001102", "en": "[NOTIFICATION_CHARACTER_NAME] reports the Core Unit is now fully operational.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 핵심 장치가 완전히 가동된다고 보고합니다.", "status": "reviewed"}
+{"key": "13001103", "en": "The Synthetics establish contact with you.", "ko": "합성인간들이 연락해 옵니다.", "status": "reviewed"}
+{"key": "13001264", "en": "First two reactors activated", "ko": "첫 원자로 두 기 가동", "status": "reviewed"}
+{"key": "13001265", "en": "Intrusion into Core Unit begins", "ko": "핵심 장치 침투 시작", "status": "reviewed"}
+{"key": "13001266", "en": "3rd and 4th reactors activated", "ko": "세 번째·네 번째 원자로 가동", "status": "reviewed"}
+{"key": "13001267", "en": "Core Unit operational", "ko": "핵심 장치 가동", "status": "reviewed"}
+{"key": "13001268", "en": "Synthetics production started", "ko": "합성인간 생산 시작", "status": "reviewed"}
+{"key": "13001269", "en": "First Synthetics integrated into your staff", "ko": "첫 합성인간이 직원으로 합류", "status": "reviewed"}
+{"key": "13000643", "en": "\"You will be handling the hot springs with utmost care. Luckily, there is a protocol for harnessing their heat as well as clearing inaccessible terrain. Step one is installing a specialised drill.\"", "ko": "\"온천은 각별히 조심해서 다루셔야 합니다. 다행히 그 열을 활용하고 접근할 수 없는 지형을 정리하는 절차가 있습니다. 첫 단계는 특수 시추기 설치입니다.\"", "status": "reviewed"}
+{"key": "13000644", "en": "\"The drill will uncover a geyser. We'll use its steam to melt and level the area. An invasive measure, but we've got experience. Powering the drill falls on you, however.\"", "ko": "\"시추기가 간헐천을 드러낼 겁니다. 그 증기로 이 지역을 녹이고 평평하게 만들 겁니다. 과감한 방법이지만 저희는 경험이 있습니다. 다만 시추기에 전력을 대는 건 귀사 몫입니다.\"", "status": "reviewed"}
+{"key": "13000645", "en": "\"Majestic, isn't it? Careful, no amount of ice helps with third degree burns. Surrounding dwellings can be heated naturally like this, or you could construct a power plant. I'll require more local data to adjust the blueprints.\"", "ko": "\"장관이지요? 조심하십시오. 3도 화상에는 얼음도 소용없습니다. 주변 주거지는 이렇게 자연적으로 난방할 수도 있고, 발전소를 지을 수도 있습니다. 설계도를 조정하려면 현지 데이터가 더 필요합니다.\"", "status": "reviewed"}
+{"key": "13000719", "en": "\"Geysers can now be outfitted with generators. You won't be able to use as much of their heat anymore, but this generator is far preferable to the regular deep drilling. I recommend testing it.\"", "ko": "\"이제 간헐천에 발전기를 설치할 수 있습니다. 열은 예전만큼 많이 쓸 수 없지만, 이 발전기가 일반 심부 시추보다 훨씬 낫습니다. 한번 시험해 보시길 권합니다.\"", "status": "reviewed"}
+{"key": "13000646", "en": "[NOTIFICATION_CHARACTER_NAME] approaches you about the hot springs.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 온천 문제로 찾아옵니다.", "status": "reviewed"}
+{"key": "13000647", "en": "[NOTIFICATION_CHARACTER_NAME] declares the drill ready for operation.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 시추기가 가동 준비를 마쳤다고 알립니다.", "status": "reviewed"}
+{"key": "13000648", "en": "[NOTIFICATION_CHARACTER_NAME] illustrates the procedure.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 절차를 설명합니다.", "status": "reviewed"}
+{"key": "13000718", "en": "[NOTIFICATION_CHARACTER_NAME] explains your two options.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 두 가지 선택지를 설명합니다.", "status": "reviewed"}
+{"key": "13000649", "en": "[NOTIFICATION_CHARACTER_NAME] recommends using this clean energy source.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 이 청정 에너지원을 활용하라고 권합니다.", "status": "reviewed"}
+{"key": "13000655", "en": "Construct a Geothermal Drill", "ko": "지열 시추기를 건설하십시오", "status": "reviewed"}
+{"key": "13000657", "en": "Start and finalize the drilling process", "ko": "시추 작업을 시작해 완료하십시오", "status": "reviewed"}
+{"key": "13000717", "en": "Geothermal Generator unlocked", "ko": "지열 발전기 잠금 해제", "status": "reviewed"}
+{"key": "13001244", "en": "Geyser Restoration", "ko": "간헐천 복원", "status": "reviewed"}
+{"key": "13000592", "en": "\"You've become reliant on exploiting your colonies. Unlike you, we wanted a sovereign and self-sufficient Moon. I'll take back what you stole.\"", "ko": "\"너희는 식민지를 착취하는 데 길들었지. 너희와 달리 우리는 자주적이고 자급자족하는 달을 원했다. 너희가 훔친 걸 되찾겠다.\"", "status": "reviewed"}
+{"key": "13000593", "en": "\"Attention! This is now Orbital Watch controlled territory. We will not harm civilians and anyone who surrenders. We want peace, but Earth denies us!\"", "ko": "\"주목하라! 이곳은 이제 궤도 감시단이 통제하는 영토다. 민간인과 항복하는 자는 해치지 않겠다. 우리는 평화를 원하지만, 지구가 그걸 거부한다!\"", "status": "reviewed"}
+{"key": "13000594", "en": "\"Now you know what it feels like. Working hard to sustain your people only for the fruits of your labor to be taken away. Unlike your pampered elites, we need these!\"", "ko": "\"이제 그 기분을 알겠지. 사람들을 먹여 살리려고 뼈 빠지게 일했는데 그 결실을 빼앗기는 기분 말이다. 너희의 배부른 엘리트와 달리 우리에겐 이게 필요하다!\"", "status": "reviewed"}
+{"key": "13000595", "en": "[NOTIFICATION_CHARACTER_NAME] orders his troops to occupy your spaceport.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 부하들에게 귀사의 우주항을 점령하라고 명령합니다.", "status": "reviewed"}
+{"key": "13000596", "en": "[NOTIFICATION_CHARACTER_NAME] holds one of your cities hostage.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 도시 하나를 인질로 잡습니다.", "status": "reviewed"}
+{"key": "13000597", "en": "[NOTIFICATION_CHARACTER_NAME] pillages your supplies.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 물자를 약탈합니다.", "status": "reviewed"}
+{"key": "13000598", "en": "[NOTIFICATION_CHARACTER_NAME] is forced to release your trade routes.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 어쩔 수 없이 무역 경로를 풀어 줍니다.", "status": "reviewed"}
+{"key": "13000599", "en": "[NOTIFICATION_CHARACTER_NAME] is fought off.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님을 물리쳤습니다.", "status": "reviewed"}
+{"key": "13000600", "en": "[NOTIFICATION_CHARACTER_NAME] is cut off from your supplies.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 더는 귀사의 물자에 손대지 못합니다.", "status": "reviewed"}
+{"key": "13000215", "en": "Destroy enemy ships to drive back the invasion", "ko": "적 함선을 파괴해 침공을 격퇴하십시오", "status": "reviewed"}
+{"key": "13001022", "en": "Enter the Sector: [MILITARY_SECTOR_EFFECT_SESSION]", "ko": "다음 섹터로 진입하십시오: [MILITARY_SECTOR_EFFECT_SESSION]", "status": "reviewed"}
+{"key": "13000684", "en": "[NOTIFICATION_CHARACTER_NAME] goads you as he leaves your spaceport behind.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 우주항을 떠나며 조롱합니다.", "status": "reviewed"}
+{"key": "13000685", "en": "[NOTIFICATION_CHARACTER_NAME] finally releases your city.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 마침내 귀사의 도시를 풀어 줍니다.", "status": "reviewed"}
+{"key": "13000686", "en": "[NOTIFICATION_CHARACTER_NAME] has loaded his ships with supplies.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 함선에 물자를 가득 실었습니다.", "status": "reviewed"}
+{"key": "13001023", "en": "Blockade", "ko": "봉쇄", "status": "reviewed"}
+{"key": "13001024", "en": "Occupation", "ko": "점령", "status": "reviewed"}
+{"key": "13001025", "en": "Pillage", "ko": "약탈", "status": "reviewed"}
+{"key": "13000612", "en": "Invasion: Defense Maneuver", "ko": "침공: 방어 작전", "status": "reviewed"}

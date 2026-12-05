@@ -1,0 +1,52 @@
+{"key": "5100000", "en": " [THIRDPARTY_SENDER_PLAYER] stellt Ihnen ein Schiff zur Verfügung.", "ko": null, "status": "skip"}
+{"key": "5100001", "en": " [THIRDPARTY_SENDER_PLAYER] bitte Sie eine neue Insel zu besiedeln.", "ko": null, "status": "skip"}
+{"key": "5100002", "en": " [THIRDPARTY_SENDER_PLAYER] bittet Sie, an einem Strand vor Anker zu gehen.  ", "ko": null, "status": "skip"}
+{"key": "5100003", "en": " [THIRDPARTY_SENDER_PLAYER] erinnert Sie nochmals daran, eine Insel zu besiedeln.", "ko": null, "status": "skip"}
+{"key": "5100004", "en": " [THIRDPARTY_SENDER_PLAYER] erinnert Sie nochmals daran, an einem Strand vor Anker zu gehen.  ", "ko": null, "status": "skip"}
+{"key": "5100005", "en": " [THIRDPARTY_SENDER_PLAYER] erkundigt sich, ob Sie hier ein Kontor errichten wollen?", "ko": null, "status": "skip"}
+{"key": "5100045", "en": " [THIRDPARTY_SENDER_PLAYER] nimmt die Grundsteinlegung Ihrer Siedlung wohlwollend zur Kenntnis!", "ko": null, "status": "skip"}
+{"key": "5100006", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, Bürger auf Ihrer Insel anzusiedeln.", "ko": null, "status": "skip"}
+{"key": "5100046", "en": " [THIRDPARTY_SENDER_PLAYER] ist über den Fortschritt Ihrer Siedlung angetan. ", "ko": null, "status": "skip"}
+{"key": "5100007", "en": " [THIRDPARTY_SENDER_PLAYER] mahnt Sie, eine Siedlung mit Bürgern zu errichten.", "ko": null, "status": "skip"}
+{"key": "5100008", "en": " [THIRDPARTY_SENDER_PLAYER] bittet Sie, mit Ihrem Schiff nach [THIRDPARTY_CITY] zu kommen.", "ko": null, "status": "skip"}
+{"key": "5100009", "en": " [THIRDPARTY_SENDER_PLAYER] drängt Sie, mit ihrem Schiff endlich nach [THIRDPARTY_CITY] zu kommen.", "ko": null, "status": "skip"}
+{"key": "5100010", "en": " [THIRDPARTY_SENDER_PLAYER] fragt nach, ob Sie die Waren auf Ihr Schiff laden wollen?", "ko": null, "status": "skip"}
+{"key": "5100042", "en": " [THIRDPARTY_SENDER_PLAYER] bittet Sie, die geladenen Waren zum Kontor des Orient zu bringen.", "ko": null, "status": "skip"}
+{"key": "5100043", "en": " [THIRDPARTY_SENDER_PLAYER] erinnert Sie nochmals, die Hafeninsel des Orient aufzusuchen.", "ko": null, "status": "skip"}
+{"key": "5100044", "en": " [THIRDPARTY_SENDER_PLAYER] mahnt Sie das Kontor des Orients anzusteuern.", "ko": null, "status": "skip"}
+{"key": "5100051", "en": " [THIRDPARTY_SENDER_PLAYER] beglückwünscht Sie zur erfolgreichen Kontaktaufnahme mit dem Orient.", "ko": null, "status": "skip"}
+{"key": "5100011", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, einen Holzfäller zu errichten.   ", "ko": null, "status": "skip"}
+{"key": "5100012", "en": " [THIRDPARTY_SENDER_PLAYER] zeigt sich über den Bau der Holzfällerhütte erfreut.", "ko": null, "status": "skip"}
+{"key": "5100013", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, einen Mosthof zu errichten.   ", "ko": null, "status": "skip"}
+{"key": "5100014", "en": " [THIRDPARTY_SENDER_PLAYER] zeigt sich über den Bau des Mosthofs erfreut.", "ko": null, "status": "skip"}
+{"key": "5100015", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, für noch mehr Getränke zu sorgen.   ", "ko": null, "status": "skip"}
+{"key": "5100016", "en": " [THIRDPARTY_SENDER_PLAYER] Weist Sie an, einen Bauernhof zu errichten.   ", "ko": null, "status": "skip"}
+{"key": "5100017", "en": " [THIRDPARTY_SENDER_PLAYER] ist über den Bau des Bauernhofs erfreut.", "ko": null, "status": "skip"}
+{"key": "5100018", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, eine Fischerhütte zu errichten.", "ko": null, "status": "skip"}
+{"key": "5100019", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, einen Salzgarten zu errichten.", "ko": null, "status": "skip"}
+{"key": "5100020", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, eine Pökelstube zu errichten.", "ko": null, "status": "skip"}
+{"key": "5100021", "en": " [THIRDPARTY_SENDER_PLAYER] zeigt sich über die Errichtung der Fischproduktion erfreut.", "ko": null, "status": "skip"}
+{"key": "5100022", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, für noch mehr Nahrung zu sorgen.   ", "ko": null, "status": "skip"}
+{"key": "5100023", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, für Kleidung zu sorgen.   ", "ko": null, "status": "skip"}
+{"key": "5100024", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, eine Hanfplantage zu errichten.", "ko": null, "status": "skip"}
+{"key": "5100025", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, eine Webstube zu errichten.", "ko": null, "status": "skip"}
+{"key": "5100026", "en": " [THIRDPARTY_SENDER_PLAYER] zeigt sich über die Errichtung der Kleidungsproduktion erfreut.", "ko": null, "status": "skip"}
+{"key": "5100027", "en": " [THIRDPARTY_SENDER_PLAYER] weist Sie an, eine Kapelle zu errichten.", "ko": null, "status": "skip"}
+{"key": "5100028", "en": " [THIRDPARTY_SENDER_PLAYER] nimmt die Errichtung der Kapelle wohlwollend zur Kenntnis.", "ko": null, "status": "skip"}
+{"key": "5100029", "en": " [THIRDPARTY_SENDER_PLAYER] gewährt Ihnen ein Darlehen von [x] Goldmünzen.", "ko": null, "status": "skip"}
+{"key": "5100030", "en": " [THIRDPARTY_SENDER_PLAYER] bietet an seinem Kontor Werkzeug an! ", "ko": null, "status": "skip"}
+{"key": "5100031", "en": " [THIRDPARTY_SENDER_PLAYER] bietet an seinem Kontor Nahrung an! ", "ko": null, "status": "skip"}
+{"key": "5100032", "en": " [THIRDPARTY_SENDER_PLAYER] bietet an seinem Kontor Getränke an! ", "ko": null, "status": "skip"}
+{"key": "5100033", "en": " [THIRDPARTY_SENDER_PLAYER] fragt nach, ob Sie 20 t Werkzeug für [x] Goldmünzen haben wollen? ", "ko": null, "status": "skip"}
+{"key": "5100047", "en": " [THIRDPARTY_SENDER_PLAYER] fragt nach, ob Sie 20 t Nahrung für [x] Goldmünzen haben wollen?", "ko": null, "status": "skip"}
+{"key": "5100048", "en": " [THIRDPARTY_SENDER_PLAYER] fragt nach, ob Sie 20 t Getränke für [x] Goldmünzen haben wollen? ", "ko": null, "status": "skip"}
+{"key": "5100034", "en": " [THIRDPARTY_SENDER_PLAYER] erkundigt sich, ob Sie 20 t Werkzeug nun für [x] Goldmünzen haben wollen?", "ko": null, "status": "skip"}
+{"key": "5100049", "en": " [THIRDPARTY_SENDER_PLAYER] erkundigt sich, ob Sie 20 t NAhrung nun für [x] Goldmünzen haben wollen?", "ko": null, "status": "skip"}
+{"key": "5100050", "en": " [THIRDPARTY_SENDER_PLAYER] erkundigt sich, ob Sie 20 t Getränke nun für [x] Goldmünzen haben wollen?", "ko": null, "status": "skip"}
+{"key": "5100035", "en": " [THIRDPARTY_SENDER_PLAYER] fragt nach, ob Sie die Waren in ihr Kontor laden wollen? ", "ko": null, "status": "skip"}
+{"key": "5100036", "en": " [THIRDPARTY_SENDER_PLAYER] erkundigt sich, ob Sie die Waren nun in ihr Kontor laden wollen? ", "ko": null, "status": "skip"}
+{"key": "5100037", "en": " [THIRDPARTY_SENDER_PLAYER] könnte Ihnen Werkzeug zur Verfügung stellen                             ", "ko": null, "status": "skip"}
+{"key": "5100038", "en": " [THIRDPARTY_SENDER_PLAYER] könnte Ihnen Nahrung zur Verfügung stellen                             ", "ko": null, "status": "skip"}
+{"key": "5100039", "en": " [THIRDPARTY_SENDER_PLAYER] könnte Ihnen Getränke zur Verfügung stellen                             ", "ko": null, "status": "skip"}
+{"key": "5100040", "en": " [THIRDPARTY_SENDER_PLAYER] fragt nach, ob Sie die Waren für [x] Goldmünzen kaufen wollen? ", "ko": null, "status": "skip"}
+{"key": "5100041", "en": " [THIRDPARTY_SENDER_PLAYER] erkundigt sich, ob Sie die Waren nun kaufen wollen?", "ko": null, "status": "skip"}

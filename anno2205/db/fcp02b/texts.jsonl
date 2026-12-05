@@ -1,0 +1,26 @@
+{"key": "14000928", "en": "[PERMANENT_SECTOR_EFFECT]", "ko": null, "status": "keep"}
+{"key": "14000929", "en": "[TEMPORARY_SECTOR_EFFECT]", "ko": null, "status": "keep"}
+{"key": "14000932", "en": "[PERMANENT_SECTOR_EFFECT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "14000933", "en": "[TEMPORARY_SECTOR_EFFECT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "14001012", "en": "[PERMANENT_SUB_SECTOR_EFFECT]", "ko": null, "status": "keep"}
+{"key": "14001013", "en": "[PERMANENT_SUB_SECTOR_EFFECT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "14001274", "en": "[BUILDING_EFFECT_DESCRIPTION]", "ko": null, "status": "keep"}
+{"key": "14001764", "en": "(Remaining Time Temporary Sector Effect)", "ko": "(Remaining Time Temporary Sector Effect)", "status": "reviewed"}
+{"key": "14002013", "en": "[CORPORATION_CREDIT_MAX_EXTENSION]", "ko": null, "status": "keep"}
+{"key": "14001218", "en": "[NOTIFICATION_CHARACTER_NAME] is outraged at your attempted sabotage.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 방해 공작 시도에 격분했습니다.", "status": "reviewed"}
+{"key": "14001220", "en": "[NOTIFICATION_CHARACTER_NAME] appreciates your covert support.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 은밀한 지원에 감사하고 있습니다.", "status": "reviewed"}
+{"key": "14001688", "en": "[NOTIFICATION_CHARACTER_NAME] initiates an auction.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 경매를 시작합니다.", "status": "reviewed"}
+{"key": "14001689", "en": "[NOTIFICATION_CHARACTER_NAME] is leading the auction.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 경매에서 앞서고 있습니다.", "status": "reviewed"}
+{"key": "14001690", "en": "[NOTIFICATION_CHARACTER_NAME] aknowledges your winning bid.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 낙찰을 받아들입니다.", "status": "reviewed"}
+{"key": "14001691", "en": "[NOTIFICATION_CHARACTER_NAME] aknowledges your winning bid.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 낙찰을 받아들입니다.", "status": "reviewed"}
+{"key": "14001692", "en": "[NOTIFICATION_CHARACTER_NAME] made the winning bid.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 낙찰받았습니다.", "status": "reviewed"}
+{"key": "14001693", "en": "[NOTIFICATION_CHARACTER_NAME] is happy to hold stocks in your company.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 주식을 보유하게 되어 기뻐합니다.", "status": "reviewed"}
+{"key": "14001694", "en": "[NOTIFICATION_CHARACTER_NAME] is wary of your strategy.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 전략을 경계합니다.", "status": "reviewed"}
+{"key": "14001695", "en": "[NOTIFICATION_CHARACTER_NAME] begrudgingly accepts the takeover.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 마지못해 인수를 받아들입니다.", "status": "reviewed"}
+{"key": "14001696", "en": "[NOTIFICATION_CHARACTER_NAME] sees this as a sound investment.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님은 이것을 건전한 투자로 봅니다.", "status": "reviewed"}
+{"key": "14001701", "en": "[NOTIFICATION_CHARACTER_NAME] is annoyed at your interference.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 귀사의 개입에 짜증을 냅니다.", "status": "reviewed"}
+{"key": "14001748", "en": "[NOTIFICATION_CHARACTER_NAME] congratulates you on taking over the Big Five.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 빅 파이브 인수를 축하합니다.", "status": "reviewed"}
+{"key": "14001697", "en": "[NOTIFICATION_CHARACTER_NAME] is close to reaching market dominance.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 시장 지배에 가까워지고 있습니다.", "status": "reviewed"}
+{"key": "14001698", "en": "[NOTIFICATION_CHARACTER_NAME] monopolized the market.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 시장을 독점했습니다.", "status": "reviewed"}
+{"key": "14001699", "en": "[NOTIFICATION_CHARACTER_NAME] reluctantly congratulates you.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 마지못해 축하를 전합니다.", "status": "reviewed"}
+{"key": "14001749", "en": "[NOTIFICATION_CHARACTER_NAME] urges you to defend your market dominance.", "ko": "[NOTIFICATION_CHARACTER_NAME] 님이 시장 지배를 지켜 내라고 촉구합니다.", "status": "reviewed"}

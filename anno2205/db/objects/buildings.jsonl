@@ -1,0 +1,274 @@
+{"key": "1000005", "en": "Residence", "ko": "주택", "status": "reviewed"}
+{"key": "1000152", "en": "[GUIDNAME 2001009]", "ko": null, "status": "keep"}
+{"key": "1000153", "en": "[GUIDNAME 2001010]", "ko": null, "status": "keep"}
+{"key": "1000154", "en": "[GUIDNAME 2001011]", "ko": null, "status": "keep"}
+{"key": "1000151", "en": "Residential complex", "ko": "주거 단지", "status": "reviewed"}
+{"key": "1000192", "en": "[GUIDNAME 2001009]", "ko": null, "status": "keep"}
+{"key": "1000193", "en": "[GUIDNAME 2001010]", "ko": null, "status": "keep"}
+{"key": "1000194", "en": "[GUIDNAME 2001011]", "ko": null, "status": "keep"}
+{"key": "1000182", "en": "Infodrome", "ko": "인포드롬", "status": "reviewed"}
+{"key": "1000181", "en": "Security Department", "ko": "치안국", "status": "reviewed"}
+{"key": "1000233", "en": "Metro Station", "ko": "지하철역", "status": "reviewed"}
+{"key": "1000234", "en": "Stadium", "ko": "경기장", "status": "reviewed"}
+{"key": "1000169", "en": "Rice Farm", "ko": "벼농장", "status": "reviewed"}
+{"key": "1000170", "en": "Flax Plantation", "ko": "아마 농장", "status": "reviewed"}
+{"key": "1000212", "en": "Sunflower Farm", "ko": "해바라기 농장", "status": "reviewed"}
+{"key": "1000112", "en": "Fruit Plantation", "ko": "과수 농장", "status": "reviewed"}
+{"key": "1000213", "en": "Algae Farm", "ko": "조류 농장", "status": "reviewed"}
+{"key": "1000214", "en": "Vineyard", "ko": "포도원", "status": "reviewed"}
+{"key": "1000268", "en": "Cattle Ranch", "ko": "소 목장", "status": "reviewed"}
+{"key": "1000888", "en": "Soy Farm", "ko": "대두 농장", "status": "reviewed"}
+{"key": "1000215", "en": "Synthcell Incubator", "ko": "합성 세포 배양기", "status": "reviewed"}
+{"key": "1000216", "en": "Biomedical Laboratory", "ko": "생체 의학 연구소", "status": "reviewed"}
+{"key": "1000237", "en": "AI Composition Plant", "ko": "AI 합성 공장", "status": "reviewed"}
+{"key": "1000217", "en": "Desalinization Plant", "ko": "담수화 시설", "status": "reviewed"}
+{"key": "1000220", "en": "Microfabrication Hall", "ko": "미세 가공 공장", "status": "reviewed"}
+{"key": "1000221", "en": "Nano-Textile Mill", "ko": "나노 섬유 공장", "status": "reviewed"}
+{"key": "1000223", "en": "Neutronium Lab", "ko": "뉴트로늄 연구소", "status": "reviewed"}
+{"key": "1000229", "en": "Android Factory", "ko": "안드로이드 공장", "status": "reviewed"}
+{"key": "1000332", "en": "Windpark", "ko": "풍력 단지", "status": "reviewed"}
+{"key": "1000333", "en": "Tidal Power Station", "ko": "조력 발전소", "status": "reviewed"}
+{"key": "1000224", "en": "Vitamin Condenser", "ko": "비타민 농축기", "status": "reviewed"}
+{"key": "1000226", "en": "Food Design Workshop", "ko": "음식 디자인 공방", "status": "reviewed"}
+{"key": "1000250", "en": "Robot Assembly Hall", "ko": "로봇 조립 공장", "status": "reviewed"}
+{"key": "1000174", "en": "Biopolymer Factory", "ko": "바이오폴리머 공장", "status": "reviewed"}
+{"key": "1000230", "en": "Nano-Cutting Unit", "ko": "나노 절삭 장치", "status": "reviewed"}
+{"key": "1000063", "en": "Feldspar Quarry", "ko": "장석 채석장", "status": "reviewed"}
+{"key": "1000231", "en": "Diamond Mine", "ko": "다이아몬드 광산", "status": "reviewed"}
+{"key": "1000232", "en": "Silicon Mine", "ko": "실리콘 광산", "status": "reviewed"}
+{"key": "1000886", "en": "Cobalt Mine", "ko": "코발트 광산", "status": "reviewed"}
+{"key": "1000364", "en": "Rice Field", "ko": "논", "status": "reviewed"}
+{"key": "1000365", "en": "Flax Planters", "ko": "아마 재배기", "status": "reviewed"}
+{"key": "1000366", "en": "Sunflower Cropland", "ko": "해바라기 밭", "status": "reviewed"}
+{"key": "1000367", "en": "Fruit Orchard", "ko": "과수원", "status": "reviewed"}
+{"key": "1000368", "en": "Algae Bed", "ko": "조류 배양조", "status": "reviewed"}
+{"key": "1000369", "en": "Vineyard Terrace", "ko": "계단식 포도밭", "status": "reviewed"}
+{"key": "1000370", "en": "Cattle Pen", "ko": "축사", "status": "reviewed"}
+{"key": "1000892", "en": "Soy Field", "ko": "대두 밭", "status": "reviewed"}
+{"key": "1000372", "en": "Synthcell Chambers", "ko": "합성 세포 배양실", "status": "reviewed"}
+{"key": "1000373", "en": "Reaction Pods", "ko": "반응 포드", "status": "reviewed"}
+{"key": "1000374", "en": "AI Incubator", "ko": "AI 배양기", "status": "reviewed"}
+{"key": "1000376", "en": "Filter Unit", "ko": "여과 장치", "status": "reviewed"}
+{"key": "1000386", "en": "Sterile Chambers", "ko": "무균실", "status": "reviewed"}
+{"key": "1000387", "en": "Nano-Loom", "ko": "나노 직조기", "status": "reviewed"}
+{"key": "1000389", "en": "Neutronium Generator", "ko": "뉴트로늄 발생기", "status": "reviewed"}
+{"key": "1000419", "en": "Android Assembly Line", "ko": "안드로이드 조립 라인", "status": "reviewed"}
+{"key": "1000392", "en": "Wind Turbine", "ko": "풍력 터빈", "status": "reviewed"}
+{"key": "1000393", "en": "Water Turbine", "ko": "수력 터빈", "status": "reviewed"}
+{"key": "1000403", "en": "Fruit Press", "ko": "과일 압착기", "status": "reviewed"}
+{"key": "1000405", "en": "Molecular Kitchens", "ko": "분자 주방", "status": "reviewed"}
+{"key": "1000383", "en": "Robot Conveyor Belt", "ko": "로봇 컨베이어 벨트", "status": "reviewed"}
+{"key": "1000417", "en": "Biopolymer Basins", "ko": "바이오폴리머 수조", "status": "reviewed"}
+{"key": "1000420", "en": "Polishing Unit", "ko": "연마 장치", "status": "reviewed"}
+{"key": "1000426", "en": "Feldspar Crusher", "ko": "장석 파쇄기", "status": "reviewed"}
+{"key": "1000427", "en": "Disk Saw", "ko": "원형 톱", "status": "reviewed"}
+{"key": "1000428", "en": "Highwall Miner", "ko": "하이월 채굴기", "status": "reviewed"}
+{"key": "1000889", "en": "Cobalt Shearer", "ko": "코발트 절삭기", "status": "reviewed"}
+{"key": "1002378", "en": "[GUIDNAME 109065] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002396", "en": "[GUIDNAME 109065] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002380", "en": "[GUIDNAME 109065] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002381", "en": "[GUIDNAME 109075] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002397", "en": "[GUIDNAME 109075] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002383", "en": "[GUIDNAME 109075] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002384", "en": "[GUIDNAME 109078] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002398", "en": "[GUIDNAME 109078] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002386", "en": "[GUIDNAME 109078] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002351", "en": "[GUIDNAME 109081] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002350", "en": "[GUIDNAME 109081] [GUIDNAME 102704]", "ko": null, "status": "keep"}
+{"key": "1003769", "en": "[GUIDNAME 109081] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002352", "en": "[GUIDNAME 109081] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002387", "en": "[GUIDNAME 109084] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002399", "en": "[GUIDNAME 109084] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002389", "en": "[GUIDNAME 109084] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1000507", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1000565", "en": "[GUIDNAME 102704]", "ko": null, "status": "keep"}
+{"key": "1000513", "en": "[GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1000510", "en": "[GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1000157", "en": "Warehouse", "ko": "창고", "status": "reviewed"}
+{"key": "1000123", "en": "Transportation Center", "ko": "교통 센터", "status": "reviewed"}
+{"key": "1000156", "en": "Spaceport Frame", "ko": "우주항 골조", "status": "reviewed"}
+{"key": "1001229", "en": "Global Spaceport", "ko": "글로벌 우주항", "status": "reviewed"}
+{"key": "1001231", "en": "Orbital Spaceport", "ko": "궤도 우주항", "status": "reviewed"}
+{"key": "1001232", "en": "Transmission Spaceport", "ko": "전송 우주항", "status": "reviewed"}
+{"key": "1002837", "en": "Transmission Spaceport", "ko": "전송 우주항", "status": "reviewed"}
+{"key": "1003252", "en": "Corporation HQ", "ko": "기업 본사", "status": "reviewed"}
+{"key": "1003264", "en": "Corporation HQ Wing", "ko": "기업 본사 별관", "status": "reviewed"}
+{"key": "1003265", "en": "Corporation HQ Intersection", "ko": "기업 본사 연결부", "status": "reviewed"}
+{"key": "1003266", "en": "Corporation HQ Terminal", "ko": "기업 본사 터미널", "status": "reviewed"}
+{"key": "1003267", "en": "Corporation HQ Wing", "ko": "기업 본사 별관", "status": "reviewed"}
+{"key": "1003268", "en": "Corporation HQ Terminal", "ko": "기업 본사 터미널", "status": "reviewed"}
+{"key": "1003072", "en": "Small Park", "ko": "소형 공원", "status": "reviewed"}
+{"key": "1003073", "en": "Medium Park", "ko": "중형 공원", "status": "reviewed"}
+{"key": "1003074", "en": "Big Park", "ko": "대형 공원", "status": "reviewed"}
+{"key": "1003161", "en": "Regular Firework Fountain", "ko": "일반 불꽃 분수", "status": "reviewed"}
+{"key": "1003162", "en": "Helix Firework Fountain", "ko": "나선 불꽃 분수", "status": "reviewed"}
+{"key": "1003163", "en": "Shape Firework Fountain", "ko": "모양 불꽃 분수", "status": "reviewed"}
+{"key": "1003346", "en": "NO LOCA Uplay Reward01 Placeholder", "ko": null, "status": "keep"}
+{"key": "1003345", "en": "NO LOCA Uplay Reward02 Placeholder", "ko": null, "status": "keep"}
+{"key": "1003344", "en": "NO LOCA Uplay Reward03 Placeholder", "ko": null, "status": "keep"}
+{"key": "1003351", "en": "Fireworks Ignitor", "ko": "불꽃 점화기", "status": "reviewed"}
+{"key": "1003369", "en": "Small Parking Lot", "ko": "소형 주차장", "status": "reviewed"}
+{"key": "1003371", "en": "Medium Parking Lot", "ko": "중형 주차장", "status": "reviewed"}
+{"key": "1003370", "en": "Big Parking Lot", "ko": "대형 주차장", "status": "reviewed"}
+{"key": "1003389", "en": "NO LOCA ULC REWARD PLACEHOLDER", "ko": null, "status": "keep"}
+{"key": "1003406", "en": "Fountain", "ko": "분수", "status": "reviewed"}
+{"key": "1003432", "en": "NO LOCA Uplay Reward06 Placeholder", "ko": null, "status": "keep"}
+{"key": "1003433", "en": "NO LOCA Uplay Reward07 Placeholder", "ko": null, "status": "keep"}
+{"key": "1003434", "en": "NO LOCA Uplay Reward08 Placeholder", "ko": null, "status": "keep"}
+{"key": "1003435", "en": "NO LOCA Uplay Reward09 Placeholder", "ko": null, "status": "keep"}
+{"key": "1003436", "en": "NO LOCA Uplay Reward10 Placeholder", "ko": null, "status": "keep"}
+{"key": "1003549", "en": "Flower Garden", "ko": "화원", "status": "reviewed"}
+{"key": "1003713", "en": "Christmas Tree", "ko": "크리스마스트리", "status": "reviewed"}
+{"key": "1000178", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1002835", "en": "Highway", "ko": "고속도로", "status": "reviewed"}
+{"key": "1000907", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1000913", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1000911", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1000912", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1001192", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1001280", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1002953", "en": "NO LOCA Street", "ko": null, "status": "keep"}
+{"key": "1003068", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1003152", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1003725", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1001297", "en": "Monumental Bridge", "ko": "기념비 다리", "status": "reviewed"}
+{"key": "1001298", "en": "Monumental Bridge", "ko": "기념비 다리", "status": "reviewed"}
+{"key": "1001299", "en": "Monumental Bridge", "ko": "기념비 다리", "status": "reviewed"}
+{"key": "1001300", "en": "Monumental Bridge", "ko": "기념비 다리", "status": "reviewed"}
+{"key": "1001301", "en": "Monumental Bridge", "ko": "기념비 다리", "status": "reviewed"}
+{"key": "1001302", "en": "Monumental Bridge", "ko": "기념비 다리", "status": "reviewed"}
+{"key": "1000247", "en": "Arctic Dwelling", "ko": "북극 주거지", "status": "reviewed"}
+{"key": "1000248", "en": "Arctic Dwelling", "ko": "북극 주거지", "status": "reviewed"}
+{"key": "1000245", "en": "Community Center", "ko": "커뮤니티 센터", "status": "reviewed"}
+{"key": "1000246", "en": "High Security Laboratory", "ko": "고도 보안 연구소", "status": "reviewed"}
+{"key": "1001166", "en": "Deuterium Strainer", "ko": "중수소 여과기", "status": "reviewed"}
+{"key": "1000249", "en": "Subzero Cleanroom", "ko": "영하 클린룸", "status": "reviewed"}
+{"key": "1000251", "en": "Neuro-Module Factory", "ko": "신경 모듈 공장", "status": "reviewed"}
+{"key": "1000252", "en": "Hardware Fabrication Plant", "ko": "하드웨어 제조 공장", "status": "reviewed"}
+{"key": "1000334", "en": "Geothermal Turbines", "ko": "지열 터빈", "status": "reviewed"}
+{"key": "1000335", "en": "Gas Power Station", "ko": "가스 발전소", "status": "reviewed"}
+{"key": "1000253", "en": "Fishing Harbor", "ko": "어업 항구", "status": "reviewed"}
+{"key": "1000254", "en": "Coral Farm", "ko": "산호 농장", "status": "reviewed"}
+{"key": "1000255", "en": "Pharma Lab", "ko": "제약 연구소", "status": "reviewed"}
+{"key": "1000256", "en": "Cannery", "ko": "통조림 공장", "status": "reviewed"}
+{"key": "1000257", "en": "Compression Chamber", "ko": "압축실", "status": "reviewed"}
+{"key": "1000258", "en": "Cryogenics Lab", "ko": "극저온 연구소", "status": "reviewed"}
+{"key": "1000175", "en": "Plasma Smelter", "ko": "플라스마 제련소", "status": "reviewed"}
+{"key": "1000260", "en": "Methane Extractor", "ko": "메탄 추출기", "status": "reviewed"}
+{"key": "1000262", "en": "Molybdenum Mine", "ko": "몰리브덴 광산", "status": "reviewed"}
+{"key": "1000263", "en": "Aluminum Mine", "ko": "알루미늄 광산", "status": "reviewed"}
+{"key": "1001168", "en": "Strainer Arm", "ko": "여과 팔", "status": "reviewed"}
+{"key": "1000382", "en": "Chip Assembly", "ko": "칩 조립대", "status": "reviewed"}
+{"key": "1000384", "en": "Neuro-Module Complex", "ko": "신경 모듈 단지", "status": "reviewed"}
+{"key": "1000385", "en": "Air-Locked Labs", "ko": "밀폐 연구실", "status": "reviewed"}
+{"key": "1000390", "en": "Heat Exchanger", "ko": "열교환기", "status": "reviewed"}
+{"key": "1000391", "en": "Generator Domes", "ko": "발전 돔", "status": "reviewed"}
+{"key": "1000397", "en": "Landing Net", "ko": "뜰채", "status": "reviewed"}
+{"key": "1000398", "en": "Coral Colony", "ko": "산호 군락", "status": "reviewed"}
+{"key": "1000399", "en": "Enrichment Containers", "ko": "농축 용기", "status": "reviewed"}
+{"key": "1000400", "en": "Canning Conveyor Belt", "ko": "통조림 컨베이어 벨트", "status": "reviewed"}
+{"key": "1000411", "en": "Compression Smelters", "ko": "압축 용해로", "status": "reviewed"}
+{"key": "1000412", "en": "Cryochamber", "ko": "극저온실", "status": "reviewed"}
+{"key": "1000418", "en": "Melting Pots", "ko": "도가니", "status": "reviewed"}
+{"key": "1000414", "en": "Deep Crust Drill", "ko": "심층 지각 드릴", "status": "reviewed"}
+{"key": "1000423", "en": "Coated Drillhead", "ko": "코팅 드릴 헤드", "status": "reviewed"}
+{"key": "1000424", "en": "Spider Cutter", "ko": "스파이더 커터", "status": "reviewed"}
+{"key": "1002401", "en": "[GUIDNAME 109065] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002403", "en": "[GUIDNAME 109065] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002400", "en": "[GUIDNAME 109065] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002405", "en": "[GUIDNAME 109075] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002409", "en": "[GUIDNAME 109075] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002404", "en": "[GUIDNAME 109075] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002406", "en": "[GUIDNAME 109078] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002410", "en": "[GUIDNAME 109078] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002412", "en": "[GUIDNAME 109078] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002407", "en": "[GUIDNAME 109081] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002402", "en": "[GUIDNAME 109081] [GUIDNAME 102704]", "ko": null, "status": "keep"}
+{"key": "1003768", "en": "[GUIDNAME 109081] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002413", "en": "[GUIDNAME 109081] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002408", "en": "[GUIDNAME 109084] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002411", "en": "[GUIDNAME 109084] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002414", "en": "[GUIDNAME 109084] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1001171", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1000672", "en": "[GUIDNAME 102704]", "ko": null, "status": "keep"}
+{"key": "1001178", "en": "[GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1001175", "en": "[GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1000266", "en": "Arctic Warehouse", "ko": "북극 창고", "status": "reviewed"}
+{"key": "1000267", "en": "Transportation Center", "ko": "교통 센터", "status": "reviewed"}
+{"key": "1000265", "en": "Arctic Spaceport", "ko": "북극 우주항", "status": "reviewed"}
+{"key": "1001234", "en": "Global Spaceport", "ko": "글로벌 우주항", "status": "reviewed"}
+{"key": "1001235", "en": "Orbital Spaceport", "ko": "궤도 우주항", "status": "reviewed"}
+{"key": "1001236", "en": "Transmission Spaceport", "ko": "전송 우주항", "status": "reviewed"}
+{"key": "1000179", "en": "Polar Road", "ko": "극지 도로", "status": "reviewed"}
+{"key": "1001221", "en": "Polar Road", "ko": "극지 도로", "status": "reviewed"}
+{"key": "1003177", "en": "Street", "ko": "도로", "status": "reviewed"}
+{"key": "1000183", "en": "Living Unit", "ko": "거주 유닛", "status": "reviewed"}
+{"key": "1000184", "en": "Living Unit", "ko": "거주 유닛", "status": "reviewed"}
+{"key": "1000235", "en": "Maintenance Station", "ko": "정비소", "status": "reviewed"}
+{"key": "1000236", "en": "Health Center", "ko": "의료 센터", "status": "reviewed"}
+{"key": "1000238", "en": "Cybernetics Factory", "ko": "사이버네틱스 공장", "status": "reviewed"}
+{"key": "1000191", "en": "Oxygen Separator", "ko": "산소 분리기", "status": "reviewed"}
+{"key": "1000239", "en": "Fusion Preparation Plant", "ko": "핵융합 연료 처리 공장", "status": "reviewed"}
+{"key": "1000336", "en": "Solar Array", "ko": "태양광 발전 단지", "status": "reviewed"}
+{"key": "1000337", "en": "Fusion Reactor", "ko": "핵융합로", "status": "reviewed"}
+{"key": "1000190", "en": "Aeroponic Farm", "ko": "에어로포닉 농장", "status": "reviewed"}
+{"key": "1000241", "en": "Space Galley", "ko": "우주 주방", "status": "reviewed"}
+{"key": "1000186", "en": "Ion Welder", "ko": "이온 용접기", "status": "reviewed"}
+{"key": "1000242", "en": "Anti-G Workshop", "ko": "반중력 작업장", "status": "reviewed"}
+{"key": "1000187", "en": "Core Ice Driller", "ko": "얼음 코어 시추기", "status": "reviewed"}
+{"key": "1000188", "en": "Regolith Collector", "ko": "레골리스 수집기", "status": "reviewed"}
+{"key": "1000243", "en": "KREEP Gatherer", "ko": "KREEP 채집기", "status": "reviewed"}
+{"key": "1000244", "en": "Titanium Mine", "ko": "티타늄 광산", "status": "reviewed"}
+{"key": "1000375", "en": "Cybernetics Manufacture", "ko": "사이버네틱스 제조실", "status": "reviewed"}
+{"key": "1000380", "en": "Splitting Unit", "ko": "분리 장치", "status": "reviewed"}
+{"key": "1000381", "en": "Preparation Complex", "ko": "처리 단지", "status": "reviewed"}
+{"key": "1000394", "en": "Solar Panels", "ko": "태양 전지판", "status": "reviewed"}
+{"key": "1000395", "en": "Reactor Coolers", "ko": "원자로 냉각기", "status": "reviewed"}
+{"key": "1000408", "en": "Aeroponic Greenhouse", "ko": "에어로포닉 온실", "status": "reviewed"}
+{"key": "1000410", "en": "Kitchen Hall", "ko": "주방 홀", "status": "reviewed"}
+{"key": "1000421", "en": "Melting Chamber", "ko": "용해실", "status": "reviewed"}
+{"key": "1000422", "en": "Gravity Modifiers", "ko": "중력 조절기", "status": "reviewed"}
+{"key": "1000108", "en": "Extraction Tube", "ko": "추출관", "status": "reviewed"}
+{"key": "1000109", "en": "Rotary Drill", "ko": "회전 드릴", "status": "reviewed"}
+{"key": "1000429", "en": "KREEP Extractor", "ko": "KREEP 추출기", "status": "reviewed"}
+{"key": "1000430", "en": "Laser Cutter", "ko": "레이저 절단기", "status": "reviewed"}
+{"key": "1002416", "en": "[GUIDNAME 109065] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002418", "en": "[GUIDNAME 109065] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002415", "en": "[GUIDNAME 109065] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002419", "en": "[GUIDNAME 109075] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002421", "en": "[GUIDNAME 109075] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002422", "en": "[GUIDNAME 109075] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002423", "en": "[GUIDNAME 109078] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002425", "en": "[GUIDNAME 109078] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002426", "en": "[GUIDNAME 109078] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002427", "en": "[GUIDNAME 109081] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002428", "en": "[GUIDNAME 109081] [GUIDNAME 102704]", "ko": null, "status": "keep"}
+{"key": "1003767", "en": "[GUIDNAME 109081] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002430", "en": "[GUIDNAME 109081] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1002431", "en": "[GUIDNAME 109084] [GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1002433", "en": "[GUIDNAME 109084] [GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1002434", "en": "[GUIDNAME 109084] [GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1000703", "en": "[GUIDNAME 102701]", "ko": null, "status": "keep"}
+{"key": "1000755", "en": "[GUIDNAME 102704]", "ko": null, "status": "keep"}
+{"key": "1000737", "en": "[GUIDNAME 102703]", "ko": null, "status": "keep"}
+{"key": "1000736", "en": "[GUIDNAME 102702]", "ko": null, "status": "keep"}
+{"key": "1000158", "en": "Lunar Warehouse", "ko": "달 창고", "status": "reviewed"}
+{"key": "1000185", "en": "Lunar Transportation Center", "ko": "달 교통 센터", "status": "reviewed"}
+{"key": "1000159", "en": "Lunar Spaceport", "ko": "달 우주항", "status": "reviewed"}
+{"key": "1001237", "en": "Orbital Spaceport", "ko": "궤도 우주항", "status": "reviewed"}
+{"key": "1001238", "en": "Transmission Spaceport", "ko": "전송 우주항", "status": "reviewed"}
+{"key": "1002664", "en": "Large Shield Generator", "ko": "대형 보호막 발생기", "status": "reviewed"}
+{"key": "1002663", "en": "Small Shield Generator", "ko": "소형 보호막 발생기", "status": "reviewed"}
+{"key": "1003167", "en": "Observation Deck", "ko": "전망대", "status": "reviewed"}
+{"key": "1003168", "en": "ComBot Arena", "ko": "컴봇 경기장", "status": "reviewed"}
+{"key": "1003169", "en": "Bungie Launcher", "ko": "번지 발사대", "status": "reviewed"}
+{"key": "1000180", "en": "Moon Tracks", "ko": "달 노선", "status": "reviewed"}
+{"key": "1001222", "en": "Moon Tracks", "ko": "달 노선", "status": "reviewed"}
+{"key": "1002870", "en": "Moon Tracks", "ko": "달 노선", "status": "reviewed"}
+{"key": "1000291", "en": "NO LOCA MetaSpaceStation", "ko": null, "status": "keep"}
+{"key": "1002084", "en": "[GUIDNAME 4]' Branch Office", "ko": "[GUIDNAME 4]의 지점", "status": "reviewed"}
+{"key": "1002207", "en": "[GUIDNAME 5]'s Trading Post", "ko": "[GUIDNAME 5]의 교역소", "status": "reviewed"}
+{"key": "1002208", "en": "[GUIDNAME 6]'s Camp", "ko": "[GUIDNAME 6]의 야영지", "status": "reviewed"}
+{"key": "1002215", "en": "[GUIDNAME 14]'s Strongpoint", "ko": "[GUIDNAME 14]의 거점", "status": "reviewed"}
+{"key": "1002773", "en": "[GUIDNAME 14]'s Outpost", "ko": "[GUIDNAME 14]의 전초기지", "status": "reviewed"}
+{"key": "1002184", "en": "Climate Stabilizer", "ko": "기후 안정기", "status": "reviewed"}

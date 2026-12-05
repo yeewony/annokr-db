@@ -1,0 +1,308 @@
+{"key": "40125001", "en": "[COLOR 0xFFFFA928]Peasants[DEFAULTCOLOR][CR]Left click shows all buildings of peasant level.", "ko": null, "status": "skip"}
+{"key": "40125002", "en": "[COLOR 0xFFFFA928]Citizens[DEFAULTCOLOR][CR]Left click shows all buildings of citizen level.", "ko": null, "status": "skip"}
+{"key": "40125003", "en": "[COLOR 0xFFFFA928]Patricians[DEFAULTCOLOR][CR]Left click shows all buildings of patrician level.", "ko": null, "status": "skip"}
+{"key": "40125004", "en": "[COLOR 0xFFFFA928]Noblemen[DEFAULTCOLOR][CR]Left click shows all buildings of noblemen level.", "ko": null, "status": "skip"}
+{"key": "40125005", "en": "[COLOR 0xFFFFA928]Public buildings[DEFAULTCOLOR][CR]Left click shows all public buildings[COLOR 0xFFFFA928]Public buildings[DEFAULTCOLOR][CR]Left click shows all public buildings..", "ko": null, "status": "skip"}
+{"key": "40125006", "en": "[COLOR 0xFFFFA928]Construction / Military[DEFAULTCOLOR][CR]Left click shows all construction buildings and military buildings.", "ko": null, "status": "skip"}
+{"key": "40125007", "en": "[COLOR 0xFFFFA928]Production I[DEFAULTCOLOR][CR]Left click shows the first half of all production buildings.", "ko": null, "status": "skip"}
+{"key": "40125008", "en": "[COLOR 0xFFFFA928]Production II[DEFAULTCOLOR][CR]Left click shows the second half of all production buildings.", "ko": null, "status": "skip"}
+{"key": "40125009", "en": "[COLOR 0xFFFFA928]Oriental buildings[DEFAULTCOLOR][CR]Left click shows all oriental buildings.", "ko": null, "status": "skip"}
+{"key": "40125010", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR][REQUIREMENTS]", "ko": null, "status": "skip"}
+{"key": "40125011", "en": "[COLOR 0xFFFFA928]Switch sorting type[DEFAULTCOLOR][CR]Left click switches sorting method between civilization levels and building type.", "ko": null, "status": "skip"}
+{"key": "40125012", "en": "[[COLOR 0xFFFFA928]Unlock oriental buildings[DEFAULTCOLOR][CR]Left click grants you access to the oriental buildings of this level.[CR][BUILDING_COSTS]", "ko": null, "status": "skip"}
+{"key": "40125018", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Extends your building area and island storage.[CR]Sends a market wagon to collect goods.", "ko": null, "status": "skip"}
+{"key": "40125019", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Creates a building area for peasant houses.[CR]Satisfies the need for community.", "ko": null, "status": "skip"}
+{"key": "40125020", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Houses residents.[CR]Creates income through taxes.[CR]Requires a marketplace.", "ko": null, "status": "skip"}
+{"key": "40125021", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Connects buildings.[CR]Enables transportation of goods.", "ko": null, "status": "skip"}
+{"key": "40125022", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Resource for lumberjack's hut.", "ko": null, "status": "skip"}
+{"key": "40125023", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires a forested area.[CR]Produces Wood.", "ko": null, "status": "skip"}
+{"key": "40125024", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build spice patches.[CR]Produces spice.", "ko": null, "status": "skip"}
+{"key": "40125025", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a coast.[CR]Produces fish.", "ko": null, "status": "skip"}
+{"key": "40125026", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a coast.[CR]Produces salt.", "ko": null, "status": "skip"}
+{"key": "40125027", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires salt and fish.[CR]Produces salt fish.", "ko": null, "status": "skip"}
+{"key": "40125030", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build apple orchards.[CR]Produces cider.", "ko": null, "status": "skip"}
+{"key": "40125031", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Satisfies the need for faith.", "ko": null, "status": "skip"}
+{"key": "40125032", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Extends your building area and island storage.[CR]Sends a market wagon to collect goods.", "ko": null, "status": "skip"}
+{"key": "40125035", "en": "[GUIDNAME] only for testing, do not build!", "ko": null, "status": "skip"}
+{"key": "40127500", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Connects buildings.[CR]Enables transportation of goods.[CR]Increased market wagon speed.", "ko": null, "status": "skip"}
+{"key": "40127501", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Extends your building area and island storage.[CR]Sends two market wagons to collect goods.", "ko": null, "status": "skip"}
+{"key": "40127502", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Extends your building area and island storage.[CR]Sends two market wagons to collect goods.", "ko": null, "status": "skip"}
+{"key": "40127503", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a mountain slot with stone.[CR]Produces stone.", "ko": null, "status": "skip"}
+{"key": "40127504", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build hemp fields.[CR]Produces hemp.", "ko": null, "status": "skip"}
+{"key": "40127505", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires hemp.[CR]Produces linen frock.", "ko": null, "status": "skip"}
+{"key": "40127506", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires hemp.[CR]Produces ropes.", "ko": null, "status": "skip"}
+{"key": "40127507", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a coast.[CR]Can build small warship and small trading ship.", "ko": null, "status": "skip"}
+{"key": "40127508", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Keeps beggars off the streets.[CR]Has demand for food and faith.", "ko": null, "status": "skip"}
+{"key": "40127509", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Repairs buildings in its area.[CR]Helps to prevent fires.", "ko": null, "status": "skip"}
+{"key": "40127510", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Extinguishes fires in its area.", "ko": null, "status": "skip"}
+{"key": "40127511", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build grain fields.[CR]Produces grain.", "ko": null, "status": "skip"}
+{"key": "40127512", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires grain.[CR]Produces flour.", "ko": null, "status": "skip"}
+{"key": "40127513", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires flour.[CR]Produces bread.", "ko": null, "status": "skip"}
+{"key": "40127514", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Satisfies the need for community.", "ko": null, "status": "skip"}
+{"key": "40127515", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a mountain slot with iron ore.[CR]Produces iron ore.", "ko": null, "status": "skip"}
+{"key": "40127516", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires a forested area.[CR]Produces coal.", "ko": null, "status": "skip"}
+{"key": "40127517", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires coal and iron ore.[CR]Produces iron.", "ko": null, "status": "skip"}
+{"key": "40127518", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires iron.[CR]Produces tools.", "ko": null, "status": "skip"}
+{"key": "40127519", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build herb fields.[CR]Produces herbs.", "ko": null, "status": "skip"}
+{"key": "40127520", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires herbs and grain.[CR]Produces beer.", "ko": null, "status": "skip"}
+{"key": "40127521", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a mountain slot with brine.[CR]Produces brine.", "ko": null, "status": "skip"}
+{"key": "40127522", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires coal and brine.[CR]Produces salt.", "ko": null, "status": "skip"}
+{"key": "40127523", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires fertile soil.[CR]Produces animal hides.", "ko": null, "status": "skip"}
+{"key": "40127524", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires salt and animal hides.[CR]Produces leather jerkin.", "ko": null, "status": "skip"}
+{"key": "40127525", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Satisfies the need for security.", "ko": null, "status": "skip"}
+{"key": "40130000", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires a forested area.[CR]Produces potash.", "ko": null, "status": "skip"}
+{"key": "40130001", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a coast.[CR]Can build large warship and large trading ship.", "ko": null, "status": "skip"}
+{"key": "40130002", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires iron.[CR]Produces weapons.", "ko": null, "status": "skip"}
+{"key": "40130003", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build armies.", "ko": null, "status": "skip"}
+{"key": "40130004", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Attacks enemy units in range.", "ko": null, "status": "skip"}
+{"key": "40130005", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Blocks enemy attacks.", "ko": null, "status": "skip"}
+{"key": "40130006", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Allows passage through walls.", "ko": null, "status": "skip"}
+{"key": "40130007", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires fertile soil.[CR]Produces meat.", "ko": null, "status": "skip"}
+{"key": "40130008", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires meat.[CR]Produces salted meat.", "ko": null, "status": "skip"}
+{"key": "40130009", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires wood and iron.[CR]Produces barrel.", "ko": null, "status": "skip"}
+{"key": "40130010", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build grapevines.[CR]Produces grapes.", "ko": null, "status": "skip"}
+{"key": "40130011", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires grapes and barrel.[CR]Produces wine.", "ko": null, "status": "skip"}
+{"key": "40130012", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build near caves.[CR]Produces furs.", "ko": null, "status": "skip"}
+{"key": "40130013", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires furs.[CR]Produces fur coat.", "ko": null, "status": "skip"}
+{"key": "40130014", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Satisfies the need for faith.", "ko": null, "status": "skip"}
+{"key": "40130015", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a mountain slot with copper ore.[CR]Produces copper ore.", "ko": null, "status": "skip"}
+{"key": "40130016", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires coal and copper ore.[CR]Produces brass.", "ko": null, "status": "skip"}
+{"key": "40130017", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires brass and quartz.[CR]Produces glasses.", "ko": null, "status": "skip"}
+{"key": "40130018", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Satisfies the need for amusement.", "ko": null, "status": "skip"}
+{"key": "40130019", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on water.[CR]Increases island storage.", "ko": null, "status": "skip"}
+{"key": "40130020", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on water.[CR]Repairs friendly ships in its area.", "ko": null, "status": "skip"}
+{"key": "40130023", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires potash and quartz.[CR]Produces glass.", "ko": null, "status": "skip"}
+{"key": "40130024", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires paper.[CR]Produces books.", "ko": null, "status": "skip"}
+{"key": "40130025", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires a river.[CR]Produces paper.", "ko": null, "status": "skip"}
+{"key": "40130026", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS]", "ko": null, "status": "skip"}
+{"key": "40130027", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS]", "ko": null, "status": "skip"}
+{"key": "40132501", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Fights sickness and plague in its area.", "ko": null, "status": "skip"}
+{"key": "40132502", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a mountain slot with coal.[CR]Produces coal.", "ko": null, "status": "skip"}
+{"key": "40132503", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires wood and ropes.[CR]Produces war machines.", "ko": null, "status": "skip"}
+{"key": "40132504", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Satisfies the need for security.", "ko": null, "status": "skip"}
+{"key": "40132505", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Satisfies the need for amusement.", "ko": null, "status": "skip"}
+{"key": "40132506", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on a mountain slot with gold ore.[CR]Produces gold ore.", "ko": null, "status": "skip"}
+{"key": "40132507", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires coal and gold ore.[CR]Produces gold.", "ko": null, "status": "skip"}
+{"key": "40132508", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build mulberry fields.[CR]Produces silk.", "ko": null, "status": "skip"}
+{"key": "40132509", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build hiveyard hutches.[CR]Produces beeswax.", "ko": null, "status": "skip"}
+{"key": "40132510", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires hemp and beeswax.[CR]Produces candles.", "ko": null, "status": "skip"}
+{"key": "40132511", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires brass and candles.[CR]Produces candle stick.", "ko": null, "status": "skip"}
+{"key": "40132512", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]First part of the imperial cathedral.[CR]Satisfies all building demands when finished.", "ko": null, "status": "skip"}
+{"key": "40132513", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on water.[CR]Attacks enemy units in range.", "ko": null, "status": "skip"}
+{"key": "40132514", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Needs to be build on water.", "ko": null, "status": "skip"}
+{"key": "40132515", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Produces venison.", "ko": null, "status": "skip"}
+{"key": "40135000", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires fertile soil.[CR]Produces milk.", "ko": null, "status": "skip"}
+{"key": "40135001", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Can build almond orchards.[CR]Produces almonds.", "ko": null, "status": "skip"}
+{"key": "40135002", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires fertile soil.[CR]Produces clay.", "ko": null, "status": "skip"}
+{"key": "40135003", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Build on desert.[CR]Creates fertile soil.", "ko": null, "status": "skip"}
+{"key": "40135004", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Build on desert.[CR]Creates fertile soil.", "ko": null, "status": "skip"}
+{"key": "40135005", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR][BUILDING_COSTS][CR]Requires clay.[CR]Produces mosaic.", "ko": null, "status": "skip"}
+{"key": "40140000", "en": "[COLOR 0xFFFFA928]Soil conditions for [FERTILITYNAME][DEFAULTCOLOR][CR]Manufacturing buildings can produce [GUIDNAME] on this island.", "ko": null, "status": "skip"}
+{"key": "40140001", "en": "[COLOR 0xFFFFA928]Balance[DEFAULTCOLOR][CR]Shows current income.", "ko": null, "status": "skip"}
+{"key": "40140002", "en": "[COLOR 0xFFFFA928]Treasury[DEFAULTCOLOR][CR]Shows current gold coins.", "ko": null, "status": "skip"}
+{"key": "40140003", "en": "[COLOR 0xFFFFA928]Honour[DEFAULTCOLOR][CR]Shows current honour points.", "ko": null, "status": "skip"}
+{"key": "40140004", "en": "[COLOR 0xFFFFA928]Inhabitants[DEFAULTCOLOR][CR]Shows number of inhabitants on all islands.", "ko": null, "status": "skip"}
+{"key": "40140005", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR]Shows amount of [GUIDNAME] in this island storage.", "ko": null, "status": "skip"}
+{"key": "40142504", "en": "[COLOR 0xFFFFA928]Start demolition mode[DEFAULTCOLOR][CR]Left click starts the demolition mode.[CR]You can demolish your buildings with this mode.", "ko": null, "status": "skip"}
+{"key": "40142505", "en": "[COLOR 0xFFFFA928]Open options menu[DEFAULTCOLOR][CR]Left click opens the options menu.", "ko": null, "status": "skip"}
+{"key": "40142506", "en": "[COLOR 0xFFFFA928]Open build menu[DEFAULTCOLOR][CR]Left click opens the build menu.", "ko": null, "status": "skip"}
+{"key": "40142507", "en": "[COLOR 0xFFFFA928]End game[DEFAULTCOLOR][CR]Left click ends the game and opens the main menu.", "ko": null, "status": "skip"}
+{"key": "40142508", "en": "[COLOR 0xFFFFA928]Resume game[DEFAULTCOLOR][CR]Left click closes the options menu.", "ko": null, "status": "skip"}
+{"key": "40142509", "en": "[COLOR 0xFFFFA928]North camera[DEFAULTCOLOR][CR]Left click turns the camera viewpoint back north.", "ko": null, "status": "skip"}
+{"key": "40142510", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR]Left click centers camera on object.", "ko": null, "status": "skip"}
+{"key": "40142511", "en": "[COLOR 0xFFFFA928]Start pipette mode[DEFAULTCOLOR][CR]Left click starts the pipette mode.[CR]This mode starts the build mode with a building that you pick from the world.", "ko": null, "status": "skip"}
+{"key": "40142512", "en": "[COLOR 0xFFFFA928]Open roster menu[DEFAULTCOLOR][CR]Left click opens the roster menu.[CR]This menu lists all of your ships, settlements, trading routes and armies.", "ko": null, "status": "skip"}
+{"key": "40142513", "en": "[COLOR 0xFFFFA928]Open central menu[DEFAULTCOLOR][CR]Left click opens the central menu.[CR]Gives access to Ingame options and advanced game menus.", "ko": null, "status": "skip"}
+{"key": "40142514", "en": "[COLOR 0xFFFFA928]Open diplomacy menu[DEFAULTCOLOR][CR]Left click opens the diplomacy menu.[CR]You can manage your relations to other players here.", "ko": null, "status": "skip"}
+{"key": "40142515", "en": "[COLOR 0xFFFFA928]Open Questlog[DEFAULTCOLOR][CR]Left click opens the Questlog.[CR]This menu lists all available quests.", "ko": null, "status": "skip"}
+{"key": "40142516", "en": "[COLOR 0xFFFFA928]Open strategy map[DEFAULTCOLOR][CR]Left click opens the strategy map.[CR]Shows an fullscreen overview of the game world.", "ko": null, "status": "skip"}
+{"key": "40142517", "en": "[COLOR 0xFFFFA928]Open talent tree[DEFAULTCOLOR][CR]Left click opens the talent tree.[CR]You can gain and activate special abilities in this menu.", "ko": null, "status": "skip"}
+{"key": "40142528", "en": "[COLOR 0xFFFFA928]Open action list[DEFAULTCOLOR][CR]Left click opens the action list.[CR]Gives access to general game actions as draggable buttons.", "ko": null, "status": "skip"}
+{"key": "40147500", "en": "[COLOR 0xFFFFA928]Honour gained[DEFAULTCOLOR][CR]You have been rewarded with honour.", "ko": null, "status": "skip"}
+{"key": "40147501", "en": "[COLOR 0xFFFFA928]First reward[DEFAULTCOLOR][CR]Left click chooses the first offered reward", "ko": null, "status": "skip"}
+{"key": "40147502", "en": "[COLOR 0xFFFFA928]Second reward[DEFAULTCOLOR][CR]Left click chooses the second offered reward", "ko": null, "status": "skip"}
+{"key": "40150003", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR]Double click centers camera on object.", "ko": null, "status": "skip"}
+{"key": "40150004", "en": "[COLOR 0xFFFFA928]Demolition[DEFAULTCOLOR][CR]Left click destroys selected object.", "ko": null, "status": "skip"}
+{"key": "40150005", "en": "[COLOR 0xFFFFA928]Hitpoints:[DEFAULTCOLOR][CR][SEL_HANDLE_HITPOINTS]", "ko": null, "status": "skip"}
+{"key": "40150006", "en": "[COLOR 0xFFFFA928]Maintenance cost[DEFAULTCOLOR][CR]Object cost in gold coins every timeunit.", "ko": null, "status": "skip"}
+{"key": "40150007", "en": "[COLOR 0xFFFFA928]Attack power[DEFAULTCOLOR][CR]Amount of damage done to targets.", "ko": null, "status": "skip"}
+{"key": "40150008", "en": "[COLOR 0xFFFFA928]Storage room[DEFAULTCOLOR][CR]Current and maximum storage capacity.", "ko": null, "status": "skip"}
+{"key": "40150009", "en": "[COLOR 0xFFFFA928]Market carts[DEFAULTCOLOR][CR]Number of market carts supported by this building.", "ko": null, "status": "skip"}
+{"key": "40150010", "en": "[COLOR 0xFFFFA928]Storage capacity[DEFAULTCOLOR][CR]Maximum storage capacity per wares type on this island.", "ko": null, "status": "skip"}
+{"key": "40150011", "en": "[COLOR 0xFFFFA928]Cultivate[DEFAULTCOLOR][CR][SEL_FARM_CULTIVATION_COSTS][CR]Left click automatically builds resource fields for this building.", "ko": null, "status": "skip"}
+{"key": "40150012", "en": "[COLOR 0xFFFFA928]Build resource field[DEFAULTCOLOR][CR][SEL_FARM_FARMFIELD_COSTS][CR]Left click starts manual cultivation mode with the resource field of this building.", "ko": null, "status": "skip"}
+{"key": "40150013", "en": "[COLOR 0xFFFFA928]Instant pickup[DEFAULTCOLOR][CR]Left click toggles pickup call.[CR]A market cart will head to this building immedeately.", "ko": null, "status": "skip"}
+{"key": "40150014", "en": "[COLOR 0xFFFFA928]Upgrade mine[DEFAULTCOLOR][CR]Left click raises the amount of maximum resources of this mine.", "ko": null, "status": "skip"}
+{"key": "40150015", "en": "[COLOR 0xFFFFA928]Buildings on island[DEFAULTCOLOR][CR]Number of buildings of this type on this island.", "ko": null, "status": "skip"}
+{"key": "40150016", "en": "[COLOR 0xFFFFA928]Production in progress[DEFAULTCOLOR][CR]Left click stops production, reducing this  building's maintenance cost.", "ko": null, "status": "skip"}
+{"key": "40150017", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR]Goods produced in this building.", "ko": null, "status": "skip"}
+{"key": "40150018", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR]Required resources for production in this building.", "ko": null, "status": "skip"}
+{"key": "40150019", "en": "[COLOR 0xFFFFA928]Inhabitants[DEFAULTCOLOR][CR]Current and maximum number of inhabitants of this building.", "ko": null, "status": "skip"}
+{"key": "40150020", "en": "[COLOR 0xFFFFA928]Upgradeable Buildings[DEFAULTCOLOR][CR]Current and maximum number of buildings of this civilization level that can be upgraded.", "ko": null, "status": "skip"}
+{"key": "40150023", "en": "[COLOR 0xFFFFA928]No resources[DEFAULTCOLOR][CR]This building needs [GUIDNAME] to produce.", "ko": null, "status": "skip"}
+{"key": "40150024", "en": "[COLOR 0xFFFFA928]Internal storage full[DEFAULTCOLOR][CR]This building needs a market cart to empty it's storage before it can produce again.", "ko": null, "status": "skip"}
+{"key": "40150025", "en": "[COLOR 0xFFFFA928]Item effect[DEFAULTCOLOR][CR]This object is affected by [GUIDNAME].", "ko": null, "status": "skip"}
+{"key": "40150026", "en": "[COLOR 0xFFFFA928]Available resources[DEFAULTCOLOR][CR]Amount of resources this slot provides.", "ko": null, "status": "skip"}
+{"key": "40150027", "en": "[COLOR 0xFFFFA928]Instant pickup used[DEFAULTCOLOR][CR]Time until next instant pickup can be ordered: [PICKUP_COOLDOWN_TIME]", "ko": null, "status": "skip"}
+{"key": "40150028", "en": "[COLOR 0xFFFFA928]Instant pickup cannot be used[DEFAULTCOLOR][CR]There are no goods in this building to be picked up.", "ko": null, "status": "skip"}
+{"key": "40152500", "en": "[COLOR 0xFFFFA928]Build warehouse[DEFAULTCOLOR][CR]Left click starts build mode.[CR][BUILDING_COSTS_FROM_SHIP 35000]", "ko": null, "status": "skip"}
+{"key": "40152501", "en": "[PRODUCT_OR_ITEM_TOOLTIP][CR]Right click throws goods over board.", "ko": null, "status": "skip"}
+{"key": "40152502", "en": "[COLOR 0xFFFFA928]Route overview[DEFAULTCOLOR][CR]Left click shows a route overview for this ship.", "ko": null, "status": "skip"}
+{"key": "40152503", "en": "[COLOR 0xFFFFA928]Transfer[DEFAULTCOLOR][CR]Left click enables transfer of goods between this ship and a nearby warehouse.", "ko": null, "status": "skip"}
+{"key": "40152504", "en": "[COLOR 0xFFFFA928]Empty storage chamber[DEFAULTCOLOR][CR]This ship can load another type of wares.", "ko": null, "status": "skip"}
+{"key": "40152506", "en": "[COLOR 0xFFFFA928]Transfer [GUIDNAME][DEFAULTCOLOR][CR]Left click transfers [TRANSFER_AMOUNT] [GUIDNAME] into your warehouse.", "ko": null, "status": "skip"}
+{"key": "40152507", "en": "[COLOR 0xFFFFA928]Transfer [DEFAULTCOLOR][PRODUCT_OR_ITEM_TOOLTIP][CR]Left click transfers this item into your warehouse.", "ko": null, "status": "skip"}
+{"key": "40152517", "en": "[COLOR 0xFFFFA928]Build fort[DEFAULTCOLOR][CR]Left click starts build mode.[CR][BUILDING_COSTS_FROM_SHIP 38010]", "ko": null, "status": "skip"}
+{"key": "40157510", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR]Goods in this storage chamber.", "ko": null, "status": "skip"}
+{"key": "40157511", "en": "[ITEM_QUALITY_COLOR][GUIDNAME][DEFAULTCOLOR][ITEM_TYPE][ITEM_EFFECT][ITEM_RANGE][ITEM_DURATION][ITEM_COOLDOWN][ITEM_SOCKETED_INFO 0][ITEM_TYPE_DESCRIPTION][ITEM_SPECIAL_DESCRIPTION]", "ko": null, "status": "skip"}
+{"key": "40157512", "en": "[COLOR 0xFFFFA928]Deny building material[DEFAULTCOLOR][CR]Left click denies your inhabitants access to building material for upgrades.", "ko": null, "status": "skip"}
+{"key": "40157513", "en": "[COLOR 0xFFFFA928]Peasant wares[DEFAULTCOLOR][CR]Left click shows all wares of peasant level.", "ko": null, "status": "skip"}
+{"key": "40157514", "en": "[COLOR 0xFFFFA928]Citizen wares[DEFAULTCOLOR][CR]Left click shows all wares of citizen level.", "ko": null, "status": "skip"}
+{"key": "40157515", "en": "[COLOR 0xFFFFA928]Patrician wares[DEFAULTCOLOR][CR]Left click shows all wares of patrician level.", "ko": null, "status": "skip"}
+{"key": "40157516", "en": "[COLOR 0xFFFFA928]Nobleman wares[DEFAULTCOLOR][CR]Left click shows all wares of nobleman level.", "ko": null, "status": "skip"}
+{"key": "40157517", "en": "[COLOR 0xFFFFA928]Faction wares[DEFAULTCOLOR][CR]Left click shows all faction wares.", "ko": null, "status": "skip"}
+{"key": "40157518", "en": "[COLOR 0xFFFFA928]Special items/Quest items[DEFAULTCOLOR][CR]Left click shows all special items and quest items.", "ko": null, "status": "skip"}
+{"key": "40157519", "en": "[COLOR 0xFFFFA928]End products[DEFAULTCOLOR][CR]Left click shows all end products.", "ko": null, "status": "skip"}
+{"key": "40157520", "en": "[COLOR 0xFFFFA928]Intermediate products I[DEFAULTCOLOR][CR]Left click shows the first half of all intermediate products.", "ko": null, "status": "skip"}
+{"key": "40157521", "en": "[COLOR 0xFFFFA928]Intermediate products II[DEFAULTCOLOR][CR]Left click shows the second half of all intermediate products.", "ko": null, "status": "skip"}
+{"key": "40157522", "en": "[COLOR 0xFFFFA928]Construction/Military[DEFAULTCOLOR][CR]Left click shows all construction and military wares.", "ko": null, "status": "skip"}
+{"key": "40157524", "en": "[COLOR 0xFFFFA928][GUIDNAME]not useable[DEFAULTCOLOR] [ITEM_TOOLTIP][CR]This Item cannot be used on this island.", "ko": null, "status": "skip"}
+{"key": "40157525", "en": "[COLOR 0xFFFFA928]Switch sorting type[DEFAULTCOLOR][CR]Left click switches sorting method between civilization levels and goods type.", "ko": null, "status": "skip"}
+{"key": "40157526", "en": "[COLOR 0xFFFFA928]Upgrade building[DEFAULTCOLOR][CR]Left click advances this building to the next level.[CR][UPGRADE_COSTS]", "ko": null, "status": "skip"}
+{"key": "40157527", "en": "[ITEM_TOOLTIP]", "ko": null, "status": "skip"}
+{"key": "40157528", "en": "[COLOR 0xFFFFA928]Passive trading[DEFAULTCOLOR][CR]Left click opens the passive trading view.[CR]It allows you to select goods to be traded at this warehouse.", "ko": null, "status": "skip"}
+{"key": "40157529", "en": "[COLOR 0xFFFFA928]City balance[DEFAULTCOLOR][CR]Left click opens the city balance view.[CR]Gives you a overview of this city's income and expenses.", "ko": null, "status": "skip"}
+{"key": "40157533", "en": "Replace the native fertility [GUIDNAME]", "ko": null, "status": "skip"}
+{"key": "40157534", "en": "[ITEM_TOOLTIP]", "ko": null, "status": "skip"}
+{"key": "40160000", "en": "[COLOR 0xFFFFA928]Transfer maximum[DEFAULTCOLOR][CR]Left click sets transfer amount to maximum.", "ko": null, "status": "skip"}
+{"key": "40160001", "en": "[COLOR 0xFFFFA928]Transfer 1t[DEFAULTCOLOR][CR]Left click sets transfer amount to 1t.", "ko": null, "status": "skip"}
+{"key": "40160002", "en": "[COLOR 0xFFFFA928]Transfer 10t[DEFAULTCOLOR][CR]Left click sets transfer amount to 10t.", "ko": null, "status": "skip"}
+{"key": "40160003", "en": "[COLOR 0xFFFFA928]Transfer [GUIDNAME][DEFAULTCOLOR][CR]Left click transfers [TRANSFER_AMOUNT] [GUIDNAME] onto your ship.", "ko": null, "status": "skip"}
+{"key": "40160004", "en": "][PRODUCT_OR_ITEM_TOOLTIP][CR]Left click transfers this item onto your ship.", "ko": null, "status": "skip"}
+{"key": "40160005", "en": "[COLOR 0xFFFFA928]Transfer [DEFAULTCOLOR][ITEM_TOOLTIP][CR]Left click transfers this item onto your ship.", "ko": null, "status": "skip"}
+{"key": "40162502", "en": "[COLOR 0xFFFFA928]Grant upgrade rights[DEFAULTCOLOR][CR]Left click grants your inhabitants the right to advance to the next civilization level.", "ko": null, "status": "skip"}
+{"key": "40162503", "en": "[COLOR 0xFFFFA928]Upgrade[DEFAULTCOLOR][CR]Left click advances the inhabitants of this building to the next civilization level.[CR][UPGRADE_COSTS]", "ko": null, "status": "skip"}
+{"key": "40162504", "en": "[COLOR 0xFFFFA928]Building needs[DEFAULTCOLOR][CR]This building needs to be in the area of influence of these public buildings.", "ko": null, "status": "skip"}
+{"key": "40162505", "en": "[COLOR 0xFFFFA928]Goods needs[DEFAULTCOLOR][CR]This building's inhabitants regularly consume these goods.", "ko": null, "status": "skip"}
+{"key": "40162506", "en": "[COLOR 0xFFFFA928]Food demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of food.[CR]Left click shows goods satisfying the food demand.", "ko": null, "status": "skip"}
+{"key": "40162507", "en": "[COLOR 0xFFFFA928]Drink demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of drink.[CR]Left click shows goods satisfying the drink demand.", "ko": null, "status": "skip"}
+{"key": "40162508", "en": "[COLOR 0xFFFFA928]Clothing demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of clothing.[CR]Left click shows goods satisfying the clothing demand.", "ko": null, "status": "skip"}
+{"key": "40162509", "en": "[COLOR 0xFFFFA928]Luxury demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of luxury.[CR]Left click shows goods satisfying the luxury demand.", "ko": null, "status": "skip"}
+{"key": "40162510", "en": "[COLOR 0xFFFFA928]Property demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of property.[CR]Left click shows goods satisfying the property demand.", "ko": null, "status": "skip"}
+{"key": "40162511", "en": "[COLOR 0xFFFFA928]Community demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of community.[CR]Left click shows buildings satisfying the community demand.", "ko": null, "status": "skip"}
+{"key": "40162512", "en": "[COLOR 0xFFFFA928]Faith demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of faith.[CR]Left click shows buildings satisfying the faith demand.", "ko": null, "status": "skip"}
+{"key": "40162513", "en": "[COLOR 0xFFFFA928]Security demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of security,[CR]Left click shows buildings satisfying the security demand.", "ko": null, "status": "skip"}
+{"key": "40162514", "en": "[COLOR 0xFFFFA928]Amusement demand[DEFAULTCOLOR][CR]Shows this civilization level's general supply of amusement,[CR]Left click shows buildings satisfying the amusement demand.", "ko": null, "status": "skip"}
+{"key": "40162515", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR]Satisfies your citizen's need for [SATISFIED_NEED].[CR] Your resident's supply of [GUIDNAME] is at [SATISFACTION_CURRENT]%.[CR][SATISFIED_NEED] can be satisfied by [GUIDNAME] for up to [SATISFACTION_MAX]%.[CR]Left click cuts this civilization level's access to this good. ", "ko": null, "status": "skip"}
+{"key": "40162516", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR][CR]This building satisfies your citizens' needs.", "ko": null, "status": "skip"}
+{"key": "40162517", "en": "[COLOR 0xFFFFA928]Tax screw[DEFAULTCOLOR][CR]Automatically adjusts tax income to citizens' happiness.[CR]Shift-click adjusts taxes manually.", "ko": null, "status": "skip"}
+{"key": "40162518", "en": "[COLOR 0xFFFFA928]Tax income[DEFAULTCOLOR][CR]Amount of gold coins gained from this civilization level over time.", "ko": null, "status": "skip"}
+{"key": "40162519", "en": "[COLOR 0xFFFFA928][CIVLEVEL_HAPPINESS] [SEL_HANDLE_CIVLEVEL][DEFAULTCOLOR]", "ko": null, "status": "skip"}
+{"key": "40162520", "en": "[COLOR 0xFFFFA928]Euphoric[DEFAULTCOLOR][CR]Euphoric inhabitants will move into this building until it is filled.[CR]Only euphoric inhabitants are able to advance to the next civilization level.", "ko": null, "status": "skip"}
+{"key": "40162521", "en": "[COLOR 0xFFFFA928]Happy[DEFAULTCOLOR][CR]Happy inhabitants will move into this building until it is filled.", "ko": null, "status": "skip"}
+{"key": "40162522", "en": "[COLOR 0xFFFFA928]Content[DEFAULTCOLOR][CR]Content inhabitants will neither move in nor out.", "ko": null, "status": "skip"}
+{"key": "40162523", "en": "[COLOR 0xFFFFA928]Disgruntled[DEFAULTCOLOR][CR]Disgruntled inhabitants will move out of this building.", "ko": null, "status": "skip"}
+{"key": "40162524", "en": "[COLOR 0xFFFFA928]Furious[DEFAULTCOLOR][CR]Furious inhabitants will move out of this building.[CR]Their civilization level will regress until they are no longer furious or the building is abandoned.", "ko": null, "status": "skip"}
+{"key": "40162535", "en": "[COLOR 0xFFFFA928]Low taxes[DEFAULTCOLOR][CR]Your inhabitants are easier satisfied, but your income is low.", "ko": null, "status": "skip"}
+{"key": "40162536", "en": "[COLOR 0xFFFFA928]High taxes[DEFAULTCOLOR][CR]Your inhabitants are more difficult to satisfy, but your income is high.", "ko": null, "status": "skip"}
+{"key": "40162537", "en": "[COLOR 0xFFFFA928]No street connection[DEFAULTCOLOR][CR]This house needs to be connected by street to a building that satisifies its need for community.", "ko": null, "status": "skip"}
+{"key": "40162538", "en": "[COLOR 0xFFFFA928]No street connection[DEFAULTCOLOR][CR]This house needs to be connected by street to a building that satisifies its need for faith.", "ko": null, "status": "skip"}
+{"key": "40162539", "en": "[COLOR 0xFFFFA928]No street connection[DEFAULTCOLOR][CR]This house needs to be connected by street to a building that satisifies its need for security.", "ko": null, "status": "skip"}
+{"key": "40162540", "en": "[COLOR 0xFFFFA928]No street connection[DEFAULTCOLOR][CR]This house needs to be connected by street to a building that satisifies its need for amusement.", "ko": null, "status": "skip"}
+{"key": "40162541", "en": "[COLOR 0xFFFFA928]No street connection[DEFAULTCOLOR][CR]This house needs to be connected by street to a [GUIDNAME].", "ko": null, "status": "skip"}
+{"key": "40165001", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your peasants will soon abandon their houses if their demand for [DEMAND_CATEGORY] is not met.[CR]Your residents take the goods directly out of your island storage.[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 5]", "ko": null, "status": "skip"}
+{"key": "40165002", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your citizens will  soon regress into peasants if their demand for [DEMAND_CATEGORY] is not met.[CR]Your residents take the goods directly out of your island storage.[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 6]", "ko": null, "status": "skip"}
+{"key": "40165003", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your patricians will  soon regress into citizens if their demand for [DEMAND_CATEGORY] is not met.[CR]Your residents take the goods directly out of your island storage.[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 7]", "ko": null, "status": "skip"}
+{"key": "40165004", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your noblemen will  soon regress into patricians if their demand for [DEMAND_CATEGORY] is not met.[CR]Your residents take the goods directly out of your island storage.[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 8]", "ko": null, "status": "skip"}
+{"key": "40165005", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your ambassadors will soon abandon their houses if their demand for [DEMAND_CATEGORY] is not met.[CR]Your residents take the goods directly out of your island storage.[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 3]", "ko": null, "status": "skip"}
+{"key": "40165006", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your peasants will soon abandon their houses if their demand for [DEMAND_CATEGORY] is not met.[CR]Your peasants' houses need to be:[CR]- In the area of influence of a building that supplies [DEMAND_CATEGORY].[CR]- Connected by street to that building.[CR]Buildings that satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 5]", "ko": null, "status": "skip"}
+{"key": "40165007", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your citizens will soon regress into peasants if their demand for [DEMAND_CATEGORY] is not met.[CR]Your citizens' houses need to be:[CR]- In the area of influence of a building that supplies [DEMAND_CATEGORY].[CR]- Connected by street to that building.[CR]Buildings that satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 6]", "ko": null, "status": "skip"}
+{"key": "40165008", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your patricians will soon regress into citizens if their demand for [DEMAND_CATEGORY] is not met.[CR]Your patricians' houses need to be:[CR]- In the area of influence of a building that supplies [DEMAND_CATEGORY].[CR]- Connected by street to that building.[CR]Buildings that satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 7]", "ko": null, "status": "skip"}
+{"key": "40165009", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your noblemen will soon regress into patricians if their demand for [DEMAND_CATEGORY] is not met.[CR]Your noblemens' houses need to be:[CR]- In the area of influence of a building that supplies [DEMAND_CATEGORY].[CR]- Connected by street to that building.[CR]Buildings that satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 8]", "ko": null, "status": "skip"}
+{"key": "40165010", "en": "[COLOR 0xFFFFA928]Missing [DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your ambassadors will soon abandon their houses if their demand for [DEMAND_CATEGORY] is not met.[CR]Your ambassadors' houses need to be:[CR]- In the area of influence of a building that supplies [DEMAND_CATEGORY].[CR]- Connected by street to that building.[CR]Buildings that satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 3]", "ko": null, "status": "skip"}
+{"key": "40165011", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your peasants can evolve into citizens if you satisfy their demand for [DEMAND_CATEGORY].[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 5]", "ko": null, "status": "skip"}
+{"key": "40165012", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your citizens can evolve into patricians if you satisfy their demand for [DEMAND_CATEGORY].[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 6]", "ko": null, "status": "skip"}
+{"key": "40165013", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your patricians can evolve into noblemen if you satisfy their demand for [DEMAND_CATEGORY].[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 7]", "ko": null, "status": "skip"}
+{"key": "40165014", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your noblemen are willing to pay higher taxes if you satisfy their demand for [DEMAND_CATEGORY].[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 8]", "ko": null, "status": "skip"}
+{"key": "40165015", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your ambassadors are willing to pay higher taxes if you satisfy their demand for [DEMAND_CATEGORY].[CR]Goods to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_WARELIST 3]", "ko": null, "status": "skip"}
+{"key": "40165016", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your peasants can evolve into citizens if you satisfy their demand for [DEMAND_CATEGORY].[CR]Buildings to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 5]", "ko": null, "status": "skip"}
+{"key": "40165017", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your citizens can evolve into patricians if you satisfy their demand for [DEMAND_CATEGORY].[CR]Buildings to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 6]", "ko": null, "status": "skip"}
+{"key": "40165018", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your patricians can evolve into noblemen if you satisfy their demand for [DEMAND_CATEGORY].[CR]Buildings to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 7]", "ko": null, "status": "skip"}
+{"key": "40165019", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your noblemen are willing to pay higher taxes if you satisfy their demand for [DEMAND_CATEGORY].[CR]Buildings to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 8]", "ko": null, "status": "skip"}
+{"key": "40165020", "en": "[COLOR 0xFFFFA928]Rising demand for[DEMAND_CATEGORY][DEFAULTCOLOR][CR]Your ambassadors are willing to pay higher taxes if you satisfy their demand for [DEMAND_CATEGORY].[CR]Buildings to satisfy [DEMAND_CATEGORY]:[CR][MARKETPLACE_DEMAND_BUILDINGLIST 3]", "ko": null, "status": "skip"}
+{"key": "40165021", "en": "[COLOR 0xFFFFA928]Additional unsatisfied demands[DEFAULTCOLOR][CR][MARKETPLACE_ADDITIONAL_DEMANDS 5]", "ko": null, "status": "skip"}
+{"key": "40165022", "en": "[COLOR 0xFFFFA928]Additional unsatisfied demands[DEFAULTCOLOR][CR][MARKETPLACE_ADDITIONAL_DEMANDS 6]", "ko": null, "status": "skip"}
+{"key": "40165023", "en": "[COLOR 0xFFFFA928]Additional unsatisfied demands[DEFAULTCOLOR][CR][MARKETPLACE_ADDITIONAL_DEMANDS 7]", "ko": null, "status": "skip"}
+{"key": "40165024", "en": "[COLOR 0xFFFFA928]Additional unsatisfied demands[DEFAULTCOLOR][CR][MARKETPLACE_ADDITIONAL_DEMANDS 8]", "ko": null, "status": "skip"}
+{"key": "40165025", "en": "[COLOR 0xFFFFA928]Additional unsatisfied demands[DEFAULTCOLOR][CR][MARKETPLACE_ADDITIONAL_DEMANDS 3]", "ko": null, "status": "skip"}
+{"key": "40170002", "en": "[COLOR 0xFFFFA928]Trade connection[DEFAULTCOLOR][CR]This building's gate should be connected to a settlement by street.", "ko": null, "status": "skip"}
+{"key": "40170003", "en": "[COLOR 0xFFFFA928]Building owner[DEFAULTCOLOR][CR]The name of the player this building belongs to.", "ko": null, "status": "skip"}
+{"key": "40170004", "en": "[COLOR 0xFFFFA928]Start trade[DEFAULTCOLOR][CR]Left click pays for the ordered goods and sends the caravan to your nearest warehouse.[CR][NEUTRAL_BUILDIN_TRADE_COSTS]", "ko": null, "status": "skip"}
+{"key": "40170005", "en": "[COLOR 0xFFFFA928]Trade [GUIDNAME][DEFAULTCOLOR][CR]Left click unloads 1t [GUIDNAME] from the caravan.[CR]Right click empties the caravan chamber.", "ko": null, "status": "skip"}
+{"key": "40170006", "en": "[COLOR 0xFFFFA928][GUIDNAME] offered for trade[DEFAULTCOLOR][CR]Left click loads 1t [GUIDNAME] onto the caravan.[CR]Right click loads the possible maximum of [GUIDNAME] onto the caravan.", "ko": null, "status": "skip"}
+{"key": "40170007", "en": "[COLOR 0xFFFFA928]Diplomacy status[DEFAULTCOLOR][CR]Shows your diplomatic relationship with this player.", "ko": null, "status": "skip"}
+{"key": "40170008", "en": "[COLOR 0xFFFFA928]Honour specialities[DEFAULTCOLOR][CR]Left click shows available honour specialities of this faction.", "ko": null, "status": "skip"}
+{"key": "40170009", "en": "[COLOR 0xFFFFA928]Unlock trade goods[DEFAULTCOLOR][CR]Left click grants you access to the offered goods of this level[CR][BUILDING_COSTS]", "ko": null, "status": "skip"}
+{"key": "40170010", "en": "[COLOR 0xFFFFA928]Unlock special items[DEFAULTCOLOR][CR]Left click grants you access to the special items of this level[CR][BUILDING_COSTS]", "ko": null, "status": "skip"}
+{"key": "40170011", "en": "[PRODUCT_OR_ITEM_TOOLTIP][CR]This good is offered for trade.", "ko": null, "status": "skip"}
+{"key": "40170012", "en": "[PRODUCT_OR_ITEM_TOOLTIP][CR]This item is offered for trade.", "ko": null, "status": "skip"}
+{"key": "40170013", "en": "[COLOR 0xFFFFA928]Peasant wares[DEFAULTCOLOR][CR]Left click shows the offered trade goods and items of peasant level.", "ko": null, "status": "skip"}
+{"key": "40170014", "en": "[COLOR 0xFFFFA928]Citizen wares[DEFAULTCOLOR][CR]Left click shows the offered trade goods and items of citizen level.", "ko": null, "status": "skip"}
+{"key": "40170015", "en": "[COLOR 0xFFFFA928]Patrician wares[DEFAULTCOLOR][CR]Left click shows the offered trade goods and items of patrician level.", "ko": null, "status": "skip"}
+{"key": "40170016", "en": "[COLOR 0xFFFFA928]Nobleman wares[DEFAULTCOLOR][CR]Left click shows the offered trade goods and items of nobleman level.", "ko": null, "status": "skip"}
+{"key": "40170017", "en": "[COLOR 0xFFFFA928]Unlock oriental buildings[DEFAULTCOLOR][CR]Left click buys this level of oriental buildings.[CR][BUILDING_COSTS]", "ko": null, "status": "skip"}
+{"key": "40170018", "en": "[COLOR 0xFFFFA928]Unlock trade goods[DEFAULTCOLOR][CR]Left click buys this level of trade goods.[CR][BUILDING_COSTS]", "ko": null, "status": "skip"}
+{"key": "40170022", "en": "[COLOR 0xFFFFA928]Trade goods unlocked[DEFAULTCOLOR][CR]You have access to the offered goods of this level.", "ko": null, "status": "skip"}
+{"key": "40170023", "en": "[COLOR 0xFFFFA928]Items unlocked[DEFAULTCOLOR][CR]You have access to the offered items of this level.", "ko": null, "status": "skip"}
+{"key": "40170024", "en": "[COLOR 0xFFFFA928]Speciality level[DEFAULTCOLOR][CR]Current and maximum level of this speciality.", "ko": null, "status": "skip"}
+{"key": "40170025", "en": "[COLOR 0xFFFFA928]Speciality price[DEFAULTCOLOR][CR]Honour required to unlock this speciality level.", "ko": null, "status": "skip"}
+{"key": "40170027", "en": "[COLOR 0xFFFFA928]Trade price[DEFAULTCOLOR][CR]Amount of gold coins this good will cost.", "ko": null, "status": "skip"}
+{"key": "40170028", "en": "[COLOR 0xFFFFA928]Trade volume[DEFAULTCOLOR][CR]Amount of goods available.", "ko": null, "status": "skip"}
+{"key": "40170029", "en": "[COLOR 0xFFFFA928]Trade price[DEFAULTCOLOR][CR]Amount of honour this item will cost.", "ko": null, "status": "skip"}
+{"key": "40170031", "en": "[COLOR 0xFFFFA928][GUIDNAME] in demand[DEFAULTCOLOR][CR]You can sell [DEMAND_AMOUNT][CR]for [DEMAND_PRICE] gold coins each.", "ko": null, "status": "skip"}
+{"key": "40170033", "en": "[COLOR 0xFFFFA928]No road access[DEFAULTCOLOR][CR]This building needs a connection to your settlement to offer you its wares.", "ko": null, "status": "skip"}
+{"key": "40170034", "en": "[COLOR 0xFFFFA928]No goods ordered[DEFAULTCOLOR][CR]Choose the goods that the caravan should deliver to you.", "ko": null, "status": "skip"}
+{"key": "40170035", "en": "[COLOR 0xFFFFA928]Not enough resources[DEFAULTCOLOR][CR][NEUTRAL_BUILDIN_TRADE_COSTS][CR]You cannot afford the ordered goods.", "ko": null, "status": "skip"}
+{"key": "40170036", "en": "[COLOR 0xFFFFA928]Caravan en route[DEFAULTCOLOR][CR]The caravan is currently on the way.[CR][NEUTRAL_BUILDING_TRADE_COOLDOWN_TIME]", "ko": null, "status": "skip"}
+{"key": "40170039", "en": "[COLOR 0xFFFFA928]All oriental buildings unlocked[DEFAULTCOLOR][CR]You have access to every oriental building.", "ko": null, "status": "skip"}
+{"key": "40170040", "en": "[COLOR 0xFFFFA928]All items unlocked[DEFAULTCOLOR][CR]You have access to every item offered at this harbour.", "ko": null, "status": "skip"}
+{"key": "40170041", "en": "[COLOR 0xFFFFA928]All trade goods unlocked[DEFAULTCOLOR][CR]You have access to every trade good offered at this harbour.", "ko": null, "status": "skip"}
+{"key": "40170042", "en": "[COLOR 0xFFFFA928]Oriental buildings unlocked[DEFAULTCOLOR][CR]You have access to every building of this level.", "ko": null, "status": "skip"}
+{"key": "40170043", "en": "[COLOR 0xFFFFA928][GUIDNAME] offered for trade[DEFAULTCOLOR][CR]You can buy [DEMAND_AMOUNT][CR]for [DEMAND_PRICE] gold coins each.", "ko": null, "status": "skip"}
+{"key": "40170044", "en": "[COLOR 0xFFFFA928]Offered for trade:[DEFAULTCOLOR][CR][PRODUCT_OR_ITEM_TOOLTIP][CR]You can buy this item for [DEMAND_PRICE] honour points.", "ko": null, "status": "skip"}
+{"key": "40170045", "en": "[COLOR 0xFFFFA928][GUIDNAME] locked[DEFAULTCOLOR][CR]You have to buy the right to trade with this good.", "ko": null, "status": "skip"}
+{"key": "40170046", "en": "[COLOR 0xFFFFA928]Locked:[DEFAULTCOLOR][CR][PRODUCT_OR_ITEM_TOOLTIP][CR]You have to buy the right to trade with this item.", "ko": null, "status": "skip"}
+{"key": "40172500", "en": "[COLOR 0xFFFFA928]Production stopped[DEFAULTCOLOR][CR]This building is not producing.[CR]Maintenance cost is reduced.", "ko": null, "status": "skip"}
+{"key": "40172501", "en": "[COLOR 0xFFFFA928]Upgrade right given[DEFAULTCOLOR][CR]This building will upgrade itself when all requirements are met.[CR][UPGRADE_INFO infolayertooltip]", "ko": null, "status": "skip"}
+{"key": "40172502", "en": "[COLOR 0xFFFFA928]Ready to upgrade[DEFAULTCOLOR][CR]This building can be manually upgraded by paying the upgrade cost.[CR][UPGRADE_COSTS infolayertooltip]", "ko": null, "status": "skip"}
+{"key": "40172503", "en": "[COLOR 0xFFFFA928][GUIDNAME][DEFAULTCOLOR]", "ko": null, "status": "skip"}
+{"key": "40172504", "en": "[COLOR 0xFFFFA928]Zero productivity[DEFAULTCOLOR][CR]Production is halted.", "ko": null, "status": "skip"}
+{"key": "40172505", "en": "[COLOR 0xFFFFA928]Internal storage full[DEFAULTCOLOR][CR]This building needs a street connection to a warehouse or market building.", "ko": null, "status": "skip"}
+{"key": "40172506", "en": "[COLOR 0xFFFFA928]Residents are leaving[DEFAULTCOLOR][CR]This building's residents' demands are not met.[CR][RESIDENTS_MISSINGDEMANDS infolayertooltip]", "ko": null, "status": "skip"}
+{"key": "40172507", "en": "[COLOR 0xFFFFA928]Goods added[DEFAULTCOLOR][CR][INFOLAYER_PRODUCED_AMOUNT infolayertooltip]", "ko": null, "status": "skip"}
+{"key": "40172508", "en": "[COLOR 0xFFFFA928]Quest object[DEFAULTCOLOR][CR]This object is part of a quest.", "ko": null, "status": "skip"}
+{"key": "40172509", "en": "[COLOR 0xFFFFA928]Unclaimed neutral building[DEFAULTCOLOR][CR]Bring this building into your area of influence.", "ko": null, "status": "skip"}
+{"key": "40172510", "en": "[COLOR 0xFFFFA928]Mapping island[DEFAULTCOLOR][CR]This ship is currently surveying the nearby island.", "ko": null, "status": "skip"}
+{"key": "40172511", "en": "[COLOR 0xFFFFA928]Goods transferred[DEFAULTCOLOR][CR][GUIDNAME infolayertooltip] has received goods.", "ko": null, "status": "skip"}
+{"key": "40172512", "en": "[COLOR 0xFFFFA928]Your ship[DEFAULTCOLOR][CR]Lord Richard Northburg has provided you with this ship to voyage into uncharted waters.", "ko": null, "status": "skip"}
+{"key": "40172513", "en": "[COLOR 0xFFFFA928]The occidental harbour[DEFAULTCOLOR][CR]Lord Richard Northburg offers some goods that are useful for establishing a new settlement. ", "ko": null, "status": "skip"}
+{"key": "40172514", "en": "[COLOR 0xFFFFA928]The oriental harbour[DEFAULTCOLOR][CR]Grand Vizier Al Zahir offers you exotic goods and new buildings at his bazaar.", "ko": null, "status": "skip"}
+{"key": "40172515", "en": "[COLOR 0xFFFFA928]The caravanserai[DEFAULTCOLOR][CR]The Caravanserai Keeper will send some camels to deliver the goods he has on offer.", "ko": null, "status": "skip"}
+{"key": "40172516", "en": "U need to catch this ship before it reaches the other side.", "ko": null, "status": "skip"}
+{"key": "40172517", "en": "[COLOR 0xFFFFA928]Ship you need to escort[DEFAULTCOLOR][CR]DummyTooltip", "ko": null, "status": "skip"}
+{"key": "40172518", "en": "[COLOR 0xFFFFA928]Ship is on an expedition[DEFAULTCOLOR][CR]DummyTooltip", "ko": null, "status": "skip"}
+{"key": "40172519", "en": "[COLOR 0xFFFFA928]This ship has returned from an expedition[DEFAULTCOLOR][CR]DummyTooltip", "ko": null, "status": "skip"}
+{"key": "40172520", "en": "[COLOR 0xFFFFA928]Internal storage full[DEFAULTCOLOR][CR]Production halted because internal storage is full.", "ko": null, "status": "skip"}
+{"key": "40172521", "en": "[COLOR 0xFFFFA928]ship is using a powder keg. Time to explosion: [ITEM_POWDERKEG_EXPLOSIONCOUNTDOWN][DEFAULTCOLOR][CR]DummyTooltip[CR]", "ko": null, "status": "skip"}
+{"key": "40172522", "en": "[COLOR 0xFFFFA928]Neutral building[DEFAULTCOLOR][CR]This building no longer belongs to any player.[CR]You can take it over by bringing it into your area of influence.", "ko": null, "status": "skip"}
+{"key": "40172523", "en": "[COLOR 0xFFFFA928]ship is using a white flag.[CR]Remaining Time: [ITEM_WHITEFLAG_DURATION][DEFAULTCOLOR][CR]DummyTooltip", "ko": null, "status": "skip"}
+{"key": "40172524", "en": "[COLOR 0xFFFFA928]ship is using a letter of marque.[CR]Remaining Time: [ITEM_LETTEROFMARQUE_DURATION][DEFAULTCOLOR][CR]DummyTooltip", "ko": null, "status": "skip"}
+{"key": "40172525", "en": "[COLOR 0xFFFFA928][GUIDNAME infolayertooltip][CR][RESOURCETYPE infolayertooltip][RESOURCES infolayertooltip]t [RESOURCENAME infolayertooltip] available.", "ko": null, "status": "skip"}
+{"key": "40172526", "en": "[COLOR 0xFFFFA928]No street connection.[DEFAULTCOLOR][CR]Building needs street connection to marketplace.[CR]", "ko": null, "status": "skip"}
+{"key": "40172527", "en": "[COLOR 0xFFFFA928]Farmfields missing[DEFAULTCOLOR][CR]Cultivate some farmfields.", "ko": null, "status": "skip"}
+{"key": "40172528", "en": "[COLOR 0xFFFFA928]You have successfully boarded this ship[DEFAULTCOLOR][CR]DummyTooltip", "ko": null, "status": "skip"}
+{"key": "40172530", "en": "[COLOR 0xFFFFA928]No fertility[DEFAULTCOLOR][CR]This farm cannot use this island's soil.", "ko": null, "status": "skip"}
+{"key": "40172531", "en": "[COLOR 0xFFFFA928]Fire![DEFAULTCOLOR][CR]This building could be saved by a fire station.", "ko": null, "status": "skip"}
+{"key": "40172532", "en": "[COLOR 0xFFFFA928]Plague![DEFAULTCOLOR][CR]The residents could be healed by a surgery.", "ko": null, "status": "skip"}
+{"key": "40172533", "en": "[COLOR 0xFFFFA928]Quarantine![DEFAULTCOLOR][CR]While plague is still raging no ships will dock.", "ko": null, "status": "skip"}
+{"key": "40198142", "en": "[COLOR 0xFFFFA928]Name of the island in view[DEFAULTCOLOR]", "ko": null, "status": "skip"}

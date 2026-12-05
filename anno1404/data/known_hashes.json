@@ -1,0 +1,13 @@
+{
+  "editions": [
+    {
+      "name": "Ubisoft Connect 4.0.4253",
+      "files": {
+        "maindata/eng0.rda": "a11f49fb79f445d5d63c209689803a279a573e87b47fe19529684628e241e46d",
+        "addon/eng0.rda": "f48a6dd4dd53fa011f0db0f7c9e37e94383c0bd0d7bb59ec40698a534f157d32",
+        "ahe/a4he0.rda": "c9c1b2159a90a1acabfa54fb3c09c3cbc144fdc6ebfd56a7c80cfbe6aa34e656",
+        "ahe/file.db": "0f0942653201267360d191805775914a0b632117ed45c9f180d4560727c30355"
+      }
+    }
+  ]
+}

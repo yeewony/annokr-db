@@ -1,0 +1,97 @@
+{"key": "1000431", "en": "Command Ship", "ko": "지휘함", "status": "reviewed"}
+{"key": "1003388", "en": "[GUIDNAME 1000431]", "ko": null, "status": "keep"}
+{"key": "1000080", "en": "[GUIDNAME 1000449]", "ko": null, "status": "keep"}
+{"key": "1000443", "en": "Attacker Vehicle", "ko": "공격 유닛", "status": "reviewed"}
+{"key": "1002228", "en": "Attacker Vehicle", "ko": "공격 유닛", "status": "reviewed"}
+{"key": "1002224", "en": "Transporter", "ko": "수송선", "status": "reviewed"}
+{"key": "1003692", "en": "Honigbiene 2000", "ko": "Honigbiene 2000", "status": "reviewed"}
+{"key": "1003693", "en": "Hummel 3000", "ko": "Hummel 3000", "status": "reviewed"}
+{"key": "1003697", "en": "TestRiceFarmSprayer", "ko": null, "status": "keep"}
+{"key": "1003738", "en": "TestPatrolTim", "ko": null, "status": "keep"}
+{"key": "1002626", "en": "Command Ship", "ko": "지휘함", "status": "reviewed"}
+{"key": "1003054", "en": "Titan", "ko": "타이탄", "status": "reviewed"}
+{"key": "1000449", "en": "Lunar Expedition Rover", "ko": "달 탐사 로버", "status": "reviewed"}
+{"key": "1000004", "en": "NO LOCA repair drone moon", "ko": null, "status": "keep"}
+{"key": "1000026", "en": "NO LOCA repair drone moon", "ko": null, "status": "keep"}
+{"key": "1000120", "en": "[GUIDNAME 1000449]", "ko": null, "status": "keep"}
+{"key": "1000121", "en": "[GUIDNAME 1000449]", "ko": null, "status": "keep"}
+{"key": "1000311", "en": "[GUIDNAME 1000449]", "ko": null, "status": "keep"}
+{"key": "1001848", "en": "Veteran Titan", "ko": "베테랑 타이탄", "status": "reviewed"}
+{"key": "1001849", "en": "Elite Titan", "ko": "정예 타이탄", "status": "reviewed"}
+{"key": "1003153", "en": "Master Titan", "ko": "마스터 타이탄", "status": "reviewed"}
+{"key": "1001866", "en": "Veteran Turtle", "ko": "베테랑 터틀", "status": "reviewed"}
+{"key": "1001867", "en": "Elite Turtle", "ko": "정예 터틀", "status": "reviewed"}
+{"key": "1003155", "en": "Master Turtle", "ko": "마스터 터틀", "status": "reviewed"}
+{"key": "1002015", "en": "Veteran Spark", "ko": "베테랑 스파크", "status": "reviewed"}
+{"key": "1002016", "en": "Elite Spark", "ko": "정예 스파크", "status": "reviewed"}
+{"key": "1003158", "en": "Master Spark", "ko": "마스터 스파크", "status": "reviewed"}
+{"key": "1001875", "en": "Veteran Flare", "ko": "베테랑 플레어", "status": "reviewed"}
+{"key": "1001876", "en": "Elite Flare", "ko": "정예 플레어", "status": "reviewed"}
+{"key": "1003156", "en": "Master Flare", "ko": "마스터 플레어", "status": "reviewed"}
+{"key": "1001857", "en": "Veteran Stinger", "ko": "베테랑 스팅어", "status": "reviewed"}
+{"key": "1001858", "en": "Elite Stinger", "ko": "정예 스팅어", "status": "reviewed"}
+{"key": "1003154", "en": "Master Stinger", "ko": "마스터 스팅어", "status": "reviewed"}
+{"key": "1002024", "en": "Veteran Glacier", "ko": "베테랑 글레이셔", "status": "reviewed"}
+{"key": "1002025", "en": "Elite Glacier", "ko": "정예 글레이셔", "status": "reviewed"}
+{"key": "1003159", "en": "Master Glacier", "ko": "마스터 글레이셔", "status": "reviewed"}
+{"key": "1002033", "en": "Veteran Monsoon", "ko": "베테랑 몬순", "status": "reviewed"}
+{"key": "1002034", "en": "Elite Monsoon", "ko": "정예 몬순", "status": "reviewed"}
+{"key": "1003160", "en": "Master Monsoon", "ko": "마스터 몬순", "status": "reviewed"}
+{"key": "1002006", "en": "Veteran Blizzard", "ko": "베테랑 블리자드", "status": "reviewed"}
+{"key": "1002007", "en": "Elite Blizzard", "ko": "정예 블리자드", "status": "reviewed"}
+{"key": "1003157", "en": "Master Blizzard", "ko": "마스터 블리자드", "status": "reviewed"}
+{"key": "1001632", "en": "Titan", "ko": "타이탄", "status": "reviewed"}
+{"key": "1001634", "en": "Turtle", "ko": "터틀", "status": "reviewed"}
+{"key": "1001378", "en": "Spark", "ko": "스파크", "status": "reviewed"}
+{"key": "1001750", "en": "Flare", "ko": "플레어", "status": "reviewed"}
+{"key": "1001633", "en": "Stinger", "ko": "스팅어", "status": "reviewed"}
+{"key": "1001379", "en": "Glacier", "ko": "글레이셔", "status": "reviewed"}
+{"key": "1001749", "en": "Monsoon", "ko": "몬순", "status": "reviewed"}
+{"key": "1001380", "en": "Blizzard", "ko": "블리자드", "status": "reviewed"}
+{"key": "1001642", "en": "Charger", "ko": "차저", "status": "reviewed"}
+{"key": "1001643", "en": "Bombarder", "ko": "봄바더", "status": "reviewed"}
+{"key": "1002158", "en": "Defender", "ko": "디펜더", "status": "reviewed"}
+{"key": "1001641", "en": "Eradicator", "ko": "이래디케이터", "status": "reviewed"}
+{"key": "1001644", "en": "Hunter", "ko": "헌터", "status": "reviewed"}
+{"key": "1002362", "en": "Bomb Drone", "ko": "폭탄 드론", "status": "reviewed"}
+{"key": "1002361", "en": "Drone Carrier", "ko": "드론 모함", "status": "reviewed"}
+{"key": "1002160", "en": "Maintainer", "ko": "메인테이너", "status": "reviewed"}
+{"key": "1001756", "en": "Charger Captain", "ko": "차저 지휘관", "status": "reviewed"}
+{"key": "1001757", "en": "Bombarder Captain", "ko": "봄바더 지휘관", "status": "reviewed"}
+{"key": "1001758", "en": "Hunter Captain", "ko": "헌터 지휘관", "status": "reviewed"}
+{"key": "1001997", "en": "NO LOCA AV Partner Earth Support LVL2", "ko": null, "status": "keep"}
+{"key": "1001998", "en": "NO LOCA AV Partner Earth Support LVL3", "ko": null, "status": "keep"}
+{"key": "1001645", "en": "Seal", "ko": "실", "status": "reviewed"}
+{"key": "1003390", "en": "John Rafferty's Ship", "ko": "존 래퍼티의 함선", "status": "reviewed"}
+{"key": "1003890", "en": "John Rafferty's Ship", "ko": "존 래퍼티의 함선", "status": "reviewed"}
+{"key": "1002667", "en": "[GUIDNAME 10]", "ko": null, "status": "keep"}
+{"key": "1002668", "en": "[GUIDNAME 4]", "ko": null, "status": "keep"}
+{"key": "1002669", "en": "[GUIDNAME 5]", "ko": null, "status": "keep"}
+{"key": "1002670", "en": "[GUIDNAME 6]", "ko": null, "status": "keep"}
+{"key": "1002709", "en": "[GUIDNAME 9]", "ko": null, "status": "keep"}
+{"key": "1002671", "en": "[GUIDNAME 12]", "ko": null, "status": "keep"}
+{"key": "1002672", "en": "[GUIDNAME 13]", "ko": null, "status": "keep"}
+{"key": "1002673", "en": "[GUIDNAME 14]", "ko": null, "status": "keep"}
+{"key": "1002674", "en": "[GUIDNAME 15]", "ko": null, "status": "keep"}
+{"key": "1002675", "en": "[GUIDNAME 24]", "ko": null, "status": "keep"}
+{"key": "1002676", "en": "[GUIDNAME 25]", "ko": null, "status": "keep"}
+{"key": "1002677", "en": "[GUIDNAME 26]", "ko": null, "status": "keep"}
+{"key": "1002678", "en": "[GUIDNAME 27]", "ko": null, "status": "keep"}
+{"key": "1002679", "en": "[GUIDNAME 28]", "ko": null, "status": "keep"}
+{"key": "1002940", "en": "Employee Ship", "ko": "직원 함선", "status": "reviewed"}
+{"key": "1003640", "en": "Employee Ship", "ko": "직원 함선", "status": "reviewed"}
+{"key": "1002680", "en": "[GUIDNAME 10]", "ko": null, "status": "keep"}
+{"key": "1002681", "en": "[GUIDNAME 4]", "ko": null, "status": "keep"}
+{"key": "1002682", "en": "[GUIDNAME 5]", "ko": null, "status": "keep"}
+{"key": "1002683", "en": "[GUIDNAME 6]", "ko": null, "status": "keep"}
+{"key": "1002710", "en": "[GUIDNAME 9]", "ko": null, "status": "keep"}
+{"key": "1002684", "en": "[GUIDNAME 12]", "ko": null, "status": "keep"}
+{"key": "1002685", "en": "[GUIDNAME 13]", "ko": null, "status": "keep"}
+{"key": "1002686", "en": "[GUIDNAME 14]", "ko": null, "status": "keep"}
+{"key": "1002687", "en": "[GUIDNAME 15]", "ko": null, "status": "keep"}
+{"key": "1002688", "en": "[GUIDNAME 24]", "ko": null, "status": "keep"}
+{"key": "1002689", "en": "[GUIDNAME 25]", "ko": null, "status": "keep"}
+{"key": "1002690", "en": "[GUIDNAME 26]", "ko": null, "status": "keep"}
+{"key": "1002691", "en": "[GUIDNAME 27]", "ko": null, "status": "keep"}
+{"key": "1002692", "en": "[GUIDNAME 28]", "ko": null, "status": "keep"}
+{"key": "1002945", "en": "Employee Vehicle", "ko": "직원 차량", "status": "reviewed"}

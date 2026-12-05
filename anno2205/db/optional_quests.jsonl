@@ -1,0 +1,515 @@
+{"key": "3001460", "en": "Master Quest - Player Collect One", "ko": "Master Quest - Player Collect One", "status": "reviewed"}
+{"key": "3001628", "en": "Master Quest - Player Collect Several", "ko": "Master Quest - Player Collect Several", "status": "reviewed"}
+{"key": "3002033", "en": "Master Quest - Collect One", "ko": "Master Quest - Collect One", "status": "reviewed"}
+{"key": "3001461", "en": "Master Quest - Collect Several", "ko": "Master Quest - Collect Several", "status": "reviewed"}
+{"key": "3001471", "en": "Master Quest - Collect & Deliver Get One", "ko": "Master Quest - Collect & Deliver Get One", "status": "reviewed"}
+{"key": "3001629", "en": "Master Quest - Collect & Deliver Get Several (Medium)", "ko": "Master Quest - Collect & Deliver Get Several (Medium)", "status": "reviewed"}
+{"key": "3001630", "en": "Master Quest - Collect & Deliver Bring One", "ko": "Master Quest - Collect & Deliver Bring One", "status": "reviewed"}
+{"key": "3001631", "en": "Master Quest - Collect & Deliver Bring Several", "ko": "Master Quest - Collect & Deliver Bring Several", "status": "reviewed"}
+{"key": "3001462", "en": "Master Quest - Transportation Get", "ko": "Master Quest - Transportation Get", "status": "reviewed"}
+{"key": "3001463", "en": "Master Quest - Transportation Bring", "ko": "Master Quest - Transportation Bring", "status": "reviewed"}
+{"key": "3001459", "en": "Master Quest - Delivery Get Earth", "ko": "Master Quest - Delivery Get Earth", "status": "reviewed"}
+{"key": "3001465", "en": "Master Quest - Delivery Bring Earth", "ko": "Master Quest - Delivery Bring Earth", "status": "reviewed"}
+{"key": "3001467", "en": "Master Quest - Tow Me", "ko": "Master Quest - Tow Me", "status": "reviewed"}
+{"key": "3003107", "en": "Master Quest - Tow Get One", "ko": "Master Quest - Tow Get One", "status": "reviewed"}
+{"key": "3001464", "en": "Master Quest - Tow Get One", "ko": "Master Quest - Tow Get One", "status": "reviewed"}
+{"key": "3003108", "en": "Master Quest - Tow Bring Home One", "ko": "Master Quest - Tow Bring Home One", "status": "reviewed"}
+{"key": "3001466", "en": "Master Quest - Tow Bring Home One", "ko": "Master Quest - Tow Bring Home One", "status": "reviewed"}
+{"key": "3001468", "en": "Master Quest - Destroy One", "ko": "Master Quest - Destroy One", "status": "reviewed"}
+{"key": "3001635", "en": "Master Quest - Destroy Several", "ko": "Master Quest - Destroy Several", "status": "reviewed"}
+{"key": "3001469", "en": "Master Quest - Track One", "ko": "Master Quest - Track One", "status": "reviewed"}
+{"key": "3001637", "en": "Master Quest - Track Several", "ko": "Master Quest - Track Several", "status": "reviewed"}
+{"key": "3002034", "en": "Master Quest - Thieve One", "ko": "Master Quest - Thieve One", "status": "reviewed"}
+{"key": "3001472", "en": "Master Quest - Thieve Several", "ko": "Master Quest - Thieve Several", "status": "reviewed"}
+{"key": "3001651", "en": "Master Quest - Thieve & Deliver Get One", "ko": "Master Quest - Thieve & Deliver Get One", "status": "reviewed"}
+{"key": "3001652", "en": "Master Quest - Thieve & Deliver Get Several", "ko": "Master Quest - Thieve & Deliver Get Several", "status": "reviewed"}
+{"key": "3001653", "en": "Master Quest - Thieve & Deliver Bring One", "ko": "Master Quest - Thieve & Deliver Bring One", "status": "reviewed"}
+{"key": "3001654", "en": "Master Quest - Thieve & Deliver Bring Several", "ko": "Master Quest - Thieve & Deliver Bring Several", "status": "reviewed"}
+{"key": "3001473", "en": "Master Quest - Smuggle Get", "ko": "Master Quest - Smuggle Get", "status": "reviewed"}
+{"key": "3001474", "en": "Master Quest - Smuggle Bring", "ko": "Master Quest - Smuggle Bring", "status": "reviewed"}
+{"key": "3001643", "en": "Master Quest - Goods Smuggle Bring", "ko": "Master Quest - Goods Smuggle Bring", "status": "reviewed"}
+{"key": "3001475", "en": "Master Quest - Getaway Me", "ko": "Master Quest - Getaway Me", "status": "reviewed"}
+{"key": "3001476", "en": "Master Quest - Getaway Get One", "ko": "Master Quest - Getaway Get One", "status": "reviewed"}
+{"key": "3001633", "en": "Master Quest - Getaway Bring Home One", "ko": "Master Quest - Getaway Bring Home One", "status": "reviewed"}
+{"key": "3001477", "en": "Master Quest - Silent Assault One", "ko": "Master Quest - Silent Assault One", "status": "reviewed"}
+{"key": "3001636", "en": "Master Quest - Silent Assault Several", "ko": "Master Quest - Silent Assault Several", "status": "reviewed"}
+{"key": "3001470", "en": "Master Quest - Treasure Guidance", "ko": "Master Quest - Treasure Guidance", "status": "reviewed"}
+{"key": "3003358", "en": "NO LOCA Master Quest - Distribute Quest Name (NoScanners)", "ko": null, "status": "keep"}
+{"key": "3003359", "en": "NO LOCA Master Quest - Distribute Quest Name (NoScanners)", "ko": null, "status": "keep"}
+{"key": "3003360", "en": "NO LOCA Master Quest - Distribute Quest Name (Scanners)", "ko": null, "status": "keep"}
+{"key": "3003402", "en": "NO LOCA Master Quest - Escort Quest Name (Easy)", "ko": null, "status": "keep"}
+{"key": "3003403", "en": "NO LOCA Master Quest - Escort Quest Name (Medium)", "ko": null, "status": "keep"}
+{"key": "3003404", "en": "NO LOCA Master Quest - Escort Quest Name (Hard)", "ko": null, "status": "keep"}
+{"key": "3003407", "en": "NO LOCA Master Quest - Escort Quest Name (Easy)", "ko": null, "status": "keep"}
+{"key": "3003408", "en": "NO LOCA Master Quest - Escort Quest Name (Medium)", "ko": null, "status": "keep"}
+{"key": "3003409", "en": "NO LOCA Master Quest - Escort Quest Name (Hard)", "ko": null, "status": "keep"}
+{"key": "3003308", "en": "Moon Trader - UQ1 P1 - Smuggle", "ko": "Moon Trader - UQ1 P1 - Smuggle", "status": "reviewed"}
+{"key": "3003305", "en": "Moon Trader - UQ1 P2 - Tow", "ko": "Moon Trader - UQ1 P2 - Tow", "status": "reviewed"}
+{"key": "3003306", "en": "Moon Trader - UQ1 P3 - Getaway", "ko": "Moon Trader - UQ1 P3 - Getaway", "status": "reviewed"}
+{"key": "3003307", "en": "Moon Trader - UQ1 P4 - Delivery", "ko": "Moon Trader - UQ1 P4 - Delivery", "status": "reviewed"}
+{"key": "3003321", "en": "Mystery Woman - Steal from BigFive01", "ko": "Mystery Woman - Steal from BigFive01", "status": "reviewed"}
+{"key": "3003322", "en": "Mystery Woman - Get Trade Advisor", "ko": "Mystery Woman - Get Trade Advisor", "status": "reviewed"}
+{"key": "3001538", "en": "An Unpaid Bill", "ko": "밀린 외상값", "status": "reviewed"}
+{"key": "3001638", "en": "Misdelivery", "ko": "잘못된 배송", "status": "reviewed"}
+{"key": "3002031", "en": "Papering Over Cracks", "ko": "눈 가리고 아웅", "status": "reviewed"}
+{"key": "3001639", "en": "A Watery Dead Drop", "ko": "물속 비밀 접선지", "status": "reviewed"}
+{"key": "3001536", "en": "Highly Recommended", "ko": "강력 추천", "status": "reviewed"}
+{"key": "3001537", "en": "Supply Bottleneck", "ko": "공급 병목", "status": "reviewed"}
+{"key": "3003139", "en": "Running a Tight Ship", "ko": "빈틈없는 운영", "status": "reviewed"}
+{"key": "3001555", "en": "Running a Tight Ship", "ko": "빈틈없는 운영", "status": "reviewed"}
+{"key": "3003159", "en": "Machine Failure", "ko": "기계 고장", "status": "reviewed"}
+{"key": "3001554", "en": "Machine Failure", "ko": "기계 고장", "status": "reviewed"}
+{"key": "3001646", "en": "Sneering And Privateering", "ko": "비웃음과 사략질", "status": "reviewed"}
+{"key": "3001647", "en": "Passing The Buck", "ko": "책임 전가", "status": "reviewed"}
+{"key": "3001524", "en": "Beneath The Waves", "ko": "파도 아래", "status": "reviewed"}
+{"key": "3001650", "en": "Greek Tea Party", "ko": "그리스식 티 파티", "status": "reviewed"}
+{"key": "3002032", "en": "Honor Among Thieves", "ko": "도둑들의 의리", "status": "reviewed"}
+{"key": "3001655", "en": "Improper Appropriation", "ko": "부당 전용", "status": "reviewed"}
+{"key": "3001531", "en": "One Favor Not Given", "ko": "거절당한 부탁", "status": "reviewed"}
+{"key": "3001644", "en": "Under Your Blanket", "ko": "이불 밑에 숨겨", "status": "reviewed"}
+{"key": "3001528", "en": "The Usual Suspect", "ko": "단골 용의자", "status": "reviewed"}
+{"key": "3001645", "en": "Stolen Goods Stolen Back", "ko": "훔친 물품 도로 훔치기", "status": "reviewed"}
+{"key": "3001648", "en": "He Said, She Said", "ko": "엇갈린 진술", "status": "reviewed"}
+{"key": "3001649", "en": "Potential Competition", "ko": "잠재적 경쟁자", "status": "reviewed"}
+{"key": "3002037", "en": "Unprepared", "ko": "준비 부족", "status": "reviewed"}
+{"key": "3002038", "en": "It Wasn't Me", "ko": "난 안 그랬어", "status": "reviewed"}
+{"key": "3003328", "en": "Unprepared", "ko": "준비 부족", "status": "reviewed"}
+{"key": "3003329", "en": "It Wasn't Me", "ko": "난 안 그랬어", "status": "reviewed"}
+{"key": "3002039", "en": "Live and Learn", "ko": "살면서 배우는 거지", "status": "reviewed"}
+{"key": "3002040", "en": "Kicking the Dog", "ko": "애꿎은 화풀이", "status": "reviewed"}
+{"key": "3002042", "en": "Free Samples", "ko": "무료 샘플", "status": "reviewed"}
+{"key": "3002041", "en": "Budget Cuts", "ko": "예산 삭감", "status": "reviewed"}
+{"key": "3003140", "en": "Fuel Miscalculation", "ko": "연료 계산 착오", "status": "reviewed"}
+{"key": "3002043", "en": "Fuel Miscalculation", "ko": "연료 계산 착오", "status": "reviewed"}
+{"key": "3003160", "en": "Never Abandon Someone in Need", "ko": "곤경에 처한 이를 외면하지 마라", "status": "reviewed"}
+{"key": "3002044", "en": "Never Abandon Someone in Need", "ko": "곤경에 처한 이를 외면하지 마라", "status": "reviewed"}
+{"key": "3003344", "en": "Landlocked", "ko": "육지에 갇힘", "status": "reviewed"}
+{"key": "3003345", "en": "[GUIDNAME 3003344]", "ko": null, "status": "keep"}
+{"key": "3002045", "en": "Reluctant Obedience", "ko": "마지못한 복종", "status": "reviewed"}
+{"key": "3002046", "en": "Looking the Other Way", "ko": "못 본 척", "status": "reviewed"}
+{"key": "3002047", "en": "Out of His Depth", "ko": "감당 못 할 일", "status": "reviewed"}
+{"key": "3002048", "en": "Practical Joke", "ko": "짓궂은 장난", "status": "reviewed"}
+{"key": "3002049", "en": "State of the Art", "ko": "최첨단", "status": "reviewed"}
+{"key": "3002050", "en": "Yes Man", "ko": "예스맨", "status": "reviewed"}
+{"key": "3002051", "en": "Fishy Business", "ko": "수상한 거래", "status": "reviewed"}
+{"key": "3002052", "en": "Saayman Special Order", "ko": "사이만 특별 주문", "status": "reviewed"}
+{"key": "3002053", "en": "What Friends Are For", "ko": "친구 좋다는 게 뭐야", "status": "reviewed"}
+{"key": "3002054", "en": "Corporate Interests", "ko": "기업의 이익", "status": "reviewed"}
+{"key": "3002055", "en": "Everyone for Themselves", "ko": "각자도생", "status": "reviewed"}
+{"key": "3002056", "en": "All for the Money", "ko": "오직 돈을 위해", "status": "reviewed"}
+{"key": "3002057", "en": "Busted", "ko": "들켰다", "status": "reviewed"}
+{"key": "3002058", "en": "X Marks the Spot", "ko": "X 표시가 있는 곳", "status": "reviewed"}
+{"key": "3002059", "en": "A Rock and a Hard Place", "ko": "진퇴양난", "status": "reviewed"}
+{"key": "3002060", "en": "Beneath the Dust", "ko": "먼지 아래", "status": "reviewed"}
+{"key": "3002062", "en": "A Good Cover-Up", "ko": "그럴듯한 은폐", "status": "reviewed"}
+{"key": "3002061", "en": "Anything Helps", "ko": "뭐라도 좋다", "status": "reviewed"}
+{"key": "3003141", "en": "Past Its Prime", "ko": "한물간 물건", "status": "reviewed"}
+{"key": "3002063", "en": "Past Its Prime", "ko": "한물간 물건", "status": "reviewed"}
+{"key": "3003161", "en": "Dead Air", "ko": "끊긴 교신", "status": "reviewed"}
+{"key": "3002064", "en": "Dead Air", "ko": "끊긴 교신", "status": "reviewed"}
+{"key": "3002065", "en": "Poisoned Bait", "ko": "독이 든 미끼", "status": "reviewed"}
+{"key": "3002066", "en": "Fire And Smoke Screens", "ko": "불길과 연막", "status": "reviewed"}
+{"key": "3002067", "en": "Time Capsules", "ko": "타임캡슐", "status": "reviewed"}
+{"key": "3002068", "en": "On Tiptoes", "ko": "살금살금", "status": "reviewed"}
+{"key": "3002069", "en": "Leave No Tracks", "ko": "흔적을 남기지 마라", "status": "reviewed"}
+{"key": "3002070", "en": "Stealing from Thieves", "ko": "도둑의 것을 훔치다", "status": "reviewed"}
+{"key": "3002071", "en": "Not Empty-Handed", "ko": "빈손으로는 못 가지", "status": "reviewed"}
+{"key": "3002072", "en": "Through the Back Door", "ko": "뒷문으로", "status": "reviewed"}
+{"key": "3002073", "en": "Don't Move", "ko": "움직이지 마", "status": "reviewed"}
+{"key": "3002074", "en": "By A Narrow Margin", "ko": "간발의 차", "status": "reviewed"}
+{"key": "3002075", "en": "The Turncoat", "ko": "배신자", "status": "reviewed"}
+{"key": "3002076", "en": "Blind Trust", "ko": "맹목적인 신뢰", "status": "reviewed"}
+{"key": "3003290", "en": "Timey-Wimey", "ko": "시간이 뒤죽박죽", "status": "reviewed"}
+{"key": "3002077", "en": "Liftin' You Home", "ko": "집까지 태워다 주지", "status": "reviewed"}
+{"key": "3002078", "en": "Losing Weight", "ko": "무게 줄이기", "status": "reviewed"}
+{"key": "3002079", "en": "Better Luck Next Time", "ko": "다음엔 운이 따르길", "status": "reviewed"}
+{"key": "3002080", "en": "Understaffed", "ko": "일손 부족", "status": "reviewed"}
+{"key": "3002082", "en": "Staying In Touch", "ko": "연락 유지", "status": "reviewed"}
+{"key": "3002081", "en": "Out of Patience", "ko": "바닥난 인내심", "status": "reviewed"}
+{"key": "3003142", "en": "Trial and Error", "ko": "시행착오", "status": "reviewed"}
+{"key": "3002083", "en": "Trial and Error", "ko": "시행착오", "status": "reviewed"}
+{"key": "3003162", "en": "Oil on Troubled Waters", "ko": "성난 물결 달래기", "status": "reviewed"}
+{"key": "3002084", "en": "Oil on Troubled Waters", "ko": "성난 물결 달래기", "status": "reviewed"}
+{"key": "3002085", "en": "Last Respects", "ko": "마지막 경의", "status": "reviewed"}
+{"key": "3002086", "en": "Get Off My Ocean", "ko": "내 바다에서 꺼져", "status": "reviewed"}
+{"key": "3002087", "en": "Romantic Hobbies", "ko": "낭만적인 취미", "status": "reviewed"}
+{"key": "3002088", "en": "Nothing Runs Without Me", "ko": "나 없인 안 돌아가", "status": "reviewed"}
+{"key": "3002089", "en": "Finders Keepers", "ko": "먼저 줍는 사람이 임자", "status": "reviewed"}
+{"key": "3002090", "en": "Gunpowder Plot", "ko": "화약 음모", "status": "reviewed"}
+{"key": "3002091", "en": "Old Debts", "ko": "묵은 빚", "status": "reviewed"}
+{"key": "3002092", "en": "Following the Protocol", "ko": "규정대로", "status": "reviewed"}
+{"key": "3002093", "en": "Vessel In Distress", "ko": "조난선", "status": "reviewed"}
+{"key": "3002094", "en": "Get Her Back", "ko": "그 배를 되찾아라", "status": "reviewed"}
+{"key": "3002095", "en": "The Stolen Prototype", "ko": "도난당한 시제품", "status": "reviewed"}
+{"key": "3002096", "en": "Don't Flinch", "ko": "움찔하지 마", "status": "reviewed"}
+{"key": "3002097", "en": "The Go-Between", "ko": "중개인", "status": "reviewed"}
+{"key": "3002098", "en": "Getting Out Of A Jam", "ko": "곤경 탈출", "status": "reviewed"}
+{"key": "3003280", "en": "The Go-Between", "ko": "중개인", "status": "reviewed"}
+{"key": "3003281", "en": "Getting Out Of A Jam", "ko": "곤경 탈출", "status": "reviewed"}
+{"key": "3003342", "en": "The Go-Between", "ko": "중개인", "status": "reviewed"}
+{"key": "3003343", "en": "Getting Out Of A Jam", "ko": "곤경 탈출", "status": "reviewed"}
+{"key": "3002099", "en": "I Know What You Did", "ko": "네가 한 짓을 알고 있다", "status": "reviewed"}
+{"key": "3002100", "en": "A Spy's Gift", "ko": "스파이의 선물", "status": "reviewed"}
+{"key": "3002405", "en": "Equivalent Exchange", "ko": "등가 교환", "status": "reviewed"}
+{"key": "3002404", "en": "Limiting the Supply", "ko": "공급 제한", "status": "reviewed"}
+{"key": "3003143", "en": "Fishing for Favors", "ko": "환심 사기", "status": "reviewed"}
+{"key": "3002103", "en": "Fishing for Favors", "ko": "환심 사기", "status": "reviewed"}
+{"key": "3003163", "en": "Retirement Plan", "ko": "은퇴 계획", "status": "reviewed"}
+{"key": "3002104", "en": "Retirement Plan", "ko": "은퇴 계획", "status": "reviewed"}
+{"key": "3002105", "en": "Leave No Tracks", "ko": "흔적을 남기지 마라", "status": "reviewed"}
+{"key": "3002106", "en": "The Ping of Death", "ko": "죽음의 핑", "status": "reviewed"}
+{"key": "3002107", "en": "Quid Pro Quo", "ko": "주고받기", "status": "reviewed"}
+{"key": "3002108", "en": "Subaqua Sabotage", "ko": "수중 파괴 공작", "status": "reviewed"}
+{"key": "3002109", "en": "Harmless Curiosity", "ko": "순수한 호기심", "status": "reviewed"}
+{"key": "3002110", "en": "Natural Loss", "ko": "자연 감소", "status": "reviewed"}
+{"key": "3002111", "en": "Jack in the Box", "ko": "깜짝 상자", "status": "reviewed"}
+{"key": "3002112", "en": "Lichtensteining", "ko": "리히텐슈타인 작전", "status": "reviewed"}
+{"key": "3002113", "en": "Cover All Bases", "ko": "만반의 대비", "status": "reviewed"}
+{"key": "3002114", "en": "Hostage Retrieval", "ko": "인질 구출", "status": "reviewed"}
+{"key": "3002115", "en": "Cancel That Meeting", "ko": "그 회의는 취소야", "status": "reviewed"}
+{"key": "3002116", "en": "Stand Her Ground", "ko": "그녀는 물러서지 않는다", "status": "reviewed"}
+{"key": "3002117", "en": "Staying on Good Terms", "ko": "좋은 관계 유지", "status": "reviewed"}
+{"key": "3002118", "en": "A Clean Player", "ko": "깨끗한 사업자", "status": "reviewed"}
+{"key": "3003330", "en": "Staying on Good Terms", "ko": "좋은 관계 유지", "status": "reviewed"}
+{"key": "3003331", "en": "A Clean Player", "ko": "깨끗한 사업자", "status": "reviewed"}
+{"key": "3002119", "en": "Not Just One Mistake", "ko": "한 번의 실수가 아니다", "status": "reviewed"}
+{"key": "3002120", "en": "CSI Arctic", "ko": "CSI 북극", "status": "reviewed"}
+{"key": "3002407", "en": "Not Our Choice", "ko": "우리 뜻이 아니다", "status": "reviewed"}
+{"key": "3002406", "en": "Control Is Better", "ko": "확인하는 게 낫다", "status": "reviewed"}
+{"key": "3003144", "en": "We're Watching You", "ko": "지켜보고 있다", "status": "reviewed"}
+{"key": "3002123", "en": "We're Watching You", "ko": "지켜보고 있다", "status": "reviewed"}
+{"key": "3003164", "en": "Antifreeze Shortage", "ko": "부동액 부족", "status": "reviewed"}
+{"key": "3002124", "en": "Antifreeze Shortage", "ko": "부동액 부족", "status": "reviewed"}
+{"key": "3002125", "en": "Self-Defense", "ko": "자기방어", "status": "reviewed"}
+{"key": "3002126", "en": "Devil and the Deep Blue Sea", "ko": "악마와 깊은 바다 사이", "status": "reviewed"}
+{"key": "3002127", "en": "Arctic Atlantis", "ko": "북극의 아틀란티스", "status": "reviewed"}
+{"key": "3002128", "en": "Disturbances", "ko": "소란", "status": "reviewed"}
+{"key": "3002129", "en": "Small Mercies", "ko": "불행 중 다행", "status": "reviewed"}
+{"key": "3002130", "en": "On Some Mysterious List", "ko": "수상한 명단", "status": "reviewed"}
+{"key": "3002131", "en": "Species Protection", "ko": "종 보호", "status": "reviewed"}
+{"key": "3002132", "en": "Ransom", "ko": "몸값", "status": "reviewed"}
+{"key": "3002133", "en": "Industry Espionage", "ko": "산업 스파이", "status": "reviewed"}
+{"key": "3002134", "en": "Walking on Eggshells", "ko": "살얼음판", "status": "reviewed"}
+{"key": "3002135", "en": "Preventing Leaks", "ko": "유출 방지", "status": "reviewed"}
+{"key": "3002136", "en": "Mind The Catch Limit", "ko": "어획 한도 준수", "status": "reviewed"}
+{"key": "3002510", "en": "Hostage-Taking", "ko": "인질극", "status": "reviewed"}
+{"key": "3002511", "en": "Wiretapped", "ko": "도청", "status": "reviewed"}
+{"key": "3003282", "en": "Hostage-Taking", "ko": "인질극", "status": "reviewed"}
+{"key": "3003283", "en": "Wiretapped", "ko": "도청", "status": "reviewed"}
+{"key": "3002515", "en": "A Truth Unspoken", "ko": "말하지 않은 진실", "status": "reviewed"}
+{"key": "3003165", "en": "A Fair Warning", "ko": "미리 하는 경고", "status": "reviewed"}
+{"key": "3002517", "en": "A Fair Warning", "ko": "미리 하는 경고", "status": "reviewed"}
+{"key": "3002518", "en": "Peace to Pieces", "ko": "산산조각 난 평화", "status": "reviewed"}
+{"key": "3002519", "en": "An Unadorned Answer", "ko": "꾸밈없는 대답", "status": "reviewed"}
+{"key": "3002520", "en": "Hands Off", "ko": "손대지 마", "status": "reviewed"}
+{"key": "3002521", "en": "Sowing a Minefield", "ko": "기뢰밭 만들기", "status": "reviewed"}
+{"key": "3002525", "en": "Right Where It Belongs", "ko": "있어야 할 곳으로", "status": "reviewed"}
+{"key": "3002527", "en": "Wrong Place, Wrong Time", "ko": "하필 그때 그곳에", "status": "reviewed"}
+{"key": "3002528", "en": "Clearing the Memory", "ko": "기억 지우기", "status": "reviewed"}
+{"key": "3002529", "en": "For the Revolution", "ko": "혁명을 위하여", "status": "reviewed"}
+{"key": "3002137", "en": "Lost in Transaction", "ko": "거래 중 분실", "status": "reviewed"}
+{"key": "3002138", "en": "Scientific Inquiry", "ko": "과학적 탐구", "status": "reviewed"}
+{"key": "3003284", "en": "Lost in Transaction", "ko": "거래 중 분실", "status": "reviewed"}
+{"key": "3003285", "en": "Scientific Inquiry", "ko": "과학적 탐구", "status": "reviewed"}
+{"key": "3003332", "en": "Lost in Transaction", "ko": "거래 중 분실", "status": "reviewed"}
+{"key": "3003333", "en": "Scientific Inquiry", "ko": "과학적 탐구", "status": "reviewed"}
+{"key": "3002139", "en": "Schrödinger", "ko": "슈뢰딩거", "status": "reviewed"}
+{"key": "3002140", "en": "Cleaning up the Experiment", "ko": "실험 뒷정리", "status": "reviewed"}
+{"key": "3002409", "en": "Brownie Points", "ko": "점수 따기", "status": "reviewed"}
+{"key": "3002408", "en": "Context Is Everything", "ko": "맥락이 전부다", "status": "reviewed"}
+{"key": "3003146", "en": "Careful, Fragile", "ko": "깨지기 쉬움, 취급 주의", "status": "reviewed"}
+{"key": "3002143", "en": "Careful, Fragile", "ko": "깨지기 쉬움, 취급 주의", "status": "reviewed"}
+{"key": "3003166", "en": "Second Opinion", "ko": "다른 전문가의 소견", "status": "reviewed"}
+{"key": "3002144", "en": "Second Opinion", "ko": "다른 전문가의 소견", "status": "reviewed"}
+{"key": "3002145", "en": "Empirical Studies", "ko": "실증 연구", "status": "reviewed"}
+{"key": "3002146", "en": "Hypothesis 332-delta", "ko": "가설 332-델타", "status": "reviewed"}
+{"key": "3002147", "en": "The Prycomber Triangle", "ko": "프라이콤버 삼각지대", "status": "reviewed"}
+{"key": "3002148", "en": "Bright Light", "ko": "밝은 빛", "status": "reviewed"}
+{"key": "3002149", "en": "Data Privacy", "ko": "데이터 보호", "status": "reviewed"}
+{"key": "3002150", "en": "Tactical Espionage Action", "ko": "전술 첩보 액션", "status": "reviewed"}
+{"key": "3002151", "en": "Yet Another Doctorate", "ko": "박사 학위 하나 더", "status": "reviewed"}
+{"key": "3002152", "en": "First Contact", "ko": "첫 접촉", "status": "reviewed"}
+{"key": "3002153", "en": "Have You Seen This Ship", "ko": "이 함선을 본 적 있나요", "status": "reviewed"}
+{"key": "3002154", "en": "Live Demonstration", "ko": "실시간 시연", "status": "reviewed"}
+{"key": "3002155", "en": "Want You Gone", "ko": "사라져 줘", "status": "reviewed"}
+{"key": "3002156", "en": "Inbox (3141)", "ko": "받은 편지함 (3141)", "status": "reviewed"}
+{"key": "3002157", "en": "Geologist, Not Geographer", "ko": "지리학자 말고 지질학자", "status": "reviewed"}
+{"key": "3002158", "en": "Economic Geology", "ko": "경제 지질학", "status": "reviewed"}
+{"key": "3003286", "en": "Geologist, Not Geographer", "ko": "지리학자 말고 지질학자", "status": "reviewed"}
+{"key": "3003287", "en": "Economic Geology", "ko": "경제 지질학", "status": "reviewed"}
+{"key": "3003334", "en": "Geologist, Not Geographer", "ko": "지리학자 말고 지질학자", "status": "reviewed"}
+{"key": "3003335", "en": "Economic Geology", "ko": "경제 지질학", "status": "reviewed"}
+{"key": "3002159", "en": "Incorrect Delivery", "ko": "오배송", "status": "reviewed"}
+{"key": "3002160", "en": "Shifting the Blame", "ko": "남 탓하기", "status": "reviewed"}
+{"key": "3002411", "en": "Legwork", "ko": "발품", "status": "reviewed"}
+{"key": "3002410", "en": "Asking Nicely", "ko": "정중한 부탁", "status": "reviewed"}
+{"key": "3003147", "en": "Dodging the Fallout", "ko": "낙진 피하기", "status": "reviewed"}
+{"key": "3002163", "en": "Dodging the Fallout", "ko": "낙진 피하기", "status": "reviewed"}
+{"key": "3003167", "en": "Her Pink Slip", "ko": "그녀의 해고 통지서", "status": "reviewed"}
+{"key": "3002164", "en": "Her Pink Slip", "ko": "그녀의 해고 통지서", "status": "reviewed"}
+{"key": "3002165", "en": "Waste Management", "ko": "폐기물 처리", "status": "reviewed"}
+{"key": "3002166", "en": "My Enemy's Enemy", "ko": "적의 적", "status": "reviewed"}
+{"key": "3002167", "en": "Everyone Needs a Hobby", "ko": "누구나 취미는 필요하다", "status": "reviewed"}
+{"key": "3002168", "en": "Exploratory Drilling", "ko": "탐사 시추", "status": "reviewed"}
+{"key": "3002169", "en": "Playing Dirty", "ko": "더러운 수법", "status": "reviewed"}
+{"key": "3002170", "en": "Spying on the Spymaster", "ko": "첩보 대장 염탐", "status": "reviewed"}
+{"key": "3002171", "en": "A Personal Message", "ko": "개인적인 메시지", "status": "reviewed"}
+{"key": "3002172", "en": "Private Sale", "ko": "비공개 판매", "status": "reviewed"}
+{"key": "3002173", "en": "That's Company Property", "ko": "그건 회사 재산입니다", "status": "reviewed"}
+{"key": "3002174", "en": "Mystery Consulting", "ko": "수상한 자문", "status": "reviewed"}
+{"key": "3002175", "en": "Vigilante Justice", "ko": "자경단식 정의", "status": "reviewed"}
+{"key": "3002176", "en": "Leech", "ko": "거머리", "status": "reviewed"}
+{"key": "3002177", "en": "A Simple Request", "ko": "간단한 부탁", "status": "reviewed"}
+{"key": "3002178", "en": "Forgive and Forget", "ko": "용서하고 잊기", "status": "reviewed"}
+{"key": "3003336", "en": "A Simple Request", "ko": "간단한 부탁", "status": "reviewed"}
+{"key": "3003337", "en": "Forgive and Forget", "ko": "용서하고 잊기", "status": "reviewed"}
+{"key": "3002179", "en": "The Highest Compliment", "ko": "최고의 찬사", "status": "reviewed"}
+{"key": "3002180", "en": "Chemical Hazards", "ko": "화학적 위험", "status": "reviewed"}
+{"key": "3002413", "en": "To Good Neighborship", "ko": "좋은 이웃을 위하여", "status": "reviewed"}
+{"key": "3002412", "en": "Saving Money", "ko": "돈 아끼기", "status": "reviewed"}
+{"key": "3003148", "en": "Hunting Renegade Heads", "ko": "변절한 간부 사냥", "status": "reviewed"}
+{"key": "3002183", "en": "Hunting Renegade Heads", "ko": "변절한 간부 사냥", "status": "reviewed"}
+{"key": "3003168", "en": "Social Experiments", "ko": "사회 실험", "status": "reviewed"}
+{"key": "3002184", "en": "Social Experiments", "ko": "사회 실험", "status": "reviewed"}
+{"key": "3003346", "en": "Illegal Excavation", "ko": "불법 발굴", "status": "reviewed"}
+{"key": "3003347", "en": "[GUIDNAME 3003346]", "ko": null, "status": "keep"}
+{"key": "3002185", "en": "Intimidation Tactics", "ko": "위협 전술", "status": "reviewed"}
+{"key": "3002186", "en": "Scrap Traps", "ko": "고철 함정", "status": "reviewed"}
+{"key": "3002187", "en": "Genealogy", "ko": "족보", "status": "reviewed"}
+{"key": "3002188", "en": "With Great Responsibility", "ko": "큰 책임이 따르는 법", "status": "reviewed"}
+{"key": "3002189", "en": "Just Taking What's Ours", "ko": "우리 것을 가져갈 뿐", "status": "reviewed"}
+{"key": "3002190", "en": "The Rightful Owner", "ko": "정당한 주인", "status": "reviewed"}
+{"key": "3002191", "en": "Goodwin's Contacts", "ko": "굿윈의 연줄", "status": "reviewed"}
+{"key": "3002192", "en": "Investing in Hackers", "ko": "해커에 투자하기", "status": "reviewed"}
+{"key": "3002193", "en": "Turning Enemies to Friends", "ko": "적을 친구로", "status": "reviewed"}
+{"key": "3002194", "en": "Employee Enticement", "ko": "직원 빼 오기", "status": "reviewed"}
+{"key": "3002195", "en": "Electric Sheep", "ko": "전기 양", "status": "reviewed"}
+{"key": "3002196", "en": "Having Your Back", "ko": "뒤를 봐 주다", "status": "reviewed"}
+{"key": "3002197", "en": "Goodwin's Envoy", "ko": "굿윈의 특사", "status": "reviewed"}
+{"key": "3002198", "en": "Contingency Plan", "ko": "비상 계획", "status": "reviewed"}
+{"key": "3003288", "en": "Goodwin's Envoy", "ko": "굿윈의 특사", "status": "reviewed"}
+{"key": "3003289", "en": "Contingency Plan", "ko": "비상 계획", "status": "reviewed"}
+{"key": "3003338", "en": "Goodwin's Envoy", "ko": "굿윈의 특사", "status": "reviewed"}
+{"key": "3003339", "en": "Contingency Plan", "ko": "비상 계획", "status": "reviewed"}
+{"key": "3002199", "en": "Blackmail", "ko": "협박", "status": "reviewed"}
+{"key": "3002200", "en": "Roped In", "ko": "말려들다", "status": "reviewed"}
+{"key": "3002415", "en": "Not Playing Along", "ko": "놀아나지 않는다", "status": "reviewed"}
+{"key": "3002414", "en": "Save Face", "ko": "체면 지키기", "status": "reviewed"}
+{"key": "3003149", "en": "Secret Meetings", "ko": "비밀 회동", "status": "reviewed"}
+{"key": "3002203", "en": "Secret Meetings", "ko": "비밀 회동", "status": "reviewed"}
+{"key": "3003169", "en": "High Standards", "ko": "높은 기준", "status": "reviewed"}
+{"key": "3002204", "en": "High Standards", "ko": "높은 기준", "status": "reviewed"}
+{"key": "3002205", "en": "Wrapping Up the Truth", "ko": "진실 덮기", "status": "reviewed"}
+{"key": "3002206", "en": "Mutual Benefit", "ko": "상호 이익", "status": "reviewed"}
+{"key": "3002207", "en": "Secrets Are Forever", "ko": "비밀은 영원하다", "status": "reviewed"}
+{"key": "3002208", "en": "Unconventional Delivery", "ko": "색다른 배송", "status": "reviewed"}
+{"key": "3002209", "en": "The Beaumont Files", "ko": "보몬트 파일", "status": "reviewed"}
+{"key": "3002210", "en": "The Moon Is Not Enough", "ko": "달로는 부족하다", "status": "reviewed"}
+{"key": "3002211", "en": "The Great Firewall", "ko": "만리방화벽", "status": "reviewed"}
+{"key": "3002212", "en": "Orbital Report", "ko": "궤도 보고서", "status": "reviewed"}
+{"key": "3002213", "en": "An Amicable Arrangement", "ko": "원만한 합의", "status": "reviewed"}
+{"key": "3002214", "en": "Witness Protection", "ko": "증인 보호", "status": "reviewed"}
+{"key": "3002215", "en": "Tell No Tales", "ko": "죽은 자는 말이 없다", "status": "reviewed"}
+{"key": "3002216", "en": "Destruction of Evidence", "ko": "증거 인멸", "status": "reviewed"}
+{"key": "3002217", "en": "Yield Increase", "ko": "수확량 증대", "status": "reviewed"}
+{"key": "3002218", "en": "Fertility Map", "ko": "비옥도 지도", "status": "reviewed"}
+{"key": "3003340", "en": "Yield Increase", "ko": "수확량 증대", "status": "reviewed"}
+{"key": "3003341", "en": "Fertility Map", "ko": "비옥도 지도", "status": "reviewed"}
+{"key": "3002219", "en": "Drop and Go", "ko": "내려놓고 가기", "status": "reviewed"}
+{"key": "3002220", "en": "Crash", "ko": "추락", "status": "reviewed"}
+{"key": "3002417", "en": "An Awkward Customer", "ko": "까다로운 고객", "status": "reviewed"}
+{"key": "3002416", "en": "Survival of the Bold", "ko": "대담한 자가 살아남는다", "status": "reviewed"}
+{"key": "3003150", "en": "New Seeds", "ko": "새 씨앗", "status": "reviewed"}
+{"key": "3002223", "en": "New Seeds", "ko": "새 씨앗", "status": "reviewed"}
+{"key": "3003170", "en": "Second Chance", "ko": "두 번째 기회", "status": "reviewed"}
+{"key": "3002224", "en": "Second Chance", "ko": "두 번째 기회", "status": "reviewed"}
+{"key": "3003348", "en": "Genetic Engineering", "ko": "유전자 조작", "status": "reviewed"}
+{"key": "3003349", "en": "[GUIDNAME 3003348]", "ko": null, "status": "keep"}
+{"key": "3002225", "en": "Dirty Work", "ko": "더러운 일", "status": "reviewed"}
+{"key": "3002226", "en": "Drastic Measures", "ko": "극단적인 조치", "status": "reviewed"}
+{"key": "3002227", "en": "It Concerns All Of Us", "ko": "모두의 문제", "status": "reviewed"}
+{"key": "3002228", "en": "An Eye on the Water", "ko": "바다를 주시하라", "status": "reviewed"}
+{"key": "3002229", "en": "The Lazarus Project", "ko": "라자루스 프로젝트", "status": "reviewed"}
+{"key": "3002230", "en": "The Grass on the Other Side", "ko": "남의 떡", "status": "reviewed"}
+{"key": "3002231", "en": "Say Go to GMO", "ko": "GMO에 찬성을", "status": "reviewed"}
+{"key": "3002232", "en": "Hazardous Delivery", "ko": "위험한 배송", "status": "reviewed"}
+{"key": "3002233", "en": "In the Garden of Science", "ko": "과학의 정원에서", "status": "reviewed"}
+{"key": "3002234", "en": "Bacterial Cultures", "ko": "세균 배양", "status": "reviewed"}
+{"key": "3002235", "en": "Solar Power Demonstration", "ko": "태양광 시연", "status": "reviewed"}
+{"key": "3002236", "en": "Picking on the Market Leader", "ko": "업계 1위 괴롭히기", "status": "reviewed"}
+{"key": "3002237", "en": "Late for Coffee", "ko": "커피 시간에 지각", "status": "reviewed"}
+{"key": "3002238", "en": "Scatterbrain", "ko": "덜렁이", "status": "reviewed"}
+{"key": "3002239", "en": "Better Late Than Never", "ko": "늦어도 안 하는 것보단 낫다", "status": "reviewed"}
+{"key": "3002240", "en": "Just a Routine Check", "ko": "그냥 정기 점검", "status": "reviewed"}
+{"key": "3002419", "en": "Your Good Name", "ko": "좋은 평판", "status": "reviewed"}
+{"key": "3002418", "en": "No More Outsourcing", "ko": "외주는 이제 그만", "status": "reviewed"}
+{"key": "3003151", "en": "Unwanted Overtime", "ko": "원치 않는 초과 근무", "status": "reviewed"}
+{"key": "3002243", "en": "Unwanted Overtime", "ko": "원치 않는 초과 근무", "status": "reviewed"}
+{"key": "3003171", "en": "Short of Expectations", "ko": "기대 이하", "status": "reviewed"}
+{"key": "3002244", "en": "Short of Expectations", "ko": "기대 이하", "status": "reviewed"}
+{"key": "3002245", "en": "Scare Tactics", "ko": "겁주기 작전", "status": "reviewed"}
+{"key": "3002246", "en": "The Best Defense", "ko": "최선의 방어", "status": "reviewed"}
+{"key": "3002247", "en": "Anti-Theft Devices", "ko": "도난 방지 장치", "status": "reviewed"}
+{"key": "3002248", "en": "Blackout", "ko": "정전", "status": "reviewed"}
+{"key": "3002249", "en": "Mind Your Goods", "ko": "물품 잘 챙기세요", "status": "reviewed"}
+{"key": "3002250", "en": "Follow the Instructions", "ko": "설명서대로", "status": "reviewed"}
+{"key": "3002251", "en": "Trade Secrets", "ko": "영업 비밀", "status": "reviewed"}
+{"key": "3002252", "en": "Past the Deadline", "ko": "마감 초과", "status": "reviewed"}
+{"key": "3002253", "en": "Tough Competition", "ko": "치열한 경쟁", "status": "reviewed"}
+{"key": "3002254", "en": "No Routine Maintenance", "ko": "정기 정비 없음", "status": "reviewed"}
+{"key": "3002255", "en": "Wake-up Call", "ko": "경종", "status": "reviewed"}
+{"key": "3002256", "en": "Shooting Cans", "ko": "깡통 쏘기", "status": "reviewed"}
+{"key": "3002257", "en": "Employee of the Month", "ko": "이달의 직원", "status": "reviewed"}
+{"key": "3002258", "en": "Handle With Care", "ko": "취급 주의", "status": "reviewed"}
+{"key": "3002259", "en": "Ulterior Motives", "ko": "속셈", "status": "reviewed"}
+{"key": "3002260", "en": "Lacking Experience", "ko": "경험 부족", "status": "reviewed"}
+{"key": "3002421", "en": "Public Relations", "ko": "홍보", "status": "reviewed"}
+{"key": "3002420", "en": "Express Shipping", "ko": "특급 배송", "status": "reviewed"}
+{"key": "3003152", "en": "On-Site Inspection", "ko": "현장 점검", "status": "reviewed"}
+{"key": "3002263", "en": "On-Site Inspection", "ko": "현장 점검", "status": "reviewed"}
+{"key": "3003172", "en": "Legal Loopholes", "ko": "법의 허점", "status": "reviewed"}
+{"key": "3002264", "en": "Legal Loopholes", "ko": "법의 허점", "status": "reviewed"}
+{"key": "3002265", "en": "On The Safe Side", "ko": "만일에 대비해", "status": "reviewed"}
+{"key": "3002266", "en": "Protecting the Lines", "ko": "노선 보호", "status": "reviewed"}
+{"key": "3002267", "en": "Mysterious Benefactor", "ko": "수수께끼의 후원자", "status": "reviewed"}
+{"key": "3002268", "en": "Forgot Something", "ko": "뭘 잊었더라", "status": "reviewed"}
+{"key": "3002269", "en": "Irreplacable Goods", "ko": "대체할 수 없는 물품", "status": "reviewed"}
+{"key": "3002270", "en": "Domino Effect", "ko": "도미노 효과", "status": "reviewed"}
+{"key": "3002271", "en": "Is It Sunday Already", "ko": "벌써 일요일이야?", "status": "reviewed"}
+{"key": "3002272", "en": "Don't Tell My Boss", "ko": "상사한테는 비밀", "status": "reviewed"}
+{"key": "3002273", "en": "Shiny Things", "ko": "반짝이는 것들", "status": "reviewed"}
+{"key": "3002274", "en": "Dangerous Holidays", "ko": "위험한 휴가", "status": "reviewed"}
+{"key": "3002275", "en": "The Drill", "ko": "훈련", "status": "reviewed"}
+{"key": "3002276", "en": "Bomb Alarm", "ko": "폭탄 경보", "status": "reviewed"}
+{"key": "3002277", "en": "Labor Piracy", "ko": "인력 빼돌리기", "status": "reviewed"}
+{"key": "3002278", "en": "No Tracking Number", "ko": "송장 번호 없음", "status": "reviewed"}
+{"key": "3002279", "en": "Illogical Logistics", "ko": "비논리적인 물류", "status": "reviewed"}
+{"key": "3002280", "en": "Crate Overboard", "ko": "상자가 물에 빠졌다", "status": "reviewed"}
+{"key": "3002423", "en": "Retrospect Approval", "ko": "사후 승인", "status": "reviewed"}
+{"key": "3002422", "en": "Public Appearance", "ko": "공식 석상", "status": "reviewed"}
+{"key": "3003153", "en": "I Want to See the Manager", "ko": "책임자 나오라 그래", "status": "reviewed"}
+{"key": "3002283", "en": "I Want To See The Manager", "ko": "책임자 나오라 그래", "status": "reviewed"}
+{"key": "3003173", "en": "You Get What You Pay For", "ko": "싼 게 비지떡", "status": "reviewed"}
+{"key": "3002284", "en": "You Get What You Pay For", "ko": "싼 게 비지떡", "status": "reviewed"}
+{"key": "3002285", "en": "Controlled Demolition", "ko": "통제 폭파", "status": "reviewed"}
+{"key": "3002286", "en": "Counter-Strategies", "ko": "대응 전략", "status": "reviewed"}
+{"key": "3002287", "en": "Riding the Waves", "ko": "파도 타기", "status": "reviewed"}
+{"key": "3002288", "en": "A Glance at the Past", "ko": "과거를 엿보다", "status": "reviewed"}
+{"key": "3002289", "en": "Don't Lose Your Shirt", "ko": "알거지 되지 않기", "status": "reviewed"}
+{"key": "3002290", "en": "A Sneak Peak", "ko": "살짝 엿보기", "status": "reviewed"}
+{"key": "3002291", "en": "Who Says Lobbyism", "ko": "누가 로비래", "status": "reviewed"}
+{"key": "3002292", "en": "Behind Closed Doors", "ko": "밀실에서", "status": "reviewed"}
+{"key": "3002293", "en": "Con Artistry", "ko": "사기술", "status": "reviewed"}
+{"key": "3002294", "en": "Just a Friendly Chat", "ko": "그냥 친근한 대화", "status": "reviewed"}
+{"key": "3002295", "en": "A Lasting Impression", "ko": "깊은 인상", "status": "reviewed"}
+{"key": "3002296", "en": "An Economical Decision", "ko": "경제적인 결정", "status": "reviewed"}
+{"key": "3002297", "en": "Travelling with Style", "ko": "품격 있는 여행", "status": "reviewed"}
+{"key": "3002298", "en": "Examination Passed", "ko": "검사 통과", "status": "reviewed"}
+{"key": "3002299", "en": "Lost in Transportation", "ko": "운송 중 분실", "status": "reviewed"}
+{"key": "3002300", "en": "Investment Revoked", "ko": "투자 철회", "status": "reviewed"}
+{"key": "3002425", "en": "Overnight Shipping", "ko": "익일 배송", "status": "reviewed"}
+{"key": "3002424", "en": "Now Convince Me", "ko": "자, 날 설득해 봐요", "status": "reviewed"}
+{"key": "3003154", "en": "Yacht Shopping", "ko": "요트 쇼핑", "status": "reviewed"}
+{"key": "3002303", "en": "Yacht Shopping", "ko": "요트 쇼핑", "status": "reviewed"}
+{"key": "3003174", "en": "The Siren Calls", "ko": "세이렌의 부름", "status": "reviewed"}
+{"key": "3002304", "en": "The Siren Calls", "ko": "세이렌의 부름", "status": "reviewed"}
+{"key": "3002305", "en": "Looked Better On Paper", "ko": "서류상으론 좋아 보였는데", "status": "reviewed"}
+{"key": "3002306", "en": "Bad for Business", "ko": "사업에 해롭다", "status": "reviewed"}
+{"key": "3002307", "en": "Dealing in Antiques", "ko": "골동품 거래", "status": "reviewed"}
+{"key": "3002308", "en": "Scant Evidence", "ko": "부족한 증거", "status": "reviewed"}
+{"key": "3002309", "en": "Testing the Waters", "ko": "간 보기", "status": "reviewed"}
+{"key": "3002310", "en": "Unannounced Inspection", "ko": "불시 점검", "status": "reviewed"}
+{"key": "3002311", "en": "The Right to Privacy", "ko": "사생활의 권리", "status": "reviewed"}
+{"key": "3002312", "en": "No Internal Competition", "ko": "내부 경쟁 금지", "status": "reviewed"}
+{"key": "3002313", "en": "Caught in the Trap", "ko": "덫에 걸리다", "status": "reviewed"}
+{"key": "3002314", "en": "Ignoring Orders", "ko": "명령 무시", "status": "reviewed"}
+{"key": "3002315", "en": "In the Mood of Parting", "ko": "작별 분위기", "status": "reviewed"}
+{"key": "3002316", "en": "The New Golf", "ko": "새로운 골프", "status": "reviewed"}
+{"key": "3002317", "en": "Lost in the White", "ko": "하얀 세상에서 길을 잃다", "status": "reviewed"}
+{"key": "3002318", "en": "Scattered with the Wind", "ko": "바람에 흩어지다", "status": "reviewed"}
+{"key": "3002319", "en": "A Case of Fly-Tipping", "ko": "불법 투기 사건", "status": "reviewed"}
+{"key": "3002320", "en": "Picking Up the Slack", "ko": "빈자리 메우기", "status": "reviewed"}
+{"key": "3002427", "en": "Supply Requirements", "ko": "보급 요건", "status": "reviewed"}
+{"key": "3002426", "en": "Nature's Power", "ko": "자연의 힘", "status": "reviewed"}
+{"key": "3003155", "en": "Moral Obligations", "ko": "도덕적 의무", "status": "reviewed"}
+{"key": "3002323", "en": "Moral Obligations", "ko": "도덕적 의무", "status": "reviewed"}
+{"key": "3003175", "en": "Beginner's Mistake", "ko": "초보자의 실수", "status": "reviewed"}
+{"key": "3002324", "en": "Beginner's Mistake", "ko": "초보자의 실수", "status": "reviewed"}
+{"key": "3002325", "en": "Sinking for Science", "ko": "과학을 위한 침몰", "status": "reviewed"}
+{"key": "3002326", "en": "Creative Recycling", "ko": "창의적인 재활용", "status": "reviewed"}
+{"key": "3002327", "en": "Below Sea Level", "ko": "해수면 아래", "status": "reviewed"}
+{"key": "3002328", "en": "A Precarious Mystery", "ko": "위태로운 수수께끼", "status": "reviewed"}
+{"key": "3002329", "en": "You Bet", "ko": "당연하지", "status": "reviewed"}
+{"key": "3002330", "en": "Save the Whales", "ko": "고래를 구하라", "status": "reviewed"}
+{"key": "3002331", "en": "An Exception", "ko": "예외", "status": "reviewed"}
+{"key": "3002332", "en": "Black Market", "ko": "암시장", "status": "reviewed"}
+{"key": "3002333", "en": "Hold It Right There", "ko": "거기 멈춰", "status": "reviewed"}
+{"key": "3002334", "en": "Valuable Data", "ko": "귀중한 데이터", "status": "reviewed"}
+{"key": "3002335", "en": "Not Alone", "ko": "혼자가 아니다", "status": "reviewed"}
+{"key": "3002336", "en": "Drawing the Line", "ko": "선 긋기", "status": "reviewed"}
+{"key": "3002337", "en": "Time Is an Issue", "ko": "시간이 문제다", "status": "reviewed"}
+{"key": "3002338", "en": "Data Retrieval", "ko": "데이터 회수", "status": "reviewed"}
+{"key": "3002339", "en": "Domestic Shipping", "ko": "국내 배송", "status": "reviewed"}
+{"key": "3002340", "en": "An Unsatisfied Customer", "ko": "불만족한 고객", "status": "reviewed"}
+{"key": "3002429", "en": "Experiments, Experiments", "ko": "실험, 또 실험", "status": "reviewed"}
+{"key": "3002428", "en": "Employee Discount", "ko": "직원 할인", "status": "reviewed"}
+{"key": "3003156", "en": "Playing It Safe", "ko": "안전제일", "status": "reviewed"}
+{"key": "3002343", "en": "Playing It Safe", "ko": "안전제일", "status": "reviewed"}
+{"key": "3003176", "en": "Waste Not, Want Not", "ko": "아껴야 잘산다", "status": "reviewed"}
+{"key": "3002344", "en": "Waste Not, Want Not", "ko": "아껴야 잘산다", "status": "reviewed"}
+{"key": "3002345", "en": "Temperature Stress Test", "ko": "온도 스트레스 시험", "status": "reviewed"}
+{"key": "3002346", "en": "Warning Beacon", "ko": "경고 신호기", "status": "reviewed"}
+{"key": "3002347", "en": "Extinction Prevention", "ko": "멸종 방지", "status": "reviewed"}
+{"key": "3002348", "en": "Unsafe Storage", "ko": "위험한 보관", "status": "reviewed"}
+{"key": "3002349", "en": "Radiation Protection", "ko": "방사선 방호", "status": "reviewed"}
+{"key": "3002350", "en": "Science Gone too Far", "ko": "도를 넘은 과학", "status": "reviewed"}
+{"key": "3002351", "en": "Touch Me Not", "ko": "건드리지 마시오", "status": "reviewed"}
+{"key": "3002352", "en": "Declared as Gifts", "ko": "선물로 신고됨", "status": "reviewed"}
+{"key": "3002353", "en": "Tampering with Statistics", "ko": "통계 조작", "status": "reviewed"}
+{"key": "3002354", "en": "Overprotective", "ko": "과잉보호", "status": "reviewed"}
+{"key": "3002355", "en": "Practical Survey", "ko": "현장 조사", "status": "reviewed"}
+{"key": "3002356", "en": "Preemptive Strike", "ko": "선제공격", "status": "reviewed"}
+{"key": "3002357", "en": "Gasping for Air", "ko": "숨이 턱턱", "status": "reviewed"}
+{"key": "3002358", "en": "Not That Kind of Boom", "ko": "그런 펑 말고", "status": "reviewed"}
+{"key": "3002359", "en": "Keeping the Tallies", "ko": "수량 집계", "status": "reviewed"}
+{"key": "3002360", "en": "Tough Schedules", "ko": "빡빡한 일정", "status": "reviewed"}
+{"key": "3002431", "en": "The Poor and the Hunted", "ko": "가난하고 쫓기는 자들", "status": "reviewed"}
+{"key": "3002430", "en": "Bare Necessities", "ko": "최소한의 필수품", "status": "reviewed"}
+{"key": "3003157", "en": "Don't Panic", "ko": "당황하지 마", "status": "reviewed"}
+{"key": "3002363", "en": "Don't Panic", "ko": "당황하지 마", "status": "reviewed"}
+{"key": "3003177", "en": "Fueled by Determination", "ko": "결의로 달린다", "status": "reviewed"}
+{"key": "3002364", "en": "Fueled by Determination", "ko": "결의로 달린다", "status": "reviewed"}
+{"key": "3002365", "en": "Rigged", "ko": "조작된 판", "status": "reviewed"}
+{"key": "3002366", "en": "Making Way", "ko": "길 트기", "status": "reviewed"}
+{"key": "3002367", "en": "Mind Your Step", "ko": "발밑 조심", "status": "reviewed"}
+{"key": "3002368", "en": "The Invisible Enemy", "ko": "보이지 않는 적", "status": "reviewed"}
+{"key": "3002369", "en": "Taking What They Can Get", "ko": "닥치는 대로", "status": "reviewed"}
+{"key": "3002370", "en": "Fighting over Scraps", "ko": "부스러기 다툼", "status": "reviewed"}
+{"key": "3002371", "en": "Negotiating With Terrorists", "ko": "테러리스트와의 협상", "status": "reviewed"}
+{"key": "3002372", "en": "An Act of Solidarity", "ko": "연대의 행동", "status": "reviewed"}
+{"key": "3002373", "en": "Deadly Vacation", "ko": "죽음의 휴가", "status": "reviewed"}
+{"key": "3002374", "en": "Enforcing the Law", "ko": "법 집행", "status": "reviewed"}
+{"key": "3002375", "en": "Space Jam", "ko": "스페이스 잼", "status": "reviewed"}
+{"key": "3002376", "en": "No Way Around It", "ko": "피할 길 없음", "status": "reviewed"}
+{"key": "3002377", "en": "Moonwalk", "ko": "문워크", "status": "reviewed"}
+{"key": "3002378", "en": "Flying Apart", "ko": "산산조각", "status": "reviewed"}
+{"key": "3002379", "en": "Post-Haste", "ko": "초특급", "status": "reviewed"}
+{"key": "3002380", "en": "The Spoils of War", "ko": "전리품", "status": "reviewed"}
+{"key": "3002433", "en": "We've Got It", "ko": "우리가 맡지", "status": "reviewed"}
+{"key": "3002432", "en": "Human Contact", "ko": "사람의 온기", "status": "reviewed"}
+{"key": "3003158", "en": "Show Your Presence", "ko": "존재감 과시", "status": "reviewed"}
+{"key": "3002383", "en": "Show Your Presence", "ko": "존재감 과시", "status": "reviewed"}
+{"key": "3003178", "en": "Slowed Down", "ko": "발이 묶이다", "status": "reviewed"}
+{"key": "3002384", "en": "Slowed Down", "ko": "발이 묶이다", "status": "reviewed"}
+{"key": "3002385", "en": "Shoot First, Salvage Later", "ko": "먼저 쏘고 나중에 줍기", "status": "reviewed"}
+{"key": "3002386", "en": "Red Moon", "ko": "붉은 달", "status": "reviewed"}
+{"key": "3002387", "en": "Ready for the Taking", "ko": "가져가기만 하면 돼", "status": "reviewed"}
+{"key": "3002388", "en": "Backfired", "ko": "역효과", "status": "reviewed"}
+{"key": "3002389", "en": "On Eye Level", "ko": "대등하게", "status": "reviewed"}
+{"key": "3002390", "en": "It's Ours Now", "ko": "이제 우리 거다", "status": "reviewed"}
+{"key": "3002391", "en": "On Safe Paths", "ko": "안전한 길로", "status": "reviewed"}
+{"key": "3002392", "en": "Keeping Quiet", "ko": "입 다물기", "status": "reviewed"}
+{"key": "3002393", "en": "Know Your Enemy", "ko": "적을 알라", "status": "reviewed"}
+{"key": "3002394", "en": "Lost in the Grey", "ko": "잿빛 속에서 길을 잃다", "status": "reviewed"}
+{"key": "3002395", "en": "We Take It Seriously", "ko": "우린 진지하다", "status": "reviewed"}
+{"key": "3002396", "en": "No One Will Hear You", "ko": "아무도 듣지 못한다", "status": "reviewed"}

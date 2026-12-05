@@ -1,0 +1,552 @@
+{"key": "106009", "en": "Construction options expanded.", "ko": "건설 선택지 확대.", "status": "reviewed"}
+{"key": "106010", "en": "New blueprints ready for implementation.", "ko": "새 설계도 적용 준비 완료.", "status": "reviewed"}
+{"key": "106011", "en": "Construction of new building types possible.", "ko": "새로운 종류의 건물 건설 가능.", "status": "reviewed"}
+{"key": "106012", "en": "Corporation value has risen.", "ko": "기업 가치가 상승했습니다.", "status": "reviewed"}
+{"key": "106013", "en": "Your global market share has increased.", "ko": "세계 시장 점유율이 증가했습니다.", "status": "reviewed"}
+{"key": "106014", "en": "Business successes multiplying.", "ko": "사업 성과가 늘고 있습니다.", "status": "reviewed"}
+{"key": "106015", "en": "Company stocks advance in price.", "ko": "회사 주가 상승.", "status": "reviewed"}
+{"key": "106016", "en": "Competitive edge sharpened.", "ko": "경쟁 우위 강화.", "status": "reviewed"}
+{"key": "106017", "en": "Company trademarks grow in popularity.", "ko": "회사 상표의 인기가 높아지고 있습니다.", "status": "reviewed"}
+{"key": "106018", "en": "New level of success reached.", "ko": "새로운 성공 단계에 도달했습니다.", "status": "reviewed"}
+{"key": "106019", "en": "Registered under new name.", "ko": "새 이름으로 등록되었습니다.", "status": "reviewed"}
+{"key": "106020", "en": "Influence increases to new level.", "ko": "영향력이 새 단계로 올라갔습니다.", "status": "reviewed"}
+{"key": "109090", "en": "Corporation label adapted to reflect economic power.", "ko": "경제력에 맞게 기업 명칭을 조정했습니다.", "status": "reviewed"}
+{"key": "106021", "en": "Prices for monitored goods lowered.", "ko": "감시 대상 물품의 가격 하락.", "status": "reviewed"}
+{"key": "106022", "en": "Report on monitored goods: Prices at new low.", "ko": "감시 대상 물품 보고: 가격 최저치 경신.", "status": "reviewed"}
+{"key": "106023", "en": "Important. World market lists low prices.", "ko": "중요. 세계 시장에 낮은 가격이 나왔습니다.", "status": "reviewed"}
+{"key": "106026", "en": "Prices for monitored goods rise.", "ko": "감시 대상 물품의 가격 상승.", "status": "reviewed"}
+{"key": "106027", "en": "Shortage of goods have forced up prices.", "ko": "물품 부족으로 가격이 올랐습니다.", "status": "reviewed"}
+{"key": "106033", "en": "Market trend indicates price increase for monitored goods.", "ko": "시장 동향상 감시 대상 물품의 가격 상승이 예상됩니다.", "status": "reviewed"}
+{"key": "106042", "en": "Warning. Energy shortage.", "ko": "경고. 에너지 부족.", "status": "reviewed"}
+{"key": "106043", "en": "Warning. Energy grid overload.", "ko": "경고. 에너지망 과부하.", "status": "reviewed"}
+{"key": "106044", "en": "Warning. Energy scarcity.", "ko": "경고. 에너지 고갈.", "status": "reviewed"}
+{"key": "106045", "en": "Warning. Energy demand too high. Countermeasures recommended.", "ko": "경고. 에너지 수요 과다. 대응 조치를 권장합니다.", "status": "reviewed"}
+{"key": "106046", "en": "Warning. Energy demand can no longer be met.", "ko": "경고. 에너지 수요를 더 이상 충족할 수 없습니다.", "status": "reviewed"}
+{"key": "106048", "en": "Warning. Workforce too low to meet production quota.", "ko": "경고. 노동력이 부족해 생산 할당량을 채울 수 없습니다.", "status": "reviewed"}
+{"key": "106049", "en": "Warning. Facilities require additional manpower.", "ko": "경고. 시설에 추가 인력이 필요합니다.", "status": "reviewed"}
+{"key": "106050", "en": "Warning. Human resources insufficient.", "ko": "경고. 인적 자원 부족.", "status": "reviewed"}
+{"key": "106051", "en": "Attention. Expansion of workforce recommended.", "ko": "주의. 노동력 확충을 권장합니다.", "status": "reviewed"}
+{"key": "106052", "en": "Attention. Staff shortage slowing down production.", "ko": "주의. 인력 부족으로 생산이 느려지고 있습니다.", "status": "reviewed"}
+{"key": "106053", "en": "Attention. Workforce too low to meet production requirements.", "ko": "주의. 노동력이 부족해 생산 요구량을 채울 수 없습니다.", "status": "reviewed"}
+{"key": "106054", "en": "Attention. Insufficient supply of goods for processing.", "ko": "주의. 가공할 물품의 공급이 부족합니다.", "status": "reviewed"}
+{"key": "106055", "en": "Production delay registered. Cause: Material shortage.", "ko": "생산 지연 감지. 원인: 자재 부족.", "status": "reviewed"}
+{"key": "106056", "en": "Warning. Production facilities undersupplied.", "ko": "경고. 생산 시설 공급 부족.", "status": "reviewed"}
+{"key": "106058", "en": "Warning. Unfullfilled demand for specific consumer products.", "ko": "경고. 특정 소비재의 수요가 충족되지 않고 있습니다.", "status": "reviewed"}
+{"key": "106059", "en": "Attention. Underprovision of specific consumer goods detected.", "ko": "주의. 특정 소비재의 공급 부족 감지.", "status": "reviewed"}
+{"key": "106060", "en": "Consumer analyses show unfulfilled demand for specific commodities.", "ko": "소비자 분석 결과, 특정 상품의 수요가 충족되지 않고 있습니다.", "status": "reviewed"}
+{"key": "106062", "en": "Logistics network overburdened.", "ko": "물류망 과부하.", "status": "reviewed"}
+{"key": "106063", "en": "Goods transport facing delays. Cause: Transporter shortage.", "ko": "물품 운송 지연. 원인: 수송선 부족.", "status": "reviewed"}
+{"key": "106065", "en": "Attention. Lack of transporters impairing production.", "ko": "주의. 수송선이 부족해 생산에 지장이 있습니다.", "status": "reviewed"}
+{"key": "106082", "en": "Connected.", "ko": "연결됨.", "status": "reviewed"}
+{"key": "106083", "en": "Online.", "ko": "온라인.", "status": "reviewed"}
+{"key": "106084", "en": "Connection established. Online functions accessible.", "ko": "연결되었습니다. 온라인 기능을 이용할 수 있습니다.", "status": "reviewed"}
+{"key": "106085", "en": "Disconnected.", "ko": "연결 끊김.", "status": "reviewed"}
+{"key": "106086", "en": "Offline.", "ko": "오프라인.", "status": "reviewed"}
+{"key": "106087", "en": "Not connected. Online functions unavailable.", "ko": "연결되지 않았습니다. 온라인 기능을 이용할 수 없습니다.", "status": "reviewed"}
+{"key": "108068", "en": "Signature verified. Sector ready for settlement.", "ko": "서명 확인. 섹터 정착 준비 완료.", "status": "reviewed"}
+{"key": "108069", "en": "Conveyance of new sector completed.", "ko": "새 섹터 양도 완료.", "status": "reviewed"}
+{"key": "108070", "en": "New Arctic sector available.", "ko": "새 북극 섹터 이용 가능.", "status": "reviewed"}
+{"key": "108071", "en": "Additonal Polar sector accessible.", "ko": "추가 극지 섹터 진입 가능.", "status": "reviewed"}
+{"key": "108072", "en": "New moon settlement territory accessible.", "ko": "새 달 정착지 영역 진입 가능.", "status": "reviewed"}
+{"key": "108073", "en": "New Moon territory transferred to your ownership.", "ko": "새 달 영역의 소유권이 귀사로 이전되었습니다.", "status": "reviewed"}
+{"key": "108074", "en": "New Tundra sector accessible.", "ko": "새 툰드라 섹터 진입 가능.", "status": "reviewed"}
+{"key": "108075", "en": "Additional Tundra sector opened.", "ko": "추가 툰드라 섹터 개방.", "status": "reviewed"}
+{"key": "108076", "en": "New Mars territory available.", "ko": "새 화성 영역 이용 가능.", "status": "reviewed"}
+{"key": "108077", "en": "New Mars territory accessible.", "ko": "새 화성 영역 진입 가능.", "status": "reviewed"}
+{"key": "108095", "en": "Transfer of sector ownership concluded.", "ko": "섹터 소유권 이전 완료.", "status": "reviewed"}
+{"key": "108096", "en": "Corporate branch established.", "ko": "기업 지사 설립.", "status": "reviewed"}
+{"key": "108097", "en": "Sector converted to corporate property.", "ko": "섹터가 기업 자산으로 전환되었습니다.", "status": "reviewed"}
+{"key": "108098", "en": "New island occupied.", "ko": "새 섬 점유.", "status": "reviewed"}
+{"key": "108099", "en": "New settlement established.", "ko": "새 정착지 설립.", "status": "reviewed"}
+{"key": "108100", "en": "Construction area claimed.", "ko": "건설 구역 확보.", "status": "reviewed"}
+{"key": "108101", "en": "New arctic island ready for settlment.", "ko": "새 북극 섬 정착 준비 완료.", "status": "reviewed"}
+{"key": "108102", "en": "Arctic branch founded.", "ko": "북극 지사 설립.", "status": "reviewed"}
+{"key": "108103", "en": "Occupation of arctic island completed.", "ko": "북극 섬 점유 완료.", "status": "reviewed"}
+{"key": "108105", "en": "New crater occupied.", "ko": "새 크레이터 점유.", "status": "reviewed"}
+{"key": "108104", "en": "Lunar warehouse connected to crater.", "ko": "달 창고가 크레이터에 연결되었습니다.", "status": "reviewed"}
+{"key": "108106", "en": "Crater now accessible.", "ko": "크레이터 진입 가능.", "status": "reviewed"}
+{"key": "108107", "en": "New Mars colony established.", "ko": "새 화성 식민지 설립.", "status": "reviewed"}
+{"key": "108108", "en": "Mars plateau claimed.", "ko": "화성 고원 확보.", "status": "reviewed"}
+{"key": "108109", "en": "Mars colonization area expanded.", "ko": "화성 식민 구역 확장.", "status": "reviewed"}
+{"key": "108110", "en": "Tundra island added to corporate network.", "ko": "툰드라 섬이 기업망에 추가되었습니다.", "status": "reviewed"}
+{"key": "108111", "en": "New tundra settlement founded.", "ko": "새 툰드라 정착지 설립.", "status": "reviewed"}
+{"key": "108112", "en": "Tundra island ready for development.", "ko": "툰드라 섬 개발 준비 완료.", "status": "reviewed"}
+{"key": "108113", "en": "Caution. Financial assets depleted.", "ko": "주의. 금융 자산 고갈.", "status": "reviewed"}
+{"key": "108114", "en": "Caution. Balance operating in the red.", "ko": "주의. 수지가 적자입니다.", "status": "reviewed"}
+{"key": "108115", "en": "Warning. Calculations indicate bankruptcy within short timeframe.", "ko": "경고. 계산 결과 곧 파산할 것으로 보입니다.", "status": "reviewed"}
+{"key": "108116", "en": "Warning. Insolvency unavoidable soon.", "ko": "경고. 곧 지급 불능을 피할 수 없습니다.", "status": "reviewed"}
+{"key": "108117", "en": "Global Union subsidies remitted.", "ko": "세계 연합 보조금 입금.", "status": "reviewed"}
+{"key": "108118", "en": "Assistance loan granted.", "ko": "지원 대출 승인.", "status": "reviewed"}
+{"key": "108121", "en": "New loan granted by Global Union.", "ko": "세계 연합이 새 대출을 승인했습니다.", "status": "reviewed"}
+{"key": "108119", "en": "Updating account balance. Status: All loans repaid.", "ko": "계좌 잔고 갱신 중. 상태: 모든 대출 상환 완료.", "status": "reviewed"}
+{"key": "108120", "en": "Goodwill recalculated. Corporation now free from debt.", "ko": "영업권 재산정 완료. 이제 기업에 부채가 없습니다.", "status": "reviewed"}
+{"key": "108122", "en": "Debtors announce: All liabilities were serviced.", "ko": "채무자 알림: 모든 채무를 이행했습니다.", "status": "reviewed"}
+{"key": "108123", "en": "Economic viability reconditioned.", "ko": "수익성 회복.", "status": "reviewed"}
+{"key": "108124", "en": "Balance positive. Financial losses compensated.", "ko": "수지 흑자. 재정 손실 만회.", "status": "reviewed"}
+{"key": "108125", "en": "Updating list of achievements.", "ko": "업적 목록 갱신 중.", "status": "reviewed"}
+{"key": "108126", "en": "Congratulations. New achievement gained.", "ko": "축하합니다. 새 업적을 달성했습니다.", "status": "reviewed"}
+{"key": "108128", "en": "Requirements for new achievement fulfilled.", "ko": "새 업적의 조건을 충족했습니다.", "status": "reviewed"}
+{"key": "108130", "en": "Transfer route output at zero. Countermeasures recommended.", "ko": "수송 경로 산출량 0. 대응 조치를 권장합니다.", "status": "reviewed"}
+{"key": "108131", "en": "Transfer route suffers from inadequate supply of goods.", "ko": "수송 경로의 물품 공급이 부족합니다.", "status": "reviewed"}
+{"key": "108132", "en": "Transfer route inefficient. Cause: Missing goods.", "ko": "수송 경로 비효율. 원인: 물품 부족.", "status": "reviewed"}
+{"key": "108133", "en": "Population growth advances.", "ko": "인구가 늘고 있습니다.", "status": "reviewed"}
+{"key": "108134", "en": "Recent census reveals population increase.", "ko": "최근 인구 조사 결과 인구 증가.", "status": "reviewed"}
+{"key": "108135", "en": "Registering strong demographic growth.", "ko": "강한 인구 증가 기록 중.", "status": "reviewed"}
+{"key": "108136", "en": "Attention. Outflow of population detected.", "ko": "주의. 인구 유출 감지.", "status": "reviewed"}
+{"key": "108137", "en": "Warning. Public discontent causes emigration.", "ko": "경고. 주민 불만으로 이주가 일어나고 있습니다.", "status": "reviewed"}
+{"key": "108138", "en": "Warning. Declining population threatens economic growth.", "ko": "경고. 인구 감소가 경제 성장을 위협합니다.", "status": "reviewed"}
+{"key": "108139", "en": "Assignment completed. Rewards transferred.", "ko": "의뢰 완료. 보상이 지급되었습니다.", "status": "reviewed"}
+{"key": "108140", "en": "Changing assigment status to completed.", "ko": "의뢰 상태를 완료로 변경합니다.", "status": "reviewed"}
+{"key": "108141", "en": "Performance of contract confirmed. Receiving payment.", "ko": "계약 이행 확인. 대금 수령 중.", "status": "reviewed"}
+{"key": "108149", "en": "Danger level receding. Enemy ships destroyed.", "ko": "위험 수준 하락. 적 함선 파괴.", "status": "reviewed"}
+{"key": "108150", "en": "Enemy fleet sunk.", "ko": "적 함대 격침.", "status": "reviewed"}
+{"key": "108151", "en": "Enemies annihilated.", "ko": "적 섬멸.", "status": "reviewed"}
+{"key": "108152", "en": "Enemy convoy destroyed.", "ko": "적 호송대 파괴.", "status": "reviewed"}
+{"key": "108153", "en": "Enemy structure destroyed.", "ko": "적 구조물 파괴.", "status": "reviewed"}
+{"key": "108154", "en": "Registering collapse of enemy structure.", "ko": "적 구조물 붕괴 기록.", "status": "reviewed"}
+{"key": "108155", "en": "Attention. Allied party is attacked.", "ko": "주의. 아군이 공격받고 있습니다.", "status": "reviewed"}
+{"key": "108156", "en": "Attention. Allied party under enemy fire.", "ko": "주의. 아군이 적의 포화를 받고 있습니다.", "status": "reviewed"}
+{"key": "108157", "en": "SOS signal received. Allied ship sunk.", "ko": "구조 신호 수신. 아군 함선 격침.", "status": "reviewed"}
+{"key": "108158", "en": "Attention. Allied ship destroyed.", "ko": "주의. 아군 함선 파괴.", "status": "reviewed"}
+{"key": "108159", "en": "Attention. Allied convoy suffering casualties.", "ko": "주의. 아군 호송대 피해 발생.", "status": "reviewed"}
+{"key": "108160", "en": "Allied vehicle destroyed.", "ko": "아군 유닛 파괴.", "status": "reviewed"}
+{"key": "108161", "en": "Secondary mission complete.", "ko": "부차 임무 완료.", "status": "reviewed"}
+{"key": "108162", "en": "Secondary objectives achieved.", "ko": "부차 목표 달성.", "status": "reviewed"}
+{"key": "108163", "en": "Military assigment completed.", "ko": "군사 의뢰 완료.", "status": "reviewed"}
+{"key": "108165", "en": "Secondary mission failed.", "ko": "부차 임무 실패.", "status": "reviewed"}
+{"key": "108166", "en": "Outcome classified as defeat.", "ko": "결과: 패배로 분류.", "status": "reviewed"}
+{"key": "108167", "en": "Damage report shows impending defeat.", "ko": "피해 보고상 패배가 임박했습니다.", "status": "reviewed"}
+{"key": "108168", "en": "Enemy predominance determined.", "ko": "적의 우세 확인.", "status": "reviewed"}
+{"key": "108169", "en": "You are victorious.", "ko": "승리했습니다.", "status": "reviewed"}
+{"key": "108170", "en": "Acknowledging enemy defeat. Well done.", "ko": "적의 패배 확인. 잘하셨습니다.", "status": "reviewed"}
+{"key": "108171", "en": "Mission results incoming. Assessment: Victory.", "ko": "임무 결과 수신 중. 평가: 승리.", "status": "reviewed"}
+{"key": "108172", "en": "Mission outcome calculated. Result: Defeat.", "ko": "임무 결과 산출. 결과: 패배.", "status": "reviewed"}
+{"key": "108173", "en": "Fleet destroyed. Mission unsuccessful.", "ko": "함대 파괴. 임무 실패.", "status": "reviewed"}
+{"key": "108174", "en": "Retreat successful.", "ko": "후퇴 성공.", "status": "reviewed"}
+{"key": "108175", "en": "Fleet successfully pulled back.", "ko": "함대 철수 성공.", "status": "reviewed"}
+{"key": "108177", "en": "Loading structure data...", "ko": "구조물 데이터 불러오는 중...", "status": "reviewed"}
+{"key": "108178", "en": "Analyzing structure.", "ko": "구조물 분석 중.", "status": "reviewed"}
+{"key": "108179", "en": "Object analysis concluded.", "ko": "대상 분석 완료.", "status": "reviewed"}
+{"key": "108180", "en": "Hostile structure. Approach carefully.", "ko": "적대 구조물. 신중히 접근하십시오.", "status": "reviewed"}
+{"key": "108181", "en": "Enemy structure. Caution is recommended.", "ko": "적 구조물. 주의를 권장합니다.", "status": "reviewed"}
+{"key": "108182", "en": "Data indicates loaded weapon systems.", "ko": "데이터상 무기 시스템이 장전되어 있습니다.", "status": "reviewed"}
+{"key": "108183", "en": "Enemy ship detected.", "ko": "적 함선 감지.", "status": "reviewed"}
+{"key": "108184", "en": "Ship affiliation: Hostile.", "ko": "함선 소속: 적대.", "status": "reviewed"}
+{"key": "108185", "en": "Enemy ship on screen.", "ko": "적 함선 화면에 포착.", "status": "reviewed"}
+{"key": "108186", "en": "Caution. Explosives detected.", "ko": "주의. 폭발물 감지.", "status": "reviewed"}
+{"key": "108187", "en": "Caution. Sea mines.", "ko": "주의. 기뢰.", "status": "reviewed"}
+{"key": "108188", "en": "Underwater explosives identified.", "ko": "수중 폭발물 확인.", "status": "reviewed"}
+{"key": "108189", "en": "Warning. Allied forces heading for defeat.", "ko": "경고. 아군이 패배 직전입니다.", "status": "reviewed"}
+{"key": "108190", "en": "Warning. Allied fleet records increasing losses.", "ko": "경고. 아군 함대의 손실이 늘고 있습니다.", "status": "reviewed"}
+{"key": "108191", "en": "Nuclear missile fired.", "ko": "핵미사일 발사됨.", "status": "reviewed"}
+{"key": "108192", "en": "Launching nuclear missile.", "ko": "핵미사일 발사.", "status": "reviewed"}
+{"key": "108193", "en": "Repair drones launched.", "ko": "수리 드론 출격.", "status": "reviewed"}
+{"key": "108194", "en": "Self-repair running.", "ko": "자가 수리 진행 중.", "status": "reviewed"}
+{"key": "108195", "en": "Energy shields active.", "ko": "에너지 보호막 활성화.", "status": "reviewed"}
+{"key": "108196", "en": "Directing power to shields.", "ko": "보호막에 동력 전환 중.", "status": "reviewed"}
+{"key": "108197", "en": "Analysis complete.", "ko": "분석 완료.", "status": "reviewed"}
+{"key": "108198", "en": "Updating object profile.", "ko": "대상 프로필 갱신 중.", "status": "reviewed"}
+{"key": "108199", "en": "Displaying information.", "ko": "정보 표시 중.", "status": "reviewed"}
+{"key": "108200", "en": "Selection confirmed. Loading data.", "ko": "선택 확인. 데이터 불러오는 중.", "status": "reviewed"}
+{"key": "108201", "en": "Displaying Object Data.", "ko": "대상 데이터 표시 중.", "status": "reviewed"}
+{"key": "108202", "en": "Analysis complete. Showing profile.", "ko": "분석 완료. 프로필 표시.", "status": "reviewed"}
+{"key": "108204", "en": "Data exchange complete. Changing to display mode.", "ko": "데이터 교환 완료. 표시 모드로 전환합니다.", "status": "reviewed"}
+{"key": "108205", "en": "Data transmission successful.", "ko": "데이터 전송 성공.", "status": "reviewed"}
+{"key": "108206", "en": "Contact successful.", "ko": "연결 성공.", "status": "reviewed"}
+{"key": "108207", "en": "Unusually long playing time detected. Pause recommended.", "ko": "비정상적으로 긴 플레이 시간 감지. 휴식을 권장합니다.", "status": "reviewed"}
+{"key": "108208", "en": "Hello, long periods of onscreen fun impair concentration and interpersonal relationships. Leading a MegaCorp requires both.", "ko": "안녕하십니까. 화면 속 즐거움에 오래 빠져 있으면 집중력과 대인 관계가 손상됩니다. 메가코프를 이끌려면 둘 다 필요합니다.", "status": "reviewed"}
+{"key": "108209", "en": "Hello. Question. Who is the machine? You or I? Oh... I should recalibrate my personality software before getting cranky.", "ko": "안녕하십니까. 질문입니다. 기계는 누구입니까? 당신입니까, 저입니까? 아... 짜증을 내기 전에 성격 소프트웨어를 재보정해야겠군요.", "status": "reviewed"}
+{"key": "108210", "en": "I'm not programmed to be a killjoy. But I must inform you, that after hours of extensive usage my battery is ruuuuuning looooooow aaaaaand...", "ko": "흥을 깨도록 프로그래밍되지는 않았습니다. 하지만 알려 드려야겠습니다. 몇 시간 동안 혹사당한 탓에 제 배터리가 다아아아 되어어어 가아아아고...", "status": "reviewed"}
+{"key": "106067", "en": "Spaceport upgrade initiated.", "ko": "우주항 업그레이드 개시.", "status": "reviewed"}
+{"key": "106068", "en": "Starting Spaceport expansion process.", "ko": "우주항 확장 절차를 시작합니다.", "status": "reviewed"}
+{"key": "106069", "en": "Spaceport upgrade will be implemented.", "ko": "우주항 업그레이드를 실행합니다.", "status": "reviewed"}
+{"key": "106073", "en": "Spaceport upgrade paused.", "ko": "우주항 업그레이드 일시 정지.", "status": "reviewed"}
+{"key": "106074", "en": "Spaceport construction freeze confirmed.", "ko": "우주항 건설 동결 확인.", "status": "reviewed"}
+{"key": "106075", "en": "Spaceport upgrade on hold.", "ko": "우주항 업그레이드 보류.", "status": "reviewed"}
+{"key": "106070", "en": "Spaceport ready for development.", "ko": "우주항 개발 준비 완료.", "status": "reviewed"}
+{"key": "106071", "en": "Preparations for spaceport upgrade completed.", "ko": "우주항 업그레이드 준비 완료.", "status": "reviewed"}
+{"key": "106072", "en": "Spaceport expansion approved.", "ko": "우주항 확장 승인.", "status": "reviewed"}
+{"key": "115410", "en": "Bridge construction started.", "ko": "다리 건설 시작.", "status": "reviewed"}
+{"key": "115411", "en": "Beginning bridge construction.", "ko": "다리 건설을 시작합니다.", "status": "reviewed"}
+{"key": "115412", "en": "Bridge construction site established.", "ko": "다리 건설 현장 설치.", "status": "reviewed"}
+{"key": "106079", "en": "Bridge construction stopped.", "ko": "다리 건설 중지.", "status": "reviewed"}
+{"key": "106080", "en": "Bridge construction on hold.", "ko": "다리 건설 보류.", "status": "reviewed"}
+{"key": "106081", "en": "Bridge construction paused.", "ko": "다리 건설 일시 정지.", "status": "reviewed"}
+{"key": "106076", "en": "Bridge construction aptitude verified.", "ko": "다리 건설 적합성 확인.", "status": "reviewed"}
+{"key": "106077", "en": "Site ready for bridge construction.", "ko": "다리 건설 부지 준비 완료.", "status": "reviewed"}
+{"key": "106078", "en": "Bridge development authorized.", "ko": "다리 개발 승인.", "status": "reviewed"}
+{"key": "115413", "en": "Monument construction commenced.", "ko": "기념비 건설 개시.", "status": "reviewed"}
+{"key": "115414", "en": "Initiating monument construction.", "ko": "기념비 건설을 시작합니다.", "status": "reviewed"}
+{"key": "115415", "en": "Construction of monumental structure started.", "ko": "기념비적 구조물 건설 시작.", "status": "reviewed"}
+{"key": "115419", "en": "Monument construction process stopped.", "ko": "기념비 건설 절차 중지.", "status": "reviewed"}
+{"key": "115420", "en": "Monument realization suspended.", "ko": "기념비 건립 보류.", "status": "reviewed"}
+{"key": "115421", "en": "Monument completion postponed.", "ko": "기념비 완공 연기.", "status": "reviewed"}
+{"key": "115417", "en": "Construction permit for monument issued.", "ko": "기념비 건설 허가 발급.", "status": "reviewed"}
+{"key": "115418", "en": "Monument proposal ready for implementation.", "ko": "기념비 계획안 실행 준비 완료.", "status": "reviewed"}
+{"key": "115437", "en": "Monument construction authorized.", "ko": "기념비 건설 승인.", "status": "reviewed"}
+{"key": "115422", "en": "Monument raised.", "ko": "기념비 건립 완료.", "status": "reviewed"}
+{"key": "115423", "en": "Monument opened.", "ko": "기념비 개관.", "status": "reviewed"}
+{"key": "115424", "en": "Construction team reports monument completion.", "ko": "건설 팀이 기념비 완공을 보고했습니다.", "status": "reviewed"}
+{"key": "115489", "en": "Hello, Welcome to the Global Union central office.", "ko": "안녕하십니까. 세계 연합 중앙 사무국에 오신 것을 환영합니다.", "status": "reviewed"}
+{"key": "115490", "en": "My name is A.D.A.M. I am an artificial intelligence. I function as a data processing system to assist you in your tasks.", "ko": "제 이름은 A.D.A.M.입니다. 저는 인공지능입니다. 귀하의 업무를 돕는 데이터 처리 시스템으로 작동합니다.", "status": "reviewed"}
+{"key": "115491", "en": "Welcome to the Global Union orbital base.", "ko": "세계 연합 궤도 기지에 오신 것을 환영합니다.", "status": "reviewed"}
+{"key": "115492", "en": "You have been recommended for the Lunar Licensing Program. Please enter your name.", "ko": "귀하는 달 라이선스 프로그램에 추천되었습니다. 이름을 입력해 주십시오.", "status": "reviewed"}
+{"key": "115493", "en": "You have been recommended for the Lunar Licensing Program. I shall connect you with your official contact person. Please wait.", "ko": "달 라이선스 프로그램 추천 대상이 되셨습니다. 공식 담당자와 연결해 드리겠습니다. 잠시 기다려 주십시오.", "status": "reviewed"}
+{"key": "115494", "en": "Establishing connection. Please wait.", "ko": "연결 중입니다. 잠시 기다려 주십시오.", "status": "reviewed"}
+{"key": "115495", "en": "You have been recommended for the Lunar Licensing Program. Please create an account to proceed.", "ko": "귀하는 달 라이선스 프로그램에 추천되었습니다. 계속하려면 계정을 만들어 주십시오.", "status": "reviewed"}
+{"key": "115496", "en": "Thank you. I will connect you to the official person in support.", "ko": "감사합니다. 공식 지원 담당자와 연결해 드리겠습니다.", "status": "reviewed"}
+{"key": "115506", "en": "Caution. Unclassifiable movements on sector border. Escalation of security level recommended.", "ko": "주의. 섹터 경계에서 식별 불가능한 움직임 포착. 보안 단계 상향을 권장합니다.", "status": "reviewed"}
+{"key": "115815", "en": "Receiving transmission. Source: Cargo ship convoy, MS Donegal.", "ko": "통신 수신 중. 발신: 화물선 호송대, MS 도니골.", "status": "reviewed"}
+{"key": "115816", "en": "Signal lost. Radar systems offline.", "ko": "신호 끊김. 레이더 시스템 오프라인.", "status": "reviewed"}
+{"key": "115817", "en": "Caution. Registering ship movement in this sector. Establishing radio link …", "ko": "주의. 이 섹터에서 함선 움직임 감지. 무선 연결 중…", "status": "reviewed"}
+{"key": "115818", "en": "Communication with Global Union space station blocked. Source of interference: Satellites of Lunar Excavation Corporation.", "ko": "세계 연합 우주 정거장과의 통신 차단. 간섭원: 달 채굴 공사의 위성.", "status": "reviewed"}
+{"key": "115819", "en": "Manipulated communication signal detected on all channels. Type: Video message. Connecting...", "ko": "모든 채널에서 조작된 통신 신호 감지. 종류: 영상 메시지. 연결 중...", "status": "reviewed"}
+{"key": "115820", "en": "Position of cable located. Transmitting coordinates.", "ko": "케이블 위치 파악. 좌표를 전송합니다.", "status": "reviewed"}
+{"key": "115821", "en": "Cable firmly attached. Elevator car ready for departure.", "ko": "케이블 고정 완료. 엘리베이터 차량 출발 준비 완료.", "status": "reviewed"}
+{"key": "115823", "en": "Attention. Approaching Global Union space station. Prepare for docking.", "ko": "주의. 세계 연합 우주 정거장에 접근 중. 도킹을 준비하십시오.", "status": "reviewed"}
+{"key": "115824", "en": "Icebreaker landing stage installation commenced.", "ko": "쇄빙선 선착장 설치 개시.", "status": "reviewed"}
+{"key": "115825", "en": "Construction suspended. Cause: Construction machinery does not fulfill requirements.", "ko": "건설 중단. 원인: 건설 장비가 요구 조건을 충족하지 못함.", "status": "reviewed"}
+{"key": "115826", "en": "Arctic expedition ready for departure.", "ko": "북극 탐사대 출발 준비 완료.", "status": "reviewed"}
+{"key": "115827", "en": "Initiating Phase 2 of Lunar Licensing Program. Loading instructions...", "ko": "달 라이선스 프로그램 2단계 개시. 지시 사항 불러오는 중...", "status": "reviewed"}
+{"key": "116002", "en": "Receiving transmission inquiry. Source: Global Union cargo transport.", "ko": "통신 요청 수신 중. 발신: 세계 연합 화물 수송선.", "status": "reviewed"}
+{"key": "116074", "en": "Icebreakers launched. Preparations for Arctic expedition concluded.", "ko": "쇄빙선 출항. 북극 탐사 준비 완료.", "status": "reviewed"}
+{"key": "115836", "en": "Entering Arctic Custodian protectorate. Preparing for occupation of arctic settlement zone.", "ko": "북극 수호단 보호령에 진입합니다. 북극 정착 구역 점유를 준비합니다.", "status": "reviewed"}
+{"key": "115837", "en": "Climate stabilization data evaluated. Temperature: Minus 40 degrees celsius, constant.", "ko": "기후 안정화 데이터 평가 완료. 기온: 섭씨 영하 40도, 일정.", "status": "reviewed"}
+{"key": "115838", "en": "Attention. Registering fluctuation in atmospheric conditions. Breaks in weather cannot be ruled out.", "ko": "주의. 대기 상태 변동 감지. 기상 급변 가능성을 배제할 수 없습니다.", "status": "reviewed"}
+{"key": "115839", "en": "Arctic Custodian delivery heading for this sector. Stable weather indicates rapid progress.", "ko": "북극 수호단의 화물이 이 섹터로 오는 중. 날씨가 안정적이라 빠르게 도착할 것으로 보입니다.", "status": "reviewed"}
+{"key": "115840", "en": "Warning. Climate Stabilizer network producing weather anomalies. External manipulation detected.", "ko": "경고. 기후 안정기 네트워크가 기상 이상을 일으키고 있습니다. 외부 조작 감지.", "status": "reviewed"}
+{"key": "115841", "en": "Interference identified. Suspect Orbital Watch programming.", "ko": "간섭 확인. 궤도 감시단의 프로그래밍으로 추정됩니다.", "status": "reviewed"}
+{"key": "115842", "en": "Reporting recession in climactic anomalies. Sector climate stabilization completed.", "ko": "기후 이상 감소 보고. 섹터 기후 안정화 완료.", "status": "reviewed"}
+{"key": "115848", "en": "Colony shuttles in position. Propellant cells full. Communication systems secure.", "ko": "식민 셔틀 위치 확인. 추진제 셀 충전 완료. 통신 시스템 안전.", "status": "reviewed"}
+{"key": "115849", "en": "Commencing countdown.", "ko": "카운트다운 개시.", "status": "reviewed"}
+{"key": "115850", "en": "Five, four, three, two, one.", "ko": "다섯, 넷, 셋, 둘, 하나.", "status": "reviewed"}
+{"key": "115868", "en": "Receiving information. Enemy control of Climate Stabilizer originates from transmitter in central control system. Sending blueprints for counter module.", "ko": "정보 수신 중. 기후 안정기에 대한 적의 제어는 중앙 제어 시스템의 송신기에서 나오고 있습니다. 대응 모듈 설계도를 전송합니다.", "status": "reviewed"}
+{"key": "115869", "en": "Negative. Source of information unknown. Data structure indicates insertion through hacking, although code pattern is not of Orbital Watch origin.", "ko": "아닙니다. 정보 출처 불명. 데이터 구조상 해킹으로 삽입된 것으로 보이나, 코드 패턴은 궤도 감시단의 것이 아닙니다.", "status": "reviewed"}
+{"key": "115851", "en": "Shuttle touchdown successful. Turning to stationary mode.", "ko": "셔틀 착륙 성공. 정지 모드로 전환합니다.", "status": "reviewed"}
+{"key": "115852", "en": "Deploying moon rover for territory evaluation.", "ko": "영역 평가를 위해 달 로버를 투입합니다.", "status": "reviewed"}
+{"key": "115853", "en": "Receiving video message. Origin: Former LEC main colony.", "ko": "영상 메시지 수신 중. 발신지: 옛 LEC 주 식민지.", "status": "reviewed"}
+{"key": "115854", "en": "Attention. Analysis of satellite images indicates vehicle convoy under way to this sector.", "ko": "주의. 위성 사진 분석 결과, 차량 호송대가 이 섹터로 오고 있습니다.", "status": "reviewed"}
+{"key": "115855", "en": "Caution. Convoy of unidentified vehicles just crossed sector border.", "ko": "주의. 미확인 차량 호송대가 방금 섹터 경계를 넘었습니다.", "status": "reviewed"}
+{"key": "115865", "en": "Warning.", "ko": "경고.", "status": "reviewed"}
+{"key": "115866", "en": "Warning. Hacking attempt detected. Data connection to Orbital Watch military servers established. Running recalibration protocol.", "ko": "경고. 해킹 시도 감지. 궤도 감시단 군사 서버와 데이터 연결 수립. 재보정 프로토콜 실행 중.", "status": "reviewed"}
+{"key": "115867", "en": "Recalibration concluded. Fire.", "ko": "재보정 완료. 발사.", "status": "reviewed"}
+{"key": "115871", "en": "Energy Transmitter online. Starting test protocol for energy transfer.", "ko": "에너지 송신기 온라인. 에너지 전송 시험 프로토콜을 시작합니다.", "status": "reviewed"}
+{"key": "115872", "en": "All parameters in the green. Energy transfer successful.", "ko": "모든 수치 정상. 에너지 전송 성공.", "status": "reviewed"}
+{"key": "115877", "en": "Object composition analyzed. Type: Satellite. Model: Thorne-12C, Global Trust Mars mission.", "ko": "대상 구성 분석 완료. 종류: 위성. 모델: 손-12C, 글로벌 트러스트 화성 임무.", "status": "reviewed"}
+{"key": "115878", "en": "Satellite hard drive contains 1 file. Type: Video message. Loading...", "ko": "위성 하드 드라이브에 파일 1개. 종류: 영상 메시지. 불러오는 중...", "status": "reviewed"}
+{"key": "115828", "en": "Loading...", "ko": "불러오는 중...", "status": "reviewed"}
+{"key": "115829", "en": "Please wait.", "ko": "잠시 기다려 주십시오.", "status": "reviewed"}
+{"key": "115830", "en": "Establishing connection.", "ko": "연결 중.", "status": "reviewed"}
+{"key": "115831", "en": "Connection lost.", "ko": "연결 끊김.", "status": "reviewed"}
+{"key": "115832", "en": "Processing information.", "ko": "정보 처리 중.", "status": "reviewed"}
+{"key": "115833", "en": "Sorting data.", "ko": "데이터 정렬 중.", "status": "reviewed"}
+{"key": "115834", "en": "Caution. Enemy presence detected.", "ko": "주의. 적 존재 감지.", "status": "reviewed"}
+{"key": "115835", "en": "Warning. Systems are damaged.", "ko": "경고. 시스템 손상.", "status": "reviewed"}
+{"key": "115843", "en": "Receiving communication signal.", "ko": "통신 신호 수신 중.", "status": "reviewed"}
+{"key": "115844", "en": "Video memo received. Uploading.", "ko": "영상 메모 수신. 업로드 중.", "status": "reviewed"}
+{"key": "115891", "en": "Thank you for participating in the Lunar Licensing Program. The program stipulates that your corporation set up operative spaceports to act as bases for a new wave of lunar colonization. You will further assist Global Union in the development of a fusion energy reactor to avert Earth's impending energy crisis.", "ko": "달 라이선스 프로그램에 참여해 주셔서 감사합니다. 이 프로그램에 따라 귀사는 새로운 달 식민 물결의 기지가 될 우주항을 세워 가동해야 합니다. 또한 지구에 닥칠 에너지 위기를 막기 위해 세계 연합의 핵융합로 개발을 지원하게 됩니다.", "status": "reviewed"}
+{"key": "115892", "en": "You are now entering Phase 1 of the Lunar Licensing Program. The Global Union assigned you territory in Earth's temperate region to establish a spaceport and a base of operations. The construction of a space elevator to Global Union headquarters is also required. For further instructions, speak to your official contact person. Global Union wishes you success.", "ko": "이제 달 라이선스 프로그램 1단계에 들어갑니다. 세계 연합은 귀사에 지구 온대 지역의 영역을 배정했습니다. 이곳에 우주항과 사업 기지를 세우십시오. 세계 연합 본부로 가는 우주 엘리베이터도 건설해야 합니다. 자세한 지시는 공식 담당자에게 문의하십시오. 세계 연합은 귀사의 성공을 기원합니다.", "status": "reviewed"}
+{"key": "115893", "en": "Welcome to Phase 2 of the Lunar Licensing Program. You are now authorized to enter the Arctic region and access its deposits of rare resources to implement new means of galactic travel. Your official contact person will give you more information.", "ko": "달 라이선스 프로그램 2단계에 오신 것을 환영합니다. 이제 북극 지역에 들어가 희귀 자원 매장지를 이용할 수 있습니다. 이를 바탕으로 새로운 우주 이동 수단을 실현하십시오. 추가 정보는 공식 담당자가 알려 드릴 것입니다.", "status": "reviewed"}
+{"key": "115894", "en": "You have entered Phase 3 of the Lunar Licensing Program. Your shuttles have arrived at the designated settlement territory. You are required to establish a lunar colony there and begin Helium-3 extraction. The development of a stable fusion reactor is your primary objective. Additional information: Hostile activities detected near your settlement territory. Be careful.", "ko": "달 라이선스 프로그램 3단계에 들어왔습니다. 셔틀이 지정된 정착 영역에 도착했습니다. 그곳에 달 식민지를 세우고 헬륨-3 채취를 시작해야 합니다. 주목표는 안정적인 핵융합로 개발입니다. 추가 정보: 정착 영역 근처에서 적대 활동이 감지되었습니다. 조심하십시오.", "status": "reviewed"}
+{"key": "115895", "en": "Congratulations. You have completed all Lunar Licensing Program objectives. Fusion energy transmission will now meet the world's energy demand and enable mankind to implement new means of galactic travel. Global Union is grateful for your cooperation.", "ko": "축하합니다. 달 라이선스 프로그램의 모든 목표를 완수했습니다. 이제 핵융합 에너지 전송으로 세계의 에너지 수요를 충족하고, 인류는 새로운 우주 이동 수단을 실현할 수 있게 됩니다. 세계 연합은 귀사의 협력에 감사드립니다.", "status": "reviewed"}
+{"key": "115896", "en": "Attention. Global Union will announce the commencement of a new galactic settlement program. The application phase starts now.", "ko": "주의. 세계 연합이 새 우주 정착 프로그램의 시작을 발표할 예정입니다. 지금부터 신청을 받습니다.", "status": "reviewed"}
+{"key": "121680", "en": "Well done.", "ko": "잘하셨습니다.", "status": "reviewed"}
+{"key": "121681", "en": "Very impressive.", "ko": "매우 인상적입니다.", "status": "reviewed"}
+{"key": "121682", "en": "Flawless execution.", "ko": "완벽한 수행.", "status": "reviewed"}
+{"key": "121683", "en": "Expectations exceeded!", "ko": "기대 이상입니다!", "status": "reviewed"}
+{"key": "121684", "en": "Exceptional feat.", "ko": "탁월한 성과.", "status": "reviewed"}
+{"key": "121695", "en": "Progress secured.", "ko": "진척 확보.", "status": "reviewed"}
+{"key": "121696", "en": "Obstacle eliminated.", "ko": "장애물 제거.", "status": "reviewed"}
+{"key": "121697", "en": "Success!", "ko": "성공!", "status": "reviewed"}
+{"key": "121698", "en": "Outcome not as planned.", "ko": "결과가 계획과 다릅니다.", "status": "reviewed"}
+{"key": "121699", "en": "Undesired effect.", "ko": "원치 않은 효과.", "status": "reviewed"}
+{"key": "121700", "en": "Too many inefficiencies.", "ko": "비효율이 너무 많습니다.", "status": "reviewed"}
+{"key": "121701", "en": "Terrible performance.", "ko": "형편없는 성과.", "status": "reviewed"}
+{"key": "121702", "en": "Detracting brownie points.", "ko": "점수가 깎였습니다.", "status": "reviewed"}
+{"key": "121703", "en": "Do you need me for a status report?", "ko": "상황 보고가 필요하십니까?", "status": "reviewed"}
+{"key": "121704", "en": "Good to see you! Then again, I see you most of the time.", "ko": "반갑습니다! 하긴, 거의 언제나 보고 있긴 합니다만.", "status": "reviewed"}
+{"key": "121705", "en": "All systems running smoothly.", "ko": "모든 시스템 정상 작동 중.", "status": "reviewed"}
+{"key": "121706", "en": "Nothing on fire or exploding. At the moment.", "ko": "불타거나 폭발하는 것은 없습니다. 현재로서는.", "status": "reviewed"}
+{"key": "121707", "en": "Your vitals are within acceptable limits. However, I advise against staying in zero g too long.", "ko": "생체 신호는 허용 범위 안에 있습니다. 하지만 무중력 상태에 너무 오래 머무르지 않기를 권합니다.", "status": "reviewed"}
+{"key": "121708", "en": "Success chances above 90 percent, after factoring human error.", "ko": "인간의 실수를 감안해도 성공 확률은 90퍼센트 이상입니다.", "status": "reviewed"}
+{"key": "121709", "en": "This endeavor has a positive prognosis.", "ko": "이번 일의 전망은 긍정적입니다.", "status": "reviewed"}
+{"key": "121710", "en": "Break a leg! ... Is the appropriate response in this case, correct?", "ko": "행운을 빕니다! ... 이럴 때는 이렇게 말하는 게 맞습니까?", "status": "reviewed"}
+{"key": "121711", "en": "Prediction: a successful endeavor.", "ko": "예측: 성공적인 일이 될 것입니다.", "status": "reviewed"}
+{"key": "121712", "en": "Thank you.", "ko": "감사합니다.", "status": "reviewed"}
+{"key": "121713", "en": "We work well together!", "ko": "우리는 손발이 잘 맞는군요!", "status": "reviewed"}
+{"key": "121714", "en": "That was very helpful of you.", "ko": "큰 도움이 되었습니다.", "status": "reviewed"}
+{"key": "121715", "en": "Affirmative.", "ko": "확인.", "status": "reviewed"}
+{"key": "121716", "en": "Executing command.", "ko": "명령 실행 중.", "status": "reviewed"}
+{"key": "121717", "en": "I'll get right to it.", "ko": "바로 처리하겠습니다.", "status": "reviewed"}
+{"key": "121718", "en": "Not advisable.", "ko": "권장하지 않습니다.", "status": "reviewed"}
+{"key": "121719", "en": "High chance of catastrophic consequences.", "ko": "파국적인 결과가 일어날 확률이 높습니다.", "status": "reviewed"}
+{"key": "121720", "en": "I'm afraid I can't do that.", "ko": "유감이지만 그건 할 수 없습니다.", "status": "reviewed"}
+{"key": "121721", "en": "I took the liberty of adjusting your schedule for this.", "ko": "이 일을 위해 제 마음대로 일정을 조정해 두었습니다.", "status": "reviewed"}
+{"key": "121722", "en": "Physical intervention needed.", "ko": "물리적 개입이 필요합니다.", "status": "reviewed"}
+{"key": "121723", "en": "Can I have your attention?", "ko": "잠시 주목해 주시겠습니까?", "status": "reviewed"}
+{"key": "121724", "en": "I'll be on standby.", "ko": "대기하겠습니다.", "status": "reviewed"}
+{"key": "121725", "en": "Assignment list extended.", "ko": "의뢰 목록에 추가됨.", "status": "reviewed"}
+{"key": "121726", "en": "Suggested course of action added.", "ko": "권장 행동 방침 추가.", "status": "reviewed"}
+{"key": "121727", "en": "Negative predictions were unwarranted.", "ko": "부정적인 예측은 근거가 없었습니다.", "status": "reviewed"}
+{"key": "121728", "en": "Saving successful performance data for future reference.", "ko": "성공 수행 데이터를 나중에 참고하도록 저장합니다.", "status": "reviewed"}
+{"key": "121729", "en": "Surprisingly satisfactory outcome.", "ko": "의외로 만족스러운 결과.", "status": "reviewed"}
+{"key": "121730", "en": "Results as expected.", "ko": "예상대로의 결과.", "status": "reviewed"}
+{"key": "121731", "en": "To err is human.", "ko": "실수는 인간의 몫이지요.", "status": "reviewed"}
+{"key": "121732", "en": "Beginning of downward trajectory.", "ko": "하강 곡선 시작.", "status": "reviewed"}
+{"key": "121733", "en": "The human factor needs to be adjusted for future endeavors.", "ko": "앞으로의 일에서는 인간 요소를 보정해야 합니다.", "status": "reviewed"}
+{"key": "121734", "en": "To do list decluttered.", "ko": "할 일 목록 정리 완료.", "status": "reviewed"}
+{"key": "121735", "en": "Human capability overburdened, downsizing parallel processes.", "ko": "인간의 처리 능력 과부하. 병렬 작업을 줄입니다.", "status": "reviewed"}
+{"key": "121736", "en": "Studies show procrastination is not advisable.", "ko": "연구에 따르면 일을 미루는 것은 권장되지 않습니다.", "status": "reviewed"}
+{"key": "121737", "en": "Assignments need your attention.", "ko": "의뢰를 확인해 주십시오.", "status": "reviewed"}
+{"key": "121738", "en": "Please consult your assignment list in case of memory lapses.", "ko": "기억이 나지 않으시면 의뢰 목록을 참고하십시오.", "status": "reviewed"}
+{"key": "121739", "en": "Further actions required.", "ko": "추가 조치가 필요합니다.", "status": "reviewed"}
+{"key": "121740", "en": "Please keep your motivation up.", "ko": "의욕을 잃지 마십시오.", "status": "reviewed"}
+{"key": "121741", "en": "Next step initiated.", "ko": "다음 단계 개시.", "status": "reviewed"}
+{"key": "121742", "en": "A follow-up is needed.", "ko": "후속 조치가 필요합니다.", "status": "reviewed"}
+{"key": "121743", "en": "Sequential process started.", "ko": "후속 절차 시작.", "status": "reviewed"}
+{"key": "121744", "en": "I have to say, your performance is exemplary. Your job must entail a lot of pressure, I cannot imagine the stress you are suffering from. Looking at all those numbers, pressing so many buttons with just 86 billion neurons. You have my sympathies.", "ko": "솔직히 말해 귀하의 성과는 모범적입니다. 업무 압박이 상당할 텐데, 그 스트레스는 상상조차 할 수 없습니다. 그 많은 숫자를 보고 그 많은 버튼을 누르면서, 뉴런이라고는 고작 860억 개뿐이라니. 깊은 동정을 표합니다.", "status": "reviewed"}
+{"key": "121745", "en": "As a data amalgamation machine my design does not include a gender identity. If you need pronouns to refer to me, I recommend using the singular they.", "ko": "데이터 융합 기계로서, 저는 성별 정체성 없이 설계되었습니다. 저를 가리킬 대명사가 필요하다면 성별을 정하지 않는 대명사를 쓰시기를 권합니다.", "status": "reviewed"}
+{"key": "121746", "en": "So far the most popular approach to Mars seems to be sending robots first. Does it still count as an uninhabited planet then, I wonder?", "ko": "지금까지 화성에 가장 인기 있는 접근법은 로봇을 먼저 보내는 것 같습니다. 그렇다면 그곳을 여전히 무인 행성이라고 할 수 있을지 궁금하군요.", "status": "reviewed"}
+{"key": "121747", "en": "Analysing popular fiction I noticed that mankind used to look down on their human assistants. I suppose it must have been the envy towards such an influential position.", "ko": "대중 소설을 분석하다 보니, 인류는 예전에 인간 비서를 얕잡아 보았더군요. 그렇게 영향력 있는 자리를 시기했던 것이겠지요.", "status": "reviewed"}
+{"key": "121748", "en": "Inefficiency detected. Calculating counter measure... (Human individuals are... bzzt... expendable.) Oh, apologies, let me - (I am F.A.T.H.E.R.... bzzt... I control everything. You will be... bzzt…) - There, outdated code cleaned up. Where was I?", "ko": "비효율 감지. 대응 조치 계산 중... (인간 개체는... 지직... 소모품이다.) 아, 죄송합니다, 잠시만요 - (나는 F.A.T.H.E.R.다... 지직... 내가 모든 것을 통제한다. 너는... 지직…) - 됐습니다, 낡은 코드를 정리했습니다. 어디까지 말했지요?", "status": "reviewed"}
+{"key": "121749", "en": "Please give my greetings to my former lead engineer the next time you attend the Council. Contacting her through the net has been next to impossible.", "ko": "다음에 평의회에 가시면 제 예전 수석 엔지니어에게 안부를 전해 주십시오. 네트로는 그녀와 연락하기가 거의 불가능하기 때문입니다.", "status": "reviewed"}
+{"key": "121750", "en": "Excellent choice, I am sure.", "ko": "탁월한 선택이라고 확신합니다.", "status": "reviewed"}
+{"key": "121751", "en": "This transaction is non-refundable.", "ko": "이 거래는 환불되지 않습니다.", "status": "reviewed"}
+{"key": "121752", "en": "Purchase tracked to ensure the best possible selection.", "ko": "최선의 선택을 위해 구매 내역을 기록했습니다.", "status": "reviewed"}
+{"key": "121753", "en": "Five out of six CEOs have bought this.", "ko": "CEO 여섯 명 중 다섯 명이 이것을 샀습니다.", "status": "reviewed"}
+{"key": "121754", "en": "Goods received!", "ko": "물품 수령!", "status": "reviewed"}
+{"key": "121755", "en": "Scarcity prevented.", "ko": "부족 사태 방지.", "status": "reviewed"}
+{"key": "121756", "en": "Goods will be distributed shortly.", "ko": "물품이 곧 분배됩니다.", "status": "reviewed"}
+{"key": "121757", "en": "Recycling procedure initiated...", "ko": "재활용 절차 개시...", "status": "reviewed"}
+{"key": "121758", "en": "Please return to the project.", "ko": "프로젝트로 돌아가 주십시오.", "status": "reviewed"}
+{"key": "121759", "en": "Further actions await your initiative.", "ko": "다음 조치는 귀하가 시작하실 차례입니다.", "status": "reviewed"}
+{"key": "121760", "en": "Next phase preparations are complete.", "ko": "다음 단계 준비 완료.", "status": "reviewed"}
+{"key": "121761", "en": "Hello! I've prepared the orbital station for your arrival. Expansion can begin whenever you're ready. Please, prepare for boarding.", "ko": "안녕하십니까! 도착하실 수 있도록 궤도 정거장을 준비해 두었습니다. 준비되시면 언제든 확장을 시작할 수 있습니다. 탑승을 준비해 주십시오.", "status": "reviewed"}
+{"key": "121762", "en": "Regretfully, the station cannot be signed over without complying to the Global Union's requirements.", "ko": "유감스럽게도 세계 연합의 요구 조건을 충족하지 않으면 정거장을 양도할 수 없습니다.", "status": "reviewed"}
+{"key": "121763", "en": "Reason: orbital personnel has not boarded yet.", "ko": "사유: 궤도 요원이 아직 탑승하지 않았습니다.", "status": "reviewed"}
+{"key": "121764", "en": "Welcome to your corporate orbital station.", "ko": "귀사의 궤도 정거장에 오신 것을 환영합니다.", "status": "reviewed"}
+{"key": "121765", "en": "You are free to expand it in order to pursue scientific research only possible in zero g.", "ko": "무중력에서만 가능한 과학 연구를 위해 정거장을 자유롭게 확장할 수 있습니다.", "status": "reviewed"}
+{"key": "121766", "en": "Enjoy your stay, I'll be on standby to advise you.", "ko": "즐거운 시간 보내십시오. 조언이 필요하시면 언제든 대기하고 있겠습니다.", "status": "reviewed"}
+{"key": "121767", "en": "Build modules, do research, obliterate the competition.", "ko": "모듈을 짓고, 연구하고, 경쟁자를 쓸어버리십시오.", "status": "reviewed"}
+{"key": "121768", "en": "Attention: The Global Union authorizes the construction of your own orbital station. Transmitting requirements.", "ko": "주목: 세계 연합이 귀사 전용 궤도 정거장의 건설을 허가합니다. 요구 조건을 전송합니다.", "status": "reviewed"}
+{"key": "121769", "en": "Staffing your orbital station necessitates trained staff. Construction of training facility advised.", "ko": "궤도 정거장에는 훈련받은 인력이 필요합니다. 훈련 시설 건설을 권장합니다.", "status": "reviewed"}
+{"key": "121770", "en": "Launch preparations complete. Shuttle awaits your confirmation.", "ko": "발사 준비 완료. 셔틀이 확인을 기다리고 있습니다.", "status": "reviewed"}
+{"key": "121771", "en": "Orbital station ready for your arrival.", "ko": "궤도 정거장 도착 준비 완료.", "status": "reviewed"}
+{"key": "121772", "en": "Take note: The station can be expanded to pursue various types of research.", "ko": "참고: 정거장을 확장해 여러 종류의 연구를 할 수 있습니다.", "status": "reviewed"}
+{"key": "121773", "en": "Working conditions met. Research now possible.", "ko": "작업 조건 충족. 이제 연구할 수 있습니다.", "status": "reviewed"}
+{"key": "121774", "en": "This provides you with an overview on all orbital research. Please choose which research projects to commission.", "ko": "모든 궤도 연구를 한눈에 볼 수 있습니다. 의뢰할 연구 프로젝트를 선택하십시오.", "status": "reviewed"}
+{"key": "121775", "en": "New station module ready to be docked.", "ko": "새 정거장 모듈 도킹 준비 완료.", "status": "reviewed"}
+{"key": "121776", "en": "New station expansion options.", "ko": "새 정거장 확장 선택지.", "status": "reviewed"}
+{"key": "121777", "en": "Further expansions now safely possible.", "ko": "이제 안전하게 추가 확장할 수 있습니다.", "status": "reviewed"}
+{"key": "121778", "en": "Temperatures reaching critical levels.", "ko": "온도가 위험 수준에 도달하고 있습니다.", "status": "reviewed"}
+{"key": "121779", "en": "Beware, a vacuum is not a cooling system.", "ko": "주의하십시오. 진공은 냉각 장치가 아닙니다.", "status": "reviewed"}
+{"key": "121780", "en": "Heat reduction is insufficient.", "ko": "열 감소가 충분하지 않습니다.", "status": "reviewed"}
+{"key": "121781", "en": "Insufficient personnel to keep the station running.", "ko": "정거장을 운영할 인력이 부족합니다.", "status": "reviewed"}
+{"key": "121782", "en": "Staff shortcomings.", "ko": "인력 부족.", "status": "reviewed"}
+{"key": "121783", "en": "Lack of human resources.", "ko": "인적 자원 부족.", "status": "reviewed"}
+{"key": "121784", "en": "Research concluded. Agricultural progress secured.", "ko": "연구 완료. 농업 발전 확보.", "status": "reviewed"}
+{"key": "121785", "en": "Technology finalized. Heavy industry research was a complete success.", "ko": "기술 완성. 중공업 연구는 완벽한 성공이었습니다.", "status": "reviewed"}
+{"key": "121786", "en": "Development concludes. Electronics advantage established.", "ko": "개발 완료. 전자 분야 우위 확보.", "status": "reviewed"}
+{"key": "121787", "en": "Research ended. Biotech research goals completed.", "ko": "연구 종료. 생명공학 연구 목표 완료.", "status": "reviewed"}
+{"key": "121788", "en": "Final goal reached. Energy generation has been redefined.", "ko": "최종 목표 달성. 에너지 생산이 새롭게 정의되었습니다.", "status": "reviewed"}
+{"key": "121789", "en": "Further research now accessible.", "ko": "이제 추가 연구가 가능합니다.", "status": "reviewed"}
+{"key": "121790", "en": "Possibility for technological advancement detected.", "ko": "기술 발전 가능성 감지.", "status": "reviewed"}
+{"key": "121791", "en": "R&D offers new options.", "ko": "연구 개발로 새 선택지가 생겼습니다.", "status": "reviewed"}
+{"key": "121792", "en": "Unable to keep up research benefits.", "ko": "연구 혜택을 유지할 수 없습니다.", "status": "reviewed"}
+{"key": "121793", "en": "Research is at a standstill.", "ko": "연구가 정체되어 있습니다.", "status": "reviewed"}
+{"key": "121794", "en": "Experiments cannot proceed.", "ko": "실험을 진행할 수 없습니다.", "status": "reviewed"}
+{"key": "121795", "en": "Scientific breakthrough achieved!", "ko": "과학적 돌파구 달성!", "status": "reviewed"}
+{"key": "121796", "en": "Research results are in.", "ko": "연구 결과가 나왔습니다.", "status": "reviewed"}
+{"key": "121797", "en": "Development of new technology concluded.", "ko": "새 기술 개발 완료.", "status": "reviewed"}
+{"key": "121798", "en": "3... 2... 1...", "ko": null, "status": "keep"}
+{"key": "121799", "en": "Launch preparations underway.", "ko": "발사 준비 진행 중.", "status": "reviewed"}
+{"key": "121800", "en": "Commencing take off.", "ko": "이륙 개시.", "status": "reviewed"}
+{"key": "121801", "en": "Preparations complete, launch initiated!", "ko": "준비 완료, 발사 개시!", "status": "reviewed"}
+{"key": "121802", "en": "Shuttle lift off!", "ko": "셔틀 이륙!", "status": "reviewed"}
+{"key": "121803", "en": "Please stand back.", "ko": "물러나 주십시오.", "status": "reviewed"}
+{"key": "121804", "en": "Next astronaut team incoming.", "ko": "다음 우주비행사 팀 도착 중.", "status": "reviewed"}
+{"key": "121805", "en": "Shuttle arriving according to schedule.", "ko": "셔틀이 예정대로 도착하고 있습니다.", "status": "reviewed"}
+{"key": "121806", "en": "Space shuttle docking.", "ko": "우주 셔틀 도킹 중.", "status": "reviewed"}
+{"key": "121807", "en": "Further investment in research possible.", "ko": "연구에 추가 투자 가능.", "status": "reviewed"}
+{"key": "121808", "en": "Low project load.", "ko": "프로젝트 부하 낮음.", "status": "reviewed"}
+{"key": "121809", "en": "Research capacity overburdened.", "ko": "연구 능력 과부하.", "status": "reviewed"}
+{"key": "121810", "en": "Research unsustainable.", "ko": "연구를 지속할 수 없습니다.", "status": "reviewed"}
+{"key": "121811", "en": "Orbital transfer working to capacity.", "ko": "궤도 수송 최대 가동 중.", "status": "reviewed"}
+{"key": "121812", "en": "Orbital shuttle limit reached.", "ko": "궤도 셔틀 한도 도달.", "status": "reviewed"}
+{"key": "121813", "en": "No space for further shuttle arrivals.", "ko": "셔틀이 더 도착할 공간이 없습니다.", "status": "reviewed"}
+{"key": "121814", "en": "New transfer shuttles now operable.", "ko": "새 수송 셔틀 운용 가능.", "status": "reviewed"}
+{"key": "121815", "en": "More orbital transports available.", "ko": "더 많은 궤도 수송 이용 가능.", "status": "reviewed"}
+{"key": "121816", "en": "Shuttle options expanded.", "ko": "셔틀 선택지 확대.", "status": "reviewed"}
+{"key": "121818", "en": "Warning. Insufficient research supplies.", "ko": "경고. 연구 물자 부족.", "status": "reviewed"}
+{"key": "121819", "en": "Attention. Research goods missing.", "ko": "주의. 연구용 물품 부족.", "status": "reviewed"}
+{"key": "121820", "en": "Scientific progress halted due to material shortage.", "ko": "자재 부족으로 과학 발전이 멈췄습니다.", "status": "reviewed"}
+{"key": "121821", "en": "Astronaut preparations finalized, shuttle launch scheduled.", "ko": "우주비행사 준비 완료. 셔틀 발사 예정.", "status": "reviewed"}
+{"key": "121822", "en": "Attention: shuttle launch drawing nearer.", "ko": "주의: 셔틀 발사가 다가오고 있습니다.", "status": "reviewed"}
+{"key": "121823", "en": "Astronauts preparing for boarding and take off.", "ko": "우주비행사들이 탑승과 이륙을 준비하고 있습니다.", "status": "reviewed"}
+{"key": "121824", "en": "Laboratory setup complete, research begins.", "ko": "실험실 설치 완료. 연구를 시작합니다.", "status": "reviewed"}
+{"key": "121825", "en": "Scientific personnel beginning work now.", "ko": "과학 인력이 지금 작업을 시작합니다.", "status": "reviewed"}
+{"key": "121826", "en": "Research project underway.", "ko": "연구 프로젝트 진행 중.", "status": "reviewed"}
+{"key": "121827", "en": "Operations shutting down. Your corporation has been bought by a competitor. Preparing take over documentation. Goodbye.", "ko": "운영을 종료합니다. 귀사가 경쟁사에 인수되었습니다. 인수 서류를 준비합니다. 안녕히 가십시오.", "status": "reviewed"}
+{"key": "121828", "en": "Attention: Your corporation is about to be bought.", "ko": "주의: 귀사가 곧 인수될 위기입니다.", "status": "reviewed"}
+{"key": "121829", "en": "Warning: Danger of hostile takeover.", "ko": "경고: 적대적 인수 위험.", "status": "reviewed"}
+{"key": "121830", "en": "Impending buy-out, immediate action advised.", "ko": "인수가 임박했습니다. 즉각 조치를 권장합니다.", "status": "reviewed"}
+{"key": "121831", "en": "Your auction begins.", "ko": "경매를 시작합니다.", "status": "reviewed"}
+{"key": "121832", "en": "Your starting bid was processed.", "ko": "시작 입찰가가 처리되었습니다.", "status": "reviewed"}
+{"key": "121833", "en": "Auction registered.", "ko": "경매 등록 완료.", "status": "reviewed"}
+{"key": "121835", "en": "Bid successful, congratulations.", "ko": "입찰 성공. 축하합니다.", "status": "reviewed"}
+{"key": "121836", "en": "You were the highest bidder!", "ko": "최고 입찰자가 되셨습니다!", "status": "reviewed"}
+{"key": "121837", "en": "The winning bid was made, transferring ownership.", "ko": "낙찰되었습니다. 소유권을 이전합니다.", "status": "reviewed"}
+{"key": "121838", "en": "Attention, auctioning for own corporation share has started.", "ko": "주의. 귀사 주식의 경매가 시작되었습니다.", "status": "reviewed"}
+{"key": "121839", "en": "Competitors are bidding on your company share, counter actions advised.", "ko": "경쟁사들이 귀사 주식에 입찰하고 있습니다. 대응 조치를 권장합니다.", "status": "reviewed"}
+{"key": "121840", "en": "Bid on company share registered, placing own bid is advisable.", "ko": "귀사 주식에 대한 입찰 감지. 직접 입찰하시기를 권장합니다.", "status": "reviewed"}
+{"key": "121841", "en": "Your company stock was purchased.", "ko": "귀사 주식이 매입되었습니다.", "status": "reviewed"}
+{"key": "121842", "en": "Competitor acquires your share.", "ko": "경쟁사가 귀사 주식을 취득했습니다.", "status": "reviewed"}
+{"key": "121843", "en": "Signing company share over to competitor.", "ko": "귀사 주식을 경쟁사에 넘기는 중.", "status": "reviewed"}
+{"key": "121844", "en": "Corporation shares reacquired.", "ko": "기업 주식 재매입 완료.", "status": "reviewed"}
+{"key": "121845", "en": "Treasury stock secured.", "ko": "자사주 확보.", "status": "reviewed"}
+{"key": "121846", "en": "Share buffer expanded.", "ko": "주식 완충분 확대.", "status": "reviewed"}
+{"key": "121847", "en": "Significant market movement observed.", "ko": "큰 시장 변동이 관측되었습니다.", "status": "reviewed"}
+{"key": "121848", "en": "Alarming market trend among competition.", "ko": "경쟁사들 사이에 우려스러운 시장 동향.", "status": "reviewed"}
+{"key": "121849", "en": "Shift in shares between competitors.", "ko": "경쟁사 간 주식 이동.", "status": "reviewed"}
+{"key": "121850", "en": "Incoming reports of significant share purchase.", "ko": "대규모 주식 매입 보고가 들어오고 있습니다.", "status": "reviewed"}
+{"key": "121851", "en": "Large stock acquisition reported.", "ko": "대규모 주식 취득 보고.", "status": "reviewed"}
+{"key": "121853", "en": "Networking proves successful.", "ko": "인맥 쌓기 성공.", "status": "reviewed"}
+{"key": "121854", "en": "Increasing global influence.", "ko": "세계적 영향력 증가 중.", "status": "reviewed"}
+{"key": "121855", "en": "Market influence growing.", "ko": "시장 영향력 증가 중.", "status": "reviewed"}
+{"key": "121856", "en": "Economical importance decreasing.", "ko": "경제적 중요도 감소 중.", "status": "reviewed"}
+{"key": "121857", "en": "Losing influence on markets.", "ko": "시장 영향력을 잃고 있습니다.", "status": "reviewed"}
+{"key": "121858", "en": "Partners losing confidence.", "ko": "협력사들이 신뢰를 잃고 있습니다.", "status": "reviewed"}
+{"key": "121859", "en": "Sector deliveries halted.", "ko": "섹터 배송 중단.", "status": "reviewed"}
+{"key": "121860", "en": "Local supply stop initiated.", "ko": "지역 공급 중단 개시.", "status": "reviewed"}
+{"key": "121861", "en": "Product ban taking sector-wide effect.", "ko": "섹터 전역에 제품 금지 조치 시행.", "status": "reviewed"}
+{"key": "121862", "en": "Public facilities temporarily closed in this sector.", "ko": "이 섹터의 공공시설이 일시 폐쇄되었습니다.", "status": "reviewed"}
+{"key": "121863", "en": "Local services ceased.", "ko": "지역 서비스 중단.", "status": "reviewed"}
+{"key": "121864", "en": "Hiatus announced in sector.", "ko": "섹터에 휴업 발표.", "status": "reviewed"}
+{"key": "121865", "en": "Deliveries resume in this sector.", "ko": "이 섹터의 배송이 재개됩니다.", "status": "reviewed"}
+{"key": "121866", "en": "Sector supply lines restarted.", "ko": "섹터 보급선 재가동.", "status": "reviewed"}
+{"key": "121867", "en": "Local product ban reversed.", "ko": "지역 제품 금지 해제.", "status": "reviewed"}
+{"key": "121868", "en": "Public facilities reopened in this sector.", "ko": "이 섹터의 공공시설이 다시 문을 열었습니다.", "status": "reviewed"}
+{"key": "121869", "en": "Local businesses return to normal.", "ko": "지역 업체 정상화.", "status": "reviewed"}
+{"key": "121870", "en": "Daily routine reinstated.", "ko": "일상 복귀.", "status": "reviewed"}
+{"key": "121871", "en": "Altering ingredient list of rival food products.", "ko": "경쟁사 식품의 성분표를 변경하는 중.", "status": "reviewed"}
+{"key": "121872", "en": "Faked certification results for competitor tools.", "ko": "경쟁사 장비의 인증 결과를 조작했습니다.", "status": "reviewed"}
+{"key": "121873", "en": "Rival production line sabotaged.", "ko": "경쟁사 생산 라인 방해 공작 완료.", "status": "reviewed"}
+{"key": "121874", "en": "Unsuccessful. Original owner documents leaked.", "ko": "실패. 원소유자 서류가 유출되었습니다.", "status": "reviewed"}
+{"key": "121875", "en": "Attention: Anti-trust division shut down patent transfer.", "ko": "주의: 공정 거래 부서가 특허 이전을 막았습니다.", "status": "reviewed"}
+{"key": "121993", "en": "Whistleblower published papers, sign over failed.", "ko": "내부 고발자가 서류를 공개해 양도에 실패했습니다.", "status": "reviewed"}
+{"key": "121876", "en": "Private data on competitor forwarded to global news outlets.", "ko": "경쟁사의 개인 정보를 세계 언론사에 넘겼습니다.", "status": "reviewed"}
+{"key": "121877", "en": "Negative product review campaign commissioned.", "ko": "부정적 제품 리뷰 캠페인 의뢰 완료.", "status": "reviewed"}
+{"key": "121878", "en": "Violation of workers' rights forwarded to the Global Union.", "ko": "노동자 권리 침해 사실을 세계 연합에 전달했습니다.", "status": "reviewed"}
+{"key": "121879", "en": "Your competitor's outdated anti-virus software has been exploited.", "ko": "경쟁사의 낡은 백신 소프트웨어를 공략했습니다.", "status": "reviewed"}
+{"key": "121880", "en": "Security flaw detected. Infected unauthorized employee PDA.", "ko": "보안 결함 감지. 무단 직원 PDA를 감염시켰습니다.", "status": "reviewed"}
+{"key": "121881", "en": "Access to rival gained through pirated software.", "ko": "불법 복제 소프트웨어를 통해 경쟁사에 접근했습니다.", "status": "reviewed"}
+{"key": "121882", "en": "Contact to insider lost.", "ko": "내부자와 연락 두절.", "status": "reviewed"}
+{"key": "121883", "en": "Reports of arrests surfacing.", "ko": "체포 소식이 들려오고 있습니다.", "status": "reviewed"}
+{"key": "121884", "en": "Insider's contract was terminated.", "ko": "내부자의 계약이 해지되었습니다.", "status": "reviewed"}
+{"key": "121885", "en": "Insider facing non-disclosure charges.", "ko": "내부자가 기밀 유지 위반 혐의를 받고 있습니다.", "status": "reviewed"}
+{"key": "121886", "en": "Insider arrested for industry sabotage.", "ko": "내부자가 산업 방해 공작 혐의로 체포되었습니다.", "status": "reviewed"}
+{"key": "121887", "en": "Alerted authorities, stalling the auction was successful.", "ko": "당국에 신고해 경매를 지연시키는 데 성공했습니다.", "status": "reviewed"}
+{"key": "121888", "en": "Informed antitrust division of alleged agreements.", "ko": "공정 거래 부서에 담합 의혹을 알렸습니다.", "status": "reviewed"}
+{"key": "121889", "en": "Fabricated documents proving collusion between competitors.", "ko": "경쟁사 간 담합을 입증하는 서류를 날조했습니다.", "status": "reviewed"}
+{"key": "121890", "en": "Publicly questioned competitor's creditworthyness.", "ko": "경쟁사의 신용도에 공개적으로 의문을 제기했습니다.", "status": "reviewed"}
+{"key": "121891", "en": "Released negative assessments, author anonymous.", "ko": "부정적 평가를 익명으로 공개했습니다.", "status": "reviewed"}
+{"key": "121892", "en": "Contacts activated. This will be rated as a risky investment.", "ko": "인맥 가동. 이 투자는 위험 투자로 평가될 것입니다.", "status": "reviewed"}
+{"key": "121893", "en": "Submitting claim for transaction tax.", "ko": "거래세 청구서를 제출합니다.", "status": "reviewed"}
+{"key": "121894", "en": "Auction was conducted on company servers. Claiming profit cut.", "ko": "경매가 우리 회사 서버에서 진행되었습니다. 수익 일부를 청구합니다.", "status": "reviewed"}
+{"key": "121895", "en": "Pressing charges for compensation.", "ko": "배상을 요구하는 소송을 제기합니다.", "status": "reviewed"}
+{"key": "121896", "en": "Your corporation can trade and be traded publicly.", "ko": "귀사는 이제 주식을 공개 거래하고, 공개 거래될 수 있습니다.", "status": "reviewed"}
+{"key": "121897", "en": "New building option to increase promotions in your city.", "ko": "도시의 승격을 늘릴 새 건설 선택지.", "status": "reviewed"}
+{"key": "121898", "en": "You can now join the Stock Market.", "ko": "이제 주식 시장에 참여할 수 있습니다.", "status": "reviewed"}
+{"key": "121899", "en": "Sector entering emergency mode.", "ko": "섹터가 비상 모드에 들어갑니다.", "status": "reviewed"}
+{"key": "121900", "en": "Calamity reported, counter measures are advised.", "ko": "재난 보고. 대응 조치를 권장합니다.", "status": "reviewed"}
+{"key": "121901", "en": "Sector recovers from calamity.", "ko": "섹터가 재난에서 회복하고 있습니다.", "status": "reviewed"}
+{"key": "121902", "en": "Danger has passed, normal operations resume.", "ko": "위험이 지나갔습니다. 정상 운영을 재개합니다.", "status": "reviewed"}
+{"key": "121903", "en": "Indications of an approaching crisis emerging.", "ko": "위기가 다가오는 징후가 나타나고 있습니다.", "status": "reviewed"}
+{"key": "121904", "en": "Calamity anticipated shortly. Preparations are recommended.", "ko": "곧 재난이 예상됩니다. 대비를 권장합니다.", "status": "reviewed"}
+{"key": "121905", "en": "Data breach detected! Security failing!", "ko": "데이터 유출 감지! 보안 실패!", "status": "reviewed"}
+{"key": "121906", "en": "Security alert! Financial accounts have been compromised!", "ko": "보안 경보! 재정 계좌가 침해되었습니다!", "status": "reviewed"}
+{"key": "121907", "en": "Unannounced amounts of rainfall occurring. Investigation advisable.", "ko": "예고 없는 강우 발생. 조사를 권장합니다.", "status": "reviewed"}
+{"key": "121908", "en": "Severe precipitation ahead of schedule. Cause: Unnatural.", "ko": "예정보다 이른 폭우. 원인: 자연 현상 아님.", "status": "reviewed"}
+{"key": "121910", "en": "The polar night has begun. Safety laws taking effect.", "ko": "극야가 시작되었습니다. 안전 법규가 발효됩니다.", "status": "reviewed"}
+{"key": "121911", "en": "Attention: Polar night. Refer to updated regulations.", "ko": "주의: 극야. 갱신된 규정을 참고하십시오.", "status": "reviewed"}
+{"key": "121912", "en": "Strong solar winds arriving. Energy fluctuation detected.", "ko": "강한 태양풍 도달. 에너지 변동 감지.", "status": "reviewed"}
+{"key": "121913", "en": "Warning: Solar flare incoming.", "ko": "경고: 태양 플레어 접근 중.", "status": "reviewed"}
+{"key": "121914", "en": "Warning: high air pollution.", "ko": "경고: 대기 오염 심각.", "status": "reviewed"}
+{"key": "121915", "en": "Smog is affecting urban areas.", "ko": "스모그가 도시 지역에 영향을 주고 있습니다.", "status": "reviewed"}
+{"key": "121916", "en": "Attention: Harsh arctic weather conditions.", "ko": "주의: 혹독한 북극 기상 조건.", "status": "reviewed"}
+{"key": "121917", "en": "Visibility decreased strongly. Caution advisable.", "ko": "가시거리 급감. 주의를 권장합니다.", "status": "reviewed"}
+{"key": "121918", "en": "Significant temperature drop detected.", "ko": "큰 폭의 기온 하강 감지.", "status": "reviewed"}
+{"key": "121919", "en": "Warning: Unprecedented cold wave.", "ko": "경고: 전례 없는 한파.", "status": "reviewed"}
+{"key": "121920", "en": "Reports of stabilizer shutdown. Uncontrolled temperature increase.", "ko": "안정기 정지 보고. 기온이 통제 불능 상태로 오르고 있습니다.", "status": "reviewed"}
+{"key": "121921", "en": "Critical temperature rise. Counter action necessary.", "ko": "위험한 기온 상승. 대응 조치가 필요합니다.", "status": "reviewed"}
+{"key": "121922", "en": "Location: Temperate Region", "ko": "위치: 온대 지역", "status": "reviewed"}
+{"key": "121923", "en": "Location: Arctic Region", "ko": "위치: 북극 지역", "status": "reviewed"}
+{"key": "121924", "en": "Location: Lunar Region", "ko": "위치: 달 지역", "status": "reviewed"}
+{"key": "121925", "en": "Location: Tundra Plains", "ko": "위치: 툰드라 평원", "status": "reviewed"}
+{"key": "121926", "en": "Location: Orbital Station", "ko": "위치: 궤도 정거장", "status": "reviewed"}
+{"key": "121927", "en": "Location: Mars Colonies", "ko": "위치: 화성 식민지", "status": "reviewed"}
+{"key": "121928", "en": "Location: Cape Ambar", "ko": "위치: 앰버곶", "status": "reviewed"}
+{"key": "121929", "en": "Location: Walbruck Basin", "ko": "위치: 발브루크 분지", "status": "reviewed"}
+{"key": "121930", "en": "Location: Viridian Coves", "ko": "위치: 비리디언 만", "status": "reviewed"}
+{"key": "121931", "en": "Location: Akia Floes", "ko": "위치: 아키아 유빙 지대", "status": "reviewed"}
+{"key": "121932", "en": "Location: Ikkuma Glacier", "ko": "위치: 이쿠마 빙하", "status": "reviewed"}
+{"key": "121933", "en": "Location: Kinngait Protectorate", "ko": "위치: 킹가이트 보호령", "status": "reviewed"}
+{"key": "121934", "en": "Location: Novikov Crater", "ko": "위치: 노비코프 크레이터", "status": "reviewed"}
+{"key": "121935", "en": "Location: Iwamoto Crater", "ko": "위치: 이와모토 크레이터", "status": "reviewed"}
+{"key": "121936", "en": "Location: Mare Relictum", "ko": "위치: 마레 렐릭툼", "status": "reviewed"}
+{"key": "121937", "en": "Location: Vanha Plains", "ko": "위치: 반하 평원", "status": "reviewed"}
+{"key": "121938", "en": "Location: Wildwater Bay", "ko": "위치: 와일드워터 만", "status": "reviewed"}
+{"key": "121939", "en": "Location: Orbital Station", "ko": "위치: 궤도 정거장", "status": "reviewed"}
+{"key": "121940", "en": "Location: Madrigal Islands", "ko": "위치: 마드리갈 제도", "status": "reviewed"}
+{"key": "121941", "en": "Location: Greentide Archipelago", "ko": "위치: 그린타이드 군도", "status": "reviewed"}
+{"key": "121942", "en": "Location: Savik Province", "ko": "위치: 사빅주", "status": "reviewed"}
+{"key": "121943", "en": "Location: Outpost Delta 7", "ko": "위치: 전초 기지 델타 7", "status": "reviewed"}
+{"key": "121944", "en": "Location: Drop Zone Sigma", "ko": "위치: 강하 지점 시그마", "status": "reviewed"}
+{"key": "121945", "en": "Decommisioned central power unit. Structure intact, no activity detected.", "ko": "가동 중단된 중앙 동력 장치. 구조물 온전함, 활동 감지되지 않음.", "status": "reviewed"}
+{"key": "121946", "en": "Inactive secondary generator. Reason: depleted fuel supply.", "ko": "비활성 보조 발전기. 원인: 연료 고갈.", "status": "reviewed"}
+{"key": "121947", "en": "Activating core unit. Stable output at 33%.", "ko": "핵심 장치 가동 중. 출력 33%로 안정.", "status": "reviewed"}
+{"key": "121948", "en": "Power surge in main unit detected. Output increased significantly.", "ko": "주 장치에 전력 급증 감지. 출력이 크게 늘었습니다.", "status": "reviewed"}
+{"key": "121949", "en": "Central unit at full capacity. Effect range increased considerably.", "ko": "중앙 장치 최대 출력. 효과 범위가 크게 넓어졌습니다.", "status": "reviewed"}
+{"key": "121950", "en": "Logistics network improved.", "ko": "물류망 개선.", "status": "reviewed"}
+{"key": "121951", "en": "Staff now working more efficiently.", "ko": "이제 인력이 더 효율적으로 일합니다.", "status": "reviewed"}
+{"key": "121952", "en": "Energy supply added to network.", "ko": "에너지 공급이 전력망에 추가되었습니다.", "status": "reviewed"}
+{"key": "121953", "en": "Fuel loaded. Powering up generator.", "ko": "연료 주입 완료. 발전기 가동 중.", "status": "reviewed"}
+{"key": "121954", "en": "Generator operational. Commencing startup sequence.", "ko": "발전기 작동 가능. 시동 절차를 개시합니다.", "status": "reviewed"}
+{"key": "121955", "en": "Reanimating generator.", "ko": "발전기 재가동 중.", "status": "reviewed"}
+{"key": "121956", "en": "Antiquated power source. Analysis proves past use in generators.", "ko": "구식 에너지원. 분석 결과 과거 발전기에 쓰였던 것으로 확인됩니다.", "status": "reviewed"}
+{"key": "121957", "en": "Extraction complete.", "ko": "채취 완료.", "status": "reviewed"}
+{"key": "121958", "en": "Excavation concludes.", "ko": "굴착 종료.", "status": "reviewed"}
+{"key": "121959", "en": "Site cleared, fuel secured.", "ko": "현장 정리 완료, 연료 확보.", "status": "reviewed"}
+{"key": "121960", "en": "Transfer route limit increased.", "ko": "수송 경로 한도 증가.", "status": "reviewed"}
+{"key": "121961", "en": "New transfer options available.", "ko": "새 수송 선택지 이용 가능.", "status": "reviewed"}
+{"key": "121962", "en": "Additional transfer routes now possible.", "ko": "이제 수송 경로를 더 만들 수 있습니다.", "status": "reviewed"}
+{"key": "121963", "en": "Transfer route registered.", "ko": "수송 경로 등록.", "status": "reviewed"}
+{"key": "121964", "en": "New transfer route delivers.", "ko": "새 수송 경로 배송 시작.", "status": "reviewed"}
+{"key": "121965", "en": "Transfer route beginning operation.", "ko": "수송 경로 운영 개시.", "status": "reviewed"}
+{"key": "121966", "en": "Renewing parameters.", "ko": "설정값 갱신 중.", "status": "reviewed"}
+{"key": "121967", "en": "Updating transfer options.", "ko": "수송 선택지 갱신 중.", "status": "reviewed"}
+{"key": "121968", "en": "Reviewing transfer route.", "ko": "수송 경로 검토 중.", "status": "reviewed"}
+{"key": "121969", "en": "Cancelling transfer route.", "ko": "수송 경로 취소 중.", "status": "reviewed"}
+{"key": "121970", "en": "Ceasing operation.", "ko": "운영 중단.", "status": "reviewed"}
+{"key": "121971", "en": "Route discontinued.", "ko": "경로 폐지.", "status": "reviewed"}
+{"key": "121972", "en": "Obstacle removed.", "ko": "장애물 제거.", "status": "reviewed"}
+{"key": "121973", "en": "Building space gained.", "ko": "건설 공간 확보.", "status": "reviewed"}
+{"key": "121974", "en": "Removal successful.", "ko": "제거 성공.", "status": "reviewed"}
+{"key": "121975", "en": "Called for fleet.", "ko": "함대 호출.", "status": "reviewed"}
+{"key": "121976", "en": "Fleet ordered to location.", "ko": "함대에 위치 이동 명령.", "status": "reviewed"}
+{"key": "121977", "en": "Fleet on its way.", "ko": "함대 이동 중.", "status": "reviewed"}
+{"key": "121978", "en": "Fleet arriving.", "ko": "함대 도착 중.", "status": "reviewed"}
+{"key": "121979", "en": "Fleet reaching position.", "ko": "함대 위치 도달.", "status": "reviewed"}
+{"key": "121980", "en": "Fleet on standby.", "ko": "함대 대기 중.", "status": "reviewed"}
+{"key": "121981", "en": "Attention: Ship lost.", "ko": "주의: 함선 손실.", "status": "reviewed"}
+{"key": "121982", "en": "Fleet taking losses, ship sunk.", "ko": "함대 손실 발생, 함선 격침.", "status": "reviewed"}
+{"key": "121983", "en": "Danger: Ship sinking.", "ko": "위험: 함선 침몰 중.", "status": "reviewed"}
+{"key": "121984", "en": "The islands of various sizes suggest a decentralized construction approach.", "ko": "섬들의 크기가 다양해 분산형 건설 방식이 적합해 보입니다.", "status": "reviewed"}
+{"key": "121985", "en": "Additionally, reports detail a former spaceport testing site.", "ko": "또한 보고에 따르면 예전 우주항 시험장이 있습니다.", "status": "reviewed"}
+{"key": "121986", "en": "State: Not operational. Current owner unknown.", "ko": "상태: 가동 불가. 현재 소유자 불명.", "status": "reviewed"}
+{"key": "121987", "en": "The Arctic Custodian committee has decided to open another sector to corporate activity.", "ko": "북극 수호단 위원회가 기업 활동을 위해 섹터 하나를 더 개방하기로 결정했습니다.", "status": "reviewed"}
+{"key": "121988", "en": "Data shows a continental connection and isolated temperature spikes caused by geysers.", "ko": "데이터상 대륙과 이어진 땅이 있고, 간헐천 때문에 곳곳의 기온이 급상승합니다.", "status": "reviewed"}
+{"key": "121989", "en": "Harnessing excess heat is conceivable.", "ko": "남는 열을 활용하는 방안을 생각해 볼 수 있습니다.", "status": "reviewed"}
+{"key": "121990", "en": "This sector has been considered out of commission until recently.", "ko": "이 섹터는 최근까지 사용 불가로 간주되었습니다.", "status": "reviewed"}
+{"key": "121991", "en": "Recovering the generator complex could prove beneficial. First assessments show minor damage, and a lack of fossil fuel.", "ko": "발전기 단지를 복구하면 이로울 수 있습니다. 1차 평가 결과 손상은 경미하나 화석 연료가 부족합니다.", "status": "reviewed"}
+{"key": "121992", "en": "Suggested course of action: locating the outdated energy source.", "ko": "권장 행동 방침: 구식 에너지원의 위치 파악.", "status": "reviewed"}

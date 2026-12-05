@@ -1,0 +1,346 @@
+{"key": "2300000", "en": "Salem", "ko": "세일럼", "status": "reviewed"}
+{"key": "2300001", "en": "Port Profit", "ko": "포트 프로핏", "status": "reviewed"}
+{"key": "2300002", "en": "Black Star", "ko": "블랙 스타", "status": "reviewed"}
+{"key": "2300003", "en": "Port Petrol", "ko": "포트 페트롤", "status": "reviewed"}
+{"key": "2300004", "en": "Smokestack", "ko": "스모크스택", "status": "reviewed"}
+{"key": "2300005", "en": "Texxon", "ko": "텍슨", "status": "reviewed"}
+{"key": "2300006", "en": "Megawatt", "ko": "메가와트", "status": "reviewed"}
+{"key": "2300007", "en": "Cobalt", "ko": "코발트", "status": "reviewed"}
+{"key": "2300008", "en": "Morexo", "ko": "모렉소", "status": "reviewed"}
+{"key": "2300009", "en": "Pellet", "ko": "펠릿", "status": "reviewed"}
+{"key": "2300010", "en": "Node", "ko": "노드", "status": "reviewed"}
+{"key": "2300011", "en": "Ravlim", "ko": "라블림", "status": "reviewed"}
+{"key": "2300012", "en": "Rhadom", "ko": "라돔", "status": "reviewed"}
+{"key": "2300100", "en": "Arbaro", "ko": "아르바로", "status": "reviewed"}
+{"key": "2300101", "en": "Arcadia", "ko": "아르카디아", "status": "reviewed"}
+{"key": "2300102", "en": "Tolerance", "ko": "톨러런스", "status": "reviewed"}
+{"key": "2300103", "en": "Euphoria", "ko": "유포리아", "status": "reviewed"}
+{"key": "2300104", "en": "Preserve", "ko": "프리저브", "status": "reviewed"}
+{"key": "2300105", "en": "Flores", "ko": "플로레스", "status": "reviewed"}
+{"key": "2300106", "en": "Unity", "ko": "유니티", "status": "reviewed"}
+{"key": "2300107", "en": "Reforma", "ko": "레포르마", "status": "reviewed"}
+{"key": "2300108", "en": "Borea", "ko": "보레아", "status": "reviewed"}
+{"key": "2300109", "en": "Melody", "ko": "멜로디", "status": "reviewed"}
+{"key": "2300110", "en": "Greenhouse", "ko": "그린하우스", "status": "reviewed"}
+{"key": "2300111", "en": "Regenerata", "ko": "레제네라타", "status": "reviewed"}
+{"key": "2300112", "en": "Songbird", "ko": "송버드", "status": "reviewed"}
+{"key": "2300200", "en": "Precurios", "ko": "프레쿠리오스", "status": "reviewed"}
+{"key": "2300201", "en": "Generica", "ko": "제네리카", "status": "reviewed"}
+{"key": "2300202", "en": "Academica", "ko": "아카데미카", "status": "reviewed"}
+{"key": "2300203", "en": "Aeroton", "ko": "에어로톤", "status": "reviewed"}
+{"key": "2300204", "en": "Calculus", "ko": "캘큘러스", "status": "reviewed"}
+{"key": "2300205", "en": "Callisto", "ko": "칼리스토", "status": "reviewed"}
+{"key": "2300206", "en": "Gravitron", "ko": "그래비트론", "status": "reviewed"}
+{"key": "2300207", "en": "Megaflux", "ko": "메가플럭스", "status": "reviewed"}
+{"key": "2300208", "en": "Meridian", "ko": "메리디안", "status": "reviewed"}
+{"key": "2300209", "en": "Plasma City", "ko": "플라스마 시티", "status": "reviewed"}
+{"key": "2300210", "en": "Tachyon Town", "ko": "타키온 타운", "status": "reviewed"}
+{"key": "2300211", "en": "S.P.I.R.I.T. Campus", "ko": "S.P.I.R.I.T. 캠퍼스", "status": "reviewed"}
+{"key": "2300212", "en": "Theoretica", "ko": "테오레티카", "status": "reviewed"}
+{"key": "2300213", "en": "Uplink", "ko": "업링크", "status": "reviewed"}
+{"key": "2300300", "en": "The Cluster", "ko": "더 클러스터", "status": "reviewed"}
+{"key": "2300301", "en": "Barracuda Bay", "ko": "바라쿠다 베이", "status": "reviewed"}
+{"key": "2300400", "en": "E.T.O.", "ko": null, "status": "keep"}
+{"key": "2300500", "en": "Talon", "ko": "탤런", "status": "reviewed"}
+{"key": "2300501", "en": "Sentinel Peak", "ko": "센티널 피크", "status": "reviewed"}
+{"key": "2300502", "en": "Darius Point", "ko": "다리우스 포인트", "status": "reviewed"}
+{"key": "2300503", "en": "Resistance", "ko": "레지스턴스", "status": "reviewed"}
+{"key": "2300504", "en": "Fulcrum", "ko": "펄크럼", "status": "reviewed"}
+{"key": "2300505", "en": "Salvation", "ko": "샐베이션", "status": "reviewed"}
+{"key": "2300506", "en": "Reunion", "ko": "리유니언", "status": "reviewed"}
+{"key": "2300507", "en": "Resolution", "ko": "레졸루션", "status": "reviewed"}
+{"key": "2300508", "en": "Consequence", "ko": "컨시퀀스", "status": "reviewed"}
+{"key": "2300509", "en": "Guardia", "ko": "과르디아", "status": "reviewed"}
+{"key": "2300510", "en": "Perspective", "ko": "퍼스펙티브", "status": "reviewed"}
+{"key": "2300511", "en": "Torus", "ko": "토러스", "status": "reviewed"}
+{"key": "2300600", "en": "Argus", "ko": "아르구스", "status": "reviewed"}
+{"key": "2300601", "en": "Teratron", "ko": "테라트론", "status": "reviewed"}
+{"key": "2300602", "en": "Blast", "ko": "블래스트", "status": "reviewed"}
+{"key": "2300603", "en": "Vermillion", "ko": "버밀리언", "status": "reviewed"}
+{"key": "2300604", "en": "Ambition", "ko": "앰비션", "status": "reviewed"}
+{"key": "2300605", "en": "Phobos", "ko": "포보스", "status": "reviewed"}
+{"key": "2300606", "en": "District 8", "ko": "8번 구역", "status": "reviewed"}
+{"key": "2300607", "en": "Bastion", "ko": "바스티온", "status": "reviewed"}
+{"key": "2300608", "en": "Decatron", "ko": "데카트론", "status": "reviewed"}
+{"key": "2300609", "en": "Gressox", "ko": "그레속스", "status": "reviewed"}
+{"key": "2300610", "en": "Vector", "ko": "벡터", "status": "reviewed"}
+{"key": "2300611", "en": "Paragon", "ko": "패러건", "status": "reviewed"}
+{"key": "2300612", "en": "Garrison", "ko": "개리슨", "status": "reviewed"}
+{"key": "2310000", "en": "Neotron", "ko": "네오트론", "status": "reviewed"}
+{"key": "2310001", "en": "Megatron", "ko": "메가트론", "status": "reviewed"}
+{"key": "2310002", "en": "Venera", "ko": "베네라", "status": "reviewed"}
+{"key": "2310003", "en": "Alesta", "ko": "알레스타", "status": "reviewed"}
+{"key": "2310004", "en": "Banesville", "ko": "베인스빌", "status": "reviewed"}
+{"key": "2310005", "en": "Carbon City", "ko": "카본 시티", "status": "reviewed"}
+{"key": "2310006", "en": "Destiny", "ko": "데스티니", "status": "reviewed"}
+{"key": "2310007", "en": "Duplex", "ko": "듀플렉스", "status": "reviewed"}
+{"key": "2310008", "en": "Equilibrium", "ko": "이퀼리브리엄", "status": "reviewed"}
+{"key": "2310009", "en": "Green Acres", "ko": "그린 에이커스", "status": "reviewed"}
+{"key": "2310010", "en": "Irongate", "ko": "아이언게이트", "status": "reviewed"}
+{"key": "2310011", "en": "Neon", "ko": "네온", "status": "reviewed"}
+{"key": "2310012", "en": "Omicron", "ko": "오미크론", "status": "reviewed"}
+{"key": "2310013", "en": "Quant", "ko": "퀀트", "status": "reviewed"}
+{"key": "2310014", "en": "Rainbow's End", "ko": "레인보우스 엔드", "status": "reviewed"}
+{"key": "2310016", "en": "Sonata", "ko": "소나타", "status": "reviewed"}
+{"key": "2310015", "en": "Solaria", "ko": "솔라리아", "status": "reviewed"}
+{"key": "2310017", "en": "Aurelia", "ko": "아우렐리아", "status": "reviewed"}
+{"key": "2310018", "en": "Helios", "ko": "헬리오스", "status": "reviewed"}
+{"key": "2310019", "en": "Boomtown", "ko": "붐타운", "status": "reviewed"}
+{"key": "2310020", "en": "Dorado", "ko": "도라도", "status": "reviewed"}
+{"key": "2310021", "en": "Fortune City", "ko": "포춘 시티", "status": "reviewed"}
+{"key": "2310022", "en": "Sunset", "ko": "선셋", "status": "reviewed"}
+{"key": "2310023", "en": "Terra Nova", "ko": "테라 노바", "status": "reviewed"}
+{"key": "2310024", "en": "Tectonica", "ko": "텍토니카", "status": "reviewed"}
+{"key": "2310025", "en": "Venera", "ko": "베네라", "status": "reviewed"}
+{"key": "2310026", "en": "Progross", "ko": "프로그로스", "status": "reviewed"}
+{"key": "2310027", "en": "Thornetown", "ko": "손타운", "status": "reviewed"}
+{"key": "2310028", "en": "Helios", "ko": "헬리오스", "status": "reviewed"}
+{"key": "2310029", "en": "Omnitron", "ko": "옴니트론", "status": "reviewed"}
+{"key": "2310030", "en": "Mycon", "ko": "마이콘", "status": "reviewed"}
+{"key": "2310031", "en": "Photano", "ko": "포타노", "status": "reviewed"}
+{"key": "2310500", "en": "Atlantica", "ko": "아틀란티카", "status": "reviewed"}
+{"key": "2310501", "en": "Pelagial", "ko": "펠라기알", "status": "reviewed"}
+{"key": "2310502", "en": "Triton", "ko": "트리톤", "status": "reviewed"}
+{"key": "2310503", "en": "Abyssal", "ko": "어비설", "status": "reviewed"}
+{"key": "2310504", "en": "Prospect", "ko": "프로스펙트", "status": "reviewed"}
+{"key": "2310505", "en": "Thetis", "ko": "테티스", "status": "reviewed"}
+{"key": "2310506", "en": "Alaqua", "ko": "알라콰", "status": "reviewed"}
+{"key": "2310507", "en": "Kelp Forest", "ko": "켈프 포레스트", "status": "reviewed"}
+{"key": "2310508", "en": "Neptun", "ko": "넵툰", "status": "reviewed"}
+{"key": "2310509", "en": "Poseidon", "ko": "포세이돈", "status": "reviewed"}
+{"key": "2310510", "en": "Rock Bottom", "ko": "록 보텀", "status": "reviewed"}
+{"key": "2310511", "en": "Bluetex", "ko": "블루텍스", "status": "reviewed"}
+{"key": "2310512", "en": "Zyona", "ko": "지오나", "status": "reviewed"}
+{"key": "2310513", "en": "Descenta", "ko": "디센타", "status": "reviewed"}
+{"key": "2310514", "en": "Polymaris", "ko": "폴리마리스", "status": "reviewed"}
+{"key": "2310515", "en": "Sondar", "ko": "손다르", "status": "reviewed"}
+{"key": "2310516", "en": "Octaria", "ko": "옥타리아", "status": "reviewed"}
+{"key": "2310517", "en": "Profundo", "ko": "프로푼도", "status": "reviewed"}
+{"key": "2310518", "en": "Indigo", "ko": "인디고", "status": "reviewed"}
+{"key": "2310519", "en": "Pardus", "ko": "파르두스", "status": "reviewed"}
+{"key": "2310520", "en": "Submersia", "ko": "서브머시아", "status": "reviewed"}
+{"key": "2310521", "en": "Zoren", "ko": "조렌", "status": "reviewed"}
+{"key": "2310522", "en": "Brantis", "ko": "브랜티스", "status": "reviewed"}
+{"key": "2310523", "en": "Chromatix", "ko": "크로마틱스", "status": "reviewed"}
+{"key": "2320000", "en": "Horizont", "ko": "호리존트", "status": "reviewed"}
+{"key": "2320001", "en": "Swordfish", "ko": "스워드피시", "status": "reviewed"}
+{"key": "2320002", "en": "Calypso", "ko": "칼립소", "status": "reviewed"}
+{"key": "2320003", "en": "Albatross", "ko": "앨버트로스", "status": "reviewed"}
+{"key": "2320004", "en": "Altair", "ko": "알타이르", "status": "reviewed"}
+{"key": "2320005", "en": "Anastasya", "ko": "아나스타샤", "status": "reviewed"}
+{"key": "2320006", "en": "Atalanta", "ko": "아탈란타", "status": "reviewed"}
+{"key": "2320007", "en": "Dolphin", "ko": "돌핀", "status": "reviewed"}
+{"key": "2320008", "en": "Legacy", "ko": "레거시", "status": "reviewed"}
+{"key": "2320009", "en": "Onyx", "ko": "오닉스", "status": "reviewed"}
+{"key": "2320010", "en": "Orca", "ko": "오르카", "status": "reviewed"}
+{"key": "2320011", "en": "Passat", "ko": "파사트", "status": "reviewed"}
+{"key": "2320012", "en": "Salamander", "ko": "샐러맨더", "status": "reviewed"}
+{"key": "2320013", "en": "Sea Devil", "ko": "시 데빌", "status": "reviewed"}
+{"key": "2320014", "en": "Sirius", "ko": "시리우스", "status": "reviewed"}
+{"key": "2320015", "en": "Tiberius", "ko": "티베리우스", "status": "reviewed"}
+{"key": "2320016", "en": "Vega", "ko": "베가", "status": "reviewed"}
+{"key": "2320017", "en": "Venture", "ko": "벤처", "status": "reviewed"}
+{"key": "2320018", "en": "Karaboudjan", "ko": "카라부잔", "status": "reviewed"}
+{"key": "2320020", "en": "Zodiak", "ko": "조디악", "status": "reviewed"}
+{"key": "2320021", "en": "Admiral", "ko": "애드미럴", "status": "reviewed"}
+{"key": "2320022", "en": "Albatross", "ko": "앨버트로스", "status": "reviewed"}
+{"key": "2320023", "en": "Antares", "ko": "안타레스", "status": "reviewed"}
+{"key": "2320024", "en": "Arctic", "ko": "아크틱", "status": "reviewed"}
+{"key": "2320025", "en": "Compass", "ko": "컴퍼스", "status": "reviewed"}
+{"key": "2320026", "en": "Goliath", "ko": "골리앗", "status": "reviewed"}
+{"key": "2320028", "en": "Mistral", "ko": "미스트랄", "status": "reviewed"}
+{"key": "2320029", "en": "Merlin", "ko": "멀린", "status": "reviewed"}
+{"key": "2320030", "en": "Monsoon", "ko": "몬순", "status": "reviewed"}
+{"key": "2320031", "en": "Okeanos", "ko": "오케아노스", "status": "reviewed"}
+{"key": "2320032", "en": "Orion", "ko": "오리온", "status": "reviewed"}
+{"key": "2320033", "en": "Pionier", "ko": "파이오니어", "status": "reviewed"}
+{"key": "2320034", "en": "Polaris", "ko": "폴라리스", "status": "reviewed"}
+{"key": "2320035", "en": "Rainbow", "ko": "레인보우", "status": "reviewed"}
+{"key": "2320036", "en": "Sargasso", "ko": "사르가소", "status": "reviewed"}
+{"key": "2320037", "en": "Sea Dream", "ko": "시 드림", "status": "reviewed"}
+{"key": "2320038", "en": "Siren", "ko": "사이렌", "status": "reviewed"}
+{"key": "2320039", "en": "Fortuna", "ko": "포르투나", "status": "reviewed"}
+{"key": "2320040", "en": "Spica", "ko": "스피카", "status": "reviewed"}
+{"key": "2320041", "en": "Tiberius", "ko": "티베리우스", "status": "reviewed"}
+{"key": "2320042", "en": "Topaz", "ko": "토파즈", "status": "reviewed"}
+{"key": "2320043", "en": "Northburg", "ko": "노스버그", "status": "reviewed"}
+{"key": "2320044", "en": "Porcupine", "ko": "포큐파인", "status": "reviewed"}
+{"key": "2320045", "en": "Avitus", "ko": "아비투스", "status": "reviewed"}
+{"key": "2320046", "en": "Tarkus", "ko": "타르쿠스", "status": "reviewed"}
+{"key": "2320047", "en": "Serena", "ko": "세레나", "status": "reviewed"}
+{"key": "2320048", "en": "Surveyor", "ko": "서베이어", "status": "reviewed"}
+{"key": "2323000", "en": "Arrow", "ko": "애로", "status": "reviewed"}
+{"key": "2323001", "en": "Daedalus", "ko": "다이달로스", "status": "reviewed"}
+{"key": "2323002", "en": "Pegasus", "ko": "페가수스", "status": "reviewed"}
+{"key": "2323003", "en": "Crossbow", "ko": "크로스보우", "status": "reviewed"}
+{"key": "2323004", "en": "Hunter", "ko": "헌터", "status": "reviewed"}
+{"key": "2323005", "en": "Katana", "ko": "카타나", "status": "reviewed"}
+{"key": "2323006", "en": "Comet", "ko": "코멧", "status": "reviewed"}
+{"key": "2323007", "en": "Meteor", "ko": "미티어", "status": "reviewed"}
+{"key": "2323008", "en": "Phantom", "ko": "팬텀", "status": "reviewed"}
+{"key": "2323010", "en": "Raptor", "ko": "랩터", "status": "reviewed"}
+{"key": "2323011", "en": "Seeker", "ko": "시커", "status": "reviewed"}
+{"key": "2323012", "en": "Shadow", "ko": "섀도", "status": "reviewed"}
+{"key": "2323013", "en": "Typhoon", "ko": "타이푼", "status": "reviewed"}
+{"key": "2323014", "en": "Zyklon", "ko": "치클론", "status": "reviewed"}
+{"key": "2323015", "en": "Pegasus", "ko": "페가수스", "status": "reviewed"}
+{"key": "2323016", "en": "Aurora", "ko": "오로라", "status": "reviewed"}
+{"key": "2323017", "en": "Avalanche", "ko": "애벌랜치", "status": "reviewed"}
+{"key": "2323018", "en": "Angel", "ko": "엔젤", "status": "reviewed"}
+{"key": "2323019", "en": "Streak", "ko": "스트리크", "status": "reviewed"}
+{"key": "2323020", "en": "Dart", "ko": "다트", "status": "reviewed"}
+{"key": "2323021", "en": "Flash", "ko": "플래시", "status": "reviewed"}
+{"key": "2323022", "en": "Borealis", "ko": "보레알리스", "status": "reviewed"}
+{"key": "2323023", "en": "Jetstream", "ko": "제트스트림", "status": "reviewed"}
+{"key": "2323024", "en": "Pilum", "ko": "필룸", "status": "reviewed"}
+{"key": "2323025", "en": "Peregrine", "ko": "페레그린", "status": "reviewed"}
+{"key": "2323026", "en": "Nimrod", "ko": "님로드", "status": "reviewed"}
+{"key": "2323027", "en": "Reaper", "ko": "리퍼", "status": "reviewed"}
+{"key": "2323028", "en": "Sunbeam", "ko": "선빔", "status": "reviewed"}
+{"key": "2323029", "en": "Nemesis", "ko": "네메시스", "status": "reviewed"}
+{"key": "2323030", "en": "Spike", "ko": "스파이크", "status": "reviewed"}
+{"key": "2323031", "en": "Defender", "ko": "디펜더", "status": "reviewed"}
+{"key": "2323032", "en": "Halcyon", "ko": "핼시언", "status": "reviewed"}
+{"key": "2323033", "en": "Lightning", "ko": "라이트닝", "status": "reviewed"}
+{"key": "2323034", "en": "Seraphim", "ko": "세라핌", "status": "reviewed"}
+{"key": "2323035", "en": "Kormoran", "ko": "코모란", "status": "reviewed"}
+{"key": "2326000", "en": "Orpheus", "ko": "오르페우스", "status": "reviewed"}
+{"key": "2326001", "en": "Nautilus", "ko": "노틸러스", "status": "reviewed"}
+{"key": "2326002", "en": "Deepflight", "ko": "딥플라이트", "status": "reviewed"}
+{"key": "2326003", "en": "Alligator", "ko": "앨리게이터", "status": "reviewed"}
+{"key": "2326004", "en": "Big Blue", "ko": "빅 블루", "status": "reviewed"}
+{"key": "2326005", "en": "Caiman", "ko": "카이만", "status": "reviewed"}
+{"key": "2326006", "en": "Kraken", "ko": "크라켄", "status": "reviewed"}
+{"key": "2326007", "en": "Octopus", "ko": "옥토퍼스", "status": "reviewed"}
+{"key": "2326008", "en": "Sea Dragon", "ko": "시 드래건", "status": "reviewed"}
+{"key": "2326009", "en": "Zero", "ko": "제로", "status": "reviewed"}
+{"key": "2326010", "en": "Marlin", "ko": "말린", "status": "reviewed"}
+{"key": "2326011", "en": "Scallop", "ko": "스캘럽", "status": "reviewed"}
+{"key": "2326012", "en": "Mako", "ko": "마코", "status": "reviewed"}
+{"key": "2326013", "en": "Helix", "ko": "헬릭스", "status": "reviewed"}
+{"key": "2326014", "en": "Ocelot", "ko": "오셀롯", "status": "reviewed"}
+{"key": "2326015", "en": "Ardent", "ko": "아던트", "status": "reviewed"}
+{"key": "2326016", "en": "Endurance", "ko": "인듀어런스", "status": "reviewed"}
+{"key": "2326017", "en": "Aralus", "ko": "아랄루스", "status": "reviewed"}
+{"key": "2326018", "en": "Eternity", "ko": "이터니티", "status": "reviewed"}
+{"key": "2326019", "en": "Aronax", "ko": "아로낙스", "status": "reviewed"}
+{"key": "2326020", "en": "Blue Star", "ko": "블루 스타", "status": "reviewed"}
+{"key": "2326021", "en": "Bellona", "ko": "벨로나", "status": "reviewed"}
+{"key": "2326022", "en": "Canopus", "ko": "카노푸스", "status": "reviewed"}
+{"key": "2326023", "en": "Surprise", "ko": "서프라이즈", "status": "reviewed"}
+{"key": "2326024", "en": "Ascension", "ko": "어센션", "status": "reviewed"}
+{"key": "2326025", "en": "Harpoon", "ko": "하푼", "status": "reviewed"}
+{"key": "2326026", "en": "Sperm wahle", "ko": "향유고래", "status": "reviewed"}
+{"key": "2326027", "en": "Explorer", "ko": "익스플로러", "status": "reviewed"}
+{"key": "2326028", "en": "Pandora", "ko": "판도라", "status": "reviewed"}
+{"key": "2326029", "en": "Walrus", "ko": "월러스", "status": "reviewed"}
+{"key": "2326030", "en": "Medusa", "ko": "메두사", "status": "reviewed"}
+{"key": "2330000", "en": "Hector", "ko": "헥터", "status": "reviewed"}
+{"key": "2330001", "en": "Trenchcoat", "ko": "트렌치코트", "status": "reviewed"}
+{"key": "2330002", "en": "Yana Rodriguez", "ko": "야나 로드리게스", "status": "reviewed"}
+{"key": "2330003", "en": "Rufus Thorne", "ko": "루퍼스 손", "status": "reviewed"}
+{"key": "2330004", "en": "Prof. Dr. Salman Devi", "ko": "살만 데비 교수", "status": "reviewed"}
+{"key": "2330007", "en": "E.V.E.", "ko": null, "status": "keep"}
+{"key": "2330008", "en": "Employee Steve", "ko": "직원 스티브", "status": "reviewed"}
+{"key": "2330009", "en": "Worker Walter", "ko": "노동자 월터", "status": "reviewed"}
+{"key": "2330010", "en": "Lab assistant Trevor", "ko": "연구 조수 트레버", "status": "reviewed"}
+{"key": "2330011", "en": "Worker Josh", "ko": "노동자 조시", "status": "reviewed"}
+{"key": "2330012", "en": "Engineer Ryan", "ko": "엔지니어 라이언", "status": "reviewed"}
+{"key": "2330013", "en": "Manager Zack", "ko": "매니저 잭", "status": "reviewed"}
+{"key": "2330014", "en": "Employee Lester", "ko": "직원 레스터", "status": "reviewed"}
+{"key": "2330015", "en": "Engineer Richard", "ko": "엔지니어 리처드", "status": "reviewed"}
+{"key": "2330016", "en": "Researcher Rodney", "ko": "연구원 로드니", "status": "reviewed"}
+{"key": "2330017", "en": "Manager Russel", "ko": "매니저 러셀", "status": "reviewed"}
+{"key": "2330018", "en": "Skylar Banes", "ko": "스카일러 베인스", "status": "reviewed"}
+{"key": "2330019", "en": "Keto", "ko": "케토", "status": "reviewed"}
+{"key": "2330020", "en": "Leon Moreau", "ko": "레온 모로", "status": "reviewed"}
+{"key": "2330021", "en": "Vadim Sokow", "ko": "바딤 소코우", "status": "reviewed"}
+{"key": "2330022", "en": "Dr. Tori Bartok", "ko": "토리 바르톡 박사", "status": "reviewed"}
+{"key": "2330023", "en": "Thor Strindberg", "ko": "토르 스트린드버그", "status": "reviewed"}
+{"key": "2330024", "en": "Tilda Jorgensen", "ko": "틸다 요르겐센", "status": "reviewed"}
+{"key": "2330025", "en": "Hiro Ebashi", "ko": "히로 에바시", "status": "reviewed"}
+{"key": "2330026", "en": "ANNOnymous", "ko": "ANNO니머스", "status": "reviewed"}
+{"key": "2330027", "en": "Seamus Green", "ko": "셰이머스 그린", "status": "reviewed"}
+{"key": "2330028", "en": "F.A.T.H.E.R.", "ko": null, "status": "keep"}
+{"key": "2330047", "en": "Unknown Attacker", "ko": "정체불명의 공격자", "status": "reviewed"}
+{"key": "2330048", "en": "Scorpio", "ko": "스코피오", "status": "reviewed"}
+{"key": "2330049", "en": "Breona Ibori", "ko": "브레오나 이보리", "status": "reviewed"}
+{"key": "2330078", "en": "WIP Tech Genius Long Name ADDON", "ko": "WIP Tech Genius Long Name ADDON", "status": "keep"}
+{"key": "2330029", "en": "[GUIDNAME 2330021]", "ko": null, "status": "keep"}
+{"key": "2330030", "en": "[GUIDNAME 2330021]", "ko": null, "status": "keep"}
+{"key": "2330035", "en": "[GUIDNAME 2330000]", "ko": null, "status": "keep"}
+{"key": "2330036", "en": "[GUIDNAME 2330000]", "ko": null, "status": "keep"}
+{"key": "2330037", "en": "[GUIDNAME 2330019]", "ko": null, "status": "keep"}
+{"key": "2330038", "en": "[GUIDNAME 2330019]", "ko": null, "status": "keep"}
+{"key": "2330039", "en": "[GUIDNAME 2330020]", "ko": null, "status": "keep"}
+{"key": "2330040", "en": "[GUIDNAME 2330020]", "ko": null, "status": "keep"}
+{"key": "2330041", "en": "[GUIDNAME 2330022]", "ko": null, "status": "keep"}
+{"key": "2330042", "en": "[GUIDNAME 2330022]", "ko": null, "status": "keep"}
+{"key": "2330043", "en": "[GUIDNAME 2330023]", "ko": null, "status": "keep"}
+{"key": "2330044", "en": "[GUIDNAME 2330023]", "ko": null, "status": "keep"}
+{"key": "2330045", "en": "[GUIDNAME 2330024]", "ko": null, "status": "keep"}
+{"key": "2330046", "en": "[GUIDNAME 2330024]", "ko": null, "status": "keep"}
+{"key": "2330050", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330051", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330052", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330053", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330054", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330055", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330056", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330057", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330058", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330059", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330060", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330061", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330062", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330063", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330064", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330065", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330066", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330067", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330068", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330069", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330070", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330071", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330072", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330073", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330074", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330075", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330076", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330077", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330079", "en": "[PLAYERNAME]", "ko": null, "status": "keep"}
+{"key": "2330100", "en": "[GUIDNAME 2330000]", "ko": null, "status": "keep"}
+{"key": "2330102", "en": "Yana", "ko": "야나", "status": "reviewed"}
+{"key": "2330103", "en": "Mr. Thorne", "ko": "손 씨", "status": "reviewed"}
+{"key": "2330104", "en": "Prof. Devi", "ko": "데비 교수", "status": "reviewed"}
+{"key": "2330105", "en": "Steve", "ko": "스티브", "status": "reviewed"}
+{"key": "2330106", "en": "Walter", "ko": "월터", "status": "reviewed"}
+{"key": "2330107", "en": "Trevor", "ko": "트레버", "status": "reviewed"}
+{"key": "2330108", "en": "Josh", "ko": "조시", "status": "reviewed"}
+{"key": "2330109", "en": "Ryan", "ko": "라이언", "status": "reviewed"}
+{"key": "2330110", "en": "Zack", "ko": "잭", "status": "reviewed"}
+{"key": "2330111", "en": "Lester", "ko": "레스터", "status": "reviewed"}
+{"key": "2330112", "en": "Richard", "ko": "리처드", "status": "reviewed"}
+{"key": "2330113", "en": "Russel", "ko": "러셀", "status": "reviewed"}
+{"key": "2330114", "en": "Rodney", "ko": "로드니", "status": "reviewed"}
+{"key": "2330115", "en": "Mrs. Banes", "ko": "베인스 씨", "status": "reviewed"}
+{"key": "2330116", "en": "Leon", "ko": "레온", "status": "reviewed"}
+{"key": "2330117", "en": "Sokow", "ko": "소코우", "status": "reviewed"}
+{"key": "2330118", "en": "Dr. Bartok", "ko": "바르톡 박사", "status": "reviewed"}
+{"key": "2330119", "en": "Mr. Strindberg", "ko": "스트린드버그 씨", "status": "reviewed"}
+{"key": "2330120", "en": "Tilda", "ko": "틸다", "status": "reviewed"}
+{"key": "2330121", "en": "Ebashi-San", "ko": "에바시 상", "status": "reviewed"}
+{"key": "2330122", "en": "Mr. Green", "ko": "그린 씨", "status": "reviewed"}
+{"key": "2330123", "en": "F.A.T.H.E.R.", "ko": null, "status": "keep"}
+{"key": "2330124", "en": "[GUIDNAME 2330047]", "ko": null, "status": "keep"}
+{"key": "2330125", "en": "WIP Tech Genius Short Name ADDON", "ko": "WIP Tech Genius Short Name ADDON", "status": "keep"}
+{"key": "2330200", "en": "Global Trust", "ko": "글로벌 트러스트", "status": "reviewed"}
+{"key": "2330201", "en": "Eden Initiative", "ko": "에덴 이니셔티브", "status": "reviewed"}
+{"key": "2330202", "en": "S.A.A.T.", "ko": null, "status": "keep"}
+{"key": "2330203", "en": "Sokow Transnational", "ko": "소코우 트랜스내셔널", "status": "reviewed"}
+{"key": "2330204", "en": "Green Offensive", "ko": "그린 오펜시브", "status": "reviewed"}
+{"key": "2330205", "en": "E.T.O.", "ko": null, "status": "keep"}
+{"key": "2330206", "en": "Westgate Security Corp.", "ko": "웨스트게이트 시큐리티", "status": "reviewed"}
+{"key": "2330207", "en": "Barracuda League", "ko": "바라쿠다 리그", "status": "reviewed"}
+{"key": "2330208", "en": "S.P.I.R.I.T.", "ko": null, "status": "keep"}
+{"key": "2330209", "en": "Neo Skullz", "ko": "네오 스컬즈", "status": "reviewed"}

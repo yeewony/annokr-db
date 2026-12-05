@@ -1,0 +1,30 @@
+{"key": "14002014", "en": "Share Surplus", "ko": "주식 초과분", "status": "reviewed"}
+{"key": "14000927", "en": "[GUIDNAME 14000987]", "ko": null, "status": "keep"}
+{"key": "14000934", "en": "Affected Buildings", "ko": "영향받는 건물", "status": "reviewed"}
+{"key": "14001275", "en": "[BUILDING_EFFECT_SUBLINE]", "ko": null, "status": "keep"}
+{"key": "14001936", "en": "Calamity Effect", "ko": "재난 효과", "status": "reviewed"}
+{"key": "14001934", "en": "Share Effect", "ko": "주식 효과", "status": "reviewed"}
+{"key": "14001935", "en": "Sector Effect", "ko": "섹터 효과", "status": "reviewed"}
+{"key": "14001512", "en": "The latest Council meeting decided on a price reduction.", "ko": "최근 평의회 회의에서 가격 인하가 결정되었습니다.", "status": "reviewed"}
+{"key": "14001029", "en": "Additional Promotion Rights", "ko": "추가 승격권", "status": "reviewed"}
+{"key": "14001030", "en": "Your Trading Floors generate [BONUS_ASCENSION_RIGHTS] promotion rights for employees.", "ko": "거래소가 직원 승격권을 [BONUS_ASCENSION_RIGHTS]개 생성합니다.", "status": "reviewed"}
+{"key": "14001663", "en": "Some buildings are disconnected from the logistics network.", "ko": "일부 건물이 물류망에서 끊겨 있습니다.", "status": "reviewed"}
+{"key": "14001672", "en": "The production in some facilities is paused.", "ko": "일부 시설의 생산이 일시 중지되었습니다.", "status": "reviewed"}
+{"key": "14001673", "en": "Total Maintenance", "ko": "총 유지비", "status": "reviewed"}
+{"key": "14001674", "en": "<font [GUI_COLOR GreyLight1]>Click to cycle through these buildings</font>", "ko": "<font [GUI_COLOR GreyLight1]>클릭하여 이 건물들을 차례로 보기</font>", "status": "reviewed"}
+{"key": "14002011", "en": "Jump to next building of this type", "ko": "이 종류의 다음 건물로 이동", "status": "reviewed"}
+{"key": "14002012", "en": "Jump to previous building of this type", "ko": "이 종류의 이전 건물로 이동", "status": "reviewed"}
+{"key": "14001430", "en": "Module Limit", "ko": "모듈 한도", "status": "reviewed"}
+{"key": "14002097", "en": "Input Demand", "ko": "원료 수요", "status": "reviewed"}
+{"key": "14000257", "en": "[GUIDNAME 14000983]", "ko": null, "status": "keep"}
+{"key": "14001788", "en": "The Stock Market is unavailable for corporations below Level 10.", "ko": "기업 등급 10 미만은 주식 시장을 이용할 수 없습니다.", "status": "reviewed"}
+{"key": "14001787", "en": "The Stock Market can only be entered after accepting the update's new difficulty options for your corporation.", "ko": "업데이트의 새 난이도 옵션을 기업에 적용해야 주식 시장에 들어갈 수 있습니다.", "status": "reviewed"}
+{"key": "14001789", "en": "Enter the Stock Market", "ko": "주식 시장 입장", "status": "reviewed"}
+{"key": "14001790", "en": "[GUIDNAME 121262]", "ko": null, "status": "keep"}
+{"key": "14001304", "en": "InfoTip VotingEffectActive", "ko": "InfoTip VotingEffectActive", "status": "reviewed"}
+{"key": "14001028", "en": "Infotip Bonus Ascension Rights", "ko": "Infotip Bonus Ascension Rights", "status": "reviewed"}
+{"key": "14121292", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "14001661", "en": "[GUIDNAME]", "ko": null, "status": "keep"}
+{"key": "14002003", "en": "[GUIDNAME 14002011] ([KEYBINDING session.jumpToNextBuilding()])", "ko": null, "status": "keep"}
+{"key": "14002004", "en": "[GUIDNAME 14002012] ([KEYBINDING session.jumpToPreviousBuilding()])", "ko": null, "status": "keep"}
+{"key": "14002005", "en": "[GUIDNAME 121669]", "ko": null, "status": "keep"}
