@@ -17,5 +17,4 @@
 
 ## 상표
 
-- Anno, Anno 1404, Anno 2070, Anno 2205는 Ubisoft Entertainment의 상표입니다. 영어 원문은 Ubisoft의 게임 텍스트이며, 번역 대조를 위해 함께 둡니다.
-- 이 프로젝트는 Ubisoft와 관련이 없는 비공식 팬 제작물입니다.
+- ANNO는 Ubisoft Entertainment의 상표입니다. 영어 원문은 Ubisoft의 게임 텍스트이며, 번역 대조를 위해 함께 둡니다.
